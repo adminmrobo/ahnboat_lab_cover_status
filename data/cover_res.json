@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 01:00 KST",
+ "updated": "2026-11-29 07:38 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 125,
-  "none": 51,
+  "ok": 127,
+  "none": 50,
   "warn": 20,
   "low": 10
  },
@@ -58,7 +58,7 @@
    "path": "assets/cut1_panic.webp",
    "w": 1376,
    "h": 768,
-   "pushed_at": "2026-11-28T15:31:27Z",
+   "pushed_at": "2026-11-28T15:54:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -88,7 +88,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-28T15:06:09Z",
+   "pushed_at": "2026-11-28T16:09:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -129,6 +129,16 @@
    "w": 0,
    "h": 0,
    "pushed_at": "2026-11-23T07:30:57Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
+  "ahnboat_translations": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-11-28T22:06:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -928,7 +938,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-28T15:39:29Z",
+   "pushed_at": "2026-11-28T15:55:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1634,14 +1644,14 @@
    "grade": "ok"
   },
   "numpy_basic_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-28T04:09:35Z",
+   "src": "manifest:assets/img/cover.webp",
+   "path": "assets/img/cover.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-11-28T22:10:41Z",
    "declared": 2,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "one_day_deep_learning": {
    "src": "manifest:assets/og_one_day_dl_pm.jpg",
@@ -1744,14 +1754,14 @@
    "grade": "ok"
   },
   "python_library_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-28T03:55:15Z",
+   "src": "og:assets/hero/og.jpg",
+   "path": "assets/hero/og.jpg",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-11-28T22:12:11Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "python_machine_learning_lab": {
    "src": "name:assets/img/cover_01.webp",

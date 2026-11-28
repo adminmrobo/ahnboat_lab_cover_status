@@ -1766,7 +1766,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_lab_town",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_lab_town/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T15:31:27Z",
+  "pushed_at": "2026-11-28T15:54:07Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 3,
@@ -1824,7 +1824,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 15662862
+  "size_bytes": 15664544
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2003,7 +2003,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T15:06:09Z",
+  "pushed_at": "2026-11-28T16:09:57Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2057,7 +2057,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 6347988
+  "size_bytes": 6368446
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2358,6 +2358,59 @@
   },
   "has_pages": true,
   "size_bytes": 37038970
+ },
+ {
+  "repo": "ahnboat_translations",
+  "series_ko": "ahnboat_translations",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
+  "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
+  "default_branch": "main",
+  "pushed_at": "2026-11-28T22:06:36Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-11-29",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": []
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false,
+  "size_bytes": 963738
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -17841,7 +17894,7 @@
   "repo_url": "https://github.com/adminmrobo/haru_3d_reinforcement_learning_01_lab",
   "pages_url": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T15:39:29Z",
+  "pushed_at": "2026-11-28T15:55:08Z",
   "has_manifest": false,
   "covers": [
    {
@@ -17906,7 +17959,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 3576323
+  "size_bytes": 3442897
  },
  {
   "repo": "haru_3d_unsupervised_learning_01_lab",
@@ -29526,7 +29579,7 @@
   "repo_url": "https://github.com/adminmrobo/numpy_basic_lab",
   "pages_url": "https://adminmrobo.github.io/numpy_basic_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T04:09:35Z",
+  "pushed_at": "2026-11-28T22:10:41Z",
   "has_manifest": true,
   "covers": [
    {
@@ -29549,7 +29602,7 @@
      "x3"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/og.webp",
@@ -29571,7 +29624,7 @@
      "x3"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p1.webp",
@@ -29585,7 +29638,7 @@
      "asst",
      "x1"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p2.webp",
@@ -29599,7 +29652,7 @@
      "asst",
      "x1"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p3.webp",
@@ -29613,7 +29666,7 @@
      "asst",
      "x1"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/exam_p3.webp",
@@ -29627,7 +29680,7 @@
      "fly",
      "asst"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p4.webp",
@@ -29641,7 +29694,7 @@
      "sia",
      "x2"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p5.webp",
@@ -29657,7 +29710,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p6.webp",
@@ -29671,7 +29724,7 @@
      "sia",
      "x2"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/exam_p6.webp",
@@ -29686,7 +29739,7 @@
      "sia"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p7.webp",
@@ -29700,7 +29753,7 @@
      "moa",
      "x3"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/scene_p8.webp",
@@ -29714,7 +29767,7 @@
      "moa",
      "x3"
     ],
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/exam_p8.webp",
@@ -29728,12 +29781,12 @@
      "doc",
      "moa"
     ],
-    "status": "pending"
+    "status": "ok"
    }
   ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/numpy_basic_lab.jpg",
   "site_desc": "프로그래밍을 처음 배우는 분을 위한 NumPy 입문. 배열이 움직이는 그림, Colab에 붙여 넣는 코드, 실제 실행 결과, 브라우저에서 바로 실행, 생성형 AI 프롬프트를 8부 52장 카드로 담았습니다.",
   "status": "ok",
   "checked_at": "2026-11-29",
@@ -29808,8 +29861,8 @@
    "px_fix": 2,
    "pages_checked": 2
   },
-  "has_pages": false,
-  "size_bytes": 918186
+  "has_pages": true,
+  "size_bytes": 2882376
  },
  {
   "repo": "one_day_deep_learning",
@@ -31922,55 +31975,104 @@
  },
  {
   "repo": "python_library_lab",
-  "series_ko": "python_library_lab",
-  "title_ko": null,
+  "series_ko": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+  "title_ko": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
   "repo_url": "https://github.com/adminmrobo/python_library_lab",
   "pages_url": "https://adminmrobo.github.io/python_library_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T03:55:15Z",
+  "pushed_at": "2026-11-28T22:12:11Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/hero/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/hero/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
-  "site_desc": null,
-  "status": "unknown",
+  "thumb": "thumbs/repos/python_library_lab.jpg",
+  "site_desc": "프로그래밍을 처음 배우는 분을 위한 파이썬 라이브러리 연구실. X1·X2·X3가 하루·모아·시아에게 배우고 초파리·주판봇·박사에게 시험을 봅니다. 라이브러리 42장마다 역할 그림, Colab 코드, 실제 실행 결과, 생성형 AI 프롬프트를 함께 실었습니다.",
+  "status": "ok",
   "checked_at": "2026-11-29",
-  "site_title": null,
+  "site_title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 0,
-   "pages_checked": 0,
-   "kg_links": [],
-   "export_links": [],
+   "status": "partial",
+   "pages_with_kg": 1,
+   "pages_total": 2,
+   "pages_checked": 2,
+   "kg_links": [
+    "https://adminmrobo.github.io/python_library_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/python_library_lab/index.html#export"
+   ],
    "files": []
   },
   "i18n": {
-   "langs": [],
-   "count": 0,
-   "pages": {},
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 2
+   },
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {
+    "ko": "https://adminmrobo.github.io/python_library_lab/index.html"
+   }
   },
   "languages": {
-   "codes": [],
-   "count": 0,
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
    "complete": true,
-   "pages_by_lang": {}
+   "pages_by_lang": {
+    "ko": 2
+   }
   },
   "skills": {
-   "items": [],
-   "main": "",
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 2
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 2
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 0,
-   "px_fix": 0,
-   "pages_checked": 0
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 2,
+   "pages_checked": 2
   },
-  "has_pages": false
+  "has_pages": true,
+  "size_bytes": 3883194
  },
  {
   "repo": "python_machine_learning_lab",

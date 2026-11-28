@@ -3279,6 +3279,36 @@
    "thumb": "thumbs/repos/learn-python-by-doing_Korean.jpg"
   },
   {
+   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+   "summary": "프로그래밍을 처음 배우는 분을 위한 NumPy 입문. 배열이 움직이는 그림, Colab에 붙여 넣는 코드, 실제 실행 결과, 브라우저에서 바로 실행, 생성형 AI 프롬프트를 8부 52장 카드로 담았습니다.",
+   "cat": "통계·데이터 기초",
+   "mid": "프로그래밍",
+   "sub": "파이썬·판다스",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/numpy_basic_lab",
+   "site_url": "https://adminmrobo.github.io/numpy_basic_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/numpy_basic_lab.jpg"
+  },
+  {
+   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+   "summary": "프로그래밍을 처음 배우는 분을 위한 파이썬 라이브러리 연구실. X1·X2·X3가 하루·모아·시아에게 배우고 초파리·주판봇·박사에게 시험을 봅니다. 라이브러리 42장마다 역할 그림, Colab 코드, 실제 실행 결과, 생성형 AI 프롬프트를 함께 실었습니다.",
+   "cat": "통계·데이터 기초",
+   "mid": "프로그래밍",
+   "sub": "파이썬·판다스",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/python_library_lab",
+   "site_url": "https://adminmrobo.github.io/python_library_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/python_library_lab.jpg"
+  },
+  {
    "title": "데이터 사이언티스트를 위한 베이지안 통계학",
    "summary": "13회차 베이지안 통계 강의를 가상 다국적 기업 본사 타워(3D)로 꾸민 해설 과정. 한 층에 한 부서가 그 회차의 베이지안 도구로 일하고, 7M 라운지와 옥상에서 중간·기말 퀴즈를 봅니다.",
    "cat": "통계·데이터 기초",

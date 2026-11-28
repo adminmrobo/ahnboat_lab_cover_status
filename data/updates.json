@@ -9,11 +9,27 @@
  "log": [
   {
    "date": "2026-11-29",
+   "repo": "python_library_lab",
+   "kind": "new",
+   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+   "link": "https://adminmrobo.github.io/python_library_lab/",
+   "size": 3883194
+  },
+  {
+   "date": "2026-11-29",
    "repo": "haru_3d_reinforcement_learning_01_lab",
    "kind": "new",
    "title": "하루의 실험실 EP.10 : 정답 대신 꿀 한 방울 — 강화학습 다섯 장면",
    "link": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
-   "size": 3576323
+   "size": 3709749
+  },
+  {
+   "date": "2026-11-29",
+   "repo": "numpy_basic_lab",
+   "kind": "new",
+   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+   "link": "https://adminmrobo.github.io/numpy_basic_lab/",
+   "size": 2882376
   },
   {
    "date": "2026-11-29",
@@ -41,19 +57,19 @@
   },
   {
    "date": "2026-11-29",
-   "repo": "ahn_boat_lab_town",
-   "kind": "update",
-   "title": "안보트 연구실 타운 (Ahn Lab Town)",
-   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
-   "size": 2277
-  },
-  {
-   "date": "2026-11-29",
    "repo": "ahnboat_lab_gallery",
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 378
+   "size": 20836
+  },
+  {
+   "date": "2026-11-29",
+   "repo": "ahn_boat_lab_town",
+   "kind": "update",
+   "title": "안보트 연구실 타운 (Ahn Lab Town)",
+   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
+   "size": 3959
   },
   {
    "date": "2026-11-29",
@@ -1442,12 +1458,12 @@
    "size": 1928640
   },
   "ahn_boat_lab_town": {
-   "pushed_at": "2026-11-28T15:31:27Z",
-   "size": 15662862
+   "pushed_at": "2026-11-28T15:54:07Z",
+   "size": 15664544
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-11-28T15:06:09Z",
-   "size": 6347988
+   "pushed_at": "2026-11-28T16:09:57Z",
+   "size": 6368446
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-11-28T15:03:46Z",
@@ -1658,8 +1674,8 @@
    "size": 3685863
   },
   "haru_3d_reinforcement_learning_01_lab": {
-   "pushed_at": "2026-11-28T15:39:29Z",
-   "size": 3576323
+   "pushed_at": "2026-11-28T15:55:08Z",
+   "size": 3442897
   },
   "haru_3d_unsupervised_learning_01_lab": {
    "pushed_at": "2026-11-28T15:42:40Z",
@@ -1853,6 +1869,10 @@
    "pushed_at": "2026-11-27T04:24:05Z",
    "size": 992311
   },
+  "numpy_basic_lab": {
+   "pushed_at": "2026-11-28T22:10:41Z",
+   "size": 2882376
+  },
   "one_day_deep_learning": {
    "pushed_at": "2026-11-23T07:30:51Z",
    "size": 725742
@@ -1892,6 +1912,10 @@
   "python-accounting-analytics": {
    "pushed_at": "2026-11-23T23:30:34Z",
    "size": 13136250
+  },
+  "python_library_lab": {
+   "pushed_at": "2026-11-28T22:12:11Z",
+   "size": 3883194
   },
   "python_machine_learning_lab": {
    "pushed_at": "2026-11-27T06:05:31Z",
