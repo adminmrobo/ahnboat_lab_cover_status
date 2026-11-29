@@ -91,6 +91,28 @@ def main():
     with open(os.path.join(DATA, "i18n_status.json"), "w", encoding="utf-8") as f:
         f.write(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     print("번역 현황:", {l: "%.1f%%" % (v["rate"] * 100) for l, v in out["langs"].items()}, out["states"])
+    update_links(repos)
+
+
+def update_links(repos):
+    """홈페이지 카드의 '콘텐츠 열기'가 그 언어판으로 가도록 data/i18n/links.json 을 수집 결과로 채운다.
+    손으로 넣은 주소는 그대로 두고, 빠진 저장소·언어만 더한다."""
+    path = os.path.join(DATA, "i18n", "links.json")
+    try:
+        links = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        links = {}
+    added = 0
+    for name, e in sorted(repos.items()):
+        lk = ((e.get("i18n") or {}).get("links")) or {}
+        for l in LANGS[1:]:
+            u = lk.get(l)
+            if u and l not in links.get(name, {}):
+                links.setdefault(name, {})[l] = u
+                added += 1
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(json.dumps(links, ensure_ascii=False, indent=1) + "\n")
+    print("언어판 주소:", len(links), "저장소, 새로", added)
 
 
 if __name__ == "__main__":
