@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "categories": [
   {
    "name": "머신러닝",
@@ -1648,7 +1648,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_neural_net_learns_01_lab.jpg"
   },
