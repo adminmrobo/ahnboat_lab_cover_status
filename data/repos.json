@@ -414,7 +414,8 @@
     "https://adminmrobo.github.io/adminmrobo-lhopital_lab/11_history_ai.html#export",
     "https://adminmrobo.github.io/adminmrobo-lhopital_lab/12_final_review.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -429,6 +430,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -1439,7 +1443,8 @@
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/index.html#export",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -1454,6 +1459,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -1548,7 +1556,8 @@
      "path": "docs/KG_registry_additions.json",
      "url": "https://github.com/adminmrobo/agent_secret_leak_lab/blob/main/docs/KG_registry_additions.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -1563,6 +1572,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/agent_secret_leak_lab/01_settings_leak_probability.html"
+   },
+   "first_path": {
+    "ko": "01_settings_leak_probability.html"
    }
   },
   "languages": {
@@ -1705,7 +1717,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/agentic_ai_crash_guide/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -1720,6 +1733,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/agentic_ai_crash_guide/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -1787,7 +1803,8 @@
    "pages_checked": 2,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -1802,6 +1819,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ahn_boat_lab_town/haru3d.html"
+   },
+   "first_path": {
+    "ko": "haru3d.html"
    }
   },
   "languages": {
@@ -1850,7 +1870,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -1859,7 +1880,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -1967,7 +1989,8 @@
      "path": "data/backbone_stats.json",
      "url": "https://github.com/adminmrobo/ahnboat_lab_explainer/blob/main/data/backbone_stats.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -1976,7 +1999,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -2003,7 +2027,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T22:46:33Z",
+  "pushed_at": "2026-11-29T00:09:43Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2020,7 +2044,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -2035,6 +2060,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ahnboat_lab_gallery/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -2057,7 +2085,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 6381356
+  "size_bytes": 6384024
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2083,7 +2111,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -2092,7 +2121,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -2136,7 +2166,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -2145,7 +2176,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -2248,7 +2280,8 @@
      "path": "ontology/statistics-data-basics.jsonld",
      "url": "https://github.com/adminmrobo/ahnboat_ontology_feed/blob/main/ontology/statistics-data-basics.jsonld"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -2263,6 +2296,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ahnboat_ontology_feed/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -2311,7 +2347,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -2326,6 +2363,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ahnboat_server_room_guards/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -2366,7 +2406,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-11-28T22:06:36Z",
+  "pushed_at": "2026-11-29T00:38:43Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2383,7 +2423,145 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [
+    {
+     "path": "repos/AI_Model_Review_Fruit_fly_special/kg/1/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/AI_Model_Review_Fruit_fly_special/kg/1/kg.json"
+    },
+    {
+     "path": "repos/AI_Model_Review_Fruit_fly_special/kg/2/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/AI_Model_Review_Fruit_fly_special/kg/2/kg.json"
+    },
+    {
+     "path": "repos/AI_Model_Review_Fruit_fly_special/kg/3/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/AI_Model_Review_Fruit_fly_special/kg/3/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/ch2/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/ch2/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/ch3/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/ch3/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/ch4/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/ch4/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/ch5/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/ch5/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/ch6/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/ch6/kg.json"
+    },
+    {
+     "path": "repos/data_to_numbers_lab/kg/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/data_to_numbers_lab/kg/kg.json"
+    },
+    {
+     "path": "repos/defense_for_ai_lab/kg/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/defense_for_ai_lab/kg/kg.json"
+    },
+    {
+     "path": "repos/llm_applied_lab/kg/KG_00_registry_A1_additions.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/llm_applied_lab/kg/KG_00_registry_A1_additions.json"
+    },
+    {
+     "path": "repos/llm_applied_lab/kg/kg_A1.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/llm_applied_lab/kg/kg_A1.json"
+    },
+    {
+     "path": "repos/llm_applied_lab/kg/kg_A2.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/llm_applied_lab/kg/kg_A2.json"
+    },
+    {
+     "path": "repos/llm_applied_lab/kg/kg_A3.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/llm_applied_lab/kg/kg_A3.json"
+    },
+    {
+     "path": "repos/llm_applied_lab/kg/kg_A4.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/llm_applied_lab/kg/kg_A4.json"
+    },
+    {
+     "path": "repos/neuron_reaction/kg/01_activation/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/neuron_reaction/kg/01_activation/kg.json"
+    },
+    {
+     "path": "repos/neuron_reaction/kg/02_reaction_race/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/neuron_reaction/kg/02_reaction_race/kg.json"
+    },
+    {
+     "path": "repos/neuron_reaction/kg/03_backprop/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/neuron_reaction/kg/03_backprop/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-1/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-1/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-2/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-2/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-3/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-3/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-4/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-4/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-5/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-5/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-6/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-6/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-7/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-7/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-8/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-8/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/1-9/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/1-9/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-1/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-1/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-2/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-2/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-3/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-3/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-4/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-4/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-5/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-5/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/2-6/kg.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/2-6/kg.json"
+    },
+    {
+     "path": "repos/rulebase_to_agent/kg/KG_00_registry_update.json",
+     "url": "https://github.com/adminmrobo/ahnboat_translations/blob/main/repos/rulebase_to_agent/kg/KG_00_registry_update.json"
+    }
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -2392,7 +2570,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -2410,7 +2589,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 963738
+  "size_bytes": 423533065
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -2866,7 +3045,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/ai-nlp-data-analysis/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -2881,6 +3061,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai-nlp-data-analysis/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -2948,7 +3131,8 @@
    "pages_checked": 2,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -2963,6 +3147,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai-power-chain-simulator/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -3390,7 +3577,8 @@
      "path": "reports/2026-11-23_lnrs-synthetic-identity-deepfake/kg/kg.json",
      "url": "https://github.com/adminmrobo/ai_crime_lab/blob/main/reports/2026-11-23_lnrs-synthetic-identity-deepfake/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -3405,6 +3593,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai_crime_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -4260,7 +4451,8 @@
     "https://adminmrobo.github.io/ai_cube_lab/14_modern_ai.html#export",
     "https://adminmrobo.github.io/ai_cube_lab/15_final_review.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -4275,6 +4467,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai_cube_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -4396,7 +4591,8 @@
     "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#export",
     "https://adminmrobo.github.io/AI_for_cement_produce/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -4411,6 +4607,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/AI_for_cement_produce/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -4488,7 +4687,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -4497,7 +4697,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -4547,7 +4748,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -4556,7 +4758,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -4684,7 +4887,8 @@
      "path": "build/sudoku/kg.json",
      "url": "https://github.com/adminmrobo/ai_game_lab/blob/main/build/sudoku/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -4699,6 +4903,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai_game_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -4786,7 +4993,29 @@
     "https://adminmrobo.github.io/AI_image_classification/4-3_cat_dog.html#export",
     "https://adminmrobo.github.io/AI_image_classification/4-4_chihuahua_muffin.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -4823,6 +5052,14 @@
     "ja": "https://adminmrobo.github.io/AI_image_classification/ja/index.html",
     "uz": "https://adminmrobo.github.io/AI_image_classification/uz/index.html",
     "ru": "https://adminmrobo.github.io/AI_image_classification/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -4900,7 +5137,8 @@
    "export_links": [
     "https://adminmrobo.github.io/ai_in_3d/math_behind_ai/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -4915,6 +5153,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai_in_3d/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -4976,7 +5217,8 @@
    "pages_checked": 5,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -4991,6 +5233,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ai_industry_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -5061,7 +5306,29 @@
     "https://adminmrobo.github.io/AI_Model_Review/answers.html#export",
     "https://adminmrobo.github.io/AI_Model_Review/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 10,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 10,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 8,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -5091,6 +5358,14 @@
     "ja": "https://adminmrobo.github.io/AI_Model_Review/ja/index.html",
     "uz": "https://adminmrobo.github.io/AI_Model_Review/uz/index.html",
     "ru": "https://adminmrobo.github.io/AI_Model_Review/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -5180,7 +5455,29 @@
      "path": "kg/3/kg.json",
      "url": "https://github.com/adminmrobo/AI_Model_Review_Fruit_fly_special/blob/main/kg/3/kg.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 3,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 3,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 3,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -5215,6 +5512,14 @@
     "ja": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/ja/index.html",
     "uz": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/uz/index.html",
     "ru": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -5518,7 +5823,33 @@
      "path": "specs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/ai_rendering/blob/main/specs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 2
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 2
+    },
+    "vi": {
+     "checked": 2,
+     "kg": 2
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -5558,6 +5889,15 @@
     "uz": "https://adminmrobo.github.io/ai_rendering/uz/index.html",
     "ru": "https://adminmrobo.github.io/ai_rendering/ru/index.html",
     "vi": "https://adminmrobo.github.io/ai_rendering/vi/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html",
+    "vi": "vi/index.html"
    }
   },
   "languages": {
@@ -5648,7 +5988,33 @@
      "path": "docs/KG_00_registry_add07.json",
      "url": "https://github.com/adminmrobo/ai_text_read_ability/blob/main/docs/KG_00_registry_add07.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -5689,6 +6055,15 @@
     "uz": "https://adminmrobo.github.io/ai_text_read_ability/index.uz.html",
     "ru": "https://adminmrobo.github.io/ai_text_read_ability/index.ru.html",
     "vi": "https://adminmrobo.github.io/ai_text_read_ability/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -5831,7 +6206,33 @@
    "export_links": [
     "https://adminmrobo.github.io/Anomaly_detection_tatics/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -5864,6 +6265,15 @@
     "uz": "https://adminmrobo.github.io/Anomaly_detection_tatics/index.uz.html",
     "ru": "https://adminmrobo.github.io/Anomaly_detection_tatics/index.ru.html",
     "vi": "https://adminmrobo.github.io/Anomaly_detection_tatics/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -5933,7 +6343,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -5942,7 +6353,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -6000,7 +6412,8 @@
    "export_links": [
     "https://adminmrobo.github.io/Automate_prompt_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6015,6 +6428,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Automate_prompt_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -6074,7 +6490,8 @@
    "export_links": [
     "https://adminmrobo.github.io/backprop_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6089,6 +6506,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/backprop_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -6403,7 +6823,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/basic_economic_lab/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6418,6 +6839,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/basic_economic_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -6771,7 +7195,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/bayesian-statistics-for-data-scientists/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6786,6 +7211,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -6874,7 +7302,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/blockchain_finance_ch01/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6889,6 +7318,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/blockchain_finance_ch01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -6958,7 +7390,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/blockchain_finance_ch02/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -6973,6 +7406,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/blockchain_finance_ch02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -7042,7 +7478,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/blockchain_finance_ch03/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -7057,6 +7494,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/blockchain_finance_ch03/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -7109,7 +7549,8 @@
    "export_links": [
     "https://adminmrobo.github.io/cashflow-lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -7124,6 +7565,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/cashflow-lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -7600,7 +8044,8 @@
      "path": "kg/index/kg.json",
      "url": "https://github.com/adminmrobo/catch_phishing/blob/main/kg/index/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -7615,6 +8060,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/catch_phishing/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -7678,7 +8126,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -7687,7 +8136,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -7734,7 +8184,8 @@
    "export_links": [
     "https://adminmrobo.github.io/CNN-neural-network-tutorial/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -7749,6 +8200,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/CNN-neural-network-tutorial/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -8085,7 +8539,8 @@
      "path": "KG_new_ids.json",
      "url": "https://github.com/adminmrobo/cnn_face_game_lab/blob/main/KG_new_ids.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -8100,6 +8555,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/cnn_face_game_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -8226,7 +8684,8 @@
     "https://adminmrobo.github.io/cost_theory_economic_view_lab/cost_theory/07_future_scenarios.html#export",
     "https://adminmrobo.github.io/cost_theory_economic_view_lab/cost_theory/08_long_run_cost.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -8241,6 +8700,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/cost_theory_economic_view_lab/cost_theory/index.html"
+   },
+   "first_path": {
+    "ko": "cost_theory/index.html"
    }
   },
   "languages": {
@@ -8731,7 +9193,8 @@
      "path": "data/typhoon/kg.json",
      "url": "https://github.com/adminmrobo/covariant_chase_lab/blob/main/data/typhoon/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -8746,6 +9209,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/covariant_chase_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -9391,7 +9857,8 @@
      "path": "data/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/data_base_design/blob/main/data/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -9406,6 +9873,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/data_base_design/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -10744,7 +11214,8 @@
      "path": "data/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/data_science_for_business/blob/main/data/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -10759,6 +11230,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/data_science_for_business/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -10824,7 +11298,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -10833,7 +11308,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -11443,7 +11919,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/data_to_numbers_lab/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11458,6 +11935,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/data_to_numbers_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -11570,7 +12050,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/data_visualization_lab/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11585,6 +12066,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/data_visualization_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -11642,7 +12126,8 @@
    "pages_checked": 6,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11678,6 +12163,14 @@
     "ja": "https://adminmrobo.github.io/Data_visuialization_lecture_01/ja/week1_1_intro.html",
     "uz": "https://adminmrobo.github.io/Data_visuialization_lecture_01/uz/week1_1_intro.html",
     "ru": "https://adminmrobo.github.io/Data_visuialization_lecture_01/ru/week1_1_intro.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/week1_1_intro.html",
+    "zh": "zh/week1_1_intro.html",
+    "ja": "ja/week1_1_intro.html",
+    "uz": "uz/week1_1_intro.html",
+    "ru": "ru/week1_1_intro.html"
    }
   },
   "languages": {
@@ -11738,7 +12231,8 @@
    "pages_checked": 7,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11774,6 +12268,14 @@
     "ja": "https://adminmrobo.github.io/Data_visuialization_lecture_02/ja/week2_1_theory_a.html",
     "uz": "https://adminmrobo.github.io/Data_visuialization_lecture_02/uz/week2_1_theory_a.html",
     "ru": "https://adminmrobo.github.io/Data_visuialization_lecture_02/ru/week2_1_theory_a.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/week2_1_theory_a.html",
+    "zh": "zh/week2_1_theory_a.html",
+    "ja": "ja/week2_1_theory_a.html",
+    "uz": "uz/week2_1_theory_a.html",
+    "ru": "ru/week2_1_theory_a.html"
    }
   },
   "languages": {
@@ -11832,7 +12334,8 @@
    "pages_checked": 7,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11868,6 +12371,14 @@
     "ja": "https://adminmrobo.github.io/Data_visuialization_lecture_03/ja/week3_1_dirty.html",
     "uz": "https://adminmrobo.github.io/Data_visuialization_lecture_03/uz/week3_1_dirty.html",
     "ru": "https://adminmrobo.github.io/Data_visuialization_lecture_03/ru/week3_1_dirty.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/week3_1_dirty.html",
+    "zh": "zh/week3_1_dirty.html",
+    "ja": "ja/week3_1_dirty.html",
+    "uz": "uz/week3_1_dirty.html",
+    "ru": "ru/week3_1_dirty.html"
    }
   },
   "languages": {
@@ -11928,7 +12439,8 @@
    "pages_checked": 7,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -11964,6 +12476,14 @@
     "ja": "https://adminmrobo.github.io/Data_visuialization_lecture_04/ja/week4_1_class.html",
     "uz": "https://adminmrobo.github.io/Data_visuialization_lecture_04/uz/week4_1_class.html",
     "ru": "https://adminmrobo.github.io/Data_visuialization_lecture_04/ru/week4_1_class.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/week4_1_class.html",
+    "zh": "zh/week4_1_class.html",
+    "ja": "ja/week4_1_class.html",
+    "uz": "uz/week4_1_class.html",
+    "ru": "ru/week4_1_class.html"
    }
   },
   "languages": {
@@ -12122,7 +12642,13 @@
      "path": "data/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/Data_visuialization_lecture_lab/blob/main/data/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -12161,6 +12687,14 @@
     "ja": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/lecture_01/ja/week1_1_intro.html",
     "uz": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/lecture_01/uz/week1_1_intro.html",
     "ru": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/lecture_01/ru/week1_1_intro.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "lecture_01/en/week1_1_intro.html",
+    "zh": "index.zh.html",
+    "ja": "lecture_01/ja/week1_1_intro.html",
+    "uz": "lecture_01/uz/week1_1_intro.html",
+    "ru": "lecture_01/ru/week1_1_intro.html"
    }
   },
   "languages": {
@@ -12233,7 +12767,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -12242,7 +12777,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -12314,7 +12850,29 @@
     "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/answers.html#export",
     "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 8,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 8,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 8,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 7,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -12351,6 +12909,14 @@
     "ja": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/ja/index.html",
     "uz": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/uz/index.html",
     "ru": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -12811,7 +13377,8 @@
     "https://adminmrobo.github.io/deep_learning_model_design_lab_01/10_review.html#export",
     "https://adminmrobo.github.io/deep_learning_model_design_lab_01/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -12826,6 +13393,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -12949,7 +13519,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/defense_for_ai_lab/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -12964,6 +13535,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/defense_for_ai_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -13564,7 +14138,8 @@
     "https://adminmrobo.github.io/discrete_topology_lab/28_sensor_network.html#export",
     "https://adminmrobo.github.io/discrete_topology_lab/29_tda_python.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -13579,6 +14154,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/discrete_topology_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -13658,7 +14236,8 @@
     "https://adminmrobo.github.io/Distance-metrics-tutorial/index.html#export",
     "https://adminmrobo.github.io/Distance-metrics-tutorial/part2/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -13673,6 +14252,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Distance-metrics-tutorial/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -13767,7 +14349,33 @@
     "https://adminmrobo.github.io/DL_model_hiring_committee/6-9_transformer.html#export",
     "https://adminmrobo.github.io/DL_model_hiring_committee/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 17,
+     "kg": 17
+    },
+    "ja": {
+     "checked": 3,
+     "kg": 3
+    },
+    "ru": {
+     "checked": 3,
+     "kg": 3
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 3
+    },
+    "vi": {
+     "checked": 3,
+     "kg": 3
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 3
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -13800,6 +14408,15 @@
     "uz": "https://adminmrobo.github.io/DL_model_hiring_committee/uz/index.html",
     "ru": "https://adminmrobo.github.io/DL_model_hiring_committee/ru/index.html",
     "vi": "https://adminmrobo.github.io/DL_model_hiring_committee/vi/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html",
+    "vi": "vi/index.html"
    }
   },
   "languages": {
@@ -13893,7 +14510,8 @@
     "https://adminmrobo.github.io/drawing_lab_01/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_01/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -13908,6 +14526,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -13974,7 +14595,8 @@
     "https://adminmrobo.github.io/drawing_lab_02/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_02/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -13989,6 +14611,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14055,7 +14680,8 @@
     "https://adminmrobo.github.io/drawing_lab_03/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_03/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14070,6 +14696,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_03/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14136,7 +14765,8 @@
     "https://adminmrobo.github.io/drawing_lab_04/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_04/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14151,6 +14781,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_04/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14219,7 +14852,8 @@
     "https://adminmrobo.github.io/drawing_lab_05/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_05/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14234,6 +14868,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_05/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14304,7 +14941,8 @@
     "https://adminmrobo.github.io/drawing_lab_06/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_06/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14319,6 +14957,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_06/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14385,7 +15026,8 @@
     "https://adminmrobo.github.io/drawing_lab_fun/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_fun/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14400,6 +15042,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_fun/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14468,7 +15113,8 @@
     "https://adminmrobo.github.io/drawing_lab_fun_02/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_fun_02/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14483,6 +15129,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drawing_lab_fun_02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14535,7 +15184,8 @@
    "export_links": [
     "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14550,6 +15200,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14605,7 +15258,8 @@
    "pages_checked": 5,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14620,6 +15274,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/drug-crime-social-cost/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -14668,7 +15325,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -14677,7 +15335,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -14781,7 +15440,33 @@
     "https://adminmrobo.github.io/euclidean_space_lab/02_shadow_rooms.html#export",
     "https://adminmrobo.github.io/euclidean_space_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -14822,6 +15507,15 @@
     "uz": "https://adminmrobo.github.io/euclidean_space_lab/index.uz.html",
     "ru": "https://adminmrobo.github.io/euclidean_space_lab/index.ru.html",
     "vi": "https://adminmrobo.github.io/euclidean_space_lab/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -14891,7 +15585,8 @@
      "path": "meta/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/fabric_ai_project/blob/main/meta/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -14906,6 +15601,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/fabric_ai_project/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -15786,7 +16484,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/fintech_data_analysis/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -15801,6 +16500,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/fintech_data_analysis/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -15892,7 +16594,29 @@
     "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/5_model_animation.html#export",
     "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/answers.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -15935,6 +16659,14 @@
     "ja": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/ja/index.html",
     "uz": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/uz/index.html",
     "ru": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -16171,7 +16903,8 @@
      "path": "data/KG_00_registry_add_fishmarket.json",
      "url": "https://github.com/adminmrobo/fish_market_learning_epoch_etc/blob/main/data/KG_00_registry_add_fishmarket.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16186,6 +16919,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16412,7 +17148,8 @@
     "https://adminmrobo.github.io/fof-money-meridian-/reports/R01_mtong-arrears-40s.html#export",
     "https://adminmrobo.github.io/fof-money-meridian-/reports/R02_musk-ai-cash-gap.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16427,6 +17164,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/fof-money-meridian-/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16521,7 +17261,8 @@
    "pages_checked": 9,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16536,6 +17277,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/fruitfly-lab-expressions/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16593,7 +17337,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16608,6 +17353,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/g2b-bid-strategy/docs/index.html"
+   },
+   "first_path": {
+    "ko": "docs/index.html"
    }
   },
   "languages": {
@@ -16662,7 +17410,8 @@
    "export_links": [
     "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16677,6 +17426,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16769,7 +17521,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/Gen_AI_strategy_ch05/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16784,6 +17537,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16864,7 +17620,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/Gen_AI_strategy_ch06/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -16879,6 +17636,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -16998,7 +17758,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/generative-ai-prompt-strategy/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17013,6 +17774,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17173,7 +17937,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/google-sheets-lab/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17188,6 +17953,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/google-sheets-lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17376,7 +18144,8 @@
     "https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/09_spectral_graph_theory.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17391,6 +18160,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/graph_theory_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17448,7 +18220,8 @@
    "pages_checked": 4,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17463,6 +18236,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/green_route/dashboard-1-mobile-app.html"
+   },
+   "first_path": {
+    "ko": "dashboard-1-mobile-app.html"
    }
   },
   "languages": {
@@ -17532,7 +18308,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17547,6 +18324,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_classic_learning_model_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17616,7 +18396,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17631,6 +18412,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17685,7 +18469,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17700,6 +18485,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_fish_market_tuning_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17754,7 +18542,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17769,6 +18558,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17848,7 +18640,8 @@
    "pages_checked": 2,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17863,6 +18656,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_optimization_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17922,7 +18718,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -17937,6 +18734,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -17996,7 +18796,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18011,6 +18812,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/haru_3d_unsupervised_learning_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -18313,7 +19117,8 @@
    "export_links": [
     "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18328,6 +19133,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html"
+   },
+   "first_path": {
+    "ko": "01_clinical_stats_ai.html"
    }
   },
   "languages": {
@@ -18436,7 +19244,8 @@
      "path": "build/kg/kg_practice.json",
      "url": "https://github.com/adminmrobo/hello_space_lab/blob/main/build/kg/kg_practice.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18451,6 +19260,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/hello_space_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -18549,7 +19361,8 @@
      "path": "build/kg_h3.json",
      "url": "https://github.com/adminmrobo/hilbert_space_lab/blob/main/build/kg_h3.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18564,6 +19377,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/hilbert_space_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -18786,7 +19602,8 @@
      "path": "build/kg_test.json",
      "url": "https://github.com/adminmrobo/how_to_make_ai_model_factory_version/blob/main/build/kg_test.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18801,6 +19618,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -18886,7 +19706,8 @@
    "export_links": [
     "https://adminmrobo.github.io/how_to_start_db/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -18901,6 +19722,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/how_to_start_db/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -19041,7 +19865,8 @@
    "export_links": [
     "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -19056,6 +19881,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -19520,7 +20348,8 @@
      "path": "kg/index/kg.json",
      "url": "https://github.com/adminmrobo/industrial-accident-prediction/blob/main/kg/index/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -19535,6 +20364,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/industrial-accident-prediction/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -19944,7 +20776,33 @@
      "path": "week_03_textbook_ch02_p3_to_end/KG_03_registry_additions.json",
      "url": "https://github.com/adminmrobo/inference_engineering_study/blob/main/week_03_textbook_ch02_p3_to_end/KG_03_registry_additions.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 2
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 2
+    },
+    "vi": {
+     "checked": 2,
+     "kg": 2
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -19984,6 +20842,15 @@
     "uz": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.uz.html",
     "ru": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.ru.html",
     "vi": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "week_02_article_01/01_transformer.en.html",
+    "zh": "week_02_article_01/01_transformer.zh.html",
+    "ja": "week_02_article_01/01_transformer.ja.html",
+    "uz": "week_02_article_01/01_transformer.uz.html",
+    "ru": "week_02_article_01/01_transformer.ru.html",
+    "vi": "week_02_article_01/01_transformer.vi.html"
    }
   },
   "languages": {
@@ -20105,7 +20972,33 @@
    "export_links": [
     "https://adminmrobo.github.io/inference_engineering_study_week_01_article_01/LiveBench_%ED%95%B4%EC%84%A4_%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -20146,6 +21039,15 @@
     "uz": "https://adminmrobo.github.io/inference_engineering_study_week_01_article_01/LiveBench_%ED%95%B4%EC%84%A4_%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C.uz.html",
     "ru": "https://adminmrobo.github.io/inference_engineering_study_week_01_article_01/LiveBench_%ED%95%B4%EC%84%A4_%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C.ru.html",
     "vi": "https://adminmrobo.github.io/inference_engineering_study_week_01_article_01/LiveBench_%ED%95%B4%EC%84%A4_%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C.vi.html"
+   },
+   "first_path": {
+    "ko": "LiveBench_해설_대시보드.html",
+    "en": "LiveBench_해설_대시보드.en.html",
+    "zh": "LiveBench_해설_대시보드.zh.html",
+    "ja": "LiveBench_해설_대시보드.ja.html",
+    "uz": "LiveBench_해설_대시보드.uz.html",
+    "ru": "LiveBench_해설_대시보드.ru.html",
+    "vi": "LiveBench_해설_대시보드.vi.html"
    }
   },
   "languages": {
@@ -20206,7 +21108,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -20215,7 +21118,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -20270,7 +21174,33 @@
    "export_links": [
     "https://adminmrobo.github.io/inference_engineering_study_week_01_textbook_ch01/01_inference_prerequisites.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -20311,6 +21241,15 @@
     "uz": "https://adminmrobo.github.io/inference_engineering_study_week_01_textbook_ch01/index.uz.html",
     "ru": "https://adminmrobo.github.io/inference_engineering_study_week_01_textbook_ch01/index.ru.html",
     "vi": "https://adminmrobo.github.io/inference_engineering_study_week_01_textbook_ch01/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -20371,7 +21310,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -20380,7 +21320,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -20456,7 +21397,33 @@
    "export_links": [
     "https://adminmrobo.github.io/inference_engineering_study_week_02_article_01/01_transformer.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -20496,6 +21463,15 @@
     "uz": "https://adminmrobo.github.io/inference_engineering_study_week_02_article_01/01_transformer.uz.html",
     "ru": "https://adminmrobo.github.io/inference_engineering_study_week_02_article_01/01_transformer.ru.html",
     "vi": "https://adminmrobo.github.io/inference_engineering_study_week_02_article_01/01_transformer.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "01_transformer.en.html",
+    "zh": "01_transformer.zh.html",
+    "ja": "01_transformer.ja.html",
+    "uz": "01_transformer.uz.html",
+    "ru": "01_transformer.ru.html",
+    "vi": "01_transformer.vi.html"
    }
   },
   "languages": {
@@ -20603,7 +21579,33 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/inference_engineering_study_week_02_textbook_ch02_p1_p2/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -20643,6 +21645,15 @@
     "uz": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p1_p2/02_models.uz.html",
     "ru": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p1_p2/02_models.ru.html",
     "vi": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p1_p2/02_models.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "02_models.en.html",
+    "zh": "02_models.zh.html",
+    "ja": "02_models.ja.html",
+    "uz": "02_models.uz.html",
+    "ru": "02_models.ru.html",
+    "vi": "02_models.vi.html"
    }
   },
   "languages": {
@@ -20727,7 +21738,8 @@
     "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/gpu_dance_simulator.html#export",
     "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -20742,6 +21754,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -20864,7 +21879,8 @@
      "path": "docs/kg_03.json",
      "url": "https://github.com/adminmrobo/inference_engineering_study_week_03_article_01/blob/main/docs/kg_03.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -20879,6 +21895,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/inference_engineering_study_week_03_article_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -20957,7 +21976,8 @@
      "path": "KG_03_registry_additions.json",
      "url": "https://github.com/adminmrobo/inference_engineering_study_week_03_textbook_ch02_p3_to_end/blob/main/KG_03_registry_additions.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -20972,6 +21992,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/inference_engineering_study_week_03_textbook_ch02_p3_to_end/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21028,7 +22051,17 @@
     "https://adminmrobo.github.io/inference_korea_study_page/index.html#export",
     "https://adminmrobo.github.io/inference_korea_study_page/topic.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 3,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -21053,6 +22086,11 @@
     "ko": "https://adminmrobo.github.io/inference_korea_study_page/index.html",
     "en": "https://adminmrobo.github.io/inference_korea_study_page/en/index.html",
     "zh": "https://adminmrobo.github.io/inference_korea_study_page/zh/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html"
    }
   },
   "languages": {
@@ -21152,7 +22190,8 @@
     "https://adminmrobo.github.io/insurtech__case_classification_model_01/answers.html#export",
     "https://adminmrobo.github.io/insurtech__case_classification_model_01/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21167,6 +22206,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/insurtech__case_classification_model_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21251,7 +22293,8 @@
     "https://adminmrobo.github.io/insurtech__case_classification_model_02/answers.html#export",
     "https://adminmrobo.github.io/insurtech__case_classification_model_02/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21266,6 +22309,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/insurtech__case_classification_model_02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21351,7 +22397,8 @@
     "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/6_quote_app.html#export",
     "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/answers.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21366,6 +22413,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21450,7 +22500,8 @@
     "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/answers.html#export",
     "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21465,6 +22516,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21629,7 +22683,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/karpathy_method_korean/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21644,6 +22699,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/karpathy_method_korean/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21707,7 +22765,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -21716,7 +22775,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -21885,7 +22945,8 @@
     "https://adminmrobo.github.io/knn_svc_svm_lab/part3_svm.html#export",
     "https://adminmrobo.github.io/knn_svc_svm_lab/part4_kernel.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -21900,6 +22961,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/knn_svc_svm_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -21948,7 +23012,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -21957,7 +23022,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -22242,7 +23308,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/labor_economics/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22257,6 +23324,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/labor_economics/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -22352,7 +23422,8 @@
      "path": "build/kg.json",
      "url": "https://github.com/adminmrobo/lagrange_multiplier_lab/blob/main/build/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22367,6 +23438,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/lagrange_multiplier_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -22456,7 +23530,8 @@
     "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/07_duel.html#export",
     "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22471,6 +23546,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -22531,7 +23609,8 @@
    "export_links": [
     "https://adminmrobo.github.io/learn-pandas-visually_korean/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22546,6 +23625,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/learn-pandas-visually_korean/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -22617,7 +23699,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -22626,7 +23709,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -22687,7 +23771,8 @@
    "export_links": [
     "https://adminmrobo.github.io/learn-python-by-doing_Korean/ep2/03-mean-or-sum/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22702,6 +23787,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/learn-python-by-doing_Korean/index.html"
+   },
+   "first_path": {
+    "ko": "docs/index.html"
    }
   },
   "languages": {
@@ -22917,7 +24005,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/likelihood_vs_probability/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -22932,6 +24021,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/likelihood_vs_probability/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -23477,7 +24569,8 @@
      "path": "kg/kg_A4.json",
      "url": "https://github.com/adminmrobo/llm_applied_lab/blob/main/kg/kg_A4.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -23492,6 +24585,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/llm_applied_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -23574,7 +24670,33 @@
      "path": "docs/KG_00_registry_add_llmeval.json",
      "url": "https://github.com/adminmrobo/LLM_evaluation/blob/main/docs/KG_00_registry_add_llmeval.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -23615,6 +24737,15 @@
     "uz": "https://adminmrobo.github.io/LLM_evaluation/index.uz.html",
     "ru": "https://adminmrobo.github.io/LLM_evaluation/index.ru.html",
     "vi": "https://adminmrobo.github.io/LLM_evaluation/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -23787,7 +24918,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/llm_memory_trilogy/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -23802,6 +24934,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/llm_memory_trilogy/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24027,7 +25162,8 @@
      "path": "KG_new_ids.json",
      "url": "https://github.com/adminmrobo/LLM_summary_note/blob/main/KG_new_ids.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24042,6 +25178,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/LLM_summary_note/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24094,7 +25233,8 @@
    "export_links": [
     "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24109,6 +25249,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24168,7 +25311,8 @@
    "export_links": [
     "https://adminmrobo.github.io/machine_learning_in_3d/guide.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24183,6 +25327,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/machine_learning_in_3d/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24244,7 +25391,8 @@
     "https://adminmrobo.github.io/machine_learning_model_atlas/criteria.html#export",
     "https://adminmrobo.github.io/machine_learning_model_atlas/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24259,6 +25407,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/machine_learning_model_atlas/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24339,7 +25490,8 @@
    "export_links": [
     "https://adminmrobo.github.io/markov_player/markov_player.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24354,6 +25506,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/markov_player/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24514,7 +25669,8 @@
      "path": "build/kg/kg_practice.json",
      "url": "https://github.com/adminmrobo/math_basic_for_ai_dictionary/blob/main/build/kg/kg_practice.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24529,6 +25685,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -24966,7 +26125,8 @@
     "https://adminmrobo.github.io/math_for_ai_lab/part2.html#export",
     "https://adminmrobo.github.io/math_for_ai_lab/part3.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -24981,6 +26141,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/math_for_ai_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -25520,7 +26683,8 @@
      "path": "v2/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/micro_economics/blob/main/v2/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -25535,6 +26699,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/micro_economics/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -25641,7 +26808,8 @@
      "path": "build/kg_m1.json",
      "url": "https://github.com/adminmrobo/minkowski_space_lab/blob/main/build/kg_m1.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -25656,6 +26824,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/minkowski_space_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -25943,7 +27114,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -25952,7 +27124,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -26102,7 +27275,29 @@
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-5_ensemble.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-A_learning_methods.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 6,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 6,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -26132,6 +27327,14 @@
     "ja": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/ja/index.html",
     "uz": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/uz/index.html",
     "ru": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -26271,7 +27474,29 @@
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/4-8_unsupervised_nine.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/4-9_rl_three.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -26301,6 +27526,14 @@
     "ja": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/ja/index.html",
     "uz": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/uz/index.html",
     "ru": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -26446,7 +27679,29 @@
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-14_rl_metrics.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-15_final_and_choice.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -26476,6 +27731,14 @@
     "ja": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/ja/index.html",
     "uz": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/uz/index.html",
     "ru": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -26680,7 +27943,29 @@
     "https://adminmrobo.github.io/ML_model_hiring_committee/site/5-9_gbm.html#export",
     "https://adminmrobo.github.io/ML_model_hiring_committee/site/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -26716,6 +28001,14 @@
     "ja": "https://adminmrobo.github.io/ML_model_hiring_committee/ja/index.html",
     "uz": "https://adminmrobo.github.io/ML_model_hiring_committee/uz/index.html",
     "ru": "https://adminmrobo.github.io/ML_model_hiring_committee/ru/index.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "en/index.html",
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html"
    }
   },
   "languages": {
@@ -26791,7 +28084,8 @@
     "https://adminmrobo.github.io/money-robo_news_rebuild/index.html#kg"
    ],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -26806,6 +28100,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/money-robo_news_rebuild/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -26871,7 +28168,29 @@
     "https://adminmrobo.github.io/motion_ai_series_01/5-5_prompt_to_dance.html#export",
     "https://adminmrobo.github.io/motion_ai_series_01/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 6,
+     "kg": 0
+    },
+    "ja": {
+     "checked": 6,
+     "kg": 0
+    },
+    "ru": {
+     "checked": 6,
+     "kg": 0
+    },
+    "uz": {
+     "checked": 6,
+     "kg": 0
+    },
+    "zh": {
+     "checked": 6,
+     "kg": 0
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -26908,6 +28227,14 @@
     "ja": "https://adminmrobo.github.io/motion_ai_series_01/index.ja.html",
     "uz": "https://adminmrobo.github.io/motion_ai_series_01/index.uz.html",
     "ru": "https://adminmrobo.github.io/motion_ai_series_01/index.ru.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html"
    }
   },
   "languages": {
@@ -27161,7 +28488,8 @@
    "pages_checked": 12,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -27176,6 +28504,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/moving_factory_dashboard/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -27304,7 +28635,8 @@
      "path": "ch3/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/my_article_00_Korean_stockmarket_volatility_study/blob/main/ch3/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -27319,6 +28651,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -27371,7 +28706,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -27412,6 +28773,15 @@
     "uz": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.vi.html"
+   },
+   "first_path": {
+    "ko": "crypto_info_efficiency.html",
+    "en": "crypto_info_efficiency.en.html",
+    "zh": "crypto_info_efficiency.zh.html",
+    "ja": "crypto_info_efficiency.ja.html",
+    "uz": "crypto_info_efficiency.uz.html",
+    "ru": "crypto_info_efficiency.ru.html",
+    "vi": "crypto_info_efficiency.vi.html"
    }
   },
   "languages": {
@@ -27503,7 +28873,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -27551,6 +28947,15 @@
     "uz": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "01_crypto_timeseries.en.html",
+    "zh": "01_crypto_timeseries.zh.html",
+    "ja": "01_crypto_timeseries.ja.html",
+    "uz": "01_crypto_timeseries.uz.html",
+    "ru": "01_crypto_timeseries.ru.html",
+    "vi": "01_crypto_timeseries.vi.html"
    }
   },
   "languages": {
@@ -27634,7 +29039,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_03_drug-slang-detection/01_drug-slang-detection.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -27675,6 +29106,15 @@
     "uz": "https://adminmrobo.github.io/my_article_03_drug-slang-detection/01_drug-slang-detection.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_03_drug-slang-detection/01_drug-slang-detection.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_03_drug-slang-detection/01_drug-slang-detection.vi.html"
+   },
+   "first_path": {
+    "ko": "01_drug-slang-detection.html",
+    "en": "01_drug-slang-detection.en.html",
+    "zh": "01_drug-slang-detection.zh.html",
+    "ja": "01_drug-slang-detection.ja.html",
+    "uz": "01_drug-slang-detection.uz.html",
+    "ru": "01_drug-slang-detection.ru.html",
+    "vi": "01_drug-slang-detection.vi.html"
    }
   },
   "languages": {
@@ -27774,7 +29214,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/01_adversarial_finance.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -27822,6 +29288,15 @@
     "uz": "https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/01_adversarial_finance.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/01_adversarial_finance.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/01_adversarial_finance.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "01_adversarial_finance.en.html",
+    "zh": "01_adversarial_finance.zh.html",
+    "ja": "01_adversarial_finance.ja.html",
+    "uz": "01_adversarial_finance.uz.html",
+    "ru": "01_adversarial_finance.ru.html",
+    "vi": "01_adversarial_finance.vi.html"
    }
   },
   "languages": {
@@ -27905,7 +29380,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_05_consumer_expenditure_predict/01_kreis_expenditure.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -27946,6 +29447,15 @@
     "uz": "https://adminmrobo.github.io/my_article_05_consumer_expenditure_predict/01_kreis_expenditure.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_05_consumer_expenditure_predict/01_kreis_expenditure.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_05_consumer_expenditure_predict/01_kreis_expenditure.vi.html"
+   },
+   "first_path": {
+    "ko": "01_kreis_expenditure.html",
+    "en": "01_kreis_expenditure.en.html",
+    "zh": "01_kreis_expenditure.zh.html",
+    "ja": "01_kreis_expenditure.ja.html",
+    "uz": "01_kreis_expenditure.uz.html",
+    "ru": "01_kreis_expenditure.ru.html",
+    "vi": "01_kreis_expenditure.vi.html"
    }
   },
   "languages": {
@@ -28018,7 +29528,33 @@
    "export_links": [
     "https://adminmrobo.github.io/my_article_06_AI_effect_to_labor_demand/01_labor_demand_ai.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -28058,6 +29594,15 @@
     "uz": "https://adminmrobo.github.io/my_article_06_AI_effect_to_labor_demand/01_labor_demand_ai.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_06_AI_effect_to_labor_demand/01_labor_demand_ai.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_06_AI_effect_to_labor_demand/01_labor_demand_ai.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "01_labor_demand_ai.en.html",
+    "zh": "01_labor_demand_ai.zh.html",
+    "ja": "01_labor_demand_ai.ja.html",
+    "uz": "01_labor_demand_ai.uz.html",
+    "ru": "01_labor_demand_ai.ru.html",
+    "vi": "01_labor_demand_ai.vi.html"
    }
   },
   "languages": {
@@ -28174,7 +29719,33 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/my_article_07_media_blockchain/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -28215,6 +29786,15 @@
     "uz": "https://adminmrobo.github.io/my_article_07_media_blockchain/index.uz.html",
     "ru": "https://adminmrobo.github.io/my_article_07_media_blockchain/index.ru.html",
     "vi": "https://adminmrobo.github.io/my_article_07_media_blockchain/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -28384,7 +29964,8 @@
      "path": "docs/KG_00_registry_X1_additions.json",
      "url": "https://github.com/adminmrobo/my_article_08_poll_reweighting_lab/blob/main/docs/KG_00_registry_X1_additions.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -28399,6 +29980,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -28447,7 +30031,8 @@
    "pages_checked": 3,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -28462,6 +30047,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/my_document_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -28520,7 +30108,8 @@
    "export_links": [
     "https://adminmrobo.github.io/nabla_field_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -28535,6 +30124,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/nabla_field_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -28613,7 +30205,33 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/neural_network_atlas/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 3,
+     "kg": 3
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 3
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -28654,6 +30272,15 @@
     "uz": "https://adminmrobo.github.io/neural_network_atlas/index.uz.html",
     "ru": "https://adminmrobo.github.io/neural_network_atlas/index.ru.html",
     "vi": "https://adminmrobo.github.io/neural_network_atlas/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -28796,7 +30423,8 @@
      "path": "kg/index/kg.json",
      "url": "https://github.com/adminmrobo/neural_see_lab/blob/main/kg/index/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -28811,6 +30439,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/neural_see_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -28981,7 +30612,8 @@
    "export_links": [
     "https://adminmrobo.github.io/neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -28996,6 +30628,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/neuralink_animal_brain_ai/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -29387,7 +31022,8 @@
      "path": "old/v1/data/kg_SP1.json",
      "url": "https://github.com/adminmrobo/neuron_reaction/blob/main/old/v1/data/kg_SP1.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -29402,6 +31038,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/neuron_reaction/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -29518,7 +31157,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/nlp20_five_floor_map/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -29533,6 +31173,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/nlp20_five_floor_map/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -29802,7 +31445,8 @@
    "export_links": [
     "https://adminmrobo.github.io/numpy_basic_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -29817,6 +31461,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/numpy_basic_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30056,7 +31703,8 @@
      "path": "KG_new_ids.json",
      "url": "https://github.com/adminmrobo/one_day_deep_learning/blob/main/KG_new_ids.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30071,6 +31719,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/one_day_deep_learning/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30253,7 +31904,8 @@
      "path": "KG_new_ids.json",
      "url": "https://github.com/adminmrobo/one_day_machine_learning/blob/main/KG_new_ids.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30268,6 +31920,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/one_day_machine_learning/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30334,7 +31989,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/ontology_kg_vfx/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30349,6 +32005,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ontology_kg_vfx/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30421,7 +32080,8 @@
      "path": "kg/kg.json",
      "url": "https://github.com/adminmrobo/ontology_trend_report/blob/main/kg/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30436,6 +32096,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ontology_trend_report/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30724,7 +32387,8 @@
      "path": "build/kg_6.json",
      "url": "https://github.com/adminmrobo/optimization_3d_map/blob/main/build/kg_6.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30739,6 +32403,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/optimization_3d_map/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -30825,7 +32492,8 @@
      "path": "build/kg_0.json",
      "url": "https://github.com/adminmrobo/optimization_test_lab/blob/main/build/kg_0.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -30840,6 +32508,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/optimization_test_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -31333,7 +33004,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/pacing_problem_lab/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -31348,6 +33020,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/pacing_problem_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -31527,7 +33202,8 @@
      "path": "build/kg_0.json",
      "url": "https://github.com/adminmrobo/polygon_series_lab/blob/main/build/kg_0.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -31542,6 +33218,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/polygon_series_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -31631,7 +33310,8 @@
     "https://adminmrobo.github.io/probability_distribution_dictionary/tables.html#export",
     "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -31646,6 +33326,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/probability_distribution_dictionary/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -31907,7 +33590,8 @@
      "path": "KG_00_registry.json",
      "url": "https://github.com/adminmrobo/python-accounting-analytics/blob/main/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -31922,6 +33606,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/python-accounting-analytics/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -32012,7 +33699,8 @@
    "export_links": [
     "https://adminmrobo.github.io/python_library_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -32027,6 +33715,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/python_library_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -32383,7 +34074,13 @@
      "path": "data/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/python_machine_learning_lab/blob/main/data/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "zh": {
+     "checked": 11,
+     "kg": 11
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -32404,6 +34101,10 @@
    "links": {
     "ko": "https://adminmrobo.github.io/python_machine_learning_lab/index.html",
     "zh": "https://adminmrobo.github.io/python_machine_learning_lab/index.zh.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "zh": "index.zh.html"
    }
   },
   "languages": {
@@ -32951,7 +34652,8 @@
      "path": "kg/part2/kg.json",
      "url": "https://github.com/adminmrobo/Recursive-Self-Improvement/blob/main/kg/part2/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -32966,6 +34668,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Recursive-Self-Improvement/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -33212,7 +34917,8 @@
     "https://adminmrobo.github.io/Regression_model_lab_01/part5_curve.html#export",
     "https://adminmrobo.github.io/Regression_model_lab_01/part6_family.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -33227,6 +34933,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Regression_model_lab_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -33404,7 +35113,33 @@
      "path": "docs/KG_00_registry_additions.json",
      "url": "https://github.com/adminmrobo/Regression_ridge_lasso/blob/main/docs/KG_00_registry_additions.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -33445,6 +35180,15 @@
     "uz": "https://adminmrobo.github.io/Regression_ridge_lasso/index.uz.html",
     "ru": "https://adminmrobo.github.io/Regression_ridge_lasso/index.ru.html",
     "vi": "https://adminmrobo.github.io/Regression_ridge_lasso/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -34025,7 +35769,8 @@
      "path": "kg/index/kg.json",
      "url": "https://github.com/adminmrobo/Reinforcement-Learning-lab_project_01/blob/main/kg/index/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -34040,6 +35785,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -34105,7 +35853,8 @@
     "https://adminmrobo.github.io/riemann_frontiers_lab/frontiers.html#kg"
    ],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -34120,6 +35869,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/riemann_frontiers_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -34194,7 +35946,8 @@
    "export_links": [
     "https://adminmrobo.github.io/riemann_hypothesis_lab/briefing.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -34209,6 +35962,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/riemann_hypothesis_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -34361,7 +36117,33 @@
      "path": "kg/KG_00_registry_update.json",
      "url": "https://github.com/adminmrobo/rulebase_to_agent/blob/main/kg/KG_00_registry_update.json"
     }
-   ]
+   ],
+   "by_lang": {
+    "en": {
+     "checked": 3,
+     "kg": 3
+    },
+    "ja": {
+     "checked": 3,
+     "kg": 3
+    },
+    "ru": {
+     "checked": 3,
+     "kg": 3
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 3
+    },
+    "vi": {
+     "checked": 3,
+     "kg": 3
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 3
+    }
+   }
   },
   "i18n": {
    "langs": [
@@ -34402,6 +36184,15 @@
     "uz": "https://adminmrobo.github.io/rulebase_to_agent/index.uz.html",
     "ru": "https://adminmrobo.github.io/rulebase_to_agent/index.ru.html",
     "vi": "https://adminmrobo.github.io/rulebase_to_agent/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -34518,7 +36309,8 @@
    "export_links": [
     "https://adminmrobo.github.io/smart_factory_world/cement/factory/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -34533,6 +36325,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/smart_factory_world/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -34936,7 +36731,8 @@
      "path": "onto/w08/kg.json",
      "url": "https://github.com/adminmrobo/smart_product/blob/main/onto/w08/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -34951,6 +36747,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/smart_product/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -35296,7 +37095,8 @@
      "path": "production/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/statistics_note/blob/main/production/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -35311,6 +37111,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/statistics_note/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -35359,7 +37162,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -35368,7 +37172,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -35422,7 +37227,8 @@
      "path": "data/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/statistics_note_ch04_Statistical-Estimation_01_a/blob/main/data/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -35437,6 +37243,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -36164,7 +37973,8 @@
     "https://adminmrobo.github.io/Stochastic_labs/12_optional_stopping.html#export",
     "https://adminmrobo.github.io/Stochastic_labs/13_final_review.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -36179,6 +37989,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Stochastic_labs/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -36685,7 +38498,8 @@
     "https://adminmrobo.github.io/structure_first_drawing_lab_01/index.html#export",
     "https://adminmrobo.github.io/structure_first_drawing_lab_01/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -36700,6 +38514,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/structure_first_drawing_lab_01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -36823,7 +38640,8 @@
     "https://adminmrobo.github.io/structure_first_drawing_lab_02/index.html#export",
     "https://adminmrobo.github.io/structure_first_drawing_lab_02/practice/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -36838,6 +38656,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/structure_first_drawing_lab_02/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -36895,7 +38716,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -36904,7 +38726,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -36947,7 +38770,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -36956,7 +38780,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -37000,7 +38825,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -37041,6 +38867,15 @@
     "uz": "https://adminmrobo.github.io/timer_ver001/index.uz.html",
     "ru": "https://adminmrobo.github.io/timer_ver001/index.ru.html",
     "vi": "https://adminmrobo.github.io/timer_ver001/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -37577,7 +39412,8 @@
      "path": "docs/KG_00_registry.json",
      "url": "https://github.com/adminmrobo/timeseries-trilogy/blob/main/docs/KG_00_registry.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -37600,6 +39436,9 @@
    ],
    "links": {
     "ko": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html"
+   },
+   "first_path": {
+    "ko": "00_answers.html"
    }
   },
   "languages": {
@@ -37663,7 +39502,8 @@
    "export_links": [
     "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -37678,6 +39518,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -38718,7 +40561,8 @@
     "https://adminmrobo.github.io/topology_ai_lab/14_extremal_profinite.html#export",
     "https://adminmrobo.github.io/topology_ai_lab/15_final_review.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -38733,6 +40577,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/topology_ai_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -39140,7 +40987,8 @@
      "path": "kg/practice/kg.json",
      "url": "https://github.com/adminmrobo/unsupervised_fish_lab/blob/main/kg/practice/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -39155,6 +41003,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/unsupervised_fish_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -39218,7 +41069,8 @@
    "pages_checked": 0,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [],
@@ -39227,7 +41079,8 @@
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {}
+   "links": {},
+   "first_path": {}
   },
   "languages": {
    "codes": [],
@@ -39284,7 +41137,8 @@
      "path": "docs/KG_00_registry_additions_valuation.json",
      "url": "https://github.com/adminmrobo/valuation_without_revenue/blob/main/docs/KG_00_registry_additions_valuation.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -39299,6 +41153,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/valuation_without_revenue/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -39402,7 +41259,8 @@
     "https://adminmrobo.github.io/vector_analysis_lab/dash_03.html#export",
     "https://adminmrobo.github.io/vector_analysis_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -39417,6 +41275,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/vector_analysis_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -39807,7 +41668,8 @@
     "https://adminmrobo.github.io/vector_calculus_lab/07_fish_market.html#export",
     "https://adminmrobo.github.io/vector_calculus_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -39822,6 +41684,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -40410,7 +42275,8 @@
      "path": "kg/practice/kg.json",
      "url": "https://github.com/adminmrobo/vector_db_lab/blob/main/kg/practice/kg.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -40425,6 +42291,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/vector_db_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -40557,7 +42426,8 @@
    "export_links": [
     "https://adminmrobo.github.io/what_is_p_value_lab/index.html#export"
    ],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -40572,6 +42442,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/what_is_p_value_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -40717,7 +42590,8 @@
      "path": "docs/kg_W01.json",
      "url": "https://github.com/adminmrobo/what_is_tensor/blob/main/docs/kg_W01.json"
     }
-   ]
+   ],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -40732,6 +42606,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/what_is_tensor/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -40780,7 +42657,8 @@
    "pages_checked": 1,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -40810,6 +42688,14 @@
     "ja": "https://adminmrobo.github.io/who_am_i/who_am_i.ja.html",
     "uz": "https://adminmrobo.github.io/who_am_i/who_am_i.uz.html",
     "ru": "https://adminmrobo.github.io/who_am_i/who_am_i.ru.html"
+   },
+   "first_path": {
+    "ko": "who_am_i.html",
+    "en": "who_am_i.en.html",
+    "zh": "who_am_i.zh.html",
+    "ja": "who_am_i.ja.html",
+    "uz": "who_am_i.uz.html",
+    "ru": "who_am_i.ru.html"
    }
   },
   "languages": {
@@ -40874,7 +42760,8 @@
    "pages_checked": 2,
    "kg_links": [],
    "export_links": [],
-   "files": []
+   "files": [],
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
@@ -40889,6 +42776,9 @@
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/who_am_i_package/template.html"
+   },
+   "first_path": {
+    "ko": "template.html"
    }
   },
   "languages": {
