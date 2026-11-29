@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 119,
+"count": 112,
 "items": [
 {
 "node": "lab:concept/autoregressive",
@@ -88,8 +88,8 @@
 "confidence": "low",
 "pages": [
 "AI_for_cement_produce/cement_quality.html",
-"ML_00_Algorithm-family-build_01/4-1_ml_family_map.html",
-"ML_00_Algorithm-family-build_01/4-2_supervised.html"
+"Fish_Market_Data_Machine_Learning/index.html",
+"ML_00_Algorithm-family-build_01/4-1_ml_family_map.html"
 ]
 },
 {
@@ -140,6 +140,7 @@
 "confidence": "low",
 "pages": [
 "ai_crime_lab/ch03.html",
+"ai_crime_lab/references.html",
 "ai_crime_lab/index.html"
 ]
 },
@@ -177,7 +178,8 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"ai_crime_lab/index.html"
+"ai_crime_lab/index.html",
+"ai_crime_lab/page.html"
 ]
 },
 {
@@ -190,18 +192,6 @@
 "confidence": "low",
 "pages": [
 "micro_economics/12_econometrics.html"
-]
-},
-{
-"node": "lab:concept/join",
-"ko": "조인",
-"topics": [
-"lab:topic/joins"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"data_base_design/w07_relational_operations.html"
 ]
 },
 {
@@ -426,18 +416,6 @@
 ]
 },
 {
-"node": "lab:concept/pca",
-"ko": "주성분 분석(PCA)",
-"topics": [
-"lab:topic/pca"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Regression_model_lab_01/part2_table.html"
-]
-},
-{
 "node": "lab:concept/perceptron",
 "ko": "퍼셉트론",
 "topics": [
@@ -575,18 +553,6 @@
 ]
 },
 {
-"node": "lab:concept/train-validation-test-split",
-"ko": "훈련 · 검증 · 시험 나누기",
-"topics": [
-"lab:topic/data-splitting"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"one_day_deep_learning/index.html"
-]
-},
-{
 "node": "lab:concept/transaction-acid",
 "ko": "트랜잭션과 ACID",
 "topics": [
@@ -678,18 +644,6 @@
 ]
 },
 {
-"node": "lab:method/control-chart",
-"ko": "관리도 (SPC)",
-"topics": [
-"lab:topic/control-charts"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"how_to_make_ai_model_factory_version/solar.html"
-]
-},
-{
 "node": "lab:method/diffusion-model",
 "ko": "확산 모델",
 "topics": [
@@ -700,18 +654,6 @@
 "pages": [
 "neural_network_atlas/2_neural_network_atlas_after.html",
 "neural_network_atlas/4_fruitfly_robot_match.html"
-]
-},
-{
-"node": "lab:method/evals",
-"ko": "평가 (evals)",
-"topics": [
-"lab:topic/performance-appraisal"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"inference_engineering_study/index.html"
 ]
 },
 {
@@ -740,18 +682,6 @@
 ]
 },
 {
-"node": "lab:method/inverse-rendering",
-"ko": "역렌더링",
-"topics": [
-"lab:topic/inverse-rendering"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai_rendering/01_inverse_rendering.html"
-]
-},
-{
 "node": "lab:method/knowledge-distillation",
 "ko": "지식 증류",
 "topics": [
@@ -760,7 +690,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"data_to_numbers_lab/05_lighter_models.html"
+"data_to_numbers_lab/05_lighter_models.html",
+"data_to_numbers_lab/index.html"
 ]
 },
 {
@@ -931,18 +862,6 @@
 ]
 },
 {
-"node": "lab:method/train-validation-test-split",
-"ko": "훈련·검증·봉인 시험 나누기",
-"topics": [
-"lab:topic/data-splitting"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"how_to_make_ai_model_factory_version/testlab.html"
-]
-},
-{
 "node": "lab:method/word-embedding",
 "ko": "단어 임베딩",
 "topics": [
@@ -964,7 +883,8 @@
 "confidence": "mid",
 "pages": [
 "catch_phishing/ch5_final.html",
-"how_to_make_ai_model_factory_version/testlab.html"
+"how_to_make_ai_model_factory_version/testlab.html",
+"LLM_evaluation/index.html"
 ]
 },
 {
@@ -1038,6 +958,7 @@
 "confidence": "low",
 "pages": [
 "ai-nlp-data-analysis/07-1_nlp_ai_models.html",
+"AI_image_classification/index.html",
 "python_machine_learning_lab/w02_classification_and_regression.html"
 ]
 },
@@ -1076,7 +997,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"Data_visuialization_lecture_lab/w04_industry-fintech.html"
+"Data_visuialization_lecture_lab/w04_industry-fintech.html",
+"riemann_hypothesis_lab/index.html"
 ]
 },
 {
@@ -1295,7 +1217,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html"
+"ai-nlp-data-analysis/06-2_vector_visualization.html",
+"cnn_face_game_lab/index.html"
 ]
 },
 {
