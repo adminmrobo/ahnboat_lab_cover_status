@@ -876,7 +876,13 @@
    "site_url": "https://adminmrobo.github.io/machine_learning_model_atlas/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C01-M1.webp"
   },
@@ -891,7 +897,13 @@
    "site_url": "https://adminmrobo.github.io/machine_learning_in_3d/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C01-M1.webp"
   },
@@ -932,7 +944,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ML_model_hiring_committee.jpg"
   },
@@ -947,7 +960,13 @@
    "site_url": "https://adminmrobo.github.io/one_day_machine_learning/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/one_day_machine_learning.jpg"
   },
@@ -967,7 +986,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ML_00_Algorithm-family-build_01.jpg"
   },
@@ -987,7 +1007,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ML_00_Algorithm-family-build_02.jpg"
   },
@@ -1007,7 +1028,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ML_00_Algorithm-family-build_03.jpg"
   },
@@ -1022,7 +1044,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_reinforcement_learning_01_lab.jpg"
   },
@@ -1037,7 +1065,13 @@
    "site_url": "https://adminmrobo.github.io/knn_svc_svm_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/knn_svc_svm_lab.jpg"
   },
@@ -1053,7 +1087,12 @@
    "link": "",
    "langs": [
     "ko",
-    "zh"
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/python_machine_learning_lab.jpg",
    "lecture": "Y"
@@ -1084,7 +1123,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_classic_learning_model_01_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_classic_learning_model_01_lab.jpg"
   },
@@ -1099,7 +1144,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_classic_learning_model_02_lab.jpg"
   },
@@ -1114,7 +1165,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_optimization_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_optimization_01.jpg"
   },
@@ -1129,7 +1186,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_fish_market_tuning_01_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_fish_market_tuning_01_lab.jpg"
   },
@@ -1144,7 +1207,13 @@
    "site_url": "https://adminmrobo.github.io/haru_3d_unsupervised_learning_01_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_unsupervised_learning_01_lab.jpg"
   },
@@ -1164,7 +1233,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Fish_Market_Data_Machine_Learning.jpg"
   },
@@ -1179,7 +1249,13 @@
    "site_url": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fish_market_learning_epoch_etc.jpg"
   },
@@ -1257,7 +1333,13 @@
    "site_url": "https://adminmrobo.github.io/unsupervised_fish_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/unsupervised_fish_lab.jpg"
   },
@@ -1277,7 +1359,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/AI_Model_Review_Fruit_fly_special.jpg"
   },
@@ -1292,7 +1375,13 @@
    "site_url": "https://adminmrobo.github.io/neuralink_animal_brain_ai/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/neuralink_animal_brain_ai.jpg"
   },
@@ -1307,7 +1396,13 @@
    "site_url": "https://adminmrobo.github.io/neuron_reaction/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/neuron_reaction.jpg"
   },
@@ -1327,7 +1422,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/AI_Model_Review.jpg"
   },
@@ -1347,7 +1443,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/deep_learning_00_neural_net_learns.jpg"
   },
@@ -1383,7 +1480,13 @@
    "site_url": "https://adminmrobo.github.io/one_day_deep_learning/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/one_day_deep_learning.jpg"
   },
@@ -1398,7 +1501,13 @@
    "site_url": "https://adminmrobo.github.io/ai_in_3d/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C02-M2.webp"
   },
@@ -1413,7 +1522,13 @@
    "site_url": "https://adminmrobo.github.io/neural_see_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/neural_see_lab.jpg"
   },
@@ -1428,7 +1543,13 @@
    "site_url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C02-M2.webp"
   },
@@ -1443,7 +1564,13 @@
    "site_url": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/deep_learning_model_design_lab_01.jpg"
   },
@@ -1458,7 +1585,13 @@
    "site_url": "https://adminmrobo.github.io/CNN-neural-network-tutorial/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C02-M2.webp"
   },
@@ -1473,7 +1606,13 @@
    "site_url": "https://adminmrobo.github.io/backprop_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C02-M2.webp"
   },
@@ -1488,7 +1627,13 @@
    "site_url": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C02-M2.webp"
   },
@@ -1518,7 +1663,13 @@
    "site_url": "https://adminmrobo.github.io/what_is_tensor/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/what_is_tensor.jpg"
   },
@@ -1559,7 +1710,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/motion_ai_series_01.jpg"
   },
@@ -1579,7 +1731,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/AI_image_classification.jpg"
   },
@@ -1594,7 +1747,13 @@
    "site_url": "https://adminmrobo.github.io/cnn_face_game_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/cnn_face_game_lab.jpg"
   },
@@ -1630,7 +1789,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_05/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_05.jpg"
   },
@@ -1645,7 +1810,13 @@
    "site_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/adminmrobo-structure_first_drawing_lab.jpg"
   },
@@ -1660,7 +1831,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_fun/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_fun.jpg"
   },
@@ -1675,7 +1852,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_fun_02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_fun_02.jpg"
   },
@@ -1690,7 +1873,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_04/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_04.jpg"
   },
@@ -1705,7 +1894,13 @@
    "site_url": "https://adminmrobo.github.io/structure_first_drawing_lab_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/structure_first_drawing_lab_01.jpg"
   },
@@ -1720,7 +1915,13 @@
    "site_url": "https://adminmrobo.github.io/structure_first_drawing_lab_02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/structure_first_drawing_lab_02.jpg"
   },
@@ -1735,7 +1936,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_01.jpg"
   },
@@ -1750,7 +1957,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_03/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_03.jpg"
   },
@@ -1765,7 +1978,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_06/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_06.jpg"
   },
@@ -1780,7 +1999,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_02.jpg"
   },
@@ -1795,7 +2020,13 @@
    "site_url": "https://adminmrobo.github.io/iclr2027_top3_lab_review/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/iclr2027_top3_lab_review.jpg"
   },
@@ -1810,7 +2041,13 @@
    "site_url": "https://adminmrobo.github.io/agentic_ai_crash_guide/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/agentic_ai_crash_guide.jpg"
   },
@@ -1825,7 +2062,13 @@
    "site_url": "https://adminmrobo.github.io/llm_memory_trilogy/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C04-M1.webp"
   },
@@ -1840,7 +2083,13 @@
    "site_url": "https://adminmrobo.github.io/Automate_prompt_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Automate_prompt_lab.jpg"
   },
@@ -1876,7 +2125,13 @@
    "site_url": "https://adminmrobo.github.io/karpathy_method_korean/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/karpathy_method_korean.jpg"
   },
@@ -1891,7 +2146,13 @@
    "site_url": "https://adminmrobo.github.io/llm_applied_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/llm_applied_lab.jpg"
   },
@@ -1906,7 +2167,13 @@
    "site_url": "https://adminmrobo.github.io/nlp20_five_floor_map/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/nlp20_five_floor_map.jpg"
   },
@@ -1921,7 +2188,13 @@
    "site_url": "https://adminmrobo.github.io/LLM_summary_note/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/LLM_summary_note.jpg"
   },
@@ -1936,7 +2209,13 @@
    "site_url": "https://adminmrobo.github.io/agent_secret_leak_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C04-M1.webp"
   },
@@ -1951,7 +2230,13 @@
    "site_url": "https://adminmrobo.github.io/ontology_trend_report/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C04-M1.webp"
   },
@@ -1966,7 +2251,13 @@
    "site_url": "https://adminmrobo.github.io/ontology_kg_vfx/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C04-M1.webp"
   },
@@ -1981,7 +2272,13 @@
    "site_url": "https://adminmrobo.github.io/ai-nlp-data-analysis/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ai-nlp-data-analysis.jpg"
   },
@@ -1996,7 +2293,13 @@
    "site_url": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Tokenization-BPE-tutorial.jpg"
   },
@@ -2011,7 +2314,13 @@
    "site_url": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Recursive-Self-Improvement.jpg"
   },
@@ -2359,7 +2668,13 @@
    "site_url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/my_article_08_poll_reweighting_lab.jpg",
    "article": "경제·사회 논문"
@@ -2375,7 +2690,13 @@
    "site_url": "https://adminmrobo.github.io/pacing_problem_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/pacing_problem_lab.jpg"
   },
@@ -2390,7 +2711,13 @@
    "site_url": "https://adminmrobo.github.io/basic_economic_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/basic_economic_lab.jpg",
    "lecture": "Y"
@@ -2406,7 +2733,13 @@
    "site_url": "https://adminmrobo.github.io/cost_theory_economic_view_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/cost_theory_economic_view_lab.jpg"
   },
@@ -2421,7 +2754,13 @@
    "site_url": "https://adminmrobo.github.io/labor_economics/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/labor_economics.jpg",
    "lecture": "Y"
@@ -2437,7 +2776,13 @@
    "site_url": "https://adminmrobo.github.io/micro_economics/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/micro_economics.jpg"
   },
@@ -2452,7 +2797,13 @@
    "site_url": "https://adminmrobo.github.io/fof-money-meridian-/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fof-money-meridian-.jpg"
   },
@@ -2467,7 +2818,13 @@
    "site_url": "https://adminmrobo.github.io/vector_analysis_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/vector_analysis_lab.jpg"
   },
@@ -2482,7 +2839,13 @@
    "site_url": "https://adminmrobo.github.io/vector_db_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/vector_db_lab.jpg"
   },
@@ -2497,7 +2860,13 @@
    "site_url": "https://adminmrobo.github.io/graph_theory_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/graph_theory_lab.jpg"
   },
@@ -2512,7 +2881,13 @@
    "site_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/adminmrobo-lhopital_lab.jpg"
   },
@@ -2527,7 +2902,13 @@
    "site_url": "https://adminmrobo.github.io/riemann_hypothesis_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/riemann_hypothesis_lab.jpg"
   },
@@ -2542,7 +2923,13 @@
    "site_url": "https://adminmrobo.github.io/riemann_frontiers_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C05-O6.webp"
   },
@@ -2557,7 +2944,13 @@
    "site_url": "https://adminmrobo.github.io/vector_calculus_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/vector_calculus_lab.jpg"
   },
@@ -2572,7 +2965,13 @@
    "site_url": "https://adminmrobo.github.io/nabla_field_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/nabla_field_lab.jpg"
   },
@@ -2587,7 +2986,13 @@
    "site_url": "https://adminmrobo.github.io/covariant_chase_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/covariant_chase_lab.jpg"
   },
@@ -2602,7 +3007,13 @@
    "site_url": "https://adminmrobo.github.io/math_for_ai_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/math_for_ai_lab.jpg"
   },
@@ -2632,7 +3043,13 @@
    "site_url": "https://adminmrobo.github.io/ai_cube_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ai_cube_lab.jpg"
   },
@@ -2647,7 +3064,13 @@
    "site_url": "https://adminmrobo.github.io/topology_ai_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/topology_ai_lab.jpg"
   },
@@ -2662,7 +3085,13 @@
    "site_url": "https://adminmrobo.github.io/discrete_topology_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/discrete_topology_lab.jpg"
   },
@@ -2677,7 +3106,13 @@
    "site_url": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/math_basic_for_ai_dictionary.jpg"
   },
@@ -2713,7 +3148,13 @@
    "site_url": "https://adminmrobo.github.io/hilbert_space_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C05-O6.webp"
   },
@@ -2728,7 +3169,13 @@
    "site_url": "https://adminmrobo.github.io/minkowski_space_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/minkowski_space_lab.jpg"
   },
@@ -2743,7 +3190,13 @@
    "site_url": "https://adminmrobo.github.io/hello_space_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/hello_space_lab.jpg"
   },
@@ -2758,7 +3211,13 @@
    "site_url": "https://adminmrobo.github.io/Distance-metrics-tutorial/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Distance-metrics-tutorial.jpg"
   },
@@ -2773,7 +3232,13 @@
    "site_url": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/lagrangian_hamiltonian_lab.jpg"
   },
@@ -2788,7 +3253,13 @@
    "site_url": "https://adminmrobo.github.io/lagrange_multiplier_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/lagrange_multiplier_lab.jpg"
   },
@@ -2803,7 +3274,13 @@
    "site_url": "https://adminmrobo.github.io/optimization_3d_map/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/optimization_3d_map.jpg"
   },
@@ -2818,7 +3295,13 @@
    "site_url": "https://adminmrobo.github.io/optimization_test_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/optimization_test_lab.jpg"
   },
@@ -2913,7 +3396,13 @@
    "site_url": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/my_article_00_Korean_stockmarket_volatility_study.jpg",
    "article": "금융·자산 논문"
@@ -2929,7 +3418,13 @@
    "site_url": "https://adminmrobo.github.io/fintech_data_analysis/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fintech_data_analysis.jpg",
    "article": "외부_콘텐츠",
@@ -2946,7 +3441,13 @@
    "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/insurtech__case_classification_model_01.jpg"
   },
@@ -2961,7 +3462,13 @@
    "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/insurtech__case_classification_model_02.jpg"
   },
@@ -2976,7 +3483,13 @@
    "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/insurtech__case_regreesion_model_01.jpg"
   },
@@ -2991,7 +3504,13 @@
    "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/insurtech__case_regreesion_model_02.jpg"
   },
@@ -3006,7 +3525,13 @@
    "site_url": "https://adminmrobo.github.io/blockchain_finance_ch01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C06-M2.webp"
   },
@@ -3021,7 +3546,13 @@
    "site_url": "https://adminmrobo.github.io/blockchain_finance_ch02/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C06-M2.webp"
   },
@@ -3036,7 +3567,13 @@
    "site_url": "https://adminmrobo.github.io/blockchain_finance_ch03/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C06-M2.webp"
   },
@@ -3103,7 +3640,13 @@
    "site_url": "https://adminmrobo.github.io/cashflow-lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C06-M3.webp"
   },
@@ -3118,7 +3661,13 @@
    "site_url": "https://adminmrobo.github.io/valuation_without_revenue/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C06-M3.webp"
   },
@@ -3133,7 +3682,13 @@
    "site_url": "https://adminmrobo.github.io/data_to_numbers_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/data_to_numbers_lab.jpg"
   },
@@ -3148,7 +3703,13 @@
    "site_url": "https://adminmrobo.github.io/moving_factory_dashboard/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/moving_factory_dashboard.jpg"
   },
@@ -3168,7 +3729,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Data_visuialization_lecture_lab.jpg",
    "lecture": "Y"
@@ -3184,7 +3746,13 @@
    "site_url": "https://adminmrobo.github.io/data_visualization_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/data_visualization_lab.jpg"
   },
@@ -3199,7 +3767,13 @@
    "site_url": "https://adminmrobo.github.io/data_base_design/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/data_base_design.jpg"
   },
@@ -3214,7 +3788,13 @@
    "site_url": "https://adminmrobo.github.io/how_to_start_db/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/data_base_design.jpg"
   },
@@ -3229,7 +3809,13 @@
    "site_url": "https://adminmrobo.github.io/google-sheets-lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/google-sheets-lab.jpg",
    "lecture": "Y"
@@ -3259,7 +3845,13 @@
    "site_url": "https://adminmrobo.github.io/learn-pandas-visually_korean/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/learn-pandas-visually_korean.jpg"
   },
@@ -3274,7 +3866,13 @@
    "site_url": "https://adminmrobo.github.io/learn-python-by-doing_Korean/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/learn-python-by-doing_Korean.jpg"
   },
@@ -3289,7 +3887,13 @@
    "site_url": "https://adminmrobo.github.io/numpy_basic_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/numpy_basic_lab.jpg"
   },
@@ -3304,7 +3908,13 @@
    "site_url": "https://adminmrobo.github.io/python_library_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/python_library_lab.jpg"
   },
@@ -3319,7 +3929,13 @@
    "site_url": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/bayesian-statistics-for-data-scientists.jpg",
    "lecture": "Y"
@@ -3335,7 +3951,13 @@
    "site_url": "https://adminmrobo.github.io/timeseries-trilogy/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/timeseries-trilogy.jpg"
   },
@@ -3350,7 +3972,13 @@
    "site_url": "https://adminmrobo.github.io/statistics_note/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/statistics_note.jpg",
    "lecture": "Y"
@@ -3366,7 +3994,13 @@
    "site_url": "https://adminmrobo.github.io/what_is_p_value_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/what_is_p_value_lab.jpg"
   },
@@ -3381,7 +4015,13 @@
    "site_url": "https://adminmrobo.github.io/Stochastic_labs/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Stochastic_labs.jpg"
   },
@@ -3396,7 +4036,13 @@
    "site_url": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C07-M2.webp"
   },
@@ -3411,7 +4057,13 @@
    "site_url": "https://adminmrobo.github.io/likelihood_vs_probability/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/likelihood_vs_probability.jpg"
   },
@@ -3426,7 +4078,13 @@
    "site_url": "https://adminmrobo.github.io/probability_distribution_dictionary/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/probability_distribution_dictionary.jpg"
   },
@@ -3681,7 +4339,13 @@
    "site_url": "https://adminmrobo.github.io/catch_phishing/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/catch_phishing.jpg"
   },
@@ -3696,7 +4360,13 @@
    "site_url": "https://adminmrobo.github.io/data_science_for_business/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/data_science_for_business.jpg",
    "lecture": "Y"
@@ -3712,7 +4382,13 @@
    "site_url": "https://adminmrobo.github.io/python-accounting-analytics/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/python-accounting-analytics.jpg",
    "lecture": "Y"
@@ -3728,7 +4404,13 @@
    "site_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/industrial-accident-prediction.jpg",
    "article": "경제·사회 논문",
@@ -3745,7 +4427,13 @@
    "site_url": "https://adminmrobo.github.io/ai_game_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ai_game_lab.jpg"
   },
@@ -3776,7 +4464,13 @@
    "site_url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/how_to_make_ai_model_factory_version.jpg"
   },
@@ -3791,7 +4485,13 @@
    "site_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/generative-ai-prompt-strategy.jpg",
    "lecture": "Y"
@@ -3807,7 +4507,13 @@
    "site_url": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Gen_AI_Hannam_univ.jpg",
    "lecture": "Y"
@@ -3823,7 +4529,13 @@
    "site_url": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Gen_AI_strategy_ch05.jpg",
    "lecture": "Y"
@@ -3839,7 +4551,13 @@
    "site_url": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Gen_AI_strategy_ch06.jpg",
    "lecture": "Y"
@@ -3869,7 +4587,13 @@
    "site_url": "https://adminmrobo.github.io/health_stats_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/health_stats_lab.jpg",
    "lecture": "Y"
@@ -3929,7 +4653,13 @@
    "site_url": "https://adminmrobo.github.io/defense_for_ai_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/defense_for_ai_lab.jpg"
   },
@@ -3944,7 +4674,13 @@
    "site_url": "https://adminmrobo.github.io/smart_product/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/smart_product.jpg",
    "lecture": "Y"
@@ -3960,7 +4696,13 @@
    "site_url": "https://adminmrobo.github.io/AI_for_cement_produce/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/AI_for_cement_produce.jpg",
    "lecture": "Y"
@@ -4004,7 +4746,13 @@
    "site_url": "https://adminmrobo.github.io/smart_factory_world/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/smart_factory_world.jpg",
    "lecture": "Y"
@@ -4087,7 +4835,13 @@
    "site_url": "https://adminmrobo.github.io/ahnboat_server_room_guards/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C10-M1.webp"
   },
@@ -4102,7 +4856,13 @@
    "site_url": "https://adminmrobo.github.io/ahn_boat_lab_town/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ahn_boat_lab_town.jpg"
   },
@@ -4122,7 +4882,8 @@
     "zh",
     "ja",
     "uz",
-    "ru"
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/who_am_i.jpg"
   },
@@ -4137,7 +4898,13 @@
    "site_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fruitfly-lab-expressions.jpg"
   },
@@ -4152,7 +4919,13 @@
    "site_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C10-M2.webp"
   },
