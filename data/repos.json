@@ -2578,7 +2578,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T15:40:43Z",
+  "pushed_at": "2026-11-29T16:08:48Z",
   "has_manifest": false,
   "covers": [
    {
@@ -17903,46 +17903,78 @@
  },
  {
   "repo": "drawing_lab_07",
-  "series_ko": "drawing_lab_07",
-  "title_ko": null,
+  "series_ko": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
+  "title_ko": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
   "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_07/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T15:40:30Z",
-  "has_manifest": false,
+  "pushed_at": "2026-11-29T17:20:10Z",
+  "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
-  "site_desc": null,
-  "status": "unknown",
+  "thumb": "thumbs/repos/drawing_lab_07.jpg",
+  "site_desc": "비지도학습의 원리 일곱 가지(군집화·오토인코더·차원 축소·보간·연관 규칙·이상치 탐지·밀도 추정)를 캐릭터 만드는 방법 일곱 가지(인물 구별·구조 먼저·외형 고정값·베리에이션·의상 소품·컷 점검·새 인물)와 짝지어 실험으로 익히고, 일일 알바 노을을 새로 만들기까지.",
+  "status": "ok",
   "checked_at": "2026-11-30",
-  "site_title": null,
+  "site_title": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 0,
-   "pages_checked": 0,
-   "kg_links": [],
-   "export_links": [],
+   "status": "full",
+   "pages_with_kg": 9,
+   "pages_total": 9,
+   "pages_checked": 9,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_07/01_cluster.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/02_autoencoder.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/03_reduce.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/05_rules.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_07/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_07/01_cluster.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/02_autoencoder.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/03_reduce.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/05_rules.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_07/practice/index.html#export"
+   ],
    "files": [],
    "by_lang": {}
   },
   "i18n": {
-   "langs": [],
-   "count": 0,
-   "pages": {},
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 9
+   },
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {},
-   "first_path": {}
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_07/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
   },
   "languages": {
-   "codes": [],
-   "count": 0,
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
    "complete": true,
-   "pages_by_lang": {}
+   "pages_by_lang": {
+    "ko": 9
+   }
   },
   "skills": {
    "items": [],
@@ -17951,9 +17983,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 0
+   "pages_checked": 9
   },
-  "has_pages": false
+  "has_pages": true,
+  "size_bytes": 24680846
  },
  {
   "repo": "drawing_lab_fun",
@@ -20615,7 +20648,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T15:45:50Z",
+  "pushed_at": "2026-11-29T17:01:17Z",
   "has_manifest": false,
   "covers": [
    {
@@ -20658,7 +20691,7 @@
   "site_title": "초파리 연구실 · 캐릭터 표정 라이브러리",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 6,
+   "pages_with_kg": 7,
    "pages_total": 10,
    "pages_checked": 10,
    "kg_links": [
@@ -20667,7 +20700,8 @@
     "https://adminmrobo.github.io/fruitfly-lab-expressions/gallery_import.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html#kg",
-    "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#kg"
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#kg",
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html#export",
@@ -20675,7 +20709,8 @@
     "https://adminmrobo.github.io/fruitfly-lab-expressions/gallery_import.html#export",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#export",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html#export",
-    "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#export"
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#export",
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#export"
    ],
    "files": [],
    "by_lang": {
@@ -20718,22 +20753,15 @@
    "count": 7,
    "pages": {
     "ko": 10,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    },
-   "partial": [
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "complete": false,
+   "partial": [],
+   "complete": true,
    "readme_langs": [
     "ko",
     "en",
@@ -20773,15 +20801,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": false,
+   "complete": true,
    "pages_by_lang": {
     "ko": 10,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    }
   },
   "skills": {
@@ -20790,7 +20818,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 6
+     "pages": 7
     },
     {
      "name": "px-fix",
@@ -20804,12 +20832,12 @@
    "main": "",
    "estimate": "",
    "explicit": false,
-   "retrofit": 6,
+   "retrofit": 7,
    "px_fix": 9,
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 338698918
+  "size_bytes": 425567679
  },
  {
   "repo": "g2b-bid-strategy",
