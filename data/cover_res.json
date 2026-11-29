@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 00:23 KST",
+ "updated": "2026-11-30 01:04 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -8,7 +8,7 @@
  },
  "summary": {
   "ok": 127,
-  "none": 50,
+  "none": 51,
   "warn": 20,
   "low": 10
  },
@@ -118,7 +118,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:20:32Z",
+   "pushed_at": "2026-11-29T15:40:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -683,6 +683,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "drawing_lab_07": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-11-29T15:40:30Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "drawing_lab_fun": {
    "src": "name:assets/img/cover_01.webp",
    "path": "assets/img/cover_01.webp",
@@ -798,7 +808,7 @@
    "path": "images/scenes/optimization_first_step/fs_cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:07:59Z",
+   "pushed_at": "2026-11-29T15:45:50Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

@@ -8,6 +8,22 @@
  },
  "log": [
   {
+   "date": "2026-11-30",
+   "repo": "fruitfly-lab-expressions",
+   "kind": "update",
+   "title": "캐릭터 표정 라이브러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
+   "size": 767357
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 4576
+  },
+  {
    "date": "2026-11-29",
    "repo": "micro_economics",
    "kind": "update",
@@ -2610,8 +2626,8 @@
    "size": 6842254
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-11-29T10:20:32Z",
-   "size": 31510070
+   "pushed_at": "2026-11-29T15:40:43Z",
+   "size": 31514646
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-29T09:52:55Z",
@@ -2782,8 +2798,8 @@
    "size": 22900740
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-11-29T10:07:59Z",
-   "size": 337931561
+   "pushed_at": "2026-11-29T15:45:50Z",
+   "size": 338698918
   },
   "generative-ai-prompt-strategy": {
    "pushed_at": "2026-11-29T10:08:08Z",
