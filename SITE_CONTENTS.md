@@ -2,9 +2,9 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-11-29 00:28 KST**
+- 갱신: **2026-11-29 16:28 KST**
 - 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
-- GitHub 해설 콘텐츠 206 · 포트폴리오 10 · 일정 18
+- GitHub 해설 콘텐츠 208 · 포트폴리오 10 · 일정 18
 - 기계용 원본: `data/site_contents.json`
 
 > ⚠ 이번에 읽지 못한 곳
@@ -224,7 +224,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 현금흐름표 연구실 | 회계·거시금융 / 회계·기업가치 | https://adminmrobo.github.io/cashflow-lab/ | ko |
 | 매출이 없어도 기업가치는 만들 수 있다 | 회계·거시금융 / 회계·기업가치 | https://adminmrobo.github.io/valuation_without_revenue/ | ko |
 
-### 통계·데이터 기초 (18)
+### 통계·데이터 기초 (20)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -238,6 +238,8 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 데이터베이스 설계 야간 연구실 | 프로그래밍 / 데이터베이스 | https://adminmrobo.github.io/database_01of04/ |  |
 | 보면서 배우는 pandas | 프로그래밍 / 실습 및 해설 | https://adminmrobo.github.io/learn-pandas-visually_korean/ | ko |
 | 해보며 배우는 파이썬 | 프로그래밍 / 파이썬·판다스 | https://adminmrobo.github.io/learn-python-by-doing_Korean/ | ko |
+| 보면서 배우는 NumPy — 하루·시아·모아의 배열 수업 | 프로그래밍 / 파이썬·판다스 | https://adminmrobo.github.io/numpy_basic_lab/ | ko |
+| 해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업 | 프로그래밍 / 파이썬·판다스 | https://adminmrobo.github.io/python_library_lab/ | ko |
 | 데이터 사이언티스트를 위한 베이지안 통계학 | 확률·통계 / 베이지안 통계 | https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/ | ko |
 | 시계열 3부작 · ARIMA와 LSTM | 확률·통계 / 시계열 | https://adminmrobo.github.io/timeseries-trilogy/ | ko |
 | 우연의 과학통계학 | 확률·통계 / 실습 및 해설 | https://adminmrobo.github.io/statistics_note/ | ko |

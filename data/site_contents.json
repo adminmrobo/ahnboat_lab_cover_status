@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29 00:28 KST",
+ "fetched_at": "2026-11-29 16:28 KST",
  "site": "https://ahnboat.xyz",
  "errors": [
   "워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests"
@@ -2794,6 +2794,32 @@
     "ko"
    ],
    "summary": "카페·편의점·쇼핑몰 데이터로 한 절씩 따라 하는 파이썬 데이터 연습장. 절마다 Colab 코드, 실제 실행 결과, 읽는 법, 바꿔 보기, 완료 체크가 있습니다."
+  },
+  {
+   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+   "cat": "통계·데이터 기초",
+   "mid": "프로그래밍",
+   "sub": "파이썬·판다스",
+   "site_url": "https://adminmrobo.github.io/numpy_basic_lab/",
+   "repo_url": "https://github.com/adminmrobo/numpy_basic_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "프로그래밍을 처음 배우는 분을 위한 NumPy 입문. 배열이 움직이는 그림, Colab에 붙여 넣는 코드, 실제 실행 결과, 브라우저에서 바로 실행, 생성형 AI 프롬프트를 8부 52장 카드로 담았습니다."
+  },
+  {
+   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+   "cat": "통계·데이터 기초",
+   "mid": "프로그래밍",
+   "sub": "파이썬·판다스",
+   "site_url": "https://adminmrobo.github.io/python_library_lab/",
+   "repo_url": "https://github.com/adminmrobo/python_library_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "프로그래밍을 처음 배우는 분을 위한 파이썬 라이브러리 연구실. X1·X2·X3가 하루·모아·시아에게 배우고 초파리·주판봇·박사에게 시험을 봅니다. 라이브러리 42장마다 역할 그림, Colab 코드, 실제 실행 결과, 생성형 AI 프롬프트를 함께 실었습니다."
   },
   {
    "title": "데이터 사이언티스트를 위한 베이지안 통계학",
