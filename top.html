@@ -108,6 +108,27 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
   .notice .nedit{border-left:0;border-top:2px dashed var(--line);padding:6px 12px;justify-content:flex-end}
 }
 @media (prefers-reduced-motion:reduce){.say{transition:none}}
+
+/* 이용 안내 팝업 */
+.gbtn{font:inherit;cursor:pointer}
+.gd{position:absolute;inset:0 0 auto 0;z-index:50;display:none;justify-content:center;padding:18px 12px;background:rgba(31,34,36,.45);min-height:100%}
+.gd.on{display:flex}
+.gd .box{position:relative;width:min(640px,100%);align-self:flex-start;background:#fff;border:2px solid var(--line);border-radius:16px;box-shadow:6px 6px 0 var(--line);padding:22px 22px 16px}
+.gd .x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--muted)}
+.gd .hd{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;color:var(--muted);margin:0 0 10px}
+.gd .st{display:flex;gap:16px;align-items:flex-start}
+.gd .ph{flex:none;display:flex;gap:4px}
+.gd .ph img{width:92px;height:92px;border-radius:12px;border:1.5px solid var(--line);background:#f4f1ea;image-rendering:pixelated;object-fit:cover}
+.gd h2{margin:0 0 6px;font-size:1.2rem;line-height:1.3}
+.gd .who{font-size:.78rem;color:var(--muted);margin:0 0 6px}
+.gd p.bd{margin:0;font-size:.95rem;line-height:1.65;overflow-wrap:anywhere}
+.gd .ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.gd .dots{display:flex;gap:6px}.gd .dots i{width:8px;height:8px;border-radius:50%;background:var(--rule)}.gd .dots i.on{background:var(--ink)}
+.gd .nv{display:flex;gap:8px}
+.gd .nv button{font:inherit;font-size:.85rem;padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.gd .nv button.pr{background:#1f2224;color:#f2c744}
+.gd .nv button[disabled]{opacity:.35;cursor:default}
+@media (max-width:560px){.gd .st{flex-direction:column}.gd .ph img{width:72px;height:72px}}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
 <body>
@@ -124,6 +145,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
       <div class="find">
         <form id="sf" action="search.html" target="_blank" role="search"><input id="sq" name="q" type="search" autocomplete="off"><button type="submit" id="sgo">🔍</button></form>
         <a class="map" id="omap" href="ontology.html" target="_blank" rel="noopener">🧭 <span id="omapT">온톨로지 3D 지도</span></a>
+        <button type="button" class="map gbtn" id="gBtn">📖 <span id="gBtnT">이용 안내</span></button>
       </div>
     </div>
     <a class="idea" id="idea" href="https://adminmrobo.github.io/ahnboat_ontology_feed/" target="_blank" rel="noopener">
@@ -288,6 +310,45 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
   window.addEventListener('resize',post);
   document.querySelectorAll('img').forEach(function(im){im.addEventListener('load',post);});
   post();
+})();
+</script>
+
+<div class="gd" id="gd" role="dialog" aria-modal="true" aria-labelledby="gdT"><div class="box">
+  <button type="button" class="x" id="gdX" aria-label="닫기">×</button>
+  <p class="hd" id="gdH">HOW TO USE · <span id="gdN"></span></p>
+  <div class="st"><div class="ph" id="gdP"></div><div><h2 id="gdT"></h2><p class="who" id="gdW"></p><p class="bd" id="gdB"></p></div></div>
+  <div class="ft"><div class="dots" id="gdD"></div><div class="nv"><button type="button" id="gdPrev"></button><button type="button" class="pr" id="gdNext"></button></div></div>
+</div></div>
+<script>
+(function(){
+  var S=[
+    {p:['haru_E07'],w:'조수 하루',t:'1. 외국어로 보기',b:'위의 7개 언어 버튼을 누르면 홈페이지 전체가 그 언어로 바뀌어요. 버튼 아래 막대는 그 언어로 번역된 콘텐츠의 비율이에요. 콘텐츠를 열면 고른 언어판이 열리고, 콘텐츠 안의 언어 메뉴로도 바꿀 수 있어요. 아직 번역판이 없는 쪽은 한국어 원본으로 안내해 드려요.'},
+    {p:['doctor_E07'],w:'박사',t:'2. 콘텐츠 둘러보기',b:'Lab Server의 랙 10개는 분야별 서가예요. 랙을 누르면 그 분야의 해설 콘텐츠가 나와요. 처음이라면 \'도감·입문 찾아보기\' 카드부터 시작해 보세요. 아래로 내려가면 글과 발표, 포트폴리오, 일정이 이어져요. 찾는 말이 있으면 🔍 검색창에 넣어 보세요.'},
+    {p:['jupanbot_E07'],w:'주판봇',t:'3. 연구실 도구함',b:'🧪 연구실 도구함은 생성 AI를 더 믿고 쓸 수 있게 돕는 도구 모음이에요. 연구실의 개념 지도에 비춰 아이디어를 검증하고, 결과물을 평가하고, 강의 PPT 지시서를 만들 수 있어요. 어떤 생성 AI에 붙여 써도 됩니다.'},
+    {p:['fruitfly_E07'],w:'초파리 연구원',t:'4. 지식 온톨로지 지도',b:'🧭 온톨로지 3D 지도에서는 분야 → 콘텐츠 → 개념이 어떻게 이어지는지 입체로 볼 수 있어요. 개념을 찾아 누르면 그 개념을 다루는 콘텐츠로 갈 수 있고, \'분야를 잇는 개념\'만 골라 볼 수도 있어요. 콘텐츠 안의 \'지식 색인\'도 같은 지도에서 나왔어요.'},
+    {p:['sia_E12','moa_E12'],w:'인턴 시아 · 인턴 모아',t:'5. 비밀 🤫',b:'저희 \'게임\'도 있어요! 찾아보세요~ (힌트: 식구들이 사는 마을이 어딘가에 있대요)'}
+  ];
+  var KEY='ahnboat-guide-v1',i=0,T=function(s){return window.AhnI18n?AhnI18n.t(s):s;};
+  var $=function(id){return document.getElementById(id)},gd=$('gd');
+  function draw(){var s=S[i];$('gdN').textContent=(i+1)+' / '+S.length;
+    var ph=$('gdP');ph.innerHTML='';s.p.forEach(function(k){var im=document.createElement('img');im.alt='';im.src='thumbs/chars/idphoto/'+k+'.webp';ph.appendChild(im);});
+    $('gdT').textContent=T(s.t);$('gdW').textContent=T(s.w);$('gdB').textContent=T(s.b);
+    var d=$('gdD');d.innerHTML='';S.forEach(function(_,j){var e=document.createElement('i');if(j===i)e.className='on';d.appendChild(e);});
+    $('gdPrev').textContent=T('이전');$('gdPrev').disabled=i===0;$('gdNext').textContent=T(i===S.length-1?'시작하기':'다음');
+    $('gdX').setAttribute('aria-label',T('닫기'));}
+  function fit(){document.body.style.minHeight='';if(!gd.classList.contains('on'))return;
+    var h=gd.querySelector('.box').getBoundingClientRect().height+40;if(h>document.body.getBoundingClientRect().height)document.body.style.minHeight=h+'px';}
+  function open(){i=0;gd.classList.add('on');draw();fit();try{localStorage.setItem(KEY,'1');}catch(e){}
+    if(window.parent!==window){try{window.parent.postMessage({type:'ahnboat-guide-open'},'*');}catch(e){}}}
+  function close(){gd.classList.remove('on');fit();}
+  $('gBtn').addEventListener('click',open);$('gdX').addEventListener('click',close);
+  gd.addEventListener('click',function(e){if(e.target===gd)close();});
+  document.addEventListener('keydown',function(e){if(!gd.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'&&i<S.length-1){i++;draw();fit();}if(e.key==='ArrowLeft'&&i>0){i--;draw();fit();}});
+  $('gdPrev').addEventListener('click',function(){if(i>0){i--;draw();fit();}});
+  $('gdNext').addEventListener('click',function(){if(i<S.length-1){i++;draw();fit();}else close();});
+  function label(){$('gBtnT').textContent=T('이용 안내');if(gd.classList.contains('on'))draw();}
+  if(window.AhnI18n){AhnI18n.ready.then(function(){label();var seen=null;try{seen=localStorage.getItem(KEY);}catch(e){}if(!seen&&!/[?&]noguide/.test(location.search))open();});
+    AhnI18n.onChange(label);}
 })();
 </script>
 </body>
