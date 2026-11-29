@@ -379,7 +379,7 @@
   "thumb": "thumbs/repos/adminmrobo-lhopital_lab.jpg",
   "site_desc": "미분이 아직 헷갈리는 학생도 따라오는 로피탈의 정리 12장 + 실전 연습장. 박사 선생님과 두 조교, 수강생 6명이 함께하는 연구실 해설 시리즈.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "로피탈 교실 · 미분이 아직 헷갈리는 학생도 따라오는 로피탈의 정리 12장 + 실전 연습장",
   "ontology": {
    "status": "full",
@@ -1495,7 +1495,7 @@
   "thumb": "thumbs/repos/adminmrobo-structure_first_drawing_lab.jpg",
   "site_desc": "캐릭터를 한 번에 그리지 않고 구조 → 빛 → 주름 순서로 잡는 원리를 실험으로 익히고, 그 원리로 연구실 픽셀 캐릭터를 애니풍·실사풍으로 옮기는 프롬프트를 실습합니다. 실패 사례 8종 진단까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
   "ontology": {
    "status": "full",
@@ -1684,7 +1684,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "확률로 읽는 보안 사건",
   "ontology": {
    "status": "full",
@@ -1916,7 +1916,7 @@
   "thumb": "thumbs/repos/agentic_ai_crash_guide.jpg",
   "site_desc": "조수 하루를 닮은 AI 에이전트 챗봇 '하루봇'을 만들며, 에이전트의 수학 공식 13개를 한 장씩 익히는 비전공자용 속성 가이드.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI 에이전트 공식 속성 가이드 — 하루봇을 만들며 배우는 13장",
   "ontology": {
    "status": "full",
@@ -2080,7 +2080,7 @@
   "thumb": "thumbs/repos/ahn_boat_lab_town.jpg",
   "site_desc": null,
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "Ahn-boat Lab Town",
   "ontology": {
    "status": "none",
@@ -2191,7 +2191,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -2245,7 +2245,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -2365,7 +2365,7 @@
   "thumb": null,
   "site_desc": "Ahn-boat Lab 연구실 식구(박사·하루·초파리 연구원·주판봇·시아·모아·X1~X3)의 그림을 원본·프롬프트·콘텐츠·저장소·생성일과 함께 모아 보는 갤러리",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "Ahn-boat Lab 식구 갤러리",
   "ontology": {
    "status": "none",
@@ -2476,7 +2476,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -2531,7 +2531,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -2578,7 +2578,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T10:20:32Z",
+  "pushed_at": "2026-11-29T15:40:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2612,7 +2612,7 @@
   "thumb": "thumbs/repos/ahnboat_ontology_feed.jpg",
   "site_desc": "ahnboat lab 연구실 도구함. 아이디어 검증, 결과물 평가, 강의 PPT 지시서 만들기 등 연구실 개념 지도(온톨로지)를 근거로 생성 AI를 쓰는 도구 모음. 하루·시아·모아가 안내합니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "연구실 도구함 — ahnboat lab",
   "ontology": {
    "status": "none",
@@ -2699,7 +2699,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 31510070
+  "size_bytes": 31514646
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -2716,7 +2716,7 @@
   "thumb": null,
   "site_desc": "ahnboat.xyz 서버실을 지키는 조수 하루와 인턴 시아·모아의 픽셀아트 루프 영상",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "서버실 지킴이 — Reon Ahn's Lab Server",
   "ontology": {
    "status": "none",
@@ -2836,7 +2836,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -3399,7 +3399,7 @@
   "thumb": "thumbs/repos/ai-nlp-data-analysis.jpg",
   "site_desc": "자연어 데이터의 특징과 수집·전처리, 형태소 분석, TF-IDF·LDA, Word2Vec, RNN·LSTM·Seq2Seq, 어텐션·트랜스포머, GPT·BERT·프롬프트·RAG까지 강의 8회차의 학습내용 24개를 한 쪽씩, 비전공자용 연구실 해설 26쪽으로 묶은 시리즈.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "자연어 분석 연구실",
   "ontology": {
    "status": "partial",
@@ -3613,7 +3613,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI가 쓰는 전기, 어디서 모자랄까",
   "ontology": {
    "status": "none",
@@ -4024,7 +4024,7 @@
   "thumb": "thumbs/repos/ai_crime_lab.jpg",
   "site_desc": "AI 범죄와 자기 방어 보충본 — 범죄경제학·게임이론·AI로 읽는 AI 범죄",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라",
   "ontology": {
    "status": "partial",
@@ -4989,7 +4989,7 @@
   "thumb": "thumbs/repos/ai_cube_lab.jpg",
   "site_desc": "중학생도 따라오는 루빅스 큐브의 수학 15장 + 실전 연습장. 사람의 풀이법, 군론, 컴퓨터 탐색과 AI를 박사 선생님·두 조교·수강생 6명과 함께.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "큐브 교실 · 중학생도 따라오는 큐브의 수학 15장 + 실전 연습장",
   "ontology": {
    "status": "partial",
@@ -5226,7 +5226,7 @@
   "thumb": "thumbs/repos/AI_for_cement_produce.jpg",
   "site_desc": "AI를 활용한 시멘트 공정 최적화 — 비용과 품질의 상충 관계를 데이터로 다루는 15주 강좌. 강좌 개요·학습 목표·실습 데이터·주차별 계획·확인 카드·성적평가와 주차별 인터랙티브 해설 페이지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI를 활용한 시멘트 공정 최적화",
   "ontology": {
    "status": "partial",
@@ -5407,7 +5407,7 @@
   "thumb": "thumbs/repos/ai_for_cement_produce_07.jpg",
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "새 주소로 옮겼습니다 · 시멘트 품질, AI로 미리 본다",
   "ontology": {
    "status": "none",
@@ -5468,7 +5468,7 @@
   "thumb": "thumbs/repos/ai_for_cement_produce_08.jpg",
   "site_desc": null,
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "새 주소로 옮겼습니다 · 무엇이 강도를 정하고, 얼마에 만들 것인가",
   "ontology": {
    "status": "none",
@@ -5574,7 +5574,7 @@
   "thumb": "thumbs/repos/ai_game_lab.jpg",
   "site_desc": "하루·시아·모아가 플레이어로 나서서 게임을 직접 풀어 보고, AI가 같은 게임을 어떻게 푸는지 따라가는 연구실 해설 시리즈. ① 스도쿠 — 에너지 모델, ② 대항해시대 4 코인 게임 — 게임 나무·강화학습·탐색, ③ 대항해시대 2 다이스 — 확률·몬테카를로, ④ 대항해시대 2 블랙잭 — 기댓값·몬테카를로 학습, ⑤ 슬라임 레이스 — 탐험과 활용(밴딧).",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI로 풀어보는 게임 시리즈 — 연구실 식구들과 게임으로 배우는 AI",
   "ontology": {
    "status": "full",
@@ -5774,7 +5774,7 @@
   "thumb": "thumbs/repos/AI_image_classification.jpg",
   "site_desc": "새벽에 떨어진 긴급 미션 네 개. 도미와 빙어, 고양이와 사람, 고양이와 강아지, 치와와와 머핀을 가르며 이미지 분류를 처음부터 따라가는 인터랙티브 해설 시리즈",
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개",
   "ontology": {
    "status": "full",
@@ -5936,7 +5936,7 @@
   "thumb": null,
   "site_desc": "신경망 27종을 한 층씩 3D로 살펴보는 27층 건물, 신경망 연구소",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "신경망 연구소 — 3D로 설명하는 AI",
   "ontology": {
    "status": "partial",
@@ -6089,7 +6089,7 @@
   "thumb": "thumbs/repos/ai_industry_lab.jpg",
   "site_desc": "Bloomberg의 AI 순환 거래 그림을 기준점으로, 주가·57개사 관계망·거시환경 3D로 AI 기업을 읽는 대시보드",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI 산업 연구실 · 순환 거래, 가치사슬, 거시환경으로 본 AI 기업",
   "ontology": {
    "status": "none",
@@ -6156,7 +6156,7 @@
   "thumb": "thumbs/repos/AI_Model_Review.jpg",
   "site_desc": "AI의 작동 원리에서 출발해 신경망, CNN, 음성, 텍스트, 시계열, RNN, 트랜스포머까지. 버튼을 눌러 움직이며 배우는 여덟 편의 웹 페이지. 글 안상선.",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI Model Review — 초파리 연구실의 딥러닝 A to Z",
   "ontology": {
    "status": "full",
@@ -6316,7 +6316,7 @@
   "thumb": "thumbs/repos/AI_Model_Review_Fruit_fly_special.jpg",
   "site_desc": "초파리 뇌 연구와 딥러닝을 나란히 놓고 배우는 세 편의 인터랙티브 교재. 글 안상선.",
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "딥러닝 A to Z · 초파리 특별편 — 초파리 연구실",
   "ontology": {
    "status": "partial",
@@ -6678,7 +6678,7 @@
   "thumb": "thumbs/repos/ai_rendering.jpg",
   "site_desc": "정답표 없이 배우기에서 시작해 사진에서 3D를 되찾고, 적게 그린 화면을 AI로 채우기까지 — 미션 15개.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI 렌더링 연구실 — 3부작",
   "ontology": {
    "status": "partial",
@@ -6886,7 +6886,7 @@
   "thumb": "thumbs/repos/ai_text_read_ability.jpg",
   "site_desc": "AI가 써 준 글은 왜 잘 읽히지 않을까 — Clark·Martin·Mahowald(2026) 논문을 안상선이 리뷰한 인터랙티브 해설. 박사·조수(하루)·초파리 연구원·주판봇이 진행합니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI 글 읽기 어려움 · 목차",
   "ontology": {
    "status": "full",
@@ -7117,7 +7117,7 @@
   "thumb": "thumbs/repos/Anomaly_detection_tatics.jpg",
   "site_desc": "이상 탐지 연구실. Z 점수, 마할라노비스 거리, 고립 숲(Isolation Forest), 오토인코더의 복원 오차, 문턱값 정하기를 법인카드·출장비·결제·매장 방문객 예시로 직접 돌려 본다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "평소와 다른 한 건 찾기 — 이상 탐지의 다섯 도구",
   "ontology": {
    "status": "full",
@@ -7258,7 +7258,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -7323,7 +7323,7 @@
   "thumb": "thumbs/repos/Automate_prompt_lab.jpg",
   "site_desc": "어떤 생성 AI에도 붙여 넣어 쓰는 자동화 주문서. 먼저 이해하고, 자동화는 그다음.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "LLM의 마법 주문서 — Automate Anything (하루판)",
   "ontology": {
    "status": "full",
@@ -7470,7 +7470,7 @@
   "thumb": null,
   "site_desc": "2012년 워싱턴 DC 자전거 대여 366일을 기온 하나로 예측하는 작은 신경망으로, 역전파·손잡이 하나씩·무작위 세 가지 학습 방법을 같은 조건에서 비교한 실험 노트.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "역전파 연구실 · 실험 노트 — 손잡이 33개를 한 번에 돌리는 법",
   "ontology": {
    "status": "full",
@@ -7843,7 +7843,7 @@
   "thumb": "thumbs/repos/basic_economic_lab.jpg",
   "site_desc": "희소성과 기회비용에서 출발해 수요와 공급, 탄력성, 가격규제와 세금, 시장의 효율성, 조세의 비용, 시장구조, 시장실패와 재정, 국민경제와 경기변동, 재정·통화정책까지 11장을 비전공자용 강의실 해설로 묶은 경제학 원론 시리즈. 한국체육대학교 교양과정 「경제학의 이해」, 「생활 속의 경제학」 강의노트 기반.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "경제학 원론 연구실",
   "ontology": {
    "status": "partial",
@@ -8290,7 +8290,7 @@
   "thumb": "thumbs/repos/bayesian-statistics-for-data-scientists.jpg",
   "site_desc": "평균과 표본에서 시작해 베이즈 정리, A/B 테스트, 추천, 금융 리스크, 마르코프 체인, 몬테카를로, 베이지안 네트워크, 텍스트·이미지, 계층 모형, 종합 프로젝트까지 13회차를 비전공자용 연구실 해설로 묶은 시리즈.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "베이지안 통계 연구실",
   "ontology": {
    "status": "partial",
@@ -8490,7 +8490,7 @@
   "thumb": null,
   "site_desc": "블록체인 편 1장 「장부의 진화」 목차: 기억에서 분산원장까지, 장부를 지키는 방법의 일곱 단계",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "블록체인 1장 장부의 진화",
   "ontology": {
    "status": "full",
@@ -8656,7 +8656,7 @@
   "thumb": null,
   "site_desc": "블록체인 편 2장 「블록체인 기술」 목차: 블록, 해시, 해시 사슬, 이력, 사례, 채굴, 난이도와 확정의 일곱 편",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "블록체인 2장 블록체인 기술",
   "ontology": {
    "status": "full",
@@ -8822,7 +8822,7 @@
   "thumb": null,
   "site_desc": "블록체인 편 3장 「비트코인」 목차: 합의 방식, 채굴장, 반감기, 거래, 익명성, 화폐성, 범죄 악용과 추적의 일곱 편",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "블록체인 3장 비트코인",
   "ontology": {
    "status": "full",
@@ -8988,7 +8988,7 @@
   "thumb": null,
   "site_desc": "직접법·간접법으로 현금흐름표를 읽고, 뤼튼테크놀로지스 2025년 감사보고서와 오픈AI·Anthropic 사례로 손실과 현금의 차이를 본 뒤, 작성 원칙을 프롬프트로 만들어 생성AI가 쓴 파이썬 코드를 검산한다.",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "현금흐름표 연구실 — 직접법·간접법에서 생성AI 검산까지",
   "ontology": {
    "status": "full",
@@ -9507,7 +9507,7 @@
   "thumb": "thumbs/repos/catch_phishing.jpg",
   "site_desc": "UCI 피싱 사이트 데이터 1,353개와 단서 아홉 개로 여는 AI 모델 대회. 인턴 시아·모아와 조수 하루가 출전하고 박사·주판봇·초파리가 심사하는 6장짜리 인터랙티브 해설.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실 (목차)",
   "ontology": {
    "status": "full",
@@ -9707,7 +9707,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -9761,7 +9761,7 @@
   "thumb": null,
   "site_desc": "실험조수 하루가 CNN 실험(16x16 고양이·개·여우, 3x3 필터 4→8개, 40바퀴)을 다시 돌려, 옮긴 그림에서 일반 망 25.8%·CNN 98.0% 정답률을 숫자와 그림으로 설명합니다.",
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "하루의 실험실 : 필터를 미끄러뜨리는 망 (CNN)",
   "ontology": {
    "status": "full",
@@ -10178,7 +10178,7 @@
   "thumb": "thumbs/repos/cnn_face_game_lab.jpg",
   "site_desc": "가림막 뒤 얼굴이 하루·시아·모아 중 누구인지 박사·초파리 연구원·주판봇이 이어달리기로 맞히는 20챕터 게임. 합성곱, 풀링, 소프트맥스까지 CNN 공식 열 개를 비전공자용으로 풀었습니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "얼굴 알아맞히기 게임 — 20챕터로 배우는 CNN",
   "ontology": {
    "status": "full",
@@ -10393,7 +10393,7 @@
   "thumb": "thumbs/repos/cost_theory_economic_view_lab.jpg",
   "site_desc": null,
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "비용 이론 연구실",
   "ontology": {
    "status": "partial",
@@ -10978,7 +10978,7 @@
   "thumb": "thumbs/repos/covariant_chase_lab.jpg",
   "site_desc": "초파리를 쫓는 주판봇의 끈끈이 미사일로 배우는 공변미분: 가짜 변화, 보정표 Γ, 평행이동, 곡률, 측지선. 게임 5개로 직접 확인합니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "주판봇의 초파리 추적 대작전",
   "ontology": {
    "status": "full",
@@ -11697,7 +11697,7 @@
   "thumb": "thumbs/repos/data_base_design.jpg",
   "site_desc": "데이터베이스 설계 15회차 연구실 해설 — 1~7주 이론, 8주 중간 REVIEW, 9~14주 SQL·설계·정규화·트랜잭션·응용, 15주 기말 REVIEW. SQL 실습은 노션 실습 페이지와 페이지 안 SQL 실습실로.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "데이터베이스 설계 연구실",
   "ontology": {
    "status": "full",
@@ -13129,7 +13129,7 @@
   "thumb": "thumbs/repos/data_science_for_business.jpg",
   "site_desc": "안상선의 강의 교안 「비즈니스를위한데이터과학」을 박사·조수·초파리 연구원·주판봇이 진행하는 연구실 해설 대시보드로 다시 쓴 시리즈. 주차별 시뮬레이션과 대결, 실습 사례.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "비즈니스를 위한 데이터 과학 연구실",
   "ontology": {
    "status": "full",
@@ -13327,7 +13327,7 @@
   "thumb": null,
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": null,
   "ontology": {
    "status": "none",
@@ -13909,7 +13909,7 @@
   "thumb": "thumbs/repos/data_to_numbers_lab.jpg",
   "site_desc": "사진·영상·글·소리가 AI 안에서 숫자가 되고 다듬어지기까지. 논문 26편을 바탕으로 한 6장 연구실 해설 시리즈.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "모든 데이터는 숫자가 된다 — 시리즈 목차 · 연구실 해설",
   "ontology": {
    "status": "full",
@@ -14133,7 +14133,7 @@
   "thumb": "thumbs/repos/data_visualization_lab.jpg",
   "site_desc": "데이터 시각화 특집. 분포·관계·모델 평가·진단과 해석·줄이기와 묶기·시계열, 6교시 32장의 차트를 3D 관계 지도와 연구실 수업으로 배웁니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "시각화 차트 도감 — 차트 32장이 답하는 질문",
   "ontology": {
    "status": "full",
@@ -14295,7 +14295,7 @@
   "thumb": "thumbs/repos/Data_visuialization_lecture_01.jpg",
   "site_desc": null,
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "1주차 · 과정 안내(OT) — 표지 — Language",
   "ontology": {
    "status": "none",
@@ -14400,7 +14400,7 @@
   "thumb": "thumbs/repos/Data_visuialization_lecture_02.jpg",
   "site_desc": null,
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "2주차 · 그래프 이론과 첫 실습 — 표지 — Language",
   "ontology": {
    "status": "none",
@@ -14503,7 +14503,7 @@
   "thumb": "thumbs/repos/Data_visuialization_lecture_03.jpg",
   "site_desc": null,
   "status": "unknown",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "3주차 · 생성형 AI 데이터 전처리 — 표지 — Language",
   "ontology": {
    "status": "none",
@@ -14608,7 +14608,7 @@
   "thumb": "thumbs/repos/Data_visuialization_lecture_04.jpg",
   "site_desc": null,
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "4주차 · 산업별 데이터 시각화 — 표지 — Language",
   "ontology": {
    "status": "none",
@@ -14784,7 +14784,7 @@
   "thumb": "thumbs/repos/Data_visuialization_lecture_lab.jpg",
   "site_desc": "데이터 시각화를 처음 배우는 사람을 위한 15주 연구실 해설. 디자인 연구실 건물을 한 층씩 오르며, 초파리 조와 주판봇 조가 조별발표·개인발표·상담으로 차트 고르기, 전처리, 산업별 시각화, 대시보드를 실제 사례로 익힌다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
   "ontology": {
    "status": "full",
@@ -14963,7 +14963,7 @@
   "thumb": "thumbs/R110.jpg",
   "site_desc": null,
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "이전된 페이지 — 데이터베이스 설계",
   "ontology": {
    "status": "none",
@@ -15028,7 +15028,7 @@
   "thumb": "thumbs/repos/deep_learning_00_neural_net_learns.jpg",
   "site_desc": "퍼셉트론, 활성화 함수, 비용 함수, 정규화, SVM과 회귀를 가상 메일 660통과 움직이는 그림으로 배우는 여섯 편짜리 인터랙티브 해설 시리즈",
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "신경망은 틀리면서 배운다 · 처음 화면",
   "ontology": {
    "status": "full",
@@ -15559,7 +15559,7 @@
   "thumb": "thumbs/repos/deep_learning_model_design_lab_01.jpg",
   "site_desc": "조수 하루, 인턴 모아·시아가 딥러닝 모델 9종을 한 장씩 설계도면으로 그려 전달하고, 초파리와 주판봇이 총괄 도면을 감수한다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "딥러닝 설계도면 연구실 01 — 하루·모아·시아가 그린 딥러닝 설계도면 9장 + 감수",
   "ontology": {
    "status": "full",
@@ -15787,7 +15787,7 @@
   "thumb": "thumbs/repos/defense_for_ai_lab.jpg",
   "site_desc": "시험지 패치·숨은 지시·네트워크 관문으로 AI 추론에 장벽을 세우는 원리를 베이즈 정리와 적대적 예제로 풀고, 공격인지 방어인지 찬반 토론으로 따져 보는 인터랙티브 해설.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실",
   "ontology": {
    "status": "full",
@@ -16426,7 +16426,7 @@
   "thumb": "thumbs/repos/discrete_topology_lab.jpg",
   "site_desc": "중학생도 따라오는 이산 위상 29장 + 실전 연습장. 박사 선생님과 조교 둘, 수강생 여섯이 함께하는 연구실 해설 시리즈. 행렬·벡터를 처음 배우는 분을 위한 「첫걸음」 상자 포함.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "이산위상 연구실 · 중학생도 따라오는 이산 위상 29장(활용 편 5장 포함) + 실전 연습장",
   "ontology": {
    "status": "partial",
@@ -16655,7 +16655,7 @@
   "thumb": "thumbs/repos/Distance-metrics-tutorial.jpg",
   "site_desc": "실험조수 하루가 2층 좌표 방의 시아 (4, 0, 10)와 모아 (12, 5, 7) 사이를 유클리드 9.899·맨해튼 16·체비쇼프 8·민코프스키로 재고, 피규어 후기 코사인 0.990, 서울–런던 하버사인 8,857 km까지 숫자와 그림으로 설명합니다.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리",
   "ontology": {
    "status": "full",
@@ -16807,7 +16807,7 @@
   "thumb": "thumbs/repos/DL_model_hiring_committee.jpg",
   "site_desc": "1차 공채로 뽑은 직원들이 일하는 공장에 새 스캐너가 들어왔다. 숫자가 한 칸씩 밀리자 선배들의 점수가 무너진다. 신경망 지원자 열다섯 명을 위한 2차 공고와 딥러닝 치트시트 11칸(인공 뉴런·활성화 함수·순전파·손실·역전파·최적화·대표 구조·규제·학습 곡선·평가 지표·하이퍼파라미터), 두 줄 합격선과 재시험 규칙. 모델 채용 위원회 2차 공채 6-0.",
   "status": "redraw",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "6-0 2차 채용 공고 · 딥러닝 치트시트 | 모델 채용 위원회 2차 공채",
   "ontology": {
    "status": "full",
@@ -16986,7 +16986,7 @@
   "thumb": "thumbs/repos/drawing_lab_01.jpg",
   "site_desc": "얼굴이 안 보여도 읽히는 몸의 기분, 喜怒哀楽+驚虚 여섯 감정, 공 위에 그리는 눈, 기분을 더하는 빛과 그림자를 실험으로 익히고, AI 표정 문장·가림 영역·VFX 표정 값으로 옮겨 봅니다. 표정 그림 실패 8종 진단까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
   "ontology": {
    "status": "full",
@@ -17140,7 +17140,7 @@
   "thumb": "thumbs/repos/drawing_lab_02.jpg",
   "site_desc": "연구실 등장인물이 가발로 변장합니다. 이마 선·가르마·부피, 다발과 묶은 점, 흑백의 머리색과 윤기 띠, 바람·늦게 따라오기·젖은 머리를 실험으로 익히고, AI 머리 문장·가림 영역·VFX 가이드 가닥으로 옮겨 봅니다. 머리카락 그림 실패 8종 진단까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
   "ontology": {
    "status": "full",
@@ -17294,7 +17294,7 @@
   "thumb": "thumbs/repos/drawing_lab_03.jpg",
   "site_desc": "원과 기준선에서 시작해 정면·옆얼굴의 남녀 차이를 실험으로 익히고, 그 기준선을 AI 얼굴 문장·가림 영역으로 옮겨 봅니다. 얼굴 그림 실패 8종 진단까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
   "ontology": {
    "status": "full",
@@ -17448,7 +17448,7 @@
   "thumb": "thumbs/repos/drawing_lab_04.jpg",
   "site_desc": "눈을 육각형에서, 머리카락을 덩어리에서 시작해 눈·눈 칠하기·표정·코·귀·입·머리카락의 디테일을 실험으로 익히고, 부위마다 정보량을 맞춘 AI 디테일 문장과 부분 수정으로 옮깁니다. 디테일 실패 8종 진단까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
   "ontology": {
    "status": "full",
@@ -17602,7 +17602,7 @@
   "thumb": "thumbs/repos/drawing_lab_05.jpg",
   "site_desc": "이야기를 여덟 컷으로 나누고, 카메라와 컷 잇기, 인물의 자세를 정한 콘티를 바탕으로 그림 생성 AI에게 컷 그림을 만들게 하는 방법을 실험으로 익힙니다. 콘티·컷 실패 8종 진단과 빈 콘티 양식까지.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
   "ontology": {
    "status": "partial",
@@ -17758,7 +17758,7 @@
   "thumb": "thumbs/repos/drawing_lab_06.jpg",
   "site_desc": "눈썹·눈·입·기호 네 부품과 기본 감정 섞기로 복합 표정을 읽고 그리는 원리를 실험으로 익히고, 그 원리를 문장으로 옮겨 그림 생성 AI로 같은 캐릭터의 표정 시트를 만드는 방법까지. 애정·믿음·흔들림·몸 상태·극적인 장면의 표정 40여 가지와 실패 8종 진단.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
   "ontology": {
    "status": "partial",
@@ -17902,6 +17902,60 @@
   "size_bytes": 128928408
  },
  {
+  "repo": "drawing_lab_07",
+  "series_ko": "drawing_lab_07",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_07/",
+  "default_branch": "main",
+  "pushed_at": "2026-11-29T15:40:30Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-11-30",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
+ },
+ {
   "repo": "drawing_lab_fun",
   "series_ko": "연구실 특별편 · 그리기와 렌더링",
   "title_ko": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
@@ -17916,7 +17970,7 @@
   "thumb": "thumbs/repos/drawing_lab_fun.jpg",
   "site_desc": "웃긴 그림과 짧은 애니메이션을 원리부터 만드는 연구실 해설. 어긋남·과장·등신, 올려다보기 챌린지, 예비동작·찌그러짐·타이밍, 4컷 구성, AI 웃음 문장과 반복 영상, 실패 8종과 실전 연습장.",
   "status": "ok",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "site_title": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
   "ontology": {
    "status": "full",
@@ -20561,7 +20615,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T10:07:59Z",
+  "pushed_at": "2026-11-29T15:45:50Z",
   "has_manifest": false,
   "covers": [
    {
@@ -20605,8 +20659,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 6,
-   "pages_total": 9,
-   "pages_checked": 9,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [
     "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/factory.html#kg",
@@ -20626,8 +20680,8 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "ja": {
      "checked": 3,
@@ -20663,7 +20717,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 9,
+    "ko": 10,
     "en": 9,
     "zh": 9,
     "ja": 9,
@@ -20671,8 +20725,15 @@
     "ru": 9,
     "vi": 9
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -20712,9 +20773,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 9,
+    "ko": 10,
     "en": 9,
     "zh": 9,
     "ja": 9,
@@ -20745,10 +20806,10 @@
    "explicit": false,
    "retrofit": 6,
    "px_fix": 9,
-   "pages_checked": 9
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 337931561
+  "size_bytes": 338698918
  },
  {
   "repo": "g2b-bid-strategy",
