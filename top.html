@@ -123,6 +123,10 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 .gd .who{font-size:.78rem;color:var(--muted);margin:0 0 6px}
 .gd p.bd{margin:0;font-size:.95rem;line-height:1.65;overflow-wrap:anywhere}
 .gd .ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.gd .gl{display:flex;flex-wrap:wrap;gap:6px;margin:0 30px 14px 0}
+.gd .gl button{font:inherit;font-size:.78rem;padding:3px 10px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.gd .gl button.on{background:#1f2224;color:#f2c744}
+.gd .nt{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);cursor:pointer}
 .gd .dots{display:flex;gap:6px}.gd .dots i{width:8px;height:8px;border-radius:50%;background:var(--rule)}.gd .dots i.on{background:var(--ink)}
 .gd .nv{display:flex;gap:8px}
 .gd .nv button{font:inherit;font-size:.85rem;padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
@@ -316,8 +320,9 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <div class="gd" id="gd" role="dialog" aria-modal="true" aria-labelledby="gdT"><div class="box">
   <button type="button" class="x" id="gdX" aria-label="닫기">×</button>
   <p class="hd" id="gdH">HOW TO USE · <span id="gdN"></span></p>
+  <div class="gl" id="gdL" role="group" aria-label="Language"></div>
   <div class="st"><div class="ph" id="gdP"></div><div><h2 id="gdT"></h2><p class="who" id="gdW"></p><p class="bd" id="gdB"></p></div></div>
-  <div class="ft"><div class="dots" id="gdD"></div><div class="nv"><button type="button" id="gdPrev"></button><button type="button" class="pr" id="gdNext"></button></div></div>
+  <div class="ft"><label class="nt"><input type="checkbox" id="gdTd"> <span id="gdTdT"></span></label><div class="dots" id="gdD"></div><div class="nv"><button type="button" id="gdPrev"></button><button type="button" class="pr" id="gdNext"></button></div></div>
 </div></div>
 <script>
 (function(){
@@ -328,26 +333,36 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     {p:['fruitfly_E07'],w:'초파리 연구원',t:'4. 지식 온톨로지 지도',b:'🧭 온톨로지 3D 지도에서는 분야 → 콘텐츠 → 개념이 어떻게 이어지는지 입체로 볼 수 있어요. 개념을 찾아 누르면 그 개념을 다루는 콘텐츠로 갈 수 있고, \'분야를 잇는 개념\'만 골라 볼 수도 있어요. 콘텐츠 안의 \'지식 색인\'도 같은 지도에서 나왔어요.'},
     {p:['sia_E12','moa_E12'],w:'인턴 시아 · 인턴 모아',t:'5. 비밀 🤫',b:'저희 \'게임\'도 있어요! 찾아보세요~ (힌트: 식구들이 사는 마을이 어딘가에 있대요)'}
   ];
-  var KEY='ahnboat-guide-v1',i=0,T=function(s){return window.AhnI18n?AhnI18n.t(s):s;};
+  var KEY='ahnboat-guide-hide',i=0,T=function(s){return window.AhnI18n?AhnI18n.t(s):s;};
   var $=function(id){return document.getElementById(id)},gd=$('gd');
   function draw(){var s=S[i];$('gdN').textContent=(i+1)+' / '+S.length;
     var ph=$('gdP');ph.innerHTML='';s.p.forEach(function(k){var im=document.createElement('img');im.alt='';im.src='thumbs/chars/idphoto/'+k+'.webp';ph.appendChild(im);});
     $('gdT').textContent=T(s.t);$('gdW').textContent=T(s.w);$('gdB').textContent=T(s.b);
     var d=$('gdD');d.innerHTML='';S.forEach(function(_,j){var e=document.createElement('i');if(j===i)e.className='on';d.appendChild(e);});
     $('gdPrev').textContent=T('이전');$('gdPrev').disabled=i===0;$('gdNext').textContent=T(i===S.length-1?'시작하기':'다음');
-    $('gdX').setAttribute('aria-label',T('닫기'));}
+    $('gdX').setAttribute('aria-label',T('닫기'));$('gdTdT').textContent=T('오늘 하루 더 보지 않기');
+    var gl=$('gdL');gl.innerHTML='';if(window.AhnI18n)AhnI18n.langs.forEach(function(l){var b=document.createElement('button');b.type='button';b.lang=l;b.textContent=AhnI18n.names[l];
+      if(l===AhnI18n.lang)b.className='on';b.addEventListener('click',function(){AhnI18n.set(l);});gl.appendChild(b);});}
+  function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
   function fit(){document.body.style.minHeight='';if(!gd.classList.contains('on'))return;
     var h=gd.querySelector('.box').getBoundingClientRect().height+40;if(h>document.body.getBoundingClientRect().height)document.body.style.minHeight=h+'px';}
-  function open(){i=0;gd.classList.add('on');draw();fit();try{localStorage.setItem(KEY,'1');}catch(e){}
+  function open(){i=0;gd.classList.add('on');$('gdTd').checked=false;draw();fit();
     if(window.parent!==window){try{window.parent.postMessage({type:'ahnboat-guide-open'},'*');}catch(e){}}}
-  function close(){gd.classList.remove('on');fit();}
+  function close(){gd.classList.remove('on');fit();try{if($('gdTd').checked)localStorage.setItem(KEY,today());}catch(e){}}
   $('gBtn').addEventListener('click',open);$('gdX').addEventListener('click',close);
   gd.addEventListener('click',function(e){if(e.target===gd)close();});
   document.addEventListener('keydown',function(e){if(!gd.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'&&i<S.length-1){i++;draw();fit();}if(e.key==='ArrowLeft'&&i>0){i--;draw();fit();}});
   $('gdPrev').addEventListener('click',function(){if(i>0){i--;draw();fit();}});
   $('gdNext').addEventListener('click',function(){if(i<S.length-1){i++;draw();fit();}else close();});
   function label(){$('gBtnT').textContent=T('이용 안내');if(gd.classList.contains('on'))draw();}
-  if(window.AhnI18n){AhnI18n.ready.then(function(){label();var seen=null;try{seen=localStorage.getItem(KEY);}catch(e){}if(!seen&&!/[?&]noguide/.test(location.search))open();});
+  if(window.AhnI18n){AhnI18n.ready.then(function(){
+      /* 처음 온 외국어 방문자: 언어를 고른 적이 없고 브라우저 언어가 지원 언어면 그 언어로 시작 */
+      var stored=null;try{stored=localStorage.getItem('ahnboat-lang');}catch(e){}
+      var nl=(navigator.languages&&navigator.languages[0]||navigator.language||'ko').toLowerCase().slice(0,2);
+      var first=!stored&&!/[?&]lang=/.test(location.search)&&nl!=='ko'&&AhnI18n.langs.indexOf(nl)>=0;
+      return (first?AhnI18n.set(nl):Promise.resolve()).then(function(){
+        label();var hide=null;try{hide=localStorage.getItem(KEY);}catch(e){}
+        if(hide!==today()&&!/[?&]noguide/.test(location.search))open();});});
     AhnI18n.onChange(label);}
 })();
 </script>
