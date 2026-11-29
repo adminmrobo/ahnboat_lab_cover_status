@@ -69,7 +69,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 33746
+   "size": 36414
   },
   {
    "date": "2026-11-29",
@@ -1462,8 +1462,8 @@
    "size": 15664544
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-11-28T22:46:33Z",
-   "size": 6381356
+   "pushed_at": "2026-11-29T00:09:43Z",
+   "size": 6384024
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-11-28T22:44:28Z",

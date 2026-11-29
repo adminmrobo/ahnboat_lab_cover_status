@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:02 KST",
+ "updated": "2026-11-29 09:54 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -88,7 +88,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-28T22:46:33Z",
+   "pushed_at": "2026-11-29T00:09:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-28T22:06:36Z",
+   "pushed_at": "2026-11-29T00:38:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
