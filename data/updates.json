@@ -57,11 +57,19 @@
   },
   {
    "date": "2026-11-29",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 116778
+  },
+  {
+   "date": "2026-11-29",
    "repo": "ahnboat_lab_gallery",
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 20836
+   "size": 33746
   },
   {
    "date": "2026-11-29",
@@ -70,14 +78,6 @@
    "title": "안보트 연구실 타운 (Ahn Lab Town)",
    "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
    "size": 3959
-  },
-  {
-   "date": "2026-11-29",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 0
   },
   {
    "date": "2026-11-28",
@@ -1462,12 +1462,12 @@
    "size": 15664544
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-11-28T16:09:57Z",
-   "size": 6368446
+   "pushed_at": "2026-11-28T22:46:33Z",
+   "size": 6381356
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-11-28T15:03:46Z",
-   "size": 30727262
+   "pushed_at": "2026-11-28T22:44:28Z",
+   "size": 30844040
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-23T07:30:57Z",
