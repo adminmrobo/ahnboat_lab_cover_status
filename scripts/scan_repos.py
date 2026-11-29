@@ -174,6 +174,15 @@ SKILL_ORDER = ["ai-lab-explainer", "ai-lab-explainer-plain", "ai-lab-extend", "a
                "ai-lab-retrofit", "ahnboat-lab-translate"]
 
 
+KG_LANG_SAMPLE = 2   # 언어마다 번역판 몇 쪽까지 읽어 색인이 있는지 볼지
+
+
+def base_of(path):
+    """번역판 경로 → 원본 경로 (이름.en.html → 이름.html, en/이름.html → 이름.html)."""
+    p = re.sub(r"[._-](en|zh|ja|uz|ru|vi)(\.html?)$", r"\2", path, flags=re.I)
+    return re.sub(r"(^|/)(en|zh|ja|uz|ru|vi)/", r"\1", p, flags=re.I)
+
+
 def vkey(v):
     return tuple(int(x) for x in v.split(".")) if v else ()
 
@@ -350,6 +359,21 @@ def collect_site(paths, read, pages_url, blob_url, readme=None, pages_path=None,
             i["skills"] = skills_in(t)
             m = HTML_LANG_RE.search(t[:8192])
             i["lang"] = norm_lang(m.group(1)) if m else None
+    # 언어별 지식 색인: 색인이 붙은 원본의 번역판을 언어마다 몇 쪽 읽어 #kg(kg-raw)가 있는지 본다
+    kg_base = {i["path"] for i in info if not i["translated"] and i.get("kg")}
+    by_lang_kg = {}
+    for i in info:
+        if not i["translated"] or i.get("skip") or base_of(i["path"]) not in kg_base:
+            continue
+        b = by_lang_kg.setdefault(i["lang"], [0, 0])
+        if "kg" not in i:
+            if b[0] >= KG_LANG_SAMPLE:
+                continue
+            t = read(i["path"])
+            if t is None or not_a_page(t):
+                continue
+            i["kg"] = bool(KG_RE.search(t))
+        b[0] += 1; b[1] += int(i["kg"])
     first = next((i for i in info if i["path"] == root + "index.html"), None)
     info = [i for i in info if not i.get("skip")]
     for i in info:
@@ -378,14 +402,17 @@ def collect_site(paths, read, pages_url, blob_url, readme=None, pages_path=None,
         "kg_links": [i["url"] + "#kg" for i in base if i.get("kg")],
         "export_links": [i["url"] + "#export" for i in base if i.get("export")],
         "files": files,
+        "by_lang": {L: {"checked": v[0], "kg": v[1]} for L, v in sorted(by_lang_kg.items())},
     }
 
     # 번역: 실제 파일 기준 언어별 페이지 수
     pages = {}
     links = {}
+    firsts = {}
     for i in sorted(info, key=lambda i: (os.path.basename(i["path"]).split(".")[0] != "index", i["path"].count("/"), i["path"])):
         pages[i["lang"]] = pages.get(i["lang"], 0) + 1
         links.setdefault(i["lang"], i["url"])
+        firsts.setdefault(i["lang"], i["path"])
     langs = lang_sort(pages)
     if not langs and manifest.get("languages"):
         langs = lang_sort(norm_lang(c) for c in manifest["languages"] if norm_lang(c))
@@ -399,6 +426,7 @@ def collect_site(paths, read, pages_url, blob_url, readme=None, pages_path=None,
         "complete": not partial,
         "readme_langs": readme_langs(paths, readme),
         "links": {c: links[c] for c in langs if c in links},
+        "first_path": {c: firsts[c] for c in langs if c in firsts},
     }
     languages = {"codes": langs, "count": len(langs), "complete": not partial,
                  "pages_by_lang": i18n["pages"]}

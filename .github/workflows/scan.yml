@@ -39,6 +39,8 @@ jobs:
           python scripts/make_thumbs.py --fetch
           # 대표 표지의 실제 픽셀 크기 → 저해상도 점검(data/cover_res.json, 관리실 '점검 · 번역' 탭) — 실패해도 수집은 계속
           python scripts/cover_res.py || echo "표지 해상도 점검 실패 — 다음 수집 때 다시"
+          # 언어별·온톨로지 마지막 업데이트 날짜(data/lang_dates.json, 관리실 '점검 · 번역' 탭) — 바뀐 저장소만 묻는다
+          GITHUB_TOKEN=${{ secrets.GITHUB_TOKEN }} python scripts/lang_dates.py || echo "언어별 날짜 수집 실패 — 다음 수집 때 다시"
 
       - name: 콘텐츠 현황판 DB와 서버실 목록 만들기 (관리 데이터는 관리자 키로 잠금)
         env:
@@ -91,9 +93,11 @@ jobs:
             rm -rf /tmp/scan && mkdir -p /tmp/scan
             cp data/repos.json /tmp/scan/repos.json && cp -r thumbs/repos /tmp/scan/thumbs_repos
             cp data/cover_res.json /tmp/scan/cover_res.json 2>/dev/null || true
+            cp data/lang_dates.json /tmp/scan/lang_dates.json 2>/dev/null || true
             git fetch -q origin main && git reset -q --hard origin/main
             cp /tmp/scan/repos.json data/repos.json && rm -rf thumbs/repos && cp -r /tmp/scan/thumbs_repos thumbs/repos
             cp /tmp/scan/cover_res.json data/cover_res.json 2>/dev/null || true
+            cp /tmp/scan/lang_dates.json data/lang_dates.json 2>/dev/null || true
             python scripts/rekey.py
             python scripts/hub_secure.py
             python scripts/build_portfolio.py

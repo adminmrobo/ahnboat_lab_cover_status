@@ -116,6 +116,8 @@ td input.ord{width:56px}
 .lt.q{background:var(--blue-soft);color:var(--blue);border-color:transparent}
 .lt.sel{border-color:var(--violet);background:var(--violet-soft);color:var(--violet);font-weight:700}
 .it td{font-size:12.5px}.it td.ttl{min-width:200px;font-size:13.5px}
+.it th.lc,.it td.lc{text-align:center;min-width:62px;padding-left:4px;padding-right:4px}
+.it td.lc .dt{font-family:var(--mono);font-size:10.5px}.it td.lc .lt{margin-top:3px;font-size:11px}
 .it .sub{color:var(--muted);font-size:11.5px;margin-top:2px}
 .it img.th{width:96px;height:54px;object-fit:cover;border-radius:6px;border:1px solid var(--rule);display:block;margin-bottom:3px;background:var(--soft)}
 .it tr.queued td:first-child{box-shadow:inset 3px 0 0 var(--blue)}
@@ -304,7 +306,7 @@ td input.ord{width:56px}
     </div>
     <div style="overflow-x:auto">
     <table class="it">
-      <thead><tr><th>콘텐츠</th><th>온톨로지</th><th>번역</th><th>적용 스킬</th><th>대표 표지</th><th>번역 요청 (언어 고르기)</th></tr></thead>
+      <thead><tr><th>콘텐츠</th><th>온톨로지<br><span class="hint" style="font-weight:400;margin:0">완료율 · 마지막</span></th><th class="lc">KO</th><th class="lc">EN</th><th class="lc">ZH</th><th class="lc">JA</th><th class="lc">UZ</th><th class="lc">RU</th><th class="lc">VI</th><th>적용 스킬</th><th>대표 표지</th></tr></thead>
       <tbody id="iRows"></tbody>
     </table>
     </div>
@@ -316,6 +318,7 @@ td input.ord{width:56px}
     </table>
     </div>
     <p class="foot">번역 요청은 공개 파일 <b>data/translate_queue.json</b>에 쌓입니다. 이 화면은 요청만 저장하고, 실제 번역은 <b>Claude Code</b>(지시문 복사 → 붙여 넣기)나 API 번역 실행기가 맡습니다. 번역판이 저장소에 올라가면 다음 표지 현황 수집(하루 두 번 또는 '지금 새 저장소 가져오기') 때 이 표와 홈페이지 번역률이 저절로 바뀌고, 끝난 요청은 <b>완료</b>로 바뀝니다.<br>
+    언어 칸은 번역 상태(✓ 전부 · % 일부 · — 없음), 그 언어판에 지식 색인이 붙었는지(번역판 몇 쪽을 열어 확인), 그 언어 첫 페이지의 마지막 커밋 날짜, 번역 요청 체크입니다. 온톨로지 칸의 날짜는 kg/ 폴더(없으면 색인이 붙은 첫 페이지)의 마지막 커밋 날짜입니다.<br>
     온톨로지는 원본(한국어) 페이지 중 지식 색인(#kg)이 붙은 페이지 수, 적용 스킬은 페이지에 남은 스킬 표기(없으면 디자인 표기로 범위 추정), 표지는 카드에 쓰는 대표 그림의 실제 픽셀 크기입니다(가로 1200 이상 양호 · 960~1199 주의 · 960 미만 저해상도).</p>
   </div>
 </section>
@@ -904,7 +907,7 @@ $('nSave').addEventListener('click',function(){
 
 /* ---------- 점검 · 번역 ---------- */
 var LG=['en','zh','ja','uz','ru','vi'],LGN={ko:'한국어',en:'English',zh:'中文',ja:'日本語',uz:'Oʻzbekcha',ru:'Русский',vi:'Tiếng Việt'};
-var Q_PATH='data/translate_queue.json',QDOC={requests:[]},QORIG='',QSHA='',ILOADED=false,RES={},I18S=null,SEL={},IFILTER='all',BULK={};
+var Q_PATH='data/translate_queue.json',QDOC={requests:[]},QORIG='',QSHA='',ILOADED=false,RES={},I18S=null,SEL={},IFILTER='all',BULK={},LD={};
 function qText(){return JSON.stringify(QDOC,null,1)+'\n';}
 function iDirty(){var d=qText()!==QORIG||Object.keys(SEL).some(function(k){return SEL[k]&&SEL[k].length;});$('iSave').disabled=!d;$('iSave').textContent=d?'번역 요청 저장 •':'번역 요청 저장';return d;}
 /* 콘텐츠 한 줄의 현황 (repos.json · cover_res.json · 대기열) */
@@ -948,8 +951,26 @@ function iRender(){
   var base=iBase();iChipsDraw(base);
   var list=base.filter(iMatch),tb=$('iRows');tb.innerHTML='';$('iVis').textContent=list.length;
   list.forEach(function(r){tb.appendChild(iRow(r));});
-  if(!list.length){var tr=el('tr'),td=el('td','','조건에 맞는 콘텐츠가 없습니다.');td.colSpan=6;tr.appendChild(td);tb.appendChild(tr);}
+  if(!list.length){var tr=el('tr'),td=el('td','','조건에 맞는 콘텐츠가 없습니다.');td.colSpan=11;tr.appendChild(td);tb.appendChild(tr);}
   iQueue();iDirty();}
+/* 언어 칸: 번역 상태(✓·쪽 비율·—) · 그 언어 지식 색인 · 마지막 업데이트 · 번역 요청 체크 */
+function langCell(r,x,l,pick,ld,tr){
+  var repo=r['저장소'],td=el('td','lc');if(!x.known){td.textContent='—';return td;}
+  var n=x.pages[l]||0,ob=(x.g.ontology||{}).by_lang||{},date=(ld.langs||{})[l];
+  if(l==='ko'){td.appendChild(el('span','st on',x.base?x.base+'쪽':'—'));
+    var k=x.okg,t=x.ototal;if(t)td.appendChild(el('div','sub','색인 '+(k===t?'✓':k?k+'/'+t:'없음')));
+    if(date)td.appendChild(el('div','sub dt',date));return td;}
+  var has=x.lang[l]>=1,part=x.lang[l]>0&&!has,qd=x.queued[l],on=pick.indexOf(l)>=0;
+  td.appendChild(el('span','st '+(has?'on':part?'rev':'off'),has?'✓':part?Math.round(100*x.lang[l])+'%':'—'));
+  if(n){var k2=ob[l];td.appendChild(el('div','sub',k2&&k2.checked?('색인 '+(k2.kg===k2.checked?'✓':k2.kg?'일부':'없음')):(x.okg?'색인 ?':'')));}
+  if(date)td.appendChild(el('div','sub dt',date));
+  if(!has){
+    if(qd)td.appendChild(el('div','sub','⏳ 대기'));
+    else{var lb=el('label','lt'+(on?' sel':''));var cb=el('input');cb.type='checkbox';cb.checked=on;cb.title=LGN[l]+' 번역 요청';
+      cb.addEventListener('change',function(){var s=SEL[repo]||(SEL[repo]=[]);if(cb.checked){if(s.indexOf(l)<0)s.push(l);}else s.splice(s.indexOf(l),1);
+        if(tr.parentNode)tr.parentNode.replaceChild(iRow(r),tr);iChipsDraw(iBase());iDirty();});
+      lb.appendChild(cb);lb.appendChild(document.createTextNode('요청'));td.appendChild(lb);}}
+  return td;}
 function iRow(r){
   var repo=r['저장소'],x=info(repo),pick=SEL[repo]||[];
   var tr=el('tr',(Object.keys(x.queued).length?'queued ':'')+(pick.length?'picked':''));
@@ -957,13 +978,13 @@ function iRow(r){
   if(x.g.pages_url){var a=el('a','',repo);a.href=x.g.pages_url;a.target='_blank';a.rel='noopener';rr.appendChild(a);}else rr.textContent=repo;t0.appendChild(rr);
   var st=status(r);var bd=el('div','badges');bd.appendChild(el('span','st '+st.k,st.t));
   if(yes(r['외국어팩대상_여부']))bd.appendChild(el('span','st ser','번역 대상'));t0.appendChild(bd);tr.appendChild(t0);
-  var ob=ontoBadge(x),t1=el('td');t1.appendChild(el('span','st '+ob[0],ob[1]));
+  var ob=ontoBadge(x),t1=el('td'),ld=LD[repo]||{};t1.appendChild(el('span','st '+ob[0],ob[1]));
+  if(x.known&&x.ototal)t1.appendChild(el('div','sub',Math.round(100*x.okg/x.ototal)+'%'+(ld.onto?' · '+ld.onto:'')));
+  else if(ld.onto)t1.appendChild(el('div','sub',ld.onto));
   if(yes(r['온톨로지_적용대상_여부'])&&x.onto!=='full')t1.appendChild(el('div','sub','적용 대상'));
-  if(x.g.ontology&&x.g.ontology.kg_links&&x.g.ontology.kg_links.length){var ka=el('a','',' 색인 보기');ka.href=x.g.ontology.kg_links[0];ka.target='_blank';ka.rel='noopener';ka.style.fontSize='11.5px';t1.appendChild(ka);}
+  if(x.g.ontology&&x.g.ontology.kg_links&&x.g.ontology.kg_links.length){var ka=el('a','','색인 보기');ka.href=x.g.ontology.kg_links[0];ka.target='_blank';ka.rel='noopener';ka.style.fontSize='11.5px';t1.appendChild(ka);}
   tr.appendChild(t1);
-  var t2=el('td');t2.appendChild(el('span','st '+(x.tr==='all'?'on':x.tr==='some'?'rev':'off'),trLabel(x)));
-  if(x.known&&x.base)t2.appendChild(el('div','sub','한국어 '+x.base+'쪽'+(x.some.length?' · 일부: '+x.some.map(function(l){return l+' '+(x.pages[l]||0)+'쪽';}).join(', '):'')));
-  tr.appendChild(t2);
+  ['ko'].concat(LG).forEach(function(l){tr.appendChild(langCell(r,x,l,pick,ld,tr));});
   var sb=skLabel(x),t3=el('td');t3.appendChild(el('span','st '+sb[0],sb[1]));
   if(x.sk&&x.sk.items&&x.sk.items.length){var d=el('div','sub',x.sk.items.filter(function(i){return i.name!=='px-fix';}).map(function(i){return i.name.replace('ai-lab-','')+(i.version?' '+i.version:'')+' ('+i.pages+'쪽)';}).join(', '));d.title='페이지에서 찾은 스킬 표기';t3.appendChild(d);}
   tr.appendChild(t3);
@@ -972,19 +993,7 @@ function iRow(r){
   if(x.res&&x.res.w)t4.appendChild(el('div','sub',x.res.w+'×'+x.res.h+' px'));
   if(x.res&&x.res.declared_low)t4.appendChild(el('div','sub','목록의 표지 중 저해상도 '+x.res.declared_low+'장'));
   tr.appendChild(t4);
-  var t5=el('td');
-  if(!x.known){t5.appendChild(el('span','hint','저장소 수집 전'));}
-  else LG.forEach(function(l){
-    var has=x.lang[l]>=1,part=x.lang[l]>0&&!has,qd=x.queued[l],on=pick.indexOf(l)>=0;
-    var lb=el('label','lt'+(has?' has':qd?' q':on?' sel':part?' part':''));
-    if(has){lb.textContent='✓ '+l;lb.title=LGN[l]+' 번역판 있음';}
-    else if(qd){lb.textContent='⏳ '+l;lb.title=LGN[l]+' 번역 대기 중';}
-    else{var cb=el('input');cb.type='checkbox';cb.checked=on;cb.addEventListener('change',function(){var s=SEL[repo]||(SEL[repo]=[]);
-        if(cb.checked){if(s.indexOf(l)<0)s.push(l);}else s.splice(s.indexOf(l),1);
-        if(tr.parentNode)tr.parentNode.replaceChild(iRow(r),tr);iChipsDraw(iBase());iDirty();});
-      lb.appendChild(cb);lb.appendChild(document.createTextNode(l+(part?' (일부)':'')));lb.title=LGN[l]+(part?' — 일부만 있음, 고르면 나머지를 옮깁니다':'');}
-    t5.appendChild(lb);});
-  tr.appendChild(t5);return tr;}
+  return tr;}
 function iQueue(){var tb=$('iQRows');tb.innerHTML='';var rs=(QDOC.requests||[]).slice().sort(function(a,b){
     var o={queued:0,done:1,cancelled:2};return (o[a.status]-o[b.status])||(b.requested_at||'').localeCompare(a.requested_at||'');});
   var nq=rs.filter(function(r){return r.status==='queued';}).length;$('iQNote').textContent='대기 '+nq+'건 · 전체 '+rs.length+'건';
@@ -1004,12 +1013,13 @@ function iRates(){var box=$('iRates');box.innerHTML='';if(!I18S){$('iRateNote').
     var t=el('div','tr'),i=el('i');i.style.width=(v.rate*100).toFixed(1)+'%';t.appendChild(i);d.appendChild(t);
     if(l!=='ko')d.appendChild(el('small','','전체 '+v.full+' · 일부 '+v.partial));box.appendChild(d);});}
 function loadCheck(){
-  $('iRows').innerHTML='<tr><td colspan="6">불러오는 중…</td></tr>';
+  $('iRows').innerHTML='<tr><td colspan="11">불러오는 중…</td></tr>';
   var fc=$('iCat');fc.innerHTML='<option value="">대분류 전체</option>';CATS.concat(['미분류']).forEach(function(c){var o=el('option','',c);o.value=c;fc.appendChild(o);});
   var qp=(V&&V.token?getFile(Q_PATH).then(function(f){QSHA=f.sha;return JSON.parse(f.text);}):Promise.reject()).catch(function(){
     return fetch(Q_PATH+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;});}).catch(function(){return null;});
-  Promise.all([getJSON('data/cover_res.json?t='+Date.now()).catch(function(){return {};}),getJSON('data/i18n_status.json?t='+Date.now()).catch(function(){return null;}),qp])
-  .then(function(a){RES=(a[0]&&a[0].repos)||{};I18S=a[1];
+  Promise.all([getJSON('data/cover_res.json?t='+Date.now()).catch(function(){return {};}),getJSON('data/i18n_status.json?t='+Date.now()).catch(function(){return null;}),qp,
+    getJSON('data/lang_dates.json?t='+Date.now()).catch(function(){return {};})])
+  .then(function(a){RES=(a[0]&&a[0].repos)||{};I18S=a[1];LD=(a[3]&&a[3].repos)||{};
     QDOC=a[2]&&Array.isArray(a[2].requests)?a[2]:{_설명:'관리실 점검·번역 탭의 번역 요청 대기열. status: queued(대기) · done(완료, 수집 때 자동) · cancelled(취소). 처리: Claude Code(ahnboat-lab-translate 스킬) 또는 API 번역 실행기.',requests:[]};
     QORIG=qText();ILOADED=true;iRates();iRender();})
   .catch(function(e){$('iRows').innerHTML='';toast('점검 자료를 불러오지 못했습니다: '+esc(e.message),8000);});}
