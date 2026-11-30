@@ -1108,7 +1108,13 @@
    "site_url": "https://adminmrobo.github.io/Regression_model_lab_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Regression_model_lab_01.jpg"
   },
@@ -3034,7 +3040,13 @@
    "site_url": "https://adminmrobo.github.io/polygon_series_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/polygon_series_lab.jpg"
   },
