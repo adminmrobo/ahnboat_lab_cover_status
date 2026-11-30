@@ -91,7 +91,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 .notice .nedit:hover,.notice .nedit:focus-visible{opacity:1;background:var(--paper)}
 .notice .new{font-family:var(--mono);font-size:.66rem;font-weight:700;color:#fff;background:var(--pink);border-radius:5px;padding:0 5px;flex:none}
 /* 공지 아래 '처음 오셨나요?' 추천 3칸 — data/home_picks.json */
-.picks{margin-top:18px}
+.picks{margin-top:calc(1.05rem * 1.55 * 3)} /* 공지와의 간격 = 제목 줄 높이의 3배 */
 .picks[hidden]{display:none}
 .pkh{margin:0 0 10px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
 .pkh::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sun);border:1.5px solid var(--line)}
@@ -195,7 +195,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     <a class="nedit" href="admin.html#notice" target="_blank" rel="noopener" title="공지 쓰기 (관리자)" aria-label="공지 쓰기 (관리자)">✏️</a>
   </section>
   <section class="picks" id="picks" aria-labelledby="pkH" hidden>
-    <h2 class="pkh" id="pkH">처음 오셨나요? 식구들이 골라 둔 세 편, 1번부터 보세요</h2>
+    <h2 class="pkh" id="pkH">처음 오셨나요? 식구들이 골라 둔 세 편부터 보세요</h2>
     <div class="pkl" id="pkL"></div>
   </section>
 </div>
@@ -294,7 +294,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     return AhnI18n.ready;}).then(picks).catch(function(){});
   function picks(){if(!PK||!PK.picks||!PK.picks.length)return;
     var sec=document.getElementById('picks'),L=document.getElementById('pkL'),lg=AhnI18n.lang;
-    document.getElementById('pkH').textContent=T(PK.heading||'처음 오셨나요? 식구들이 골라 둔 세 편, 1번부터 보세요');L.textContent='';
+    document.getElementById('pkH').textContent=T(PK.heading||'처음 오셨나요? 식구들이 골라 둔 세 편부터 보세요');L.textContent='';
     PK.picks.forEach(function(p){var it=CAT[p.repo]||{},base=it.site_url||('https://adminmrobo.github.io/'+p.repo+'/'),alt=ELINK[p.repo]&&ELINK[p.repo][lg];
       var a=el('a','pk '+(p.tone||''));a.href=(lg!=='ko'&&alt)?alt:base;a.target='_blank';a.rel='noopener';
       var ph=el('span','ph');if(it.thumb){var im=el('img');im.src=it.thumb;im.alt='';im.loading='lazy';im.addEventListener('load',post);ph.appendChild(im);}
