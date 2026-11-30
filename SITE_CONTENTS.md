@@ -305,7 +305,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
 | 내 아이디어 검증하기 — ahnboat lab 온톨로지 피드 | 연구 설계 / 온톨로지 활용 | https://adminmrobo.github.io/ahnboat_ontology_feed/ | ko |
-| 서버실 지킴이 — Reon Ahn's Lab Server | 연구실 소개 / 랩 당직 | https://adminmrobo.github.io/ahnboat_server_room_guards/ | ko en zh ja uz ru vi |
+| 서버실 지킴이 — AHNBOAT LAB Server | 연구실 소개 / 랩 당직 | https://adminmrobo.github.io/ahnboat_server_room_guards/ | ko en zh ja uz ru vi |
 | 안보트 연구실 타운 (Ahn Lab Town) | 연구실 소개 / 랩타운 | https://adminmrobo.github.io/ahn_boat_lab_town/ | ko en zh ja uz ru vi |
 | 초파리 연구원과 주판봇이 소개하는 안상선 | 연구실 소개 / 소개 | https://adminmrobo.github.io/who_am_i/ | ko en zh ja uz ru vi |
 | 캐릭터 표정 라이브러리 | 제작 도구 / 제작 도구 | https://adminmrobo.github.io/fruitfly-lab-expressions/ | ko en zh ja uz ru vi |

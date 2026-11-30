@@ -2703,8 +2703,8 @@
  },
  {
   "repo": "ahnboat_server_room_guards",
-  "series_ko": "서버실 지킴이 — Reon Ahn's Lab Server",
-  "title_ko": "서버실 지킴이 — Reon Ahn's Lab Server",
+  "series_ko": "서버실 지킴이 — AHNBOAT LAB Server",
+  "title_ko": "서버실 지킴이 — AHNBOAT LAB Server",
   "repo_url": "https://github.com/adminmrobo/ahnboat_server_room_guards",
   "pages_url": "https://adminmrobo.github.io/ahnboat_server_room_guards/",
   "default_branch": "main",
@@ -2717,7 +2717,7 @@
   "site_desc": "ahnboat.xyz 서버실을 지키는 조수 하루와 인턴 시아·모아의 픽셀아트 루프 영상",
   "status": "unknown",
   "checked_at": "2026-11-30",
-  "site_title": "서버실 지킴이 — Reon Ahn's Lab Server",
+  "site_title": "서버실 지킴이 — AHNBOAT LAB Server",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
