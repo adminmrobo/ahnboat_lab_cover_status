@@ -2064,11 +2064,11 @@
  {
   "repo": "ahn_boat_lab_town",
   "series_ko": "안보트 연구실 타운",
-  "title_ko": "Ahn-boat Lab Town",
+  "title_ko": "AHNBOAT Lab",
   "repo_url": "https://github.com/adminmrobo/ahn_boat_lab_town",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_lab_town/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T09:52:52Z",
+  "pushed_at": "2026-11-30T04:48:05Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 3,
@@ -2081,7 +2081,7 @@
   "site_desc": null,
   "status": "redraw",
   "checked_at": "2026-11-30",
-  "site_title": "Ahn-boat Lab Town",
+  "site_title": "AHNBOAT Lab",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
@@ -2174,7 +2174,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 17447648
+  "size_bytes": 17446924
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2357,7 +2357,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T17:52:28Z",
+  "pushed_at": "2026-11-30T03:07:27Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2459,7 +2459,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 7292855
+  "size_bytes": 7308923
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2578,7 +2578,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T17:49:01Z",
+  "pushed_at": "2026-11-30T01:02:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2699,7 +2699,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 31540519
+  "size_bytes": 31533504
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -2819,7 +2819,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 37324457
+  "size_bytes": 37324283
  },
  {
   "repo": "ahnboat_translations",
@@ -2828,7 +2828,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T00:25:46Z",
+  "pushed_at": "2026-11-30T01:55:35Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3011,7 +3011,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 477200667
+  "size_bytes": 477201940
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -5928,7 +5928,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_in_3d",
   "pages_url": "https://adminmrobo.github.io/ai_in_3d/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T09:55:39Z",
+  "pushed_at": "2026-11-30T00:51:03Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -6066,7 +6066,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 3206425
+  "size_bytes": 3213495
  },
  {
   "repo": "ai_industry_lab",
@@ -17908,7 +17908,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_07/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T18:33:07Z",
+  "pushed_at": "2026-11-30T01:56:56Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -17986,7 +17986,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 24810142
+  "size_bytes": 25484651
  },
  {
   "repo": "drawing_lab_fun",
@@ -20846,7 +20846,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T01:33:30Z",
+  "pushed_at": "2026-11-30T02:11:21Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -20904,7 +20904,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 60168518
+  "size_bytes": 60217550
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -22647,7 +22647,7 @@
   "repo_url": "https://github.com/adminmrobo/haru_3d_neural_net_learns_01_lab",
   "pages_url": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T13:52:18Z",
+  "pushed_at": "2026-11-30T01:53:27Z",
   "has_manifest": false,
   "covers": [
    {
@@ -22755,7 +22755,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 2955034
+  "size_bytes": 3279126
  },
  {
   "repo": "haru_3d_optimization_01",
@@ -25240,7 +25240,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T00:25:38Z",
+  "pushed_at": "2026-11-30T01:55:28Z",
   "has_manifest": true,
   "covers": [
    {
@@ -25752,7 +25752,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 118672031
+  "size_bytes": 119472368
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -27087,7 +27087,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_korea_study_page",
   "pages_url": "https://adminmrobo.github.io/inference_korea_study_page/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T00:25:41Z",
+  "pushed_at": "2026-11-30T01:55:30Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -27233,7 +27233,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 1534999
+  "size_bytes": 1536048
  },
  {
   "repo": "insurtech__case_classification_model_01",
@@ -41026,7 +41026,7 @@
   "repo_url": "https://github.com/adminmrobo/polygon_series_lab",
   "pages_url": "https://adminmrobo.github.io/polygon_series_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T00:25:44Z",
+  "pushed_at": "2026-11-30T01:55:33Z",
   "has_manifest": true,
   "covers": [
    {
@@ -41278,7 +41278,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 5028401
+  "size_bytes": 5347411
  },
  {
   "repo": "probability_distribution_dictionary",
@@ -43083,7 +43083,7 @@
   "repo_url": "https://github.com/adminmrobo/Regression_model_lab_01",
   "pages_url": "https://adminmrobo.github.io/Regression_model_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T00:23:51Z",
+  "pushed_at": "2026-11-30T01:53:24Z",
   "has_manifest": false,
   "covers": [
    {
@@ -43385,7 +43385,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 13301622
+  "size_bytes": 13581715
  },
  {
   "repo": "Regression_ridge_lasso",

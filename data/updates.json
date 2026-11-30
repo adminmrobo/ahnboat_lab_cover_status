@@ -21,7 +21,7 @@
    "kind": "update",
    "title": "목차 · 인퍼런스 스터디 북",
    "link": "https://adminmrobo.github.io/inference_engineering_study/",
-   "size": 77779708
+   "size": 78580045
   },
   {
    "date": "2026-11-30",
@@ -29,7 +29,7 @@
    "kind": "update",
    "title": "회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회",
    "link": "https://adminmrobo.github.io/Regression_model_lab_01/",
-   "size": 4499458
+   "size": 4779551
   },
   {
    "date": "2026-11-30",
@@ -37,7 +37,7 @@
    "kind": "update",
    "title": "그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이",
    "link": "https://adminmrobo.github.io/polygon_series_lab/",
-   "size": 3275649
+   "size": 3594659
   },
   {
    "date": "2026-11-30",
@@ -45,7 +45,7 @@
    "kind": "update",
    "title": "스터디 보드 · Inference Korea",
    "link": "https://adminmrobo.github.io/inference_korea_study_page/",
-   "size": 870399
+   "size": 871448
   },
   {
    "date": "2026-11-30",
@@ -53,7 +53,15 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 450601
+   "size": 466669
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_neural_net_learns_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화",
+   "link": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
+   "size": 324092
   },
   {
    "date": "2026-11-30",
@@ -61,7 +69,23 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 30449
+   "size": 37464
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai_in_3d",
+   "kind": "update",
+   "title": "신경망 연구소 · 3D로 설명하는 AI",
+   "link": "https://adminmrobo.github.io/ai_in_3d/",
+   "size": 7070
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ahn_boat_lab_town",
+   "kind": "update",
+   "title": "안보트 연구실 타운 (Ahn Lab Town)",
+   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
+   "size": 724
   },
   {
    "date": "2026-11-29",
@@ -2622,8 +2646,8 @@
    "size": 16417714
   },
   "Regression_model_lab_01": {
-   "pushed_at": "2026-11-30T00:23:51Z",
-   "size": 13301622
+   "pushed_at": "2026-11-30T01:53:24Z",
+   "size": 13581715
   },
   "Regression_ridge_lasso": {
    "pushed_at": "2026-11-29T07:51:47Z",
@@ -2658,20 +2682,20 @@
    "size": 5746560
   },
   "ahn_boat_lab_town": {
-   "pushed_at": "2026-11-29T09:52:52Z",
-   "size": 17447648
+   "pushed_at": "2026-11-30T04:48:05Z",
+   "size": 17446924
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-11-29T17:52:28Z",
-   "size": 7292855
+   "pushed_at": "2026-11-30T03:07:27Z",
+   "size": 7308923
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-11-29T17:49:01Z",
-   "size": 31540519
+   "pushed_at": "2026-11-30T01:02:11Z",
+   "size": 31533504
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-29T09:52:55Z",
-   "size": 37324457
+   "size": 37324283
   },
   "ai-nlp-data-analysis": {
    "pushed_at": "2026-11-29T09:54:54Z",
@@ -2698,8 +2722,8 @@
    "size": 21853945
   },
   "ai_in_3d": {
-   "pushed_at": "2026-11-29T09:55:39Z",
-   "size": 3206425
+   "pushed_at": "2026-11-30T00:51:03Z",
+   "size": 3213495
   },
   "ai_rendering": {
    "pushed_at": "2026-11-29T07:54:45Z",
@@ -2866,8 +2890,8 @@
    "size": 3765130
   },
   "haru_3d_neural_net_learns_01_lab": {
-   "pushed_at": "2026-11-29T13:52:18Z",
-   "size": 2955034
+   "pushed_at": "2026-11-30T01:53:27Z",
+   "size": 3279126
   },
   "haru_3d_optimization_01": {
    "pushed_at": "2026-11-29T10:08:59Z",
@@ -2910,16 +2934,16 @@
    "size": 23569087
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-11-30T00:25:38Z",
-   "size": 118672031
+   "pushed_at": "2026-11-30T01:55:28Z",
+   "size": 119472368
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
    "pushed_at": "2026-11-29T10:10:58Z",
    "size": 19536889
   },
   "inference_korea_study_page": {
-   "pushed_at": "2026-11-30T00:25:41Z",
-   "size": 1534999
+   "pushed_at": "2026-11-30T01:55:30Z",
+   "size": 1536048
   },
   "insurtech__case_classification_model_01": {
    "pushed_at": "2026-11-29T10:11:13Z",
@@ -3102,8 +3126,8 @@
    "size": 10158769
   },
   "polygon_series_lab": {
-   "pushed_at": "2026-11-30T00:25:44Z",
-   "size": 5028401
+   "pushed_at": "2026-11-30T01:55:33Z",
+   "size": 5347411
   },
   "probability_distribution_dictionary": {
    "pushed_at": "2026-11-29T10:22:48Z",

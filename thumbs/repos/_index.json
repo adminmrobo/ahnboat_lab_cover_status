@@ -20,7 +20,7 @@
  },
  "ahn_boat_lab_town": {
   "src": "redraw:R019:assets/cut1_panic.webp",
-  "pushed_at": "2026-11-29T09:52:52Z",
+  "pushed_at": "2026-11-30T04:48:05Z",
   "made": "2026-11-30"
  },
  "ahnboat_lab_character_add_packs": {
@@ -33,7 +33,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-11-29T17:52:28Z"
+  "pushed_at": "2026-11-30T03:07:27Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -45,7 +45,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-11-29T17:49:01Z",
+  "pushed_at": "2026-11-30T01:02:11Z",
   "made": "2026-11-30"
  },
  "ahnboat_server_room_guards": {
@@ -54,7 +54,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-11-30T00:25:46Z"
+  "pushed_at": "2026-11-30T01:55:35Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -102,7 +102,7 @@
  },
  "ai_in_3d": {
   "src": null,
-  "pushed_at": "2026-11-29T09:55:39Z"
+  "pushed_at": "2026-11-30T00:51:03Z"
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
@@ -316,7 +316,7 @@
  },
  "drawing_lab_07": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-11-29T18:33:07Z",
+  "pushed_at": "2026-11-30T01:56:56Z",
   "made": "2026-11-30"
  },
  "drawing_lab_fun": {
@@ -378,7 +378,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-11-29T01:33:30Z"
+  "pushed_at": "2026-11-30T02:11:21Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -431,7 +431,7 @@
  },
  "haru_3d_neural_net_learns_01_lab": {
   "src": "name:images/cover.webp",
-  "pushed_at": "2026-11-29T13:52:18Z",
+  "pushed_at": "2026-11-30T01:53:27Z",
   "made": "2026-11-30"
  },
  "haru_3d_optimization_01": {
@@ -484,7 +484,7 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-11-30T00:25:38Z",
+  "pushed_at": "2026-11-30T01:55:28Z",
   "made": "2026-11-30"
  },
  "inference_engineering_study_week_01_article_01": {
@@ -532,7 +532,7 @@
  },
  "inference_korea_study_page": {
   "src": null,
-  "pushed_at": "2026-11-30T00:25:41Z"
+  "pushed_at": "2026-11-30T01:55:30Z"
  },
  "insurtech__case_classification_model_01": {
   "src": "redraw:R045:assets/hero.webp",
@@ -819,7 +819,7 @@
  },
  "polygon_series_lab": {
   "src": "manifest:img/cover_01.webp",
-  "pushed_at": "2026-11-30T00:25:44Z",
+  "pushed_at": "2026-11-30T01:55:33Z",
   "made": "2026-11-30"
  },
  "probability_distribution_dictionary": {
@@ -849,7 +849,7 @@
  },
  "Regression_model_lab_01": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-11-30T00:23:51Z",
+  "pushed_at": "2026-11-30T01:53:24Z",
   "made": "2026-11-30"
  },
  "Regression_ridge_lasso": {
