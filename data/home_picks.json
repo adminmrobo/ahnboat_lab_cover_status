@@ -1,0 +1,15 @@
+{
+  "_doc": "홈 헤드 공지 바로 아래 '처음 오셨나요?' 추천 3칸. repo로 catalog.json의 제목·표지·언어판을 찾는다. title을 적으면 그 제목을 쓴다. guides는 thumbs/chars/idphoto/{키}_E01.webp 얼굴.",
+  "heading": "처음 오셨나요? 식구들이 골라 둔 세 편",
+  "picks": [
+    {"repo": "haru_3d_classic_learning_model_02_lab", "label": "시아의 미니 실험", "level": "⏱ 미니 실험", "tone": "mint",
+     "guides": ["sia"], "title": "주판봇의 고전 머신러닝 — 나누고, 묶고, 줄이고, 재 보기",
+     "hint": "주판알 다섯 줄로 SVM·KNN·K-means·PCA·편향과 분산을 튕겨 봐요"},
+    {"repo": "rulebase_to_agent", "label": "시아·모아 인턴이 추천하는 쉬운 콘텐츠", "level": "🌱 쉬움", "tone": "pink",
+     "guides": ["sia", "moa"],
+     "hint": "IF-THEN 규칙에서 스스로 일하는 AI까지, 15장으로 차근차근 따라가요"},
+    {"repo": "covariant_chase_lab", "label": "주판봇과 초파리가 추천하는 고레벨 콘텐츠", "level": "🔥 고레벨", "tone": "sky",
+     "guides": ["jupanbot", "fruitfly"],
+     "hint": "초파리를 쫓는 끈끈이 미사일로 공변미분을 배우고, 게임 5개로 확인해요"}
+  ]
+}

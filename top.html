@@ -100,6 +100,29 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 .notice .nedit{flex:none;display:flex;align-items:center;justify-content:center;padding:0 12px;text-decoration:none;font-size:.95rem;opacity:.45;border-left:2px dashed var(--line)}
 .notice .nedit:hover,.notice .nedit:focus-visible{opacity:1;background:var(--paper)}
 .notice .new{font-family:var(--mono);font-size:.66rem;font-weight:700;color:#fff;background:var(--pink);border-radius:5px;padding:0 5px;flex:none}
+/* 공지 아래 '처음 오셨나요?' 추천 3칸 — data/home_picks.json */
+.picks{margin-top:18px}
+.picks[hidden]{display:none}
+.pkh{margin:0 0 10px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+.pkh::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sun);border:1.5px solid var(--line)}
+.pkl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pk{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
+.pk:hover,.pk:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.pk .ph{position:relative;aspect-ratio:16/9;background:var(--paper);border-bottom:2px solid var(--line)}
+.pk .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pk .lv{position:absolute;left:10px;top:10px;font-size:.74rem;font-weight:700;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:2px 10px;box-shadow:2px 2px 0 var(--line)}
+.pk .bd{display:flex;flex-direction:column;gap:6px;padding:12px 14px 14px;flex:1}
+.pk .who{display:flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700}
+.pk .fc{display:flex}
+.pk .fc i{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#f4f1ea center/cover no-repeat;margin-left:-8px}
+.pk .fc i:first-child{margin-left:0}
+.pk.mint .who{color:var(--mint)}.pk.pink .who{color:var(--pink)}.pk.sky .who{color:var(--sky)}
+.pk.mint .lv{background:#e6f5ee}.pk.pink .lv{background:#fbe9ef}.pk.sky .lv{background:#e7eef8}
+.pk .tt{font-size:.98rem;font-weight:700;line-height:1.4}
+.pk .ht{font-size:.82rem;color:var(--muted);line-height:1.5}
+.pk .go{margin-top:auto;padding-top:6px;font-size:.82rem;font-weight:700}
+@media (max-width:820px){.pkl{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.pk{transition:none}}
 .find{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:560px}
 .find form{flex:1 1 240px;display:flex;min-width:0;border:2px solid var(--line);border-radius:12px;background:#fff;box-shadow:3px 3px 0 var(--line);overflow:hidden}
 .find input{flex:1;min-width:0;font:inherit;font-size:.9rem;border:0;padding:7px 12px;background:transparent;outline-offset:-3px}
@@ -184,6 +207,10 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     <span class="lb" id="nlb">📢 공지</span>
     <ul id="nlist"><li><a href="#"><span class="t">공지를 불러오는 중…</span></a></li></ul>
     <a class="nedit" href="admin.html#notice" target="_blank" rel="noopener" title="공지 쓰기 (관리자)" aria-label="공지 쓰기 (관리자)">✏️</a>
+  </section>
+  <section class="picks" id="picks" aria-labelledby="pkH" hidden>
+    <h2 class="pkh" id="pkH">처음 오셨나요? 식구들이 골라 둔 세 편</h2>
+    <div class="pkl" id="pkL"></div>
   </section>
 </div>
 <script src="i18n.js"></script>
@@ -286,6 +313,26 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
       a.href=(L!=='ko'&&alt)?alt:u;sub.textContent=EP1.ep+' '+T(EP1.title);}
     else sub.textContent='EP.01 '+T('뉴런의 드롭아웃');
     a.setAttribute('aria-label',T('하루와 첫 실험 해보기')+' — '+sub.textContent);post();}
+  /* 처음 오셨나요? — 식구들이 골라 둔 세 편 (data/home_picks.json + catalog.json 제목·표지, links.json 언어판) */
+  var PK=null,CAT={};
+  Promise.all([getJ('data/home_picks.json'),getJ('data/catalog.json'),getJ('data/i18n/links.json').catch(function(){return {};})]).then(function(a){
+    PK=a[0];(a[1].items||[]).forEach(function(it){var m=/github\.io\/([^\/]+)/.exec(it.site_url||'');if(m)CAT[m[1]]=it;});ELINK=a[2]||ELINK;
+    return AhnI18n.ready;}).then(picks).catch(function(){});
+  function picks(){if(!PK||!PK.picks||!PK.picks.length)return;
+    var sec=document.getElementById('picks'),L=document.getElementById('pkL'),lg=AhnI18n.lang;
+    document.getElementById('pkH').textContent=T(PK.heading||'처음 오셨나요? 식구들이 골라 둔 세 편');L.textContent='';
+    PK.picks.forEach(function(p){var it=CAT[p.repo]||{},base=it.site_url||('https://adminmrobo.github.io/'+p.repo+'/'),alt=ELINK[p.repo]&&ELINK[p.repo][lg];
+      var a=el('a','pk '+(p.tone||''));a.href=(lg!=='ko'&&alt)?alt:base;a.target='_blank';a.rel='noopener';
+      var ph=el('span','ph');if(it.thumb){var im=el('img');im.src=it.thumb;im.alt='';im.loading='lazy';im.addEventListener('load',post);ph.appendChild(im);}
+      ph.appendChild(el('span','lv',T(p.level||'')));a.appendChild(ph);
+      var bd=el('span','bd'),who=el('span','who'),fc=el('span','fc');
+      (p.guides||[]).forEach(function(g){var i=el('i');i.style.backgroundImage='url(thumbs/chars/idphoto/'+g+'_E01.webp)';fc.appendChild(i);});
+      who.appendChild(fc);who.appendChild(el('span','',T(p.label)));bd.appendChild(who);
+      var tt=T(p.title||it.title||p.repo);bd.appendChild(el('span','tt',tt));
+      if(p.hint)bd.appendChild(el('span','ht',T(p.hint)));
+      bd.appendChild(el('span','go',T('콘텐츠 열기')+' →'));a.appendChild(bd);
+      a.setAttribute('aria-label',T(p.label)+' — '+tt);L.appendChild(a);});
+    sec.hidden=false;post();}
   /* 언어 고르기 — 고르면 아래 블록이 모두 함께 바뀐다 */
   function statics(){
     document.getElementById('boatTxt').textContent=T('연구실 식구들을 태운 작은 배입니다.');
@@ -340,7 +387,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
       load();btn.hidden=false;post();
       btn.addEventListener('click',function(){if(au.paused)au.play().catch(function(){ui(false);});else au.pause();});
     }).catch(function(){});})();
-  AhnI18n.onChange(function(){statics();notices();stats();clock();first();});
+  AhnI18n.onChange(function(){statics();notices();stats();clock();first();picks();});
   AhnI18n.ready.then(function(){statics();AhnI18n.announce();});
   function post(){if(window.parent!==window){try{window.parent.postMessage({type:'ahnboat-catalog-height',height:Math.ceil(document.body.getBoundingClientRect().height),nav:false},'*');}catch(e){}}}
   window.addEventListener('resize',post);

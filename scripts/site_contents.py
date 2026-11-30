@@ -191,7 +191,7 @@ def render(d):
         L.append(f"| {esc(it['title'])} | {esc(it['cat'])} | {it['site_url'] or it['link']} |")
     L.append("")
 
-    L += ["## 5. 일정 (Ahn-boat Lab Town)", "", "| 상태 | 프로젝트 | 담당 | 기간 | 진행률 | 비고 |", "|---|---|---|---|---|---|"]
+    L += ["## 5. 일정 (AHNBOAT Lab)", "", "| 상태 | 프로젝트 | 담당 | 기간 | 진행률 | 비고 |", "|---|---|---|---|---|---|"]
     order = {"진행중": 0, "예정": 1, "완료": 2}
     for r in sorted(d["schedule"], key=lambda r: order.get(r["상태"].replace(" ", ""), 9)):
         name = f"[{esc(r['프로젝트명'])}]({r['프로젝트링크']})" if r["프로젝트링크"] else esc(r["프로젝트명"])
