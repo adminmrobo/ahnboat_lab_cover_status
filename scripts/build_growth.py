@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""'Reon Ahn Page 지식 노드 현황' 데이터를 만든다 (growth.html이 읽는다).
+"""'AHNBOAT LAB 지식 노드 현황' 데이터를 만든다 (growth.html이 읽는다).
 
   python3 scripts/build_growth.py                 # Actions에서 build_ontology.py 다음에 실행
   python3 scripts/build_growth.py --relayout      # 배치를 처음부터 다시 계산 (모양을 새로 잡고 싶을 때만)

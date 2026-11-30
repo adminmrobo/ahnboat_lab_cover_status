@@ -24,8 +24,8 @@ a{color:inherit}
   radial-gradient(circle at 1px 1px,#e9e5dc 1px,transparent 1.5px) 0 0/18px 18px,var(--paper);
   box-shadow:6px 6px 0 var(--line);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;min-height:300px}
 .htext{padding:30px 32px 30px;align-self:center}
-/* 맨 위 왼쪽 사이트 이름 — Reon Ahn's page(h1)보다 작게 */
-.brand{margin:0 0 10px;font-size:clamp(1.3rem,2.6vw,2rem);font-weight:700;line-height:1.1;letter-spacing:.04em}
+/* 사이트 이름 라벨 — 첫 박스 위 왼쪽에 붙은 탭. 큰 제목(h1)보다 작게 */
+.brand{position:relative;z-index:1;display:inline-block;margin:0 0 -2px 28px;padding:6px 18px 5px;font-size:clamp(1.05rem,1.8vw,1.5rem);font-weight:700;line-height:1.2;letter-spacing:.06em;background:var(--paper);border:2px solid var(--line);border-bottom-color:var(--paper);border-radius:12px 12px 0 0}
 .kicker{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;margin:0 0 12px}
 h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
 .tag{margin:8px 0 0;font-size:1.15rem;color:var(--muted)}
@@ -168,9 +168,9 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
 <body>
 <div class="wrap">
+  <p class="brand">AHNBOAT LAB</p>
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
-      <p class="brand">AHNBOAT LAB</p>
       <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
       <h1 id="ttl">Reon Ahn's page</h1>
       <p class="tag">Small but interesting things.</p>
