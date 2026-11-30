@@ -2,7 +2,7 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-11-30 00:29 KST**
+- 갱신: **2026-11-30 17:25 KST**
 - 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
 - GitHub 해설 콘텐츠 208 · 포트폴리오 10 · 일정 18
 - 기계용 원본: `data/site_contents.json`
@@ -69,7 +69,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.10 : 정답 대신 꿀 한 방울 — 강화학습 다섯 장면 | 로봇·강화학습 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/ | ko en zh ja uz ru vi |
 | 거리로 가르는 분류 대회 — LDA·KNN·SVM·SVC·커널 · 거리로 가르는 분류 대회 | 머신러닝 모델 / 머신러닝  모델 | https://adminmrobo.github.io/knn_svc_svm_lab/ | ko en zh ja uz ru vi |
 | 파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설 | 머신러닝 모델 / 머신러닝  모델 | https://adminmrobo.github.io/python_machine_learning_lab/ | ko en zh ja uz ru vi |
-| 회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회 | 머신러닝 모델 / 머신러닝  모델 | https://adminmrobo.github.io/Regression_model_lab_01/ | ko |
+| 회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회 | 머신러닝 모델 / 머신러닝  모델 | https://adminmrobo.github.io/Regression_model_lab_01/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.07 : X1 · X2 · X3가 열어 준 3차원 — 지도학습 다섯 장면 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_classic_learning_model_01_lab/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.06 : 주판봇의 고전 머신러닝 — 나누고, 묶고, 줄이고, 재 보기 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.08 1부 : 박사의 과제 — 최적화 연습 — 기울기 나침반 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_optimization_01/ | ko en zh ja uz ru vi |
@@ -100,7 +100,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 : 필터를 미끄러뜨리는 망 (CNN) | 딥러닝 모델 / 실습 및 해설 | https://adminmrobo.github.io/CNN-neural-network-tutorial/ | ko en zh ja uz ru vi |
 | 역전파 연구실 · 손잡이 33개를 한 번에 돌리는 법 | 딥러닝 모델 / 역전파 연구실 | https://adminmrobo.github.io/backprop_lab/ | ko en zh ja uz ru vi |
 | 하루의 실험실 : 얼려 두고 덧붙이는 LoRA | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/ | ko en zh ja uz ru vi |
-| 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko |
+| 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
 ### AI 감각·생성 (16)
@@ -185,7 +185,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 같은 ∇, 다른 현장 | 수학 / 미분과 적분 | https://adminmrobo.github.io/nabla_field_lab/ | ko en zh ja uz ru vi |
 | 주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기 | 수학 / 미분과 적분 | https://adminmrobo.github.io/covariant_chase_lab/ | ko en zh ja uz ru vi |
 | 인공지능을 위한 수학 기초 | 수학 / 수학 기초 | https://adminmrobo.github.io/math_for_ai_lab/ | ko en zh ja uz ru vi |
-| 그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이 | 수학 / 수학 기초 | https://adminmrobo.github.io/polygon_series_lab/ | ko |
+| 그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이 | 수학 / 수학 기초 | https://adminmrobo.github.io/polygon_series_lab/ | ko en zh ja uz ru vi |
 | 큐브 교실 — 루빅스 큐브로 배우는 군·탐색·AI · 오리엔테이션 | 수학 / 수학 응용 | https://adminmrobo.github.io/ai_cube_lab/ | ko en zh ja uz ru vi |
 | 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션 | 수학 / 위상수학 | https://adminmrobo.github.io/topology_ai_lab/ | ko en zh ja uz ru vi |
 | 이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션 | 수학 / 위상수학 | https://adminmrobo.github.io/discrete_topology_lab/ | ko en zh ja uz ru vi |
@@ -327,12 +327,12 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | Global Business : 해외 비즈니스 블로그 | 블로그 | https://ahnboat.xyz/global_business/ |
 | Article & Study : 연구 및 분석 | 블로그 | https://ahnboat.xyz/articlestudy/ |
 
-## 5. 일정 (Ahn-boat Lab Town)
+## 5. 일정 (AHNBOAT Lab)
 
 | 상태 | 프로젝트 | 담당 | 기간 | 진행률 | 비고 |
 |---|---|---|---|---|---|
 | 진행중 | AI 이미지 분류 심화편 | 박사 | 2026-10-01 ~ 2026-11-30 | 60 | 예시 일정 |
-| 진행중 | 연구실 현황판 (Ahn-boat Lab Town) | 조수 | 2026-10-24 ~ 2026-11-15 |  | 예시 일정 |
+| 진행중 | 연구실 현황판 (AHNBOAT Lab) | 조수 | 2026-10-24 ~ 2026-11-15 |  | 예시 일정 |
 | 진행중 | 초파리 뇌 연구 Review 2편 | 초파리 연구원 | 2026-10-10 ~ 2026-12-10 | 40 | 예시 일정 |
 | 진행중 | [Global Business 새 글](https://ahnboat.xyz/global_business/) | 주판봇 | 2026-10-20 ~ 2026-11-10 | 20 | 예시 일정 |
 | 예정 | 텔레그램 조교 봇 | 조수 | 2026-11-01 ~ 2026-12-31 |  | 준비 중 |
