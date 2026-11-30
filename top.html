@@ -93,8 +93,8 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 /* 공지 아래 '처음 오셨나요?' 추천 3칸 — data/home_picks.json */
 .picks{margin-top:calc(1.05rem * 1.55 * 3)} /* 공지와의 간격 = 제목 줄 높이의 3배 */
 .picks[hidden]{display:none}
-.pkh{margin:0 0 10px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
-.pkh::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sun);border:1.5px solid var(--line)}
+.pkh{margin:0 0 12px;font-size:calc(1.05rem * 1.5);line-height:1.35;display:flex;align-items:center;gap:10px}
+.pkh::before{content:"";flex:none;width:14px;height:14px;border-radius:3px;background:var(--sun);border:1.5px solid var(--line)}
 .pkl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .pk{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
 .pk:hover,.pk:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
