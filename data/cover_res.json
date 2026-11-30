@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 23:22 KST",
+ "updated": "2026-12-01 04:52 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 129,
-  "none": 52,
+  "ok": 130,
+  "none": 50,
   "warn": 20,
-  "low": 10
+  "low": 13
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -88,7 +88,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T13:36:42Z",
+   "pushed_at": "2026-11-30T14:48:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -118,7 +118,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-30T05:54:20Z",
+   "pushed_at": "2026-11-30T14:42:02Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -408,30 +408,30 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T13:09:02Z",
+   "pushed_at": "2026-11-30T16:12:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
   },
   "character_x_ai_classify": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-30T12:30:13Z",
+   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
+   "path": "assets/refs/pixel_style_ref_prev_cover.png",
+   "w": 768,
+   "h": 432,
+   "pushed_at": "2026-11-30T16:12:38Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "low"
   },
   "character_x_ai_generate": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-30T12:30:15Z",
+   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
+   "path": "assets/refs/pixel_style_ref_prev_cover.png",
+   "w": 768,
+   "h": 432,
+   "pushed_at": "2026-11-30T16:12:41Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "low"
   },
   "classic_ml_overview_01_lab": {
    "src": null,
@@ -723,6 +723,26 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "drawing_lab_08": {
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-11-30T17:41:32Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "drawing_lab_09": {
+   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
+   "path": "assets/refs/pixel_style_ref_prev_cover.png",
+   "w": 768,
+   "h": 432,
+   "pushed_at": "2026-11-30T18:22:03Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "low"
+  },
   "drawing_lab_fun": {
    "src": "name:assets/img/cover_01.webp",
    "path": "assets/img/cover_01.webp",
@@ -758,7 +778,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-11-30T13:37:41Z",
+   "pushed_at": "2026-11-30T14:43:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
