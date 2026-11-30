@@ -13,7 +13,7 @@
    "kind": "update",
    "title": "캐릭터 표정 라이브러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
-   "size": 87636118
+   "size": 144234733
   },
   {
    "date": "2026-11-30",
@@ -21,7 +21,23 @@
    "kind": "update",
    "title": "목차 · 인퍼런스 스터디 북",
    "link": "https://adminmrobo.github.io/inference_engineering_study/",
-   "size": 78580045
+   "size": 83718150
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_07",
+   "kind": "new",
+   "title": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
+   "link": "https://adminmrobo.github.io/drawing_lab_07/",
+   "size": 25484651
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "optimization_3d_map",
+   "kind": "update",
+   "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
+   "link": "https://adminmrobo.github.io/optimization_3d_map/",
+   "size": 7654742
   },
   {
    "date": "2026-11-30",
@@ -29,7 +45,15 @@
    "kind": "update",
    "title": "회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회",
    "link": "https://adminmrobo.github.io/Regression_model_lab_01/",
-   "size": 4779551
+   "size": 6510843
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "how_to_make_ai_model_factory_version",
+   "kind": "update",
+   "title": "자율주행차 배터리 AI 공장 — 공장 목록",
+   "link": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/",
+   "size": 6451933
   },
   {
    "date": "2026-11-30",
@@ -37,7 +61,1007 @@
    "kind": "update",
    "title": "그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이",
    "link": "https://adminmrobo.github.io/polygon_series_lab/",
-   "size": 3594659
+   "size": 5794584
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
+   "kind": "update",
+   "title": "2장 후반 발표 · 병목을 찾아라",
+   "link": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
+   "size": 5074228
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "bayesian-statistics-for-data-scientists",
+   "kind": "update",
+   "title": "데이터 사이언티스트를 위한 베이지안 통계학",
+   "link": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/",
+   "size": 4846532
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ahn_boat_lab_town",
+   "kind": "update",
+   "title": "안보트 연구실 타운 (Ahn Lab Town)",
+   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
+   "size": 4812925
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "generative-ai-prompt-strategy",
+   "kind": "update",
+   "title": "생성형 AI 활용 전략 · 목차",
+   "link": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+   "size": 4508994
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "fintech_data_analysis",
+   "kind": "update",
+   "title": "핀테크 데이터 연구실",
+   "link": "https://adminmrobo.github.io/fintech_data_analysis/",
+   "size": 4493858
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai_game_lab",
+   "kind": "update",
+   "title": "AI로 풀어보는 게임 시리즈 — 연구실 식구들과 게임으로 배우는 AI",
+   "link": "https://adminmrobo.github.io/ai_game_lab/",
+   "size": 4228369
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "my_article_00_Korean_stockmarket_volatility_study",
+   "kind": "update",
+   "title": "우리나라 주식시장의 변동성 분해 분석 (박사논문)",
+   "link": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
+   "size": 3900349
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "python-accounting-analytics",
+   "kind": "update",
+   "title": "AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석",
+   "link": "https://adminmrobo.github.io/python-accounting-analytics/",
+   "size": 3877847
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "timeseries-trilogy",
+   "kind": "update",
+   "title": "시계열 3부작 · ARIMA와 LSTM",
+   "link": "https://adminmrobo.github.io/timeseries-trilogy/",
+   "size": 3730886
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "math_for_ai_lab",
+   "kind": "update",
+   "title": "인공지능을 위한 수학 기초",
+   "link": "https://adminmrobo.github.io/math_for_ai_lab/",
+   "size": 3714583
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "fof-money-meridian-",
+   "kind": "update",
+   "title": "돈의 경맥 · 목차",
+   "link": "https://adminmrobo.github.io/fof-money-meridian-/",
+   "size": 3621578
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "AI_for_cement_produce",
+   "kind": "update",
+   "title": "AI를 활용한 시멘트 공정 최적화 · 강의 목차",
+   "link": "https://adminmrobo.github.io/AI_for_cement_produce/",
+   "size": 3560114
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "micro_economics",
+   "kind": "update",
+   "title": "미시경제학 연구실 — 미시경제학 연구실 블로그",
+   "link": "https://adminmrobo.github.io/micro_economics/",
+   "size": 3468253
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "vector_db_lab",
+   "kind": "update",
+   "title": "벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 | 목차",
+   "link": "https://adminmrobo.github.io/vector_db_lab/",
+   "size": 3379367
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "what_is_tensor",
+   "kind": "update",
+   "title": "텐서 연구실",
+   "link": "https://adminmrobo.github.io/what_is_tensor/",
+   "size": 3186216
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai_in_3d",
+   "kind": "update",
+   "title": "신경망 연구소 · 3D로 설명하는 AI",
+   "link": "https://adminmrobo.github.io/ai_in_3d/",
+   "size": 3173931
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "labor_economics",
+   "kind": "update",
+   "title": "노동경제학 연구실",
+   "link": "https://adminmrobo.github.io/labor_economics/",
+   "size": 3156627
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "basic_economic_lab",
+   "kind": "update",
+   "title": "경제학의 이해",
+   "link": "https://adminmrobo.github.io/basic_economic_lab/",
+   "size": 3066759
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "math_basic_for_ai_dictionary",
+   "kind": "update",
+   "title": "수리 도감 — 인공지능을 위한 수리적 기초 | 연구소 식구가 돌아가며 안내하는 열다섯 장",
+   "link": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
+   "size": 3022507
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Distance-metrics-tutorial",
+   "kind": "update",
+   "title": "하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리",
+   "link": "https://adminmrobo.github.io/Distance-metrics-tutorial/",
+   "size": 2876543
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "data_science_for_business",
+   "kind": "update",
+   "title": "비즈니스를 위한 데이터 과학 연구실",
+   "link": "https://adminmrobo.github.io/data_science_for_business/",
+   "size": 2825793
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "machine_learning_in_3d",
+   "kind": "update",
+   "title": "머신러닝 연구소 · 3D로 설명하는 머신러닝",
+   "link": "https://adminmrobo.github.io/machine_learning_in_3d/",
+   "size": 2800957
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "riemann_hypothesis_lab",
+   "kind": "update",
+   "title": "하루의 첫 브리핑 — 리만 가설",
+   "link": "https://adminmrobo.github.io/riemann_hypothesis_lab/",
+   "size": 2710720
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_reinforcement_learning_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.10 : 정답 대신 꿀 한 방울 — 강화학습 다섯 장면",
+   "link": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
+   "size": 2693017
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "valuation_without_revenue",
+   "kind": "update",
+   "title": "매출이 없어도 기업가치는 만들 수 있다",
+   "link": "https://adminmrobo.github.io/valuation_without_revenue/",
+   "size": 2692644
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "cashflow-lab",
+   "kind": "update",
+   "title": "현금흐름표 연구실",
+   "link": "https://adminmrobo.github.io/cashflow-lab/",
+   "size": 2652269
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_unsupervised_learning_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.09 : 가격표가 사라진 하숙집 — 비지도학습 다섯 장면",
+   "link": "https://adminmrobo.github.io/haru_3d_unsupervised_learning_01_lab/",
+   "size": 2615891
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Gen_AI_strategy_ch06",
+   "kind": "update",
+   "title": "생성형 AI 활용전략 6장",
+   "link": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/",
+   "size": 2609409
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "neuron_reaction",
+   "kind": "update",
+   "title": "뉴런 반응 연구실 · 신경망 칸은 어떻게 반응하고 배울까",
+   "link": "https://adminmrobo.github.io/neuron_reaction/",
+   "size": 2569348
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai_cube_lab",
+   "kind": "update",
+   "title": "큐브 교실 — 루빅스 큐브로 배우는 군·탐색·AI · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/ai_cube_lab/",
+   "size": 2566338
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai-nlp-data-analysis",
+   "kind": "update",
+   "title": "자연어 분석 연구실",
+   "link": "https://adminmrobo.github.io/ai-nlp-data-analysis/",
+   "size": 2561781
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_neural_net_learns_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화",
+   "link": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
+   "size": 2559591
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "neural_see_lab",
+   "kind": "update",
+   "title": "신경망은 고양이를 어떻게  볼까? — 쪽지시험 대비반 | 신경망이 보는 법",
+   "link": "https://adminmrobo.github.io/neural_see_lab/",
+   "size": 2498144
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "industrial-accident-prediction",
+   "kind": "update",
+   "title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
+   "link": "https://adminmrobo.github.io/industrial-accident-prediction/",
+   "size": 2480721
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Stochastic_labs",
+   "kind": "update",
+   "title": "확률해석 교실 — 불확실한 세상의 미적분 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/Stochastic_labs/",
+   "size": 2471117
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "unsupervised_fish_lab",
+   "kind": "update",
+   "title": "비지도학습 물고기 연구실 — 라벨링 없이 맞추는 AI (목차)",
+   "link": "https://adminmrobo.github.io/unsupervised_fish_lab/",
+   "size": 2460537
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "topology_ai_lab",
+   "kind": "update",
+   "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/topology_ai_lab/",
+   "size": 2438490
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ai_crime_lab",
+   "kind": "update",
+   "title": "목차 · AI 범죄 연구실",
+   "link": "https://adminmrobo.github.io/ai_crime_lab/",
+   "size": 2434584
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "google-sheets-lab",
+   "kind": "update",
+   "title": "하루의 구글시트 연구실",
+   "link": "https://adminmrobo.github.io/google-sheets-lab/",
+   "size": 2421809
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "catch_phishing",
+   "kind": "update",
+   "title": "가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실",
+   "link": "https://adminmrobo.github.io/catch_phishing/",
+   "size": 2394600
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "health_stats_lab",
+   "kind": "update",
+   "title": "보건통계 연구실",
+   "link": "https://adminmrobo.github.io/health_stats_lab/",
+   "size": 2380390
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Recursive-Self-Improvement",
+   "kind": "update",
+   "title": "스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설",
+   "link": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
+   "size": 2375665
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "hello_space_lab",
+   "kind": "update",
+   "title": "나는 어디에 있는가? — 좌표계로 본 매핑",
+   "link": "https://adminmrobo.github.io/hello_space_lab/",
+   "size": 2358690
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "hilbert_space_lab",
+   "kind": "update",
+   "title": "유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출",
+   "link": "https://adminmrobo.github.io/hilbert_space_lab/",
+   "size": 2337137
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Tokenization-BPE-tutorial",
+   "kind": "update",
+   "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
+   "link": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
+   "size": 2333444
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "optimization_test_lab",
+   "kind": "update",
+   "title": "최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습",
+   "link": "https://adminmrobo.github.io/optimization_test_lab/",
+   "size": 2320029
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_02",
+   "kind": "update",
+   "title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
+   "link": "https://adminmrobo.github.io/drawing_lab_02/",
+   "size": 2314548
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "neuralink_animal_brain_ai",
+   "kind": "update",
+   "title": "뉴럴링크와 동물의 뇌",
+   "link": "https://adminmrobo.github.io/neuralink_animal_brain_ai/",
+   "size": 2312497
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "adminmrobo-lhopital_lab",
+   "kind": "update",
+   "title": "로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
+   "size": 2297776
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "what_is_p_value_lab",
+   "kind": "update",
+   "title": "맞다는 건가, 틀리다는 건가? — 매번 헷갈리는 p-value, 한 번에 이해하기",
+   "link": "https://adminmrobo.github.io/what_is_p_value_lab/",
+   "size": 2285043
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_classic_learning_model_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.07 : X1 · X2 · X3가 열어 준 3차원 — 지도학습 다섯 장면",
+   "link": "https://adminmrobo.github.io/haru_3d_classic_learning_model_01_lab/",
+   "size": 2242021
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_01",
+   "kind": "update",
+   "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
+   "link": "https://adminmrobo.github.io/drawing_lab_01/",
+   "size": 2225865
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "LLM_summary_note",
+   "kind": "update",
+   "title": "하루에 다 끝내는 자연어 분석 서머리 노트",
+   "link": "https://adminmrobo.github.io/LLM_summary_note/",
+   "size": 2224321
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Gen_AI_strategy_ch05",
+   "kind": "update",
+   "title": "생성형 AI 활용전략 5장",
+   "link": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/",
+   "size": 2212905
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "defense_for_ai_lab",
+   "kind": "update",
+   "title": "AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실",
+   "link": "https://adminmrobo.github.io/defense_for_ai_lab/",
+   "size": 2209646
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "structure_first_drawing_lab_01",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 01 · 옷장 편 — 같은 원리, 다른 옷",
+   "link": "https://adminmrobo.github.io/structure_first_drawing_lab_01/",
+   "size": 2203045
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 2179854
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Reinforcement-Learning-lab_project_01",
+   "kind": "update",
+   "title": "잘 못들었습니다... 불완전한 텍스트 명령을 극복하는 로봇의 강화학습 및 베이지안 추론",
+   "link": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/",
+   "size": 2166379
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_fish_market_tuning_01_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.12 : 생선 가게 영점 잡기 — 학습률 · 배치 · 에포크와 앙상블",
+   "link": "https://adminmrobo.github.io/haru_3d_fish_market_tuning_01_lab/",
+   "size": 2131540
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "data_visualization_lab",
+   "kind": "update",
+   "title": "시각화 차트 도감 — 차트 32장이 답하는 질문",
+   "link": "https://adminmrobo.github.io/data_visualization_lab/",
+   "size": 2092767
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "cnn_face_game_lab",
+   "kind": "update",
+   "title": "얼굴 알아맞히기 게임 · 20챕터로 배우는 CNN",
+   "link": "https://adminmrobo.github.io/cnn_face_game_lab/",
+   "size": 2092074
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_06",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 06 표정 편 — 감정 낱말보다 부품 먼저",
+   "link": "https://adminmrobo.github.io/drawing_lab_06/",
+   "size": 2089617
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "CNN-neural-network-tutorial",
+   "kind": "update",
+   "title": "하루의 실험실 : 필터를 미끄러뜨리는 망 (CNN)",
+   "link": "https://adminmrobo.github.io/CNN-neural-network-tutorial/",
+   "size": 2079096
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "one_day_deep_learning",
+   "kind": "update",
+   "title": "하루에 다 끝내는 딥러닝 서머리 노트 · 오후반",
+   "link": "https://adminmrobo.github.io/one_day_deep_learning/",
+   "size": 2041856
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "pacing_problem_lab",
+   "kind": "update",
+   "title": "페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도",
+   "link": "https://adminmrobo.github.io/pacing_problem_lab/",
+   "size": 2038575
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "LoRA-fine-tuning-tutorial",
+   "kind": "update",
+   "title": "하루의 실험실 : 얼려 두고 덧붙이는 LoRA",
+   "link": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/",
+   "size": 1987025
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "smart_product",
+   "kind": "update",
+   "title": "스마트 제조 연구실 · 3D로 보는 15주",
+   "link": "https://adminmrobo.github.io/smart_product/",
+   "size": 1949162
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "discrete_topology_lab",
+   "kind": "update",
+   "title": "이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/discrete_topology_lab/",
+   "size": 1945277
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "blockchain_finance_ch03",
+   "kind": "update",
+   "title": "블록체인 3장 · 비트코인",
+   "link": "https://adminmrobo.github.io/blockchain_finance_ch03/",
+   "size": 1940468
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "one_day_machine_learning",
+   "kind": "update",
+   "title": "하루에 다 끝내는 머신러닝 서머리 노트 · 오전반",
+   "link": "https://adminmrobo.github.io/one_day_machine_learning/",
+   "size": 1937927
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "fish_market_learning_epoch_etc",
+   "kind": "update",
+   "title": "Fish Market 연구실 · 머신러닝 핵심 개념 2",
+   "link": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/",
+   "size": 1934602
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "data_base_design",
+   "kind": "update",
+   "title": "데이터베이스 설계 연구실 — 데이터베이스 설계 15회차 연구실 해설",
+   "link": "https://adminmrobo.github.io/data_base_design/",
+   "size": 1909381
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "llm_applied_lab",
+   "kind": "update",
+   "title": "LLM 공식에서 GPT-6까지 · 응용편",
+   "link": "https://adminmrobo.github.io/llm_applied_lab/",
+   "size": 1876957
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "data_to_numbers_lab",
+   "kind": "update",
+   "title": "모든 데이터는 숫자가 된다 — 시리즈 목차 · 연구실 해설",
+   "link": "https://adminmrobo.github.io/data_to_numbers_lab/",
+   "size": 1874388
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "graph_theory_lab",
+   "kind": "update",
+   "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/graph_theory_lab/",
+   "size": 1848201
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "lagrangian_hamiltonian_lab",
+   "kind": "update",
+   "title": "두 장의 지도 — 라그랑지안 vs 해밀토니안",
+   "link": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/",
+   "size": 1811038
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_classic_learning_model_02_lab",
+   "kind": "update",
+   "title": "하루의 실험실 EP.06 : 주판봇의 고전 머신러닝 — 나누고, 묶고, 줄이고, 재 보기",
+   "link": "https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/",
+   "size": 1804794
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 1799712
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "probability_distribution_dictionary",
+   "kind": "update",
+   "title": "확률분포 딕셔너리와 분포표 연구실",
+   "link": "https://adminmrobo.github.io/probability_distribution_dictionary/",
+   "size": 1792362
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "my_article_08_poll_reweighting_lab",
+   "kind": "update",
+   "title": "여론조사 보정 연구실",
+   "link": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
+   "size": 1790213
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "moving_factory_dashboard",
+   "kind": "update",
+   "title": "움직이는 공장 대시보드 — matplotlib 애니메이션 실습",
+   "link": "https://adminmrobo.github.io/moving_factory_dashboard/",
+   "size": 1765867
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_04",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
+   "link": "https://adminmrobo.github.io/drawing_lab_04/",
+   "size": 1764747
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Gen_AI_Hannam_univ",
+   "kind": "update",
+   "title": "생성형 AI 활용전략 · 중간고사 시뮬레이션",
+   "link": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/",
+   "size": 1756420
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_fun",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
+   "link": "https://adminmrobo.github.io/drawing_lab_fun/",
+   "size": 1748339
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "smart_factory_world",
+   "kind": "update",
+   "title": "스마트 팩토리 World · 시멘트 제조업",
+   "link": "https://adminmrobo.github.io/smart_factory_world/",
+   "size": 1724243
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "deep_learning_model_design_lab_01",
+   "kind": "update",
+   "title": "딥러닝 설계도면 연구실 01 — 하루·모아·시아가 직접 그린 딥러닝 설계도면 9장 + 감수",
+   "link": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/",
+   "size": 1679179
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "blockchain_finance_ch02",
+   "kind": "update",
+   "title": "블록체인 2장 · 블록체인 기술",
+   "link": "https://adminmrobo.github.io/blockchain_finance_ch02/",
+   "size": 1671465
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "insurtech__case_regreesion_model_01",
+   "kind": "update",
+   "title": "인슈어테크 #3 · 회귀 모델",
+   "link": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/",
+   "size": 1653113
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "lagrange_multiplier_lab",
+   "kind": "update",
+   "title": "좌표로 본 라그랑주 승수 — 울타리 안의 최적점",
+   "link": "https://adminmrobo.github.io/lagrange_multiplier_lab/",
+   "size": 1652502
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "vector_calculus_lab",
+   "kind": "update",
+   "title": "∇ 특별편 — 화살표 하나로 보는 미분·적분과 다섯 현장 · ∇ 특별편",
+   "link": "https://adminmrobo.github.io/vector_calculus_lab/",
+   "size": 1652320
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "riemann_frontiers_lab",
+   "kind": "update",
+   "title": "초파리의 세 전선 — 리만 가설 연구실 해설 3부",
+   "link": "https://adminmrobo.github.io/riemann_frontiers_lab/",
+   "size": 1648778
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "statistics_note_ch04_Statistical-Estimation_01_a",
+   "kind": "update",
+   "title": "점추정과 신뢰구간",
+   "link": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/",
+   "size": 1622409
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "learn-python-by-doing_Korean",
+   "kind": "update",
+   "title": "해보며 배우는 파이썬",
+   "link": "https://adminmrobo.github.io/learn-python-by-doing_Korean/",
+   "size": 1612287
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "vector_analysis_lab",
+   "kind": "update",
+   "title": "벡터 분석 랩 — 네 개의 자로 읽는 화살표",
+   "link": "https://adminmrobo.github.io/vector_analysis_lab/",
+   "size": 1600856
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "structure_first_drawing_lab_02",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기",
+   "link": "https://adminmrobo.github.io/structure_first_drawing_lab_02/",
+   "size": 1597818
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_05",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
+   "link": "https://adminmrobo.github.io/drawing_lab_05/",
+   "size": 1594959
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "insurtech__case_regreesion_model_02",
+   "kind": "update",
+   "title": "인슈어테크 #4 · 회귀 모델 실전",
+   "link": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/",
+   "size": 1579963
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_fun_02",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림",
+   "link": "https://adminmrobo.github.io/drawing_lab_fun_02/",
+   "size": 1553165
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "python_library_lab",
+   "kind": "update",
+   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+   "link": "https://adminmrobo.github.io/python_library_lab/",
+   "size": 1551240
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Dropout-neural-network-tutorial",
+   "kind": "update",
+   "title": "하루의 실험실 : 뉴런의 드롭아웃",
+   "link": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
+   "size": 1519271
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Automate_prompt_lab",
+   "kind": "update",
+   "title": "LLM의 마법 주문서 — Automate Anything",
+   "link": "https://adminmrobo.github.io/Automate_prompt_lab/",
+   "size": 1488396
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "blockchain_finance_ch01",
+   "kind": "update",
+   "title": "블록체인 1장 · 장부의 진화",
+   "link": "https://adminmrobo.github.io/blockchain_finance_ch01/",
+   "size": 1477876
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "insurtech__case_classification_model_01",
+   "kind": "update",
+   "title": "인슈어테크 #1 · 분류 모델",
+   "link": "https://adminmrobo.github.io/insurtech__case_classification_model_01/",
+   "size": 1467018
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "karpathy_method_korean",
+   "kind": "update",
+   "title": "카파시의 방법론 — 한국어 데이터로 검증하다",
+   "link": "https://adminmrobo.github.io/karpathy_method_korean/",
+   "size": 1459090
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "covariant_chase_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "size": 1431708
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "insurtech__case_classification_model_02",
+   "kind": "update",
+   "title": "인슈어테크 #2 · 분류 모델 실전",
+   "link": "https://adminmrobo.github.io/insurtech__case_classification_model_02/",
+   "size": 1401571
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "drawing_lab_03",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
+   "link": "https://adminmrobo.github.io/drawing_lab_03/",
+   "size": 1384115
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "numpy_basic_lab",
+   "kind": "update",
+   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+   "link": "https://adminmrobo.github.io/numpy_basic_lab/",
+   "size": 1379250
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "agentic_ai_crash_guide",
+   "kind": "update",
+   "title": "AI 에이전트 공식 속성 가이드 — 하루봇을 만들며 배우는 13장",
+   "link": "https://adminmrobo.github.io/agentic_ai_crash_guide/",
+   "size": 1344733
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "iclr2027_top3_lab_review",
+   "kind": "update",
+   "title": "4만 3천 편 중 만점 3편 · 연구실 모의 심사회 (ICLR 2027)",
+   "link": "https://adminmrobo.github.io/iclr2027_top3_lab_review/",
+   "size": 1320821
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "knn_svc_svm_lab",
+   "kind": "update",
+   "title": "거리로 가르는 분류 대회 — LDA·KNN·SVM·SVC·커널 · 거리로 가르는 분류 대회",
+   "link": "https://adminmrobo.github.io/knn_svc_svm_lab/",
+   "size": 1303055
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "likelihood_vs_probability",
+   "kind": "update",
+   "title": "확률 vs 가능도(우도) — 초파리의 케이크 상자 | 고급통계 연구실",
+   "link": "https://adminmrobo.github.io/likelihood_vs_probability/",
+   "size": 1273753
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "haru_3d_optimization_01",
+   "kind": "update",
+   "title": "하루의 실험실 EP.08 1부 : 박사의 과제 — 최적화 연습 — 기울기 나침반",
+   "link": "https://adminmrobo.github.io/haru_3d_optimization_01/",
+   "size": 1190733
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ontology_trend_report",
+   "kind": "update",
+   "title": "왜 지금 온톨로지인가 · 연구실 리포트(동향)",
+   "link": "https://adminmrobo.github.io/ontology_trend_report/",
+   "size": 1189375
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "backprop_lab",
+   "kind": "update",
+   "title": "역전파 연구실 · 손잡이 33개를 한 번에 돌리는 법",
+   "link": "https://adminmrobo.github.io/backprop_lab/",
+   "size": 1174507
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "learn-pandas-visually_korean",
+   "kind": "update",
+   "title": "보면서 배우는 pandas",
+   "link": "https://adminmrobo.github.io/learn-pandas-visually_korean/",
+   "size": 1165004
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "how_to_start_db",
+   "kind": "update",
+   "title": "초보자도 쉽게 따라하는 DB 환경 설치",
+   "link": "https://adminmrobo.github.io/how_to_start_db/",
+   "size": 1150056
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "agent_secret_leak_lab",
+   "kind": "update",
+   "title": "확률로 읽는 보안 사건 · 승인 기록 유출",
+   "link": "https://adminmrobo.github.io/agent_secret_leak_lab/",
+   "size": 1116813
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "llm_memory_trilogy",
+   "kind": "update",
+   "title": "기억 3부작 · LLM은 어디까지 기억할 수 있을까",
+   "link": "https://adminmrobo.github.io/llm_memory_trilogy/",
+   "size": 1087420
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "nabla_field_lab",
+   "kind": "update",
+   "title": "같은 ∇, 다른 현장",
+   "link": "https://adminmrobo.github.io/nabla_field_lab/",
+   "size": 1009475
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "nlp20_five_floor_map",
+   "kind": "update",
+   "title": "말을 숫자로 바꾸는 20가지 방법 — NLP 치트시트를 5층 지도로 다시 읽기",
+   "link": "https://adminmrobo.github.io/nlp20_five_floor_map/",
+   "size": 1005653
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ahnboat_server_room_guards",
+   "kind": "update",
+   "title": "서버실 지킴이 — AHNBOAT LAB Server",
+   "link": "https://adminmrobo.github.io/ahnboat_server_room_guards/",
+   "size": 1005326
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "statistics_note",
+   "kind": "update",
+   "title": "우연의 과학통계학",
+   "link": "https://adminmrobo.github.io/statistics_note/",
+   "size": 943759
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "machine_learning_model_atlas",
+   "kind": "update",
+   "title": "머신러닝 모델 도감 · 엣센스",
+   "link": "https://adminmrobo.github.io/machine_learning_model_atlas/",
+   "size": 941953
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "minkowski_space_lab",
+   "kind": "update",
+   "title": "마이너스 칸이 있는 방 — 시아·모아의 민코프스키 시공간",
+   "link": "https://adminmrobo.github.io/minkowski_space_lab/",
+   "size": 873493
   },
   {
    "date": "2026-11-30",
@@ -49,19 +1073,35 @@
   },
   {
    "date": "2026-11-30",
-   "repo": "ahnboat_lab_gallery",
+   "repo": "cost_theory_economic_view_lab",
    "kind": "update",
-   "title": "Ahn-boat Lab 식구 갤러리",
-   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 466669
+   "title": "비용 이론 연구실",
+   "link": "https://adminmrobo.github.io/cost_theory_economic_view_lab/",
+   "size": 725802
   },
   {
    "date": "2026-11-30",
-   "repo": "haru_3d_neural_net_learns_01_lab",
+   "repo": "ontology_kg_vfx",
    "kind": "update",
-   "title": "하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화",
-   "link": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
-   "size": 324092
+   "title": "온톨로지를 VFX로 그리면 — 지식 그래프와 시각화 · 자연어 분석과 LLM 연구실",
+   "link": "https://adminmrobo.github.io/ontology_kg_vfx/",
+   "size": 677500
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "python_machine_learning_lab",
+   "kind": "update",
+   "title": "파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설",
+   "link": "https://adminmrobo.github.io/python_machine_learning_lab/",
+   "size": 526980
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "Data_visuialization_lecture_lab",
+   "kind": "update",
+   "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+   "link": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
+   "size": 66058
   },
   {
    "date": "2026-11-30",
@@ -73,27 +1113,83 @@
   },
   {
    "date": "2026-11-30",
-   "repo": "ai_in_3d",
+   "repo": "Fish_Market_Data_Machine_Learning",
    "kind": "update",
-   "title": "신경망 연구소 · 3D로 설명하는 AI",
-   "link": "https://adminmrobo.github.io/ai_in_3d/",
-   "size": 7070
+   "title": "Fish Market Data로 쉽게 따라하는 머신러닝",
+   "link": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/",
+   "size": 3680
   },
   {
    "date": "2026-11-30",
-   "repo": "ahn_boat_lab_town",
+   "repo": "ML_00_Algorithm-family-build_01",
    "kind": "update",
-   "title": "안보트 연구실 타운 (Ahn Lab Town)",
-   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
-   "size": 724
+   "title": "알고리즘 패밀리 1부 · 가계도",
+   "link": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/",
+   "size": 3680
   },
   {
    "date": "2026-11-30",
-   "repo": "ahnboat_server_room_guards",
+   "repo": "ML_00_Algorithm-family-build_02",
    "kind": "update",
-   "title": "서버실 지킴이 — AHNBOAT LAB Server",
-   "link": "https://adminmrobo.github.io/ahnboat_server_room_guards/",
-   "size": 0
+   "title": "알고리즘 패밀리 2부 · 조직원 명부",
+   "link": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/",
+   "size": 3680
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ML_00_Algorithm-family-build_03",
+   "kind": "update",
+   "title": "알고리즘 패밀리 3부 · 가문 회합",
+   "link": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/",
+   "size": 3680
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "ML_model_hiring_committee",
+   "kind": "update",
+   "title": "모델 채용 위원회 1차 공채 · 머신러닝",
+   "link": "https://adminmrobo.github.io/ML_model_hiring_committee/",
+   "size": 3680
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "who_am_i",
+   "kind": "update",
+   "title": "초파리 연구원과 주판봇이 소개하는 안상선",
+   "link": "https://adminmrobo.github.io/who_am_i/",
+   "size": 3196
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "AI_image_classification",
+   "kind": "update",
+   "title": "AI는 이미지를 어떻게 구분할까?",
+   "link": "https://adminmrobo.github.io/AI_image_classification/",
+   "size": 1252
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "AI_Model_Review_Fruit_fly_special",
+   "kind": "update",
+   "title": "딥러닝 A to Z · 초파리 특별편",
+   "link": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/",
+   "size": 988
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "motion_ai_series_01",
+   "kind": "update",
+   "title": "AI는 동작을 어떻게 알아보고 만들까?",
+   "link": "https://adminmrobo.github.io/motion_ai_series_01/",
+   "size": 765
+  },
+  {
+   "date": "2026-11-30",
+   "repo": "AI_Model_Review",
+   "kind": "update",
+   "title": "초파리 연구실의 딥러닝 A to Z",
+   "link": "https://adminmrobo.github.io/AI_Model_Review/",
+   "size": 472
   },
   {
    "date": "2026-11-29",
@@ -2562,160 +3658,160 @@
  ],
  "state": {
   "AI_Model_Review": {
-   "pushed_at": "2026-11-29T09:48:27Z",
-   "size": 32134223
+   "pushed_at": "2026-11-30T06:14:44Z",
+   "size": 32133751
   },
   "AI_Model_Review_Fruit_fly_special": {
-   "pushed_at": "2026-11-29T09:48:35Z",
-   "size": 24372830
+   "pushed_at": "2026-11-30T06:14:50Z",
+   "size": 24373818
   },
   "AI_for_cement_produce": {
-   "pushed_at": "2026-11-29T09:48:52Z",
-   "size": 24168417
+   "pushed_at": "2026-11-30T06:15:02Z",
+   "size": 27728531
   },
   "AI_image_classification": {
-   "pushed_at": "2026-11-29T09:48:59Z",
-   "size": 27317638
+   "pushed_at": "2026-11-30T06:15:08Z",
+   "size": 27318890
   },
   "Anomaly_detection_tatics": {
    "pushed_at": "2026-11-11T11:23:11Z",
    "size": 5080496
   },
   "Automate_prompt_lab": {
-   "pushed_at": "2026-11-29T09:49:01Z",
-   "size": 2716694
+   "pushed_at": "2026-11-30T06:15:11Z",
+   "size": 4205090
   },
   "CNN-neural-network-tutorial": {
-   "pushed_at": "2026-11-29T09:49:03Z",
-   "size": 2800084
+   "pushed_at": "2026-11-30T06:15:13Z",
+   "size": 4879180
   },
   "DL_model_hiring_committee": {
    "pushed_at": "2026-11-26T15:09:11Z",
    "size": 84884792
   },
   "Data_visuialization_lecture_lab": {
-   "pushed_at": "2026-11-29T09:49:31Z",
-   "size": 61947734
+   "pushed_at": "2026-11-30T06:15:31Z",
+   "size": 61881676
   },
   "Distance-metrics-tutorial": {
-   "pushed_at": "2026-11-29T09:49:34Z",
-   "size": 5422602
+   "pushed_at": "2026-11-30T06:15:34Z",
+   "size": 8299145
   },
   "Dropout-neural-network-tutorial": {
-   "pushed_at": "2026-11-29T09:49:36Z",
-   "size": 3361362
+   "pushed_at": "2026-11-30T06:15:37Z",
+   "size": 4880633
   },
   "Fish_Market_Data_Machine_Learning": {
-   "pushed_at": "2026-11-29T09:49:52Z",
-   "size": 25861013
+   "pushed_at": "2026-11-30T06:15:47Z",
+   "size": 25864693
   },
   "Gen_AI_Hannam_univ": {
-   "pushed_at": "2026-11-29T09:49:59Z",
-   "size": 20560185
+   "pushed_at": "2026-11-30T06:15:54Z",
+   "size": 22316605
   },
   "Gen_AI_strategy_ch05": {
-   "pushed_at": "2026-11-29T09:50:03Z",
-   "size": 7540466
+   "pushed_at": "2026-11-30T06:15:58Z",
+   "size": 9753371
   },
   "Gen_AI_strategy_ch06": {
-   "pushed_at": "2026-11-29T09:50:07Z",
-   "size": 4209482
+   "pushed_at": "2026-11-30T06:16:02Z",
+   "size": 6818891
   },
   "LLM_evaluation": {
    "pushed_at": "2026-11-29T07:50:17Z",
    "size": 6115553
   },
   "LLM_summary_note": {
-   "pushed_at": "2026-11-29T09:50:15Z",
-   "size": 8960297
+   "pushed_at": "2026-11-30T06:16:08Z",
+   "size": 11184618
   },
   "LoRA-fine-tuning-tutorial": {
-   "pushed_at": "2026-11-29T09:50:17Z",
-   "size": 2857325
+   "pushed_at": "2026-11-30T06:16:11Z",
+   "size": 4844350
   },
   "ML_00_Algorithm-family-build_01": {
-   "pushed_at": "2026-11-29T09:50:27Z",
-   "size": 45155154
+   "pushed_at": "2026-11-30T06:16:18Z",
+   "size": 45158834
   },
   "ML_00_Algorithm-family-build_02": {
-   "pushed_at": "2026-11-29T09:50:37Z",
-   "size": 34899707
+   "pushed_at": "2026-11-30T06:16:25Z",
+   "size": 34903387
   },
   "ML_00_Algorithm-family-build_03": {
-   "pushed_at": "2026-11-29T09:50:47Z",
-   "size": 35134447
+   "pushed_at": "2026-11-30T06:16:32Z",
+   "size": 35138127
   },
   "ML_model_hiring_committee": {
-   "pushed_at": "2026-11-29T09:51:35Z",
-   "size": 222852511
+   "pushed_at": "2026-11-30T06:17:01Z",
+   "size": 222856191
   },
   "Recursive-Self-Improvement": {
-   "pushed_at": "2026-11-29T09:51:46Z",
-   "size": 16417714
+   "pushed_at": "2026-11-30T06:17:08Z",
+   "size": 18793379
   },
   "Regression_model_lab_01": {
-   "pushed_at": "2026-11-30T01:53:24Z",
-   "size": 13581715
+   "pushed_at": "2026-11-30T06:17:14Z",
+   "size": 15313007
   },
   "Regression_ridge_lasso": {
    "pushed_at": "2026-11-29T07:51:47Z",
    "size": 7278242
   },
   "Reinforcement-Learning-lab_project_01": {
-   "pushed_at": "2026-11-29T09:52:09Z",
-   "size": 39412279
+   "pushed_at": "2026-11-30T06:17:31Z",
+   "size": 41578658
   },
   "Stochastic_labs": {
-   "pushed_at": "2026-11-29T09:52:20Z",
-   "size": 20844558
+   "pushed_at": "2026-11-30T06:17:40Z",
+   "size": 23315675
   },
   "Tokenization-BPE-tutorial": {
-   "pushed_at": "2026-11-29T09:52:23Z",
-   "size": 4180587
+   "pushed_at": "2026-11-30T06:17:43Z",
+   "size": 6514031
   },
   "adminmrobo-lhopital_lab": {
-   "pushed_at": "2026-11-29T09:52:32Z",
-   "size": 18814426
+   "pushed_at": "2026-11-30T06:17:50Z",
+   "size": 21112202
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-11-29T09:52:38Z",
-   "size": 10201100
+   "pushed_at": "2026-11-30T06:17:55Z",
+   "size": 12000812
   },
   "agent_secret_leak_lab": {
-   "pushed_at": "2026-11-29T09:52:44Z",
-   "size": 7109746
+   "pushed_at": "2026-11-30T06:18:00Z",
+   "size": 8226559
   },
   "agentic_ai_crash_guide": {
-   "pushed_at": "2026-11-29T09:52:49Z",
-   "size": 5746560
+   "pushed_at": "2026-11-30T06:18:04Z",
+   "size": 7091293
   },
   "ahn_boat_lab_town": {
-   "pushed_at": "2026-11-30T05:15:47Z",
-   "size": 17446924
+   "pushed_at": "2026-11-30T13:20:58Z",
+   "size": 22259125
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-11-30T03:07:27Z",
-   "size": 7308923
+   "pushed_at": "2026-11-30T13:36:42Z",
+   "size": 9022108
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-11-30T05:54:20Z",
    "size": 31533546
   },
   "ahnboat_server_room_guards": {
-   "pushed_at": "2026-11-30T05:16:01Z",
-   "size": 37324283
+   "pushed_at": "2026-11-30T06:18:13Z",
+   "size": 38329609
   },
   "ai-nlp-data-analysis": {
-   "pushed_at": "2026-11-29T09:54:54Z",
-   "size": 152329175
+   "pushed_at": "2026-11-30T06:19:45Z",
+   "size": 154890956
   },
   "ai_crime_lab": {
-   "pushed_at": "2026-11-29T09:55:13Z",
-   "size": 15807314
+   "pushed_at": "2026-11-30T06:19:58Z",
+   "size": 18241898
   },
   "ai_cube_lab": {
-   "pushed_at": "2026-11-29T09:55:26Z",
-   "size": 21462023
+   "pushed_at": "2026-11-30T06:20:08Z",
+   "size": 24028361
   },
   "ai_for_cement_produce_07": {
    "pushed_at": "2026-11-10T09:50:06Z",
@@ -2726,12 +3822,12 @@
    "size": 1410819
   },
   "ai_game_lab": {
-   "pushed_at": "2026-11-29T09:55:37Z",
-   "size": 21853945
+   "pushed_at": "2026-11-30T06:20:18Z",
+   "size": 26082314
   },
   "ai_in_3d": {
-   "pushed_at": "2026-11-30T00:51:03Z",
-   "size": 3213495
+   "pushed_at": "2026-11-30T06:20:21Z",
+   "size": 6380356
   },
   "ai_rendering": {
    "pushed_at": "2026-11-29T07:54:45Z",
@@ -2742,64 +3838,64 @@
    "size": 7865028
   },
   "backprop_lab": {
-   "pushed_at": "2026-11-29T09:55:43Z",
-   "size": 876708
+   "pushed_at": "2026-11-30T06:20:26Z",
+   "size": 2051215
   },
   "basic_economic_lab": {
-   "pushed_at": "2026-11-29T09:58:18Z",
-   "size": 105335449
+   "pushed_at": "2026-11-30T06:21:49Z",
+   "size": 108402208
   },
   "bayesian-statistics-for-data-scientists": {
-   "pushed_at": "2026-11-29T09:59:56Z",
-   "size": 94168139
+   "pushed_at": "2026-11-30T06:22:59Z",
+   "size": 99014671
   },
   "blockchain_finance_ch01": {
-   "pushed_at": "2026-11-29T10:00:01Z",
-   "size": 8271632
+   "pushed_at": "2026-11-30T06:23:04Z",
+   "size": 9749508
   },
   "blockchain_finance_ch02": {
-   "pushed_at": "2026-11-29T10:00:07Z",
-   "size": 8668627
+   "pushed_at": "2026-11-30T06:23:09Z",
+   "size": 10340092
   },
   "blockchain_finance_ch03": {
-   "pushed_at": "2026-11-29T10:00:12Z",
-   "size": 9022422
+   "pushed_at": "2026-11-30T06:23:14Z",
+   "size": 10962890
   },
   "cashflow-lab": {
-   "pushed_at": "2026-11-29T10:00:15Z",
-   "size": 3196861
+   "pushed_at": "2026-11-30T06:23:19Z",
+   "size": 5849130
   },
   "catch_phishing": {
-   "pushed_at": "2026-11-29T10:00:27Z",
-   "size": 22354651
+   "pushed_at": "2026-11-30T06:23:30Z",
+   "size": 24749251
   },
   "cnn_face_game_lab": {
-   "pushed_at": "2026-11-29T10:00:36Z",
-   "size": 9487246
+   "pushed_at": "2026-11-30T06:23:38Z",
+   "size": 11579320
   },
   "cost_theory_economic_view_lab": {
-   "pushed_at": "2026-11-29T10:00:44Z",
-   "size": 47984472
+   "pushed_at": "2026-11-30T06:23:45Z",
+   "size": 48710274
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-11-29T10:00:54Z",
-   "size": 14612401
+   "pushed_at": "2026-11-30T06:23:52Z",
+   "size": 16044109
   },
   "data_base_design": {
-   "pushed_at": "2026-11-29T10:01:27Z",
-   "size": 76159212
+   "pushed_at": "2026-11-30T06:24:18Z",
+   "size": 78068593
   },
   "data_science_for_business": {
-   "pushed_at": "2026-11-29T10:02:36Z",
-   "size": 93373756
+   "pushed_at": "2026-11-30T06:25:25Z",
+   "size": 96199549
   },
   "data_to_numbers_lab": {
-   "pushed_at": "2026-11-29T10:03:08Z",
-   "size": 36208732
+   "pushed_at": "2026-11-30T06:25:56Z",
+   "size": 38083120
   },
   "data_visualization_lab": {
-   "pushed_at": "2026-11-29T10:03:18Z",
-   "size": 8894012
+   "pushed_at": "2026-11-30T06:26:04Z",
+   "size": 10986779
   },
   "database_01of04": {
    "pushed_at": "2026-11-19T16:27:02Z",
@@ -2810,240 +3906,244 @@
    "size": 30595398
   },
   "deep_learning_model_design_lab_01": {
-   "pushed_at": "2026-11-29T10:03:30Z",
-   "size": 11595921
+   "pushed_at": "2026-11-30T06:26:12Z",
+   "size": 13275100
   },
   "defense_for_ai_lab": {
-   "pushed_at": "2026-11-29T10:03:33Z",
-   "size": 5583933
+   "pushed_at": "2026-11-30T06:26:16Z",
+   "size": 7793579
   },
   "discrete_topology_lab": {
-   "pushed_at": "2026-11-29T10:04:02Z",
-   "size": 63903887
+   "pushed_at": "2026-11-30T06:26:35Z",
+   "size": 65849164
   },
   "drawing_lab_01": {
-   "pushed_at": "2026-11-29T10:04:08Z",
-   "size": 24937838
+   "pushed_at": "2026-11-30T06:26:41Z",
+   "size": 27163703
   },
   "drawing_lab_02": {
-   "pushed_at": "2026-11-29T10:04:15Z",
-   "size": 29838410
+   "pushed_at": "2026-11-30T06:26:47Z",
+   "size": 32152958
   },
   "drawing_lab_03": {
-   "pushed_at": "2026-11-29T10:04:22Z",
-   "size": 43586029
+   "pushed_at": "2026-11-30T06:26:52Z",
+   "size": 44970144
   },
   "drawing_lab_04": {
-   "pushed_at": "2026-11-29T10:04:30Z",
-   "size": 30254324
+   "pushed_at": "2026-11-30T06:26:58Z",
+   "size": 32019071
   },
   "drawing_lab_05": {
-   "pushed_at": "2026-11-29T10:04:39Z",
-   "size": 33158593
+   "pushed_at": "2026-11-30T06:27:05Z",
+   "size": 34753552
   },
   "drawing_lab_06": {
-   "pushed_at": "2026-11-29T10:04:51Z",
-   "size": 128928408
+   "pushed_at": "2026-11-30T06:27:14Z",
+   "size": 131018025
+  },
+  "drawing_lab_07": {
+   "pushed_at": "2026-11-30T01:56:56Z",
+   "size": 25484651
   },
   "drawing_lab_fun": {
-   "pushed_at": "2026-11-29T10:04:57Z",
-   "size": 26291662
+   "pushed_at": "2026-11-30T06:27:19Z",
+   "size": 28040001
   },
   "drawing_lab_fun_02": {
-   "pushed_at": "2026-11-29T10:05:06Z",
-   "size": 19582718
+   "pushed_at": "2026-11-30T06:27:25Z",
+   "size": 21135883
   },
   "euclidean_space_lab": {
    "pushed_at": "2026-11-23T23:25:40Z",
    "size": 3856870
   },
   "fintech_data_analysis": {
-   "pushed_at": "2026-11-29T10:07:23Z",
-   "size": 386321823
+   "pushed_at": "2026-11-30T06:28:55Z",
+   "size": 390815681
   },
   "fish_market_learning_epoch_etc": {
-   "pushed_at": "2026-11-29T10:07:35Z",
-   "size": 41066235
+   "pushed_at": "2026-11-30T06:29:05Z",
+   "size": 43000837
   },
   "fof-money-meridian-": {
-   "pushed_at": "2026-11-29T10:07:51Z",
-   "size": 22900740
+   "pushed_at": "2026-11-30T06:29:18Z",
+   "size": 26522318
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-11-29T17:01:17Z",
-   "size": 425567679
+   "pushed_at": "2026-11-30T13:21:08Z",
+   "size": 482166294
   },
   "generative-ai-prompt-strategy": {
-   "pushed_at": "2026-11-29T10:08:08Z",
-   "size": 14179084
+   "pushed_at": "2026-11-30T06:29:42Z",
+   "size": 18688078
   },
   "google-sheets-lab": {
-   "pushed_at": "2026-11-29T10:08:41Z",
-   "size": 62570884
+   "pushed_at": "2026-11-30T06:30:06Z",
+   "size": 64992693
   },
   "graph_theory_lab": {
-   "pushed_at": "2026-11-29T10:08:49Z",
-   "size": 14041326
+   "pushed_at": "2026-11-30T06:30:13Z",
+   "size": 15889527
   },
   "haru_3d_classic_learning_model_01_lab": {
-   "pushed_at": "2026-11-29T10:08:52Z",
-   "size": 3580153
+   "pushed_at": "2026-11-30T06:30:16Z",
+   "size": 5822174
   },
   "haru_3d_classic_learning_model_02_lab": {
-   "pushed_at": "2026-11-29T10:08:54Z",
-   "size": 4256821
+   "pushed_at": "2026-11-30T06:30:19Z",
+   "size": 6061615
   },
   "haru_3d_fish_market_tuning_01_lab": {
-   "pushed_at": "2026-11-29T10:08:56Z",
-   "size": 3765130
+   "pushed_at": "2026-11-30T06:30:21Z",
+   "size": 5896670
   },
   "haru_3d_neural_net_learns_01_lab": {
-   "pushed_at": "2026-11-30T01:53:27Z",
-   "size": 3279126
+   "pushed_at": "2026-11-30T06:30:24Z",
+   "size": 5514625
   },
   "haru_3d_optimization_01": {
-   "pushed_at": "2026-11-29T10:08:59Z",
-   "size": 6239447
+   "pushed_at": "2026-11-30T06:30:27Z",
+   "size": 7430180
   },
   "haru_3d_reinforcement_learning_01_lab": {
-   "pushed_at": "2026-11-29T10:09:02Z",
-   "size": 6131682
+   "pushed_at": "2026-11-30T06:30:30Z",
+   "size": 8824699
   },
   "haru_3d_unsupervised_learning_01_lab": {
-   "pushed_at": "2026-11-29T10:09:04Z",
-   "size": 3200400
+   "pushed_at": "2026-11-30T06:30:33Z",
+   "size": 5816291
   },
   "health_stats_lab": {
-   "pushed_at": "2026-11-29T10:09:10Z",
-   "size": 6750125
+   "pushed_at": "2026-11-30T06:30:39Z",
+   "size": 9130515
   },
   "hello_space_lab": {
-   "pushed_at": "2026-11-29T10:09:25Z",
-   "size": 30011905
+   "pushed_at": "2026-11-30T06:30:52Z",
+   "size": 32370595
   },
   "hilbert_space_lab": {
-   "pushed_at": "2026-11-29T10:09:33Z",
-   "size": 14235366
+   "pushed_at": "2026-11-30T06:30:59Z",
+   "size": 16572503
   },
   "how_to_make_ai_model_factory_version": {
-   "pushed_at": "2026-11-29T10:10:14Z",
-   "size": 48762360
+   "pushed_at": "2026-11-30T06:31:27Z",
+   "size": 55214293
   },
   "how_to_start_db": {
-   "pushed_at": "2026-11-29T10:10:17Z",
-   "size": 3455937
+   "pushed_at": "2026-11-30T06:31:30Z",
+   "size": 4605993
   },
   "iclr2027_top3_lab_review": {
-   "pushed_at": "2026-11-29T10:10:22Z",
-   "size": 9310731
+   "pushed_at": "2026-11-30T06:31:34Z",
+   "size": 10631552
   },
   "industrial-accident-prediction": {
-   "pushed_at": "2026-11-29T10:10:35Z",
-   "size": 23569087
+   "pushed_at": "2026-11-30T06:31:45Z",
+   "size": 26049808
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-11-30T01:55:28Z",
-   "size": 119472368
+   "pushed_at": "2026-11-30T06:33:12Z",
+   "size": 124610473
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
-   "pushed_at": "2026-11-29T10:10:58Z",
-   "size": 19536889
+   "pushed_at": "2026-11-30T06:33:27Z",
+   "size": 24611117
   },
   "inference_korea_study_page": {
    "pushed_at": "2026-11-30T01:55:30Z",
    "size": 1536048
   },
   "insurtech__case_classification_model_01": {
-   "pushed_at": "2026-11-29T10:11:13Z",
-   "size": 12654483
+   "pushed_at": "2026-11-30T06:33:42Z",
+   "size": 14121501
   },
   "insurtech__case_classification_model_02": {
-   "pushed_at": "2026-11-29T10:11:19Z",
-   "size": 15807310
+   "pushed_at": "2026-11-30T06:33:47Z",
+   "size": 17208881
   },
   "insurtech__case_regreesion_model_01": {
-   "pushed_at": "2026-11-29T10:11:26Z",
-   "size": 10470818
+   "pushed_at": "2026-11-30T06:33:53Z",
+   "size": 12123931
   },
   "insurtech__case_regreesion_model_02": {
-   "pushed_at": "2026-11-29T10:11:33Z",
-   "size": 10340342
+   "pushed_at": "2026-11-30T06:33:59Z",
+   "size": 11920305
   },
   "karpathy_method_korean": {
-   "pushed_at": "2026-11-29T10:11:45Z",
-   "size": 11434119
+   "pushed_at": "2026-11-30T06:34:08Z",
+   "size": 12893209
   },
   "knn_svc_svm_lab": {
-   "pushed_at": "2026-11-29T10:11:50Z",
-   "size": 9061032
+   "pushed_at": "2026-11-30T06:34:12Z",
+   "size": 10364087
   },
   "labor_economics": {
-   "pushed_at": "2026-11-29T10:13:34Z",
-   "size": 92234432
+   "pushed_at": "2026-11-30T06:35:18Z",
+   "size": 95391059
   },
   "lagrange_multiplier_lab": {
-   "pushed_at": "2026-11-29T10:13:40Z",
-   "size": 6715938
+   "pushed_at": "2026-11-30T06:35:22Z",
+   "size": 8368440
   },
   "lagrangian_hamiltonian_lab": {
-   "pushed_at": "2026-11-29T10:13:44Z",
-   "size": 6464332
+   "pushed_at": "2026-11-30T06:35:26Z",
+   "size": 8275370
   },
   "learn-pandas-visually_korean": {
-   "pushed_at": "2026-11-29T10:13:47Z",
-   "size": 3777888
+   "pushed_at": "2026-11-30T06:35:29Z",
+   "size": 4942892
   },
   "learn-python-by-doing_Korean": {
-   "pushed_at": "2026-11-29T10:14:01Z",
-   "size": 27432987
+   "pushed_at": "2026-11-30T06:35:39Z",
+   "size": 29045274
   },
   "likelihood_vs_probability": {
-   "pushed_at": "2026-11-29T10:14:13Z",
-   "size": 33820138
+   "pushed_at": "2026-11-30T06:35:47Z",
+   "size": 35093891
   },
   "llm_applied_lab": {
-   "pushed_at": "2026-11-29T10:14:26Z",
-   "size": 16541463
+   "pushed_at": "2026-11-30T06:35:57Z",
+   "size": 18418420
   },
   "llm_memory_trilogy": {
-   "pushed_at": "2026-11-29T10:15:01Z",
-   "size": 50687773
+   "pushed_at": "2026-11-30T06:36:21Z",
+   "size": 51775193
   },
   "machine_learning_in_3d": {
-   "pushed_at": "2026-11-29T10:15:03Z",
-   "size": 2123107
+   "pushed_at": "2026-11-30T06:36:24Z",
+   "size": 4924064
   },
   "machine_learning_model_atlas": {
-   "pushed_at": "2026-11-29T10:15:06Z",
-   "size": 2488812
+   "pushed_at": "2026-11-30T06:36:26Z",
+   "size": 3430765
   },
   "math_basic_for_ai_dictionary": {
-   "pushed_at": "2026-11-29T10:15:50Z",
-   "size": 87137758
+   "pushed_at": "2026-11-30T06:36:57Z",
+   "size": 90160265
   },
   "math_for_ai_lab": {
-   "pushed_at": "2026-11-29T10:15:56Z",
-   "size": 8304449
+   "pushed_at": "2026-11-30T06:37:02Z",
+   "size": 12019032
   },
   "micro_economics": {
-   "pushed_at": "2026-11-29T10:19:40Z",
-   "size": 184616116
+   "pushed_at": "2026-11-30T06:39:31Z",
+   "size": 188084369
   },
   "minkowski_space_lab": {
-   "pushed_at": "2026-11-29T10:19:53Z",
-   "size": 17157958
+   "pushed_at": "2026-11-30T06:39:43Z",
+   "size": 18031451
   },
   "motion_ai_series_01": {
-   "pushed_at": "2026-11-29T10:20:06Z",
-   "size": 65925553
+   "pushed_at": "2026-11-30T06:39:54Z",
+   "size": 65926318
   },
   "moving_factory_dashboard": {
-   "pushed_at": "2026-11-29T10:20:09Z",
-   "size": 14540655
+   "pushed_at": "2026-11-30T06:39:58Z",
+   "size": 16306522
   },
   "my_article_00_Korean_stockmarket_volatility_study": {
-   "pushed_at": "2026-11-29T10:21:07Z",
-   "size": 69760542
+   "pushed_at": "2026-11-30T06:40:37Z",
+   "size": 73660891
   },
   "my_article_01_bitcoin_price_analytics": {
    "pushed_at": "2026-11-05T11:18:23Z",
@@ -3074,164 +4174,164 @@
    "size": 28039877
   },
   "my_article_08_poll_reweighting_lab": {
-   "pushed_at": "2026-11-29T10:21:17Z",
-   "size": 9106544
+   "pushed_at": "2026-11-30T06:40:45Z",
+   "size": 10896757
   },
   "nabla_field_lab": {
-   "pushed_at": "2026-11-29T10:21:19Z",
-   "size": 3095988
+   "pushed_at": "2026-11-30T06:40:47Z",
+   "size": 4105463
   },
   "neural_network_atlas": {
    "pushed_at": "2026-11-29T08:12:52Z",
    "size": 10203106
   },
   "neural_see_lab": {
-   "pushed_at": "2026-11-29T10:21:25Z",
-   "size": 5192664
+   "pushed_at": "2026-11-30T06:40:52Z",
+   "size": 7690808
   },
   "neuralink_animal_brain_ai": {
-   "pushed_at": "2026-11-29T10:21:30Z",
-   "size": 4932790
+   "pushed_at": "2026-11-30T06:40:56Z",
+   "size": 7245287
   },
   "neuron_reaction": {
-   "pushed_at": "2026-11-29T10:21:42Z",
-   "size": 25524462
+   "pushed_at": "2026-11-30T06:41:07Z",
+   "size": 28093810
   },
   "nlp20_five_floor_map": {
-   "pushed_at": "2026-11-29T10:21:46Z",
-   "size": 4007987
+   "pushed_at": "2026-11-30T06:41:10Z",
+   "size": 5013640
   },
   "numpy_basic_lab": {
-   "pushed_at": "2026-11-29T10:21:48Z",
-   "size": 5197839
+   "pushed_at": "2026-11-30T06:41:13Z",
+   "size": 6577089
   },
   "one_day_deep_learning": {
-   "pushed_at": "2026-11-29T10:21:53Z",
-   "size": 4269437
+   "pushed_at": "2026-11-30T06:41:17Z",
+   "size": 6311293
   },
   "one_day_machine_learning": {
-   "pushed_at": "2026-11-29T10:21:59Z",
-   "size": 4458386
+   "pushed_at": "2026-11-30T06:41:22Z",
+   "size": 6396313
   },
   "ontology_kg_vfx": {
-   "pushed_at": "2026-11-29T10:22:03Z",
-   "size": 3995533
+   "pushed_at": "2026-11-30T06:41:26Z",
+   "size": 4673033
   },
   "ontology_trend_report": {
-   "pushed_at": "2026-11-29T10:22:05Z",
-   "size": 3288957
+   "pushed_at": "2026-11-30T06:41:29Z",
+   "size": 4478332
   },
   "optimization_3d_map": {
-   "pushed_at": "2026-11-29T10:22:28Z",
-   "size": 38456003
+   "pushed_at": "2026-11-30T06:41:44Z",
+   "size": 46110745
   },
   "optimization_test_lab": {
-   "pushed_at": "2026-11-29T10:22:33Z",
-   "size": 5075173
+   "pushed_at": "2026-11-30T06:41:48Z",
+   "size": 7395202
   },
   "pacing_problem_lab": {
-   "pushed_at": "2026-11-29T10:22:38Z",
-   "size": 10158769
+   "pushed_at": "2026-11-30T06:41:53Z",
+   "size": 12197344
   },
   "polygon_series_lab": {
-   "pushed_at": "2026-11-30T01:55:33Z",
-   "size": 5347411
+   "pushed_at": "2026-11-30T06:41:57Z",
+   "size": 7547336
   },
   "probability_distribution_dictionary": {
-   "pushed_at": "2026-11-29T10:22:48Z",
-   "size": 36565719
+   "pushed_at": "2026-11-30T06:42:06Z",
+   "size": 38358081
   },
   "python-accounting-analytics": {
-   "pushed_at": "2026-11-29T10:23:41Z",
-   "size": 60052021
+   "pushed_at": "2026-11-30T06:42:36Z",
+   "size": 63929868
   },
   "python_library_lab": {
-   "pushed_at": "2026-11-29T10:23:44Z",
-   "size": 6879899
+   "pushed_at": "2026-11-30T06:42:39Z",
+   "size": 8431139
   },
   "python_machine_learning_lab": {
-   "pushed_at": "2026-11-29T10:24:34Z",
-   "size": 73209047
+   "pushed_at": "2026-11-30T06:43:09Z",
+   "size": 72682067
   },
   "riemann_frontiers_lab": {
-   "pushed_at": "2026-11-29T10:24:36Z",
-   "size": 4796397
+   "pushed_at": "2026-11-30T06:43:12Z",
+   "size": 6445175
   },
   "riemann_hypothesis_lab": {
-   "pushed_at": "2026-11-29T10:24:39Z",
-   "size": 11311230
+   "pushed_at": "2026-11-30T06:43:16Z",
+   "size": 14021950
   },
   "rulebase_to_agent": {
    "pushed_at": "2026-11-29T08:15:18Z",
    "size": 67734015
   },
   "smart_factory_world": {
-   "pushed_at": "2026-11-29T10:24:49Z",
-   "size": 6268030
+   "pushed_at": "2026-11-30T06:43:26Z",
+   "size": 7992273
   },
   "smart_product": {
-   "pushed_at": "2026-11-29T10:25:10Z",
-   "size": 18954507
+   "pushed_at": "2026-11-30T06:43:40Z",
+   "size": 20903669
   },
   "statistics_note": {
-   "pushed_at": "2026-11-29T10:26:08Z",
-   "size": 77411205
+   "pushed_at": "2026-11-30T06:44:18Z",
+   "size": 78354964
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
-   "pushed_at": "2026-11-29T10:26:18Z",
-   "size": 9046499
+   "pushed_at": "2026-11-30T06:44:24Z",
+   "size": 10668908
   },
   "structure_first_drawing_lab_01": {
-   "pushed_at": "2026-11-29T10:26:25Z",
-   "size": 21553958
+   "pushed_at": "2026-11-30T06:44:30Z",
+   "size": 23757003
   },
   "structure_first_drawing_lab_02": {
-   "pushed_at": "2026-11-29T10:26:30Z",
-   "size": 10003082
+   "pushed_at": "2026-11-30T06:44:35Z",
+   "size": 11600900
   },
   "timer_ver001": {
    "pushed_at": "2026-11-23T07:30:43Z",
    "size": 37308960
   },
   "timeseries-trilogy": {
-   "pushed_at": "2026-11-29T10:27:01Z",
-   "size": 89496122
+   "pushed_at": "2026-11-30T06:44:59Z",
+   "size": 93227008
   },
   "topology_ai_lab": {
-   "pushed_at": "2026-11-29T10:27:16Z",
-   "size": 20982553
+   "pushed_at": "2026-11-30T06:45:10Z",
+   "size": 23421043
   },
   "unsupervised_fish_lab": {
-   "pushed_at": "2026-11-29T10:27:29Z",
-   "size": 22832024
+   "pushed_at": "2026-11-30T06:45:21Z",
+   "size": 25292561
   },
   "valuation_without_revenue": {
-   "pushed_at": "2026-11-29T10:27:38Z",
-   "size": 10470515
+   "pushed_at": "2026-11-30T06:45:31Z",
+   "size": 13163159
   },
   "vector_analysis_lab": {
-   "pushed_at": "2026-11-29T10:27:47Z",
-   "size": 14712114
+   "pushed_at": "2026-11-30T06:45:38Z",
+   "size": 16312970
   },
   "vector_calculus_lab": {
-   "pushed_at": "2026-11-29T10:28:04Z",
-   "size": 21615448
+   "pushed_at": "2026-11-30T06:45:53Z",
+   "size": 23267768
   },
   "vector_db_lab": {
-   "pushed_at": "2026-11-29T10:28:28Z",
-   "size": 44621178
+   "pushed_at": "2026-11-30T06:46:11Z",
+   "size": 48000545
   },
   "what_is_p_value_lab": {
-   "pushed_at": "2026-11-29T10:28:34Z",
-   "size": 6061731
+   "pushed_at": "2026-11-30T06:46:16Z",
+   "size": 8346774
   },
   "what_is_tensor": {
-   "pushed_at": "2026-11-29T10:28:50Z",
-   "size": 32774307
+   "pushed_at": "2026-11-30T06:46:29Z",
+   "size": 35960523
   },
   "who_am_i": {
-   "pushed_at": "2026-11-29T10:28:52Z",
-   "size": 5879718
+   "pushed_at": "2026-11-30T06:46:31Z",
+   "size": 5882914
   }
  }
 }

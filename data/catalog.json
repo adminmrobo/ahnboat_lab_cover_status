@@ -1791,6 +1791,21 @@
    "thumb": "thumbs/repos/ai_text_read_ability.jpg"
   },
   {
+   "title": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
+   "summary": "비지도학습의 원리 일곱 가지(군집화·오토인코더·차원 축소·보간·연관 규칙·이상치 탐지·밀도 추정)를 캐릭터 만드는 방법 일곱 가지(인물 구별·구조 먼저·외형 고정값·베리에이션·의상 소품·컷 점검·새 인물)와 짝지어 실험으로 익히고, 일일 알바 노을을 새로 만들기까지.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "머신러닝  모델",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_07/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_07.jpg"
+  },
+  {
    "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
    "summary": "이야기를 여덟 컷으로 나누고, 카메라와 컷 잇기, 인물의 자세를 정한 콘티를 바탕으로 그림 생성 AI에게 컷 그림을 만들게 하는 방법을 실험으로 익힙니다. 콘티·컷 실패 8종 진단과 빈 콘티 양식까지.",
    "cat": "AI 감각·생성",

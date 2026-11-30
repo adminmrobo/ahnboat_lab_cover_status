@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:11 KST",
+ "updated": "2026-11-30 23:22 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 128,
-  "none": 50,
+  "ok": 129,
+  "none": 52,
   "warn": 20,
   "low": 10
  },
@@ -18,7 +18,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:52:32Z",
+   "pushed_at": "2026-11-30T06:17:50Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
@@ -28,7 +28,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:52:38Z",
+   "pushed_at": "2026-11-30T06:17:55Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T09:52:44Z",
+   "pushed_at": "2026-11-30T06:18:00Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "none"
@@ -48,7 +48,7 @@
    "path": "assets/img/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:52:49Z",
+   "pushed_at": "2026-11-30T06:18:04Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -58,7 +58,7 @@
    "path": "assets/cut1_panic.webp",
    "w": 1376,
    "h": 768,
-   "pushed_at": "2026-11-30T05:15:47Z",
+   "pushed_at": "2026-11-30T13:20:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -88,7 +88,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T03:07:27Z",
+   "pushed_at": "2026-11-30T13:36:42Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T05:16:01Z",
+   "pushed_at": "2026-11-30T06:18:13Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T05:28:13Z",
+   "pushed_at": "2026-11-30T13:20:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/og/cover_00.jpg",
    "w": 1440,
    "h": 810,
-   "pushed_at": "2026-11-29T09:54:54Z",
+   "pushed_at": "2026-11-30T06:19:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": "assets/covers/index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:55:13Z",
+   "pushed_at": "2026-11-30T06:19:58Z",
    "declared": 2,
    "declared_low": 1,
    "grade": "ok"
@@ -178,7 +178,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:55:26Z",
+   "pushed_at": "2026-11-30T06:20:08Z",
    "declared": 34,
    "declared_low": 0,
    "grade": "ok"
@@ -188,7 +188,7 @@
    "path": "ch08_timeseries_lag_preprocessing/img/COVER.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:48:52Z",
+   "pushed_at": "2026-11-30T06:15:02Z",
    "declared": 3,
    "declared_low": 0,
    "grade": "ok"
@@ -218,7 +218,7 @@
    "path": "blackjack/img/blackjack_cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:55:37Z",
+   "pushed_at": "2026-11-30T06:20:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -228,7 +228,7 @@
    "path": "en/index.html",
    "w": 1200,
    "h": 800,
-   "pushed_at": "2026-11-29T09:48:59Z",
+   "pushed_at": "2026-11-30T06:15:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -238,7 +238,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T00:51:03Z",
+   "pushed_at": "2026-11-30T06:20:21Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -258,7 +258,7 @@
    "path": "index.html",
    "w": 1280,
    "h": 853,
-   "pushed_at": "2026-11-29T09:48:27Z",
+   "pushed_at": "2026-11-30T06:14:44Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -268,7 +268,7 @@
    "path": "en/index.html",
    "w": 1280,
    "h": 853,
-   "pushed_at": "2026-11-29T09:48:35Z",
+   "pushed_at": "2026-11-30T06:14:50Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -318,7 +318,7 @@
    "path": "images/G01_cover_text.png",
    "w": 1100,
    "h": 1480,
-   "pushed_at": "2026-11-29T09:49:01Z",
+   "pushed_at": "2026-11-30T06:15:11Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -328,7 +328,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T09:55:43Z",
+   "pushed_at": "2026-11-30T06:20:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -338,7 +338,7 @@
    "path": "assets/og/cover_01.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:58:18Z",
+   "pushed_at": "2026-11-30T06:21:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -348,7 +348,7 @@
    "path": "assets/og/cover_00.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:59:56Z",
+   "pushed_at": "2026-11-30T06:22:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -358,7 +358,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:00:01Z",
+   "pushed_at": "2026-11-30T06:23:04Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -368,7 +368,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:00:07Z",
+   "pushed_at": "2026-11-30T06:23:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -378,7 +378,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:00:12Z",
+   "pushed_at": "2026-11-30T06:23:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -388,7 +388,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:00:15Z",
+   "pushed_at": "2026-11-30T06:23:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -398,10 +398,40 @@
    "path": "img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:00:27Z",
+   "pushed_at": "2026-11-30T06:23:30Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "character_x_ai": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-11-30T13:09:02Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
+  "character_x_ai_classify": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-11-30T12:30:13Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
+  "character_x_ai_generate": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-11-30T12:30:15Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "classic_ml_overview_01_lab": {
    "src": null,
@@ -418,7 +448,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T09:49:03Z",
+   "pushed_at": "2026-11-30T06:15:13Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -428,7 +458,7 @@
    "path": "index.html",
    "w": 540,
    "h": 360,
-   "pushed_at": "2026-11-29T10:00:36Z",
+   "pushed_at": "2026-11-30T06:23:38Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "low"
@@ -438,7 +468,7 @@
    "path": "cost_theory/img/og/og_01.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:00:44Z",
+   "pushed_at": "2026-11-30T06:23:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -448,7 +478,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:00:54Z",
+   "pushed_at": "2026-11-30T06:23:52Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -458,7 +488,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:01:27Z",
+   "pushed_at": "2026-11-30T06:24:18Z",
    "declared": 32,
    "declared_low": 0,
    "grade": "ok"
@@ -468,7 +498,7 @@
    "path": "index.html",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:02:36Z",
+   "pushed_at": "2026-11-30T06:25:25Z",
    "declared": 45,
    "declared_low": 0,
    "grade": "ok"
@@ -488,7 +518,7 @@
    "path": "img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:03:08Z",
+   "pushed_at": "2026-11-30T06:25:56Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
@@ -498,7 +528,7 @@
    "path": "images/cover_alt_book.webp",
    "w": 1360,
    "h": 768,
-   "pushed_at": "2026-11-29T10:03:18Z",
+   "pushed_at": "2026-11-30T06:26:04Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -548,7 +578,7 @@
    "path": "assets/img/cover_00.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T09:49:31Z",
+   "pushed_at": "2026-11-30T06:15:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -578,7 +608,7 @@
    "path": "assets/img/covers/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:03:30Z",
+   "pushed_at": "2026-11-30T06:26:12Z",
    "declared": 22,
    "declared_low": 0,
    "grade": "ok"
@@ -588,7 +618,7 @@
    "path": "assets/img/og.png",
    "w": 1440,
    "h": 756,
-   "pushed_at": "2026-11-29T10:03:33Z",
+   "pushed_at": "2026-11-30T06:26:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -598,7 +628,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:04:02Z",
+   "pushed_at": "2026-11-30T06:26:35Z",
    "declared": 31,
    "declared_low": 0,
    "grade": "ok"
@@ -608,7 +638,7 @@
    "path": "images/cover_part1.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T09:49:34Z",
+   "pushed_at": "2026-11-30T06:15:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -628,7 +658,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:04:08Z",
+   "pushed_at": "2026-11-30T06:26:41Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -638,7 +668,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:04:15Z",
+   "pushed_at": "2026-11-30T06:26:47Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -648,7 +678,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:04:22Z",
+   "pushed_at": "2026-11-30T06:26:52Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -658,7 +688,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:04:30Z",
+   "pushed_at": "2026-11-30T06:26:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -668,7 +698,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:04:39Z",
+   "pushed_at": "2026-11-30T06:27:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -678,7 +708,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:04:51Z",
+   "pushed_at": "2026-11-30T06:27:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -698,7 +728,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:04:57Z",
+   "pushed_at": "2026-11-30T06:27:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -708,7 +738,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:05:06Z",
+   "pushed_at": "2026-11-30T06:27:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -718,20 +748,20 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T09:49:36Z",
+   "pushed_at": "2026-11-30T06:15:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
   },
   "drug-crime-social-cost": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-27T14:07:51Z",
+   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
+   "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
+   "w": 2048,
+   "h": 1144,
+   "pushed_at": "2026-11-30T13:37:41Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "economics_lab": {
    "src": null,
@@ -768,7 +798,7 @@
    "path": "index.html",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:07:23Z",
+   "pushed_at": "2026-11-30T06:28:55Z",
    "declared": 34,
    "declared_low": 0,
    "grade": "ok"
@@ -778,7 +808,7 @@
    "path": "en/index.html",
    "w": 1280,
    "h": 1168,
-   "pushed_at": "2026-11-29T09:49:52Z",
+   "pushed_at": "2026-11-30T06:15:47Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -788,7 +818,7 @@
    "path": "assets/img/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:07:35Z",
+   "pushed_at": "2026-11-30T06:29:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -798,7 +828,7 @@
    "path": "cover_fof01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:07:51Z",
+   "pushed_at": "2026-11-30T06:29:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -808,7 +838,7 @@
    "path": "images/scenes/optimization_first_step/fs_cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T17:01:17Z",
+   "pushed_at": "2026-11-30T13:21:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -828,7 +858,7 @@
    "path": "index.html",
    "w": 900,
    "h": 600,
-   "pushed_at": "2026-11-29T09:49:59Z",
+   "pushed_at": "2026-11-30T06:15:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -838,7 +868,7 @@
    "path": "05_startup_prompt.html",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:50:03Z",
+   "pushed_at": "2026-11-30T06:15:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -848,7 +878,7 @@
    "path": "og_06.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:50:07Z",
+   "pushed_at": "2026-11-30T06:16:02Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -858,7 +888,7 @@
    "path": "assets/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:08:08Z",
+   "pushed_at": "2026-11-30T06:29:42Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -868,7 +898,7 @@
    "path": "assets/covers/cover-index.webp",
    "w": 1280,
    "h": 1280,
-   "pushed_at": "2026-11-29T10:08:41Z",
+   "pushed_at": "2026-11-30T06:30:06Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -878,7 +908,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:08:49Z",
+   "pushed_at": "2026-11-30T06:30:13Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -898,7 +928,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:08:52Z",
+   "pushed_at": "2026-11-30T06:30:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -908,7 +938,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:08:54Z",
+   "pushed_at": "2026-11-30T06:30:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -918,7 +948,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:08:56Z",
+   "pushed_at": "2026-11-30T06:30:21Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -928,7 +958,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-30T01:53:27Z",
+   "pushed_at": "2026-11-30T06:30:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -938,7 +968,7 @@
    "path": "images/cover_part1.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:08:59Z",
+   "pushed_at": "2026-11-30T06:30:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -948,7 +978,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:09:02Z",
+   "pushed_at": "2026-11-30T06:30:30Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -958,7 +988,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:09:04Z",
+   "pushed_at": "2026-11-30T06:30:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -968,7 +998,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:09:10Z",
+   "pushed_at": "2026-11-30T06:30:39Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -978,7 +1008,7 @@
    "path": "img/cover_ch1.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:09:25Z",
+   "pushed_at": "2026-11-30T06:30:52Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -988,7 +1018,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:09:33Z",
+   "pushed_at": "2026-11-30T06:30:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -998,7 +1028,7 @@
    "path": "img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:10:14Z",
+   "pushed_at": "2026-11-30T06:31:27Z",
    "declared": 7,
    "declared_low": 0,
    "grade": "ok"
@@ -1008,7 +1038,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:10:17Z",
+   "pushed_at": "2026-11-30T06:31:30Z",
    "declared": 1,
    "declared_low": 0,
    "grade": "none"
@@ -1018,7 +1048,7 @@
    "path": "images/cover_iclr27.jpg",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:10:22Z",
+   "pushed_at": "2026-11-30T06:31:34Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -1028,7 +1058,7 @@
    "path": "img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:10:35Z",
+   "pushed_at": "2026-11-30T06:31:45Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
@@ -1038,7 +1068,7 @@
    "path": "cover_factory.jpg",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-30T01:55:28Z",
+   "pushed_at": "2026-11-30T06:33:12Z",
    "declared": 15,
    "declared_low": 0,
    "grade": "ok"
@@ -1108,7 +1138,7 @@
    "path": "images/s03_cover.webp",
    "w": 1360,
    "h": 768,
-   "pushed_at": "2026-11-29T10:10:58Z",
+   "pushed_at": "2026-11-30T06:33:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1118,7 +1148,7 @@
    "path": "assets/img/cover_03.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:11:02Z",
+   "pushed_at": "2026-11-30T06:33:30Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1128,7 +1158,7 @@
    "path": "images/cover_03.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:11:06Z",
+   "pushed_at": "2026-11-30T06:33:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1148,7 +1178,7 @@
    "path": "assets/hero.webp",
    "w": 1100,
    "h": 320,
-   "pushed_at": "2026-11-29T10:11:13Z",
+   "pushed_at": "2026-11-30T06:33:42Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1158,7 +1188,7 @@
    "path": "assets/hero.webp",
    "w": 1100,
    "h": 320,
-   "pushed_at": "2026-11-29T10:11:19Z",
+   "pushed_at": "2026-11-30T06:33:47Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1168,7 +1198,7 @@
    "path": "assets/hero.webp",
    "w": 1100,
    "h": 320,
-   "pushed_at": "2026-11-29T10:11:26Z",
+   "pushed_at": "2026-11-30T06:33:53Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1178,7 +1208,7 @@
    "path": "assets/hero.webp",
    "w": 1100,
    "h": 320,
-   "pushed_at": "2026-11-29T10:11:33Z",
+   "pushed_at": "2026-11-30T06:33:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1188,7 +1218,7 @@
    "path": "img/cover.webp",
    "w": 1536,
    "h": 864,
-   "pushed_at": "2026-11-29T10:11:45Z",
+   "pushed_at": "2026-11-30T06:34:08Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1208,7 +1238,7 @@
    "path": "assets/img/cover_index.png",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:11:50Z",
+   "pushed_at": "2026-11-30T06:34:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1228,7 +1258,7 @@
    "path": "assets/og/cover_01.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:13:34Z",
+   "pushed_at": "2026-11-30T06:35:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1238,7 +1268,7 @@
    "path": "img/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:13:40Z",
+   "pushed_at": "2026-11-30T06:35:22Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1248,7 +1278,7 @@
    "path": "assets/img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:13:44Z",
+   "pushed_at": "2026-11-30T06:35:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1258,7 +1288,7 @@
    "path": "assets/hero/hero.jpg",
    "w": 1536,
    "h": 1024,
-   "pushed_at": "2026-11-29T10:13:47Z",
+   "pushed_at": "2026-11-30T06:35:29Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1278,7 +1308,7 @@
    "path": "docs/assets/hero/hero.jpg",
    "w": 1536,
    "h": 1024,
-   "pushed_at": "2026-11-29T10:14:01Z",
+   "pushed_at": "2026-11-30T06:35:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1288,7 +1318,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:14:13Z",
+   "pushed_at": "2026-11-30T06:35:47Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -1298,7 +1328,7 @@
    "path": "assets/img/cover_A1.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:14:26Z",
+   "pushed_at": "2026-11-30T06:35:57Z",
    "declared": 8,
    "declared_low": 0,
    "grade": "ok"
@@ -1318,7 +1348,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:15:01Z",
+   "pushed_at": "2026-11-30T06:36:21Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "none"
@@ -1328,7 +1358,7 @@
    "path": "cover_one_day_nlp_pm.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T09:50:15Z",
+   "pushed_at": "2026-11-30T06:16:08Z",
    "declared": 3,
    "declared_low": 0,
    "grade": "ok"
@@ -1338,7 +1368,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T09:50:17Z",
+   "pushed_at": "2026-11-30T06:16:11Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1348,7 +1378,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:15:03Z",
+   "pushed_at": "2026-11-30T06:36:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1358,7 +1388,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:15:06Z",
+   "pushed_at": "2026-11-30T06:36:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1378,7 +1408,7 @@
    "path": "img/cover_ch01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:15:50Z",
+   "pushed_at": "2026-11-30T06:36:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1388,7 +1418,7 @@
    "path": "assets/cover/cover_part1.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:15:56Z",
+   "pushed_at": "2026-11-30T06:37:02Z",
    "declared": 6,
    "declared_low": 0,
    "grade": "ok"
@@ -1398,7 +1428,7 @@
    "path": "assets/og/cover_00.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:19:40Z",
+   "pushed_at": "2026-11-30T06:39:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1408,7 +1438,7 @@
    "path": "build/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:19:53Z",
+   "pushed_at": "2026-11-30T06:39:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1428,7 +1458,7 @@
    "path": "assets/sc_alley.webp",
    "w": 760,
    "h": 507,
-   "pushed_at": "2026-11-29T09:50:27Z",
+   "pushed_at": "2026-11-30T06:16:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1438,7 +1468,7 @@
    "path": "assets/sc_alley.webp",
    "w": 760,
    "h": 507,
-   "pushed_at": "2026-11-29T09:50:37Z",
+   "pushed_at": "2026-11-30T06:16:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1448,7 +1478,7 @@
    "path": "assets/sc_alley.webp",
    "w": 760,
    "h": 507,
-   "pushed_at": "2026-11-29T09:50:47Z",
+   "pushed_at": "2026-11-30T06:16:32Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1458,7 +1488,7 @@
    "path": "assets/sc_alley.webp",
    "w": 760,
    "h": 507,
-   "pushed_at": "2026-11-29T09:51:35Z",
+   "pushed_at": "2026-11-30T06:17:01Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1478,7 +1508,7 @@
    "path": "5-2_recognize_to_generate.en.html",
    "w": 1100,
    "h": 880,
-   "pushed_at": "2026-11-29T10:20:06Z",
+   "pushed_at": "2026-11-30T06:39:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1488,7 +1518,7 @@
    "path": "img/cover.jpg",
    "w": 1600,
    "h": 1067,
-   "pushed_at": "2026-11-29T10:20:09Z",
+   "pushed_at": "2026-11-30T06:39:58Z",
    "declared": 1,
    "declared_low": 0,
    "grade": "ok"
@@ -1498,7 +1528,7 @@
    "path": "img/cover.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:21:07Z",
+   "pushed_at": "2026-11-30T06:40:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1578,7 +1608,7 @@
    "path": "images/cover_index.webp",
    "w": 1600,
    "h": 686,
-   "pushed_at": "2026-11-29T10:21:17Z",
+   "pushed_at": "2026-11-30T06:40:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1598,7 +1628,7 @@
    "path": "assets/og/index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:21:19Z",
+   "pushed_at": "2026-11-30T06:40:47Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1618,7 +1648,7 @@
    "path": "img/cover_00.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:21:25Z",
+   "pushed_at": "2026-11-30T06:40:52Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1628,7 +1658,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:21:30Z",
+   "pushed_at": "2026-11-30T06:40:56Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1638,7 +1668,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:21:42Z",
+   "pushed_at": "2026-11-30T06:41:07Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -1648,7 +1678,7 @@
    "path": "cover_nlp20.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:21:46Z",
+   "pushed_at": "2026-11-30T06:41:10Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1658,7 +1688,7 @@
    "path": "assets/img/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:21:48Z",
+   "pushed_at": "2026-11-30T06:41:13Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1668,7 +1698,7 @@
    "path": "assets/og_one_day_dl_pm.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:21:53Z",
+   "pushed_at": "2026-11-30T06:41:17Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1678,7 +1708,7 @@
    "path": "cover_one_day_ml_am.webp",
    "w": 1600,
    "h": 893,
-   "pushed_at": "2026-11-29T10:21:59Z",
+   "pushed_at": "2026-11-30T06:41:22Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1688,7 +1718,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:22:03Z",
+   "pushed_at": "2026-11-30T06:41:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1698,7 +1728,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:22:05Z",
+   "pushed_at": "2026-11-30T06:41:29Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1708,7 +1738,7 @@
    "path": "img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:22:28Z",
+   "pushed_at": "2026-11-30T06:41:44Z",
    "declared": 7,
    "declared_low": 0,
    "grade": "ok"
@@ -1718,7 +1748,7 @@
    "path": "img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:22:33Z",
+   "pushed_at": "2026-11-30T06:41:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1728,7 +1758,7 @@
    "path": "index.html",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:22:38Z",
+   "pushed_at": "2026-11-30T06:41:53Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1738,7 +1768,7 @@
    "path": "img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-30T01:55:33Z",
+   "pushed_at": "2026-11-30T06:41:57Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -1748,7 +1778,7 @@
    "path": "assets/cm_fn.png",
    "w": 600,
    "h": 372,
-   "pushed_at": "2026-11-29T10:22:48Z",
+   "pushed_at": "2026-11-30T06:42:06Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1758,7 +1788,7 @@
    "path": "assets/og/cover_00.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:23:41Z",
+   "pushed_at": "2026-11-30T06:42:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1768,7 +1798,7 @@
    "path": "assets/hero/og.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:23:44Z",
+   "pushed_at": "2026-11-30T06:42:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1778,7 +1808,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:24:34Z",
+   "pushed_at": "2026-11-30T06:43:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1788,7 +1818,7 @@
    "path": "img/cover_rsi.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:51:46Z",
+   "pushed_at": "2026-11-30T06:17:08Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -1798,7 +1828,7 @@
    "path": "assets/img/cover_index.png",
    "w": 800,
    "h": 450,
-   "pushed_at": "2026-11-30T01:53:24Z",
+   "pushed_at": "2026-11-30T06:17:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1818,7 +1848,7 @@
    "path": "img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T09:52:09Z",
+   "pushed_at": "2026-11-30T06:17:31Z",
    "declared": 20,
    "declared_low": 0,
    "grade": "ok"
@@ -1828,7 +1858,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:24:36Z",
+   "pushed_at": "2026-11-30T06:43:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1838,7 +1868,7 @@
    "path": "assets/img/cover_briefing.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:24:39Z",
+   "pushed_at": "2026-11-30T06:43:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1858,7 +1888,7 @@
    "path": "cement/img/cement_cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:24:49Z",
+   "pushed_at": "2026-11-30T06:43:26Z",
    "declared": 1,
    "declared_low": 0,
    "grade": "warn"
@@ -1868,7 +1898,7 @@
    "path": "img/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T10:25:10Z",
+   "pushed_at": "2026-11-30T06:43:40Z",
    "declared": 1,
    "declared_low": 0,
    "grade": "warn"
@@ -1878,7 +1908,7 @@
    "path": "ch01/assets/og_ch01_1.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:26:08Z",
+   "pushed_at": "2026-11-30T06:44:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1898,7 +1928,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:26:18Z",
+   "pushed_at": "2026-11-30T06:44:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1908,7 +1938,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T09:52:20Z",
+   "pushed_at": "2026-11-30T06:17:40Z",
    "declared": 30,
    "declared_low": 0,
    "grade": "ok"
@@ -1918,7 +1948,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:26:25Z",
+   "pushed_at": "2026-11-30T06:44:30Z",
    "declared": 8,
    "declared_low": 0,
    "grade": "ok"
@@ -1928,7 +1958,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:26:30Z",
+   "pushed_at": "2026-11-30T06:44:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1968,7 +1998,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:27:01Z",
+   "pushed_at": "2026-11-30T06:44:59Z",
    "declared": 6,
    "declared_low": 0,
    "grade": "ok"
@@ -1978,7 +2008,7 @@
    "path": "images/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-11-29T09:52:23Z",
+   "pushed_at": "2026-11-30T06:17:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -1988,7 +2018,7 @@
    "path": "img/og/og_01.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:27:16Z",
+   "pushed_at": "2026-11-30T06:45:10Z",
    "declared": 31,
    "declared_low": 0,
    "grade": "ok"
@@ -1998,7 +2028,7 @@
    "path": "img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T10:27:29Z",
+   "pushed_at": "2026-11-30T06:45:21Z",
    "declared": 12,
    "declared_low": 0,
    "grade": "ok"
@@ -2018,7 +2048,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-29T10:27:38Z",
+   "pushed_at": "2026-11-30T06:45:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -2028,7 +2058,7 @@
    "path": "assets/og/index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:27:47Z",
+   "pushed_at": "2026-11-30T06:45:38Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2038,7 +2068,7 @@
    "path": "assets/og/index.jpg",
    "w": 1200,
    "h": 673,
-   "pushed_at": "2026-11-29T10:28:04Z",
+   "pushed_at": "2026-11-30T06:45:53Z",
    "declared": 18,
    "declared_low": 0,
    "grade": "ok"
@@ -2048,7 +2078,7 @@
    "path": "img/cover_00.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:28:28Z",
+   "pushed_at": "2026-11-30T06:46:11Z",
    "declared": 18,
    "declared_low": 0,
    "grade": "ok"
@@ -2058,7 +2088,7 @@
    "path": "assets/img/cover_pv.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-11-29T10:28:34Z",
+   "pushed_at": "2026-11-30T06:46:16Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -2068,7 +2098,7 @@
    "path": "assets/img/og_w01.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-29T10:28:50Z",
+   "pushed_at": "2026-11-30T06:46:29Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2078,7 +2108,7 @@
    "path": "who_am_i.en.html",
    "w": 1100,
    "h": 733,
-   "pushed_at": "2026-11-29T10:28:52Z",
+   "pushed_at": "2026-11-30T06:46:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
