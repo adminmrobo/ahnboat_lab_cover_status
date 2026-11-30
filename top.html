@@ -24,6 +24,8 @@ a{color:inherit}
   radial-gradient(circle at 1px 1px,#e9e5dc 1px,transparent 1.5px) 0 0/18px 18px,var(--paper);
   box-shadow:6px 6px 0 var(--line);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;min-height:300px}
 .htext{padding:30px 32px 30px;align-self:center}
+/* 맨 위 왼쪽 사이트 이름 — Reon Ahn's page(h1)보다 작게 */
+.brand{margin:0 0 10px;font-size:clamp(1.3rem,2.6vw,2rem);font-weight:700;line-height:1.1;letter-spacing:.04em}
 .kicker{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;margin:0 0 12px}
 h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
 .tag{margin:8px 0 0;font-size:1.15rem;color:var(--muted)}
@@ -168,8 +170,8 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <div class="wrap">
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
+      <p class="brand">AHNBOAT LAB</p>
       <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
-      <p class="kicker">AHNBOAT LAB</p>
       <h1 id="ttl">Reon Ahn's page</h1>
       <p class="tag">Small but interesting things.</p>
       <p class="boat" id="boatTxt">AI·데이터·경제를 작은 실험으로 배우는 연구실</p>
