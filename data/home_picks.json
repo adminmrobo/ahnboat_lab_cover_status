@@ -4,11 +4,11 @@
   "picks": [
     {
       "repo": "Distance-metrics-tutorial",
-      "label": "시아의 미니 실험",
+      "label": "하루의 미니 실험",
       "level": "⏱ 미니 실험",
       "tone": "mint",
       "guides": [
-        "sia"
+        "haru"
       ],
       "title": "시아와 모아는 얼마나 멀까 — 거리 재기",
       "hint": "같은 두 점도 유클리드 9.9, 맨해튼 16, 체비쇼프 8 — 재는 법마다 달라요",
