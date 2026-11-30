@@ -25,7 +25,8 @@ a{color:inherit}
   box-shadow:6px 6px 0 var(--line);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;min-height:300px}
 .htext{padding:30px 32px 30px;align-self:center}
 /* 사이트 이름 라벨 — 첫 박스 위 왼쪽에 붙은 탭. 큰 제목(h1)보다 작게 */
-.brand{position:relative;z-index:1;display:inline-block;margin:0 0 -2px 28px;padding:6px 18px 5px;font-size:clamp(1.05rem,1.8vw,1.5rem);font-weight:700;line-height:1.2;letter-spacing:.06em;background:var(--paper);border:2px solid var(--line);border-bottom-color:var(--paper);border-radius:12px 12px 0 0}
+.brand{position:relative;z-index:1;display:inline-flex;align-items:baseline;gap:10px;margin:0 0 -2px 28px;padding:8px 18px 7px;font-size:clamp(.98rem,1.5vw,1.2rem);font-weight:700;line-height:1.2;letter-spacing:.04em;background:var(--ink);color:#fbfaf7;border:2px solid var(--line);border-radius:12px 12px 0 0;box-shadow:3px -3px 0 #e0a92e;white-space:nowrap}
+.brand .own{font:600 .62em/1 var(--mono);letter-spacing:.14em;color:#f2c744;opacity:.9}
 .kicker{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;margin:0 0 12px}
 h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
 .tag{margin:8px 0 0;font-size:1.15rem;color:var(--muted)}
@@ -37,14 +38,14 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 .stats b{font-family:var(--mono);font-size:1.35rem;line-height:1}
 .stats span{font-size:.8rem;color:var(--muted)}
 /* 왼쪽 위 서울 시계(대한민국 표준시) + 음악 버튼 (data/music.json — 관리실 '음악' 탭) */
-.clk{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 12px;padding:4px 6px 4px 12px;border:1.5px solid var(--line);border-radius:99px;background:#1f2224;color:#f2c744;font-family:var(--mono);font-size:.78rem;line-height:1.4;box-shadow:2px 2px 0 var(--line)}
-.clk .cz{font-size:.66rem;letter-spacing:.1em;color:#c9c3b4}
-.clk time{font-weight:700;letter-spacing:.03em;color:#fff}
-.clk .mbtn{font:inherit;font-size:.72rem;width:24px;height:24px;border-radius:50%;border:1.5px solid #f2c744;background:#2c3033;color:#f2c744;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.clk{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 12px;padding:4px 6px 4px 12px;border:1.5px solid var(--line);border-radius:99px;background:#fff;color:var(--ink);font-family:var(--mono);font-size:.78rem;line-height:1.4;box-shadow:2px 2px 0 var(--line)}
+.clk .cz{font-size:.66rem;letter-spacing:.1em;color:var(--muted)}
+.clk time{font-weight:700;letter-spacing:.03em;color:var(--ink)}
+.clk .mbtn{font:inherit;font-size:.72rem;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);background:#f2c744;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
 .clk .mbtn[hidden],.clk .mtt[hidden],.clk .sz[hidden]{display:none}
-.clk .sz{font-size:.66rem;color:#c9c3b4;border-left:1px solid #4a4f52;padding-left:7px;letter-spacing:.04em}
-.clk .mbtn:hover{background:#f2c744;color:#1f2224}
-.clk .mtt{max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.7rem;color:#c9c3b4;padding-right:6px}
+.clk .sz{font-size:.66rem;color:var(--muted);border-left:1px solid var(--rule);padding-left:7px;letter-spacing:.04em}
+.clk .mbtn:hover{background:var(--ink);color:#f2c744}
+.clk .mtt{max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.7rem;color:var(--muted);padding-right:6px}
 
 .langs{display:flex;flex-wrap:wrap;gap:8px 8px;margin-top:16px}
 .langs .lg{font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;border:1.5px solid var(--line);border-radius:99px;padding:3px 11px;background:#fff;color:var(--ink);box-shadow:2px 2px 0 var(--line)}
@@ -168,11 +169,11 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
 <body>
 <div class="wrap">
-  <p class="brand">AHNBOAT LAB</p>
+  <p class="brand"><span class="own">OWNER</span>Reon Ahn's page</p>
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
       <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
-      <h1 id="ttl">Reon Ahn's page</h1>
+      <h1 id="ttl">AHNBOAT LAB</h1>
       <p class="tag">Small but interesting things.</p>
       <p class="boat" id="boatTxt">AI·데이터·경제를 작은 실험으로 배우는 연구실</p>
       <ul class="stats" id="stats" hidden></ul>
