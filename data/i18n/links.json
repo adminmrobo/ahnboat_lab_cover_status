@@ -253,7 +253,11 @@
  },
  "inference_korea_study_page": {
   "en": "https://adminmrobo.github.io/inference_korea_study_page/en/",
-  "zh": "https://adminmrobo.github.io/inference_korea_study_page/zh/"
+  "zh": "https://adminmrobo.github.io/inference_korea_study_page/zh/",
+  "ja": "https://adminmrobo.github.io/inference_korea_study_page/ja/index.html",
+  "uz": "https://adminmrobo.github.io/inference_korea_study_page/uz/index.html",
+  "ru": "https://adminmrobo.github.io/inference_korea_study_page/ru/index.html",
+  "vi": "https://adminmrobo.github.io/inference_korea_study_page/vi/index.html"
  },
  "timeseries-trilogy": {
   "en": "https://adminmrobo.github.io/timeseries-trilogy/index.en.html",
@@ -1366,5 +1370,21 @@
   "uz": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/index.uz.html",
   "ru": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/index.ru.html",
   "vi": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/index.vi.html"
+ },
+ "Regression_model_lab_01": {
+  "en": "https://adminmrobo.github.io/Regression_model_lab_01/index.en.html",
+  "zh": "https://adminmrobo.github.io/Regression_model_lab_01/index.zh.html",
+  "ja": "https://adminmrobo.github.io/Regression_model_lab_01/index.ja.html",
+  "uz": "https://adminmrobo.github.io/Regression_model_lab_01/index.uz.html",
+  "ru": "https://adminmrobo.github.io/Regression_model_lab_01/index.ru.html",
+  "vi": "https://adminmrobo.github.io/Regression_model_lab_01/index.vi.html"
+ },
+ "polygon_series_lab": {
+  "en": "https://adminmrobo.github.io/polygon_series_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/polygon_series_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/polygon_series_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/polygon_series_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/polygon_series_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/polygon_series_lab/index.vi.html"
  }
 }

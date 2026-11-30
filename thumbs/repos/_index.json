@@ -33,7 +33,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-11-29T10:22:43Z"
+  "pushed_at": "2026-11-29T17:52:28Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -45,7 +45,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-11-29T16:08:48Z",
+  "pushed_at": "2026-11-29T17:49:01Z",
   "made": "2026-11-30"
  },
  "ahnboat_server_room_guards": {
@@ -54,7 +54,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-11-29T13:52:20Z"
+  "pushed_at": "2026-11-30T00:25:46Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -316,7 +316,7 @@
  },
  "drawing_lab_07": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-11-29T17:20:10Z",
+  "pushed_at": "2026-11-29T18:33:07Z",
   "made": "2026-11-30"
  },
  "drawing_lab_fun": {
@@ -484,8 +484,8 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-11-29T08:05:27Z",
-  "made": "2026-11-29"
+  "pushed_at": "2026-11-30T00:25:38Z",
+  "made": "2026-11-30"
  },
  "inference_engineering_study_week_01_article_01": {
   "src": "redraw:R037:images/sc_lb_hero.png",
@@ -532,7 +532,7 @@
  },
  "inference_korea_study_page": {
   "src": null,
-  "pushed_at": "2026-11-24T14:16:07Z"
+  "pushed_at": "2026-11-30T00:25:41Z"
  },
  "insurtech__case_classification_model_01": {
   "src": "redraw:R045:assets/hero.webp",
@@ -819,8 +819,8 @@
  },
  "polygon_series_lab": {
   "src": "manifest:img/cover_01.webp",
-  "pushed_at": "2026-11-27T04:53:14Z",
-  "made": "2026-11-27"
+  "pushed_at": "2026-11-30T00:25:44Z",
+  "made": "2026-11-30"
  },
  "probability_distribution_dictionary": {
   "src": "file:assets/cm_fn.png",
@@ -849,8 +849,8 @@
  },
  "Regression_model_lab_01": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-11-27T01:43:19Z",
-  "made": "2026-11-27"
+  "pushed_at": "2026-11-30T00:23:51Z",
+  "made": "2026-11-30"
  },
  "Regression_ridge_lasso": {
   "src": "manifest:cover_index.webp",

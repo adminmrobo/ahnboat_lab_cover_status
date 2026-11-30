@@ -2357,7 +2357,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T10:22:43Z",
+  "pushed_at": "2026-11-29T17:52:28Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2459,7 +2459,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 6842254
+  "size_bytes": 7292855
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2578,7 +2578,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T16:08:48Z",
+  "pushed_at": "2026-11-29T17:49:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2699,7 +2699,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 31514646
+  "size_bytes": 31540519
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -2828,7 +2828,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T13:52:20Z",
+  "pushed_at": "2026-11-30T00:25:46Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3011,7 +3011,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 458001511
+  "size_bytes": 477200667
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -17908,7 +17908,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_07/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T17:20:10Z",
+  "pushed_at": "2026-11-29T18:33:07Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -17986,7 +17986,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 24680846
+  "size_bytes": 24810142
  },
  {
   "repo": "drawing_lab_fun",
@@ -25240,7 +25240,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-11-29T08:05:27Z",
+  "pushed_at": "2026-11-30T00:25:38Z",
   "has_manifest": true,
   "covers": [
    {
@@ -25608,28 +25608,28 @@
    ],
    "by_lang": {
     "en": {
-     "checked": 2,
-     "kg": 2
+     "checked": 4,
+     "kg": 4
     },
     "ja": {
-     "checked": 2,
-     "kg": 2
+     "checked": 4,
+     "kg": 4
     },
     "ru": {
-     "checked": 2,
-     "kg": 2
+     "checked": 4,
+     "kg": 4
     },
     "uz": {
-     "checked": 2,
-     "kg": 2
+     "checked": 3,
+     "kg": 3
     },
     "vi": {
-     "checked": 2,
-     "kg": 2
+     "checked": 3,
+     "kg": 3
     },
     "zh": {
-     "checked": 2,
-     "kg": 2
+     "checked": 3,
+     "kg": 3
     }
    }
   },
@@ -25646,14 +25646,17 @@
    "count": 7,
    "pages": {
     "ko": 19,
-    "en": 2,
-    "zh": 2,
-    "ja": 2,
-    "uz": 2,
-    "ru": 2,
-    "vi": 2
+    "en": 19,
+    "zh": 19,
+    "ja": 19,
+    "uz": 19,
+    "ru": 19,
+    "vi": 19
    },
-   "partial": [
+   "partial": [],
+   "complete": true,
+   "readme_langs": [
+    "ko",
     "en",
     "zh",
     "ja",
@@ -25661,25 +25664,23 @@
     "ru",
     "vi"
    ],
-   "complete": false,
-   "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/inference_engineering_study/index.html",
-    "en": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.en.html",
-    "zh": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.zh.html",
-    "ja": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.ja.html",
-    "uz": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.uz.html",
-    "ru": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.ru.html",
-    "vi": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.vi.html"
+    "en": "https://adminmrobo.github.io/inference_engineering_study/index.en.html",
+    "zh": "https://adminmrobo.github.io/inference_engineering_study/index.zh.html",
+    "ja": "https://adminmrobo.github.io/inference_engineering_study/index.ja.html",
+    "uz": "https://adminmrobo.github.io/inference_engineering_study/index.uz.html",
+    "ru": "https://adminmrobo.github.io/inference_engineering_study/index.ru.html",
+    "vi": "https://adminmrobo.github.io/inference_engineering_study/index.vi.html"
    },
    "first_path": {
     "ko": "index.html",
-    "en": "week_02_article_01/01_transformer.en.html",
-    "zh": "week_02_article_01/01_transformer.zh.html",
-    "ja": "week_02_article_01/01_transformer.ja.html",
-    "uz": "week_02_article_01/01_transformer.uz.html",
-    "ru": "week_02_article_01/01_transformer.ru.html",
-    "vi": "week_02_article_01/01_transformer.vi.html"
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
@@ -25693,15 +25694,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": false,
+   "complete": true,
    "pages_by_lang": {
     "ko": 19,
-    "en": 2,
-    "zh": 2,
-    "ja": 2,
-    "uz": 2,
-    "ru": 2,
-    "vi": 2
+    "en": 19,
+    "zh": 19,
+    "ja": 19,
+    "uz": 19,
+    "ru": 19,
+    "vi": 19
    }
   },
   "skills": {
@@ -25751,7 +25752,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 40892323
+  "size_bytes": 118672031
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -27086,7 +27087,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_korea_study_page",
   "pages_url": "https://adminmrobo.github.io/inference_korea_study_page/",
   "default_branch": "main",
-  "pushed_at": "2026-11-24T14:16:07Z",
+  "pushed_at": "2026-11-30T00:25:41Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -27117,6 +27118,22 @@
      "checked": 3,
      "kg": 0
     },
+    "ja": {
+     "checked": 3,
+     "kg": 3
+    },
+    "ru": {
+     "checked": 3,
+     "kg": 3
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 3
+    },
+    "vi": {
+     "checked": 3,
+     "kg": 3
+    },
     "zh": {
      "checked": 3,
      "kg": 0
@@ -27127,13 +27144,21 @@
    "langs": [
     "ko",
     "en",
-    "zh"
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 3,
+   "count": 7,
    "pages": {
     "ko": 4,
     "en": 4,
-    "zh": 4
+    "zh": 4,
+    "ja": 4,
+    "uz": 4,
+    "ru": 4,
+    "vi": 4
    },
    "partial": [],
    "complete": true,
@@ -27145,26 +27170,42 @@
    "links": {
     "ko": "https://adminmrobo.github.io/inference_korea_study_page/index.html",
     "en": "https://adminmrobo.github.io/inference_korea_study_page/en/index.html",
-    "zh": "https://adminmrobo.github.io/inference_korea_study_page/zh/index.html"
+    "zh": "https://adminmrobo.github.io/inference_korea_study_page/zh/index.html",
+    "ja": "https://adminmrobo.github.io/inference_korea_study_page/ja/index.html",
+    "uz": "https://adminmrobo.github.io/inference_korea_study_page/uz/index.html",
+    "ru": "https://adminmrobo.github.io/inference_korea_study_page/ru/index.html",
+    "vi": "https://adminmrobo.github.io/inference_korea_study_page/vi/index.html"
    },
    "first_path": {
     "ko": "index.html",
     "en": "en/index.html",
-    "zh": "zh/index.html"
+    "zh": "zh/index.html",
+    "ja": "ja/index.html",
+    "uz": "uz/index.html",
+    "ru": "ru/index.html",
+    "vi": "vi/index.html"
    }
   },
   "languages": {
    "codes": [
     "ko",
     "en",
-    "zh"
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 3,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
     "ko": 4,
     "en": 4,
-    "zh": 4
+    "zh": 4,
+    "ja": 4,
+    "uz": 4,
+    "ru": 4,
+    "vi": 4
    }
   },
   "skills": {
@@ -27192,7 +27233,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 664600
+  "size_bytes": 1534999
  },
  {
   "repo": "insurtech__case_classification_model_01",
@@ -40985,7 +41026,7 @@
   "repo_url": "https://github.com/adminmrobo/polygon_series_lab",
   "pages_url": "https://adminmrobo.github.io/polygon_series_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-27T04:53:14Z",
+  "pushed_at": "2026-11-30T00:25:44Z",
   "has_manifest": true,
   "covers": [
    {
@@ -41105,34 +41146,103 @@
      "url": "https://github.com/adminmrobo/polygon_series_lab/blob/main/build/kg_0.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/polygon_series_lab/index.html"
+    "ko": "https://adminmrobo.github.io/polygon_series_lab/index.html",
+    "en": "https://adminmrobo.github.io/polygon_series_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/polygon_series_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/polygon_series_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/polygon_series_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/polygon_series_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/polygon_series_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    }
   },
   "skills": {
@@ -41168,7 +41278,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 1752752
+  "size_bytes": 5028401
  },
  {
   "repo": "probability_distribution_dictionary",
@@ -42973,7 +43083,7 @@
   "repo_url": "https://github.com/adminmrobo/Regression_model_lab_01",
   "pages_url": "https://adminmrobo.github.io/Regression_model_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-11-27T01:43:19Z",
+  "pushed_at": "2026-11-30T00:23:51Z",
   "has_manifest": false,
   "covers": [
    {
@@ -43166,34 +43276,103 @@
     "https://adminmrobo.github.io/Regression_model_lab_01/part6_family.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 3,
+     "kg": 3
+    },
+    "uz": {
+     "checked": 3,
+     "kg": 3
+    },
+    "vi": {
+     "checked": 3,
+     "kg": 3
+    },
+    "zh": {
+     "checked": 3,
+     "kg": 3
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 8
+    "ko": 8,
+    "en": 8,
+    "zh": 8,
+    "ja": 8,
+    "uz": 8,
+    "ru": 8,
+    "vi": 8
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/Regression_model_lab_01/index.html"
+    "ko": "https://adminmrobo.github.io/Regression_model_lab_01/index.html",
+    "en": "https://adminmrobo.github.io/Regression_model_lab_01/index.en.html",
+    "zh": "https://adminmrobo.github.io/Regression_model_lab_01/index.zh.html",
+    "ja": "https://adminmrobo.github.io/Regression_model_lab_01/index.ja.html",
+    "uz": "https://adminmrobo.github.io/Regression_model_lab_01/index.uz.html",
+    "ru": "https://adminmrobo.github.io/Regression_model_lab_01/index.ru.html",
+    "vi": "https://adminmrobo.github.io/Regression_model_lab_01/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8
+    "ko": 8,
+    "en": 8,
+    "zh": 8,
+    "ja": 8,
+    "uz": 8,
+    "ru": 8,
+    "vi": 8
    }
   },
   "skills": {
@@ -43206,7 +43385,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 8802164
+  "size_bytes": 13301622
  },
  {
   "repo": "Regression_ridge_lasso",
