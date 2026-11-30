@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30 00:29 KST",
+ "fetched_at": "2026-11-30 17:25 KST",
  "site": "https://ahnboat.xyz",
  "errors": [
   "워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests"
@@ -917,7 +917,13 @@
    "repo_url": "https://github.com/adminmrobo/Regression_model_lab_01",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "행렬·벡터를 처음 배우는 분을 위한 회귀 해설 시리즈. 초파리 팀과 주판봇 팀이 최소제곱, 회귀분석 결과표, 잔차분석, 경사 하강·릿지·라쏘, 나무·부스팅·신경망과 SHAP, 로지스틱·포아송·분위수·다층 회귀로 여섯 라운드를 겨룹니다."
   },
@@ -1405,7 +1411,13 @@
    "repo_url": "https://github.com/adminmrobo/haru_3d_neural_net_learns_01_lab",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "조수 하루가 가상 메일 660통을 (링크, 글자 수, 느낌표) 3차원 공간에 찍고, 주판봇·초파리·박사와 함께 퍼셉트론, 활성화 함수, 비용과 경사하강법, 정규화를 직접 계산한 숫자로 보여 주는 실험 페이지"
   },
@@ -2639,7 +2651,13 @@
    "repo_url": "https://github.com/adminmrobo/polygon_series_lab",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "정다각형의 변의 중점을 이으면 작은 정다각형이 안에 생깁니다. 이것을 끝없이 되풀이하면 넓이가 등비수열로 줄고, 색칠한 나선의 넓이는 등비급수가 됩니다. 축과 단위를 읽는 데이터시각화 연습까지 연구실 식구들과 함께 봅니다."
   },
@@ -4459,7 +4477,7 @@
   {
    "상태": "진행중",
    "카테고리": "웹·자동화",
-   "프로젝트명": "연구실 현황판 (Ahn-boat Lab Town)",
+   "프로젝트명": "연구실 현황판 (AHNBOAT Lab)",
    "프로젝트링크": "",
    "시작일": "2026-10-24",
    "완료일": "2026-11-15",
