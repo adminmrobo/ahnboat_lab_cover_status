@@ -1,6 +1,6 @@
 {
   "_doc": "홈 헤드 공지 바로 아래 '처음 오셨나요?' 추천 3칸. repo로 catalog.json의 제목·표지·언어판을 찾는다. title을 적으면 그 제목을 쓴다. guides는 thumbs/chars/idphoto/{키}_E01.webp 얼굴. step은 단계 번호(1→2→3 순서로 보게).",
-  "heading": "처음 오셨나요? 식구들이 골라 둔 세 편, 1번부터 보세요",
+  "heading": "처음 오셨나요? 식구들이 골라 둔 세 편부터 보세요",
   "picks": [
     {
       "repo": "Distance-metrics-tutorial",
