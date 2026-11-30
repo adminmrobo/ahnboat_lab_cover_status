@@ -39,7 +39,8 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 .clk .cz{font-size:.66rem;letter-spacing:.1em;color:#c9c3b4}
 .clk time{font-weight:700;letter-spacing:.03em;color:#fff}
 .clk .mbtn{font:inherit;font-size:.72rem;width:24px;height:24px;border-radius:50%;border:1.5px solid #f2c744;background:#2c3033;color:#f2c744;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
-.clk .mbtn[hidden],.clk .mtt[hidden]{display:none}
+.clk .mbtn[hidden],.clk .mtt[hidden],.clk .sz[hidden]{display:none}
+.clk .sz{font-size:.66rem;color:#c9c3b4;border-left:1px solid #4a4f52;padding-left:7px;letter-spacing:.04em}
 .clk .mbtn:hover{background:#f2c744;color:#1f2224}
 .clk .mtt{max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.7rem;color:#c9c3b4;padding-right:6px}
 
@@ -167,7 +168,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <div class="wrap">
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
-      <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
+      <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
       <p class="kicker">AHNBOAT LAB</p>
       <h1 id="ttl">Reon Ahn's page</h1>
       <p class="tag">Small but interesting things.</p>
@@ -347,6 +348,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     var z='UTC';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';}catch(e){}
     var city=(z.split('/').pop()||'UTC').replace(/_/g,' ').toUpperCase(),ab='';
     try{ab=(new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'short'}).formatToParts(new Date()).filter(function(p){return p.type==='timeZoneName';})[0]||{}).value||'';}catch(e){}
+    if(z==='Asia/Seoul')ab='KST';
     return [z,city,ab||'LOCAL'];}
   function clock(){var t=document.getElementById('clkT');if(!t)return;var d=new Date(),L=(window.AhnI18n&&AhnI18n.lang)||'ko',Z=zoneOf(L);
     document.getElementById('clkC').textContent=Z[1];document.getElementById('clkZ').textContent=Z[2];
@@ -356,6 +358,10 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
       t.textContent=g.month+'.'+g.day+' ('+wd+') '+hm;}
     catch(e){var k=new Date(d.getTime()+9*3600e3);t.textContent=k.toISOString().slice(5,10).replace('-','.')+' '+k.toISOString().slice(11,16);
       document.getElementById('clkC').textContent='SEOUL';document.getElementById('clkZ').textContent='KST';}
+    /* 외국어 화면에서는 서울 시각을 작게 함께 (방문자 시간대가 서울이면 생략) */
+    var S=document.getElementById('clkS');
+    if(Z[0]!=='Asia/Seoul'){try{S.textContent='SEOUL '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(d)+' KST';S.hidden=false;}catch(e){S.hidden=true;}}
+    else S.hidden=true;
     t.dateTime=d.toISOString();}
   clock();setTimeout(function(){clock();setInterval(clock,60000);},60000-Date.now()%60000+50);
   /* 음악 — 방문자가 ▶를 눌러야 재생(브라우저 자동 재생 제한). 곡이 끝나면 다음 곡. */
