@@ -27,7 +27,7 @@ a{color:inherit}
 .kicker{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;margin:0 0 12px}
 h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
 .tag{margin:8px 0 0;font-size:1.15rem;color:var(--muted)}
-.boat{margin:14px 0 0;font-size:.9rem;color:var(--muted)}
+.boat{margin:14px 0 0;font-size:1.05rem;font-weight:700;color:var(--ink)}
 .boat b{color:var(--ink)}
 .stats{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:10px 0 0;border-top:1.5px dashed var(--rule);max-width:560px}
 .stats[hidden]{display:none}
@@ -167,11 +167,11 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
 <div class="wrap">
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
-      <div class="clk" id="clk" aria-live="off"><span class="cz">SEOUL</span><time id="clkT"></time><span class="cz">KST</span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
+      <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
       <p class="kicker">AHNBOAT LAB</p>
       <h1 id="ttl">Reon Ahn's page</h1>
       <p class="tag">Small but interesting things.</p>
-      <p class="boat"><b>Ahn boat</b> = 안(Ahn) + 상선(商船, boat). <span id="boatTxt">연구실 식구들을 태운 작은 배입니다.</span></p>
+      <p class="boat" id="boatTxt">AI·데이터·경제를 작은 실험으로 배우는 연구실</p>
       <ul class="stats" id="stats" hidden></ul>
       <div class="langs" id="langs" role="group" aria-label="언어"></div>
       <div class="find">
@@ -310,7 +310,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
     sec.hidden=false;post();}
   /* 언어 고르기 — 고르면 아래 블록이 모두 함께 바뀐다 */
   function statics(){
-    document.getElementById('boatTxt').textContent=T('연구실 식구들을 태운 작은 배입니다.');
+    document.getElementById('boatTxt').textContent=T('AI·데이터·경제를 작은 실험으로 배우는 연구실');
     document.getElementById('crew').setAttribute('aria-label',T('연구실 식구들 (눌러 보세요)'));
     document.getElementById('nlb').textContent=T('📢 공지');
     document.getElementById('sq').placeholder=T('콘텐츠 찾아보기 (제목·개념)');document.getElementById('sq').setAttribute('aria-label',T('콘텐츠 찾아보기'));
@@ -339,12 +339,23 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
   }
   /* 공지 제목 번역 — 통째로 사전에 있으면 그것, 자동 공지('업데이트 — 콘텐츠 제목')는 머리말과 콘텐츠 제목을 따로 번역해 잇는다 */
   function TN(t){var x=T(t);if(x!==t)return x;var m=/^(업데이트|새 콘텐츠 공개) — (.+)$/.exec(t);return m?T(m[1])+' — '+T(m[2]):t;}
-  /* 서울 시계 — 방문자 시간대와 상관없이 대한민국 표준시(Asia/Seoul) */
-  function clock(){var t=document.getElementById('clkT');if(!t)return;var d=new Date(),L=(window.AhnI18n&&AhnI18n.lang)||'ko';
-    try{var f=new Intl.DateTimeFormat(L==='ko'?'ko-KR':L,{timeZone:'Asia/Seoul',month:'2-digit',day:'2-digit',weekday:'short'}).formatToParts(d),g={};f.forEach(function(p){g[p.type]=p.value;});
-      var hm=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
-      t.textContent=g.month+'.'+g.day+' ('+g.weekday+') '+hm;}
-    catch(e){var k=new Date(d.getTime()+9*3600e3);t.textContent=k.toISOString().slice(5,10).replace('-','.')+' '+k.toISOString().slice(11,16);}
+  /* 시계 — 고른 언어의 기준 시각 (한국어 서울 · 일본어 도쿄 · 중국어 베이징 · 우즈베크어 타슈켄트 · 러시아어 모스크바 · 베트남어 하노이).
+     영어는 쓰는 나라가 많아 방문자 기기의 시간대를 따른다. */
+  var TZ={ko:['Asia/Seoul','SEOUL','KST'],ja:['Asia/Tokyo','TOKYO','JST'],zh:['Asia/Shanghai','BEIJING','CST'],
+    uz:['Asia/Tashkent','TASHKENT','UZT'],ru:['Europe/Moscow','MOSCOW','MSK'],vi:['Asia/Ho_Chi_Minh','HANOI','ICT']};
+  function zoneOf(L){if(TZ[L])return TZ[L];
+    var z='UTC';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';}catch(e){}
+    var city=(z.split('/').pop()||'UTC').replace(/_/g,' ').toUpperCase(),ab='';
+    try{ab=(new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'short'}).formatToParts(new Date()).filter(function(p){return p.type==='timeZoneName';})[0]||{}).value||'';}catch(e){}
+    return [z,city,ab||'LOCAL'];}
+  function clock(){var t=document.getElementById('clkT');if(!t)return;var d=new Date(),L=(window.AhnI18n&&AhnI18n.lang)||'ko',Z=zoneOf(L);
+    document.getElementById('clkC').textContent=Z[1];document.getElementById('clkZ').textContent=Z[2];
+    try{var f=new Intl.DateTimeFormat(L==='ko'?'ko-KR':L,{timeZone:Z[0],month:'2-digit',day:'2-digit',weekday:'short'}).formatToParts(d),g={};f.forEach(function(p){g[p.type]=p.value;});
+      var hm=new Intl.DateTimeFormat('en-GB',{timeZone:Z[0],hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
+      var wd=g.weekday;if(L==='uz'){var n=new Intl.DateTimeFormat('en-US',{timeZone:Z[0],weekday:'short'}).format(d);wd={Mon:'Du',Tue:'Se',Wed:'Ch',Thu:'Pa',Fri:'Ju',Sat:'Sh',Sun:'Ya'}[n]||wd;}
+      t.textContent=g.month+'.'+g.day+' ('+wd+') '+hm;}
+    catch(e){var k=new Date(d.getTime()+9*3600e3);t.textContent=k.toISOString().slice(5,10).replace('-','.')+' '+k.toISOString().slice(11,16);
+      document.getElementById('clkC').textContent='SEOUL';document.getElementById('clkZ').textContent='KST';}
     t.dateTime=d.toISOString();}
   clock();setTimeout(function(){clock();setInterval(clock,60000);},60000-Date.now()%60000+50);
   /* 음악 — 방문자가 ▶를 눌러야 재생(브라우저 자동 재생 제한). 곡이 끝나면 다음 곡. */
