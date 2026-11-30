@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reon Ahn's page</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/ahnboat_mark_32.png">
+<link rel="apple-touch-icon" href="assets/brand/ahnboat_mark_180.png">
 <meta name="description" content="Reon Ahn(안상선)의 연구실 홈페이지 첫 화면 — 공지와 연구실 식구들">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,6 +31,10 @@ a{color:inherit}
 .brand .own{font:600 .62em/1 var(--mono);letter-spacing:.14em;color:#f2c744;opacity:.9}
 .kicker{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;margin:0 0 12px}
 h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.01em}
+/* 로고 — 큰 제목 자리. 상표 도안(AHNBOAT)은 그대로 두고 LAB은 옆 꼬리표로 */
+h1.logo{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+h1.logo img{display:block;height:clamp(64px,8.4vw,112px);width:auto;max-width:100%;image-rendering:auto!important}
+h1.logo .lab{font:700 clamp(.8rem,1.2vw,1rem)/1 var(--mono);letter-spacing:.18em;color:#f2c744;background:var(--ink);border:2px solid var(--line);border-radius:8px;padding:6px 9px 5px;margin-bottom:12px;box-shadow:2px 2px 0 #e0a92e}
 .tag{margin:8px 0 0;font-size:1.15rem;color:var(--muted)}
 .boat{margin:14px 0 0;font-size:1.05rem;font-weight:700;color:var(--ink)}
 .boat b{color:var(--ink)}
@@ -173,7 +179,7 @@ h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
       <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
-      <h1 id="ttl">AHNBOAT LAB</h1>
+      <h1 id="ttl" class="logo"><img src="assets/brand/ahnboat_logo_horizontal.webp" width="656" height="197" alt="AHNBOAT" decoding="async"><span class="lab">LAB</span></h1>
       <p class="tag">Small but interesting things.</p>
       <p class="boat" id="boatTxt">AI·데이터·경제를 작은 실험으로 배우는 연구실</p>
       <ul class="stats" id="stats" hidden></ul>
