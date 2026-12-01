@@ -394,6 +394,19 @@
   },
   {
    "cat": "경제·수학·최적화",
+   "name": "좌표 공간(space)",
+   "id": "C05-O4",
+   "desc": "유클리드·힐베르트·민코프스키 공간을 연구실의 방으로 꾸며, 좌표 위에서 거리와 각도가 무엇인지 직접 재 봅니다.",
+   "keywords": [
+    "유클리드 공간",
+    "힐베르트 공간",
+    "민코프스키 시공간",
+    "좌표"
+   ],
+   "image": "thumbs/cats/C05-O4.webp"
+  },
+  {
+   "cat": "경제·수학·최적화",
    "name": "선형대수",
    "id": "C05-O5",
    "desc": "벡터와 ∇(나블라)로 화살표 하나가 미분·적분과 여러 현장을 어떻게 잇는지 봅니다.",
@@ -3297,6 +3310,21 @@
    "thumb": "thumbs/repos/lagrange_multiplier_lab.jpg"
   },
   {
+   "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로",
+   "summary": "헤어스타일을 길이·묶음·정돈·대칭·실루엣 다섯 축의 좌표로 적고, 연구실 촬영장에서 주인공·빌런·라이벌·엑스트라의 헤어를 거리로 설계합니다. 평균·표준편차·가중치 거리·선형 보간·최근접 이웃·k-평균·임베딩을 배역 캐스팅으로 익힙니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "공간",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_09",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_09/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_09.jpg"
+  },
+  {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
    "summary": "가중치를 좌표축으로, 오차를 높이로 놓은 3D 지도 위에서 기울기·굽음·안장점·야코비안(1편), 배치·학습률·에포크(2편), 화살표 밭과 ∇(3편)를 연구실 식구와 함께 보는 해설. 입문 세 편 「최적화 첫걸음」(⓪ 인공지능 모델에서의 최적화 · ① 혹시… 미분 좋아하세요? · ② 공장에서 인공지능까지)이 함께 있습니다.",
    "cat": "경제·수학·최적화",
@@ -4518,13 +4546,7 @@
    "site_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
    "link": "",
    "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
+    "ko"
    ],
    "thumb": "thumbs/repos/generative-ai-prompt-strategy.jpg",
    "lecture": "Y"
