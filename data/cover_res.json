@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:52 KST",
+ "updated": "2026-12-01 17:58 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 130,
-  "none": 50,
+  "ok": 133,
+  "none": 52,
   "warn": 20,
-  "low": 13
+  "low": 12
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -63,6 +63,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "ahn_boat_reviewer_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-01T07:52:28Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "ahnboat_lab_character_add_packs": {
    "src": null,
    "path": null,
@@ -88,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-11-30T14:48:10Z",
+   "pushed_at": "2026-12-01T00:49:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -404,21 +414,21 @@
    "grade": "ok"
   },
   "character_x_ai": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-11-30T16:12:35Z",
+   "src": "file:shared/refs/newbie_sheet.png",
+   "path": "shared/refs/newbie_sheet.png",
+   "w": 1200,
+   "h": 560,
+   "pushed_at": "2026-12-01T01:15:15Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "character_x_ai_classify": {
    "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-11-30T16:12:38Z",
+   "pushed_at": "2026-12-01T01:15:13Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -428,7 +438,7 @@
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-11-30T16:12:41Z",
+   "pushed_at": "2026-12-01T01:15:11Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -734,14 +744,14 @@
    "grade": "ok"
   },
   "drawing_lab_09": {
-   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-   "path": "assets/refs/pixel_style_ref_prev_cover.png",
-   "w": 768,
-   "h": 432,
-   "pushed_at": "2026-11-30T18:22:03Z",
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-01T01:04:14Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "low"
+   "grade": "ok"
   },
   "drawing_lab_fun": {
    "src": "name:assets/img/cover_01.webp",
@@ -778,7 +788,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-11-30T14:43:20Z",
+   "pushed_at": "2026-12-01T02:52:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -883,6 +893,16 @@
    "declared_low": 0,
    "grade": "low"
   },
+  "gen_ai_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-01T00:53:25Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "Gen_AI_strategy_ch05": {
    "src": "redraw:R004:05_startup_prompt.html#cover_05",
    "path": "05_startup_prompt.html",
@@ -908,7 +928,7 @@
    "path": "assets/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-11-30T06:29:42Z",
+   "pushed_at": "2026-12-01T02:45:38Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1523,6 +1543,16 @@
    "declared_low": 0,
    "grade": "none"
   },
+  "money-robo_renewal": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-01T02:53:29Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "motion_ai_series_01": {
    "src": "redraw:R074:5-2_recognize_to_generate.en.html#pixelart",
    "path": "5-2_recognize_to_generate.en.html",
@@ -1979,6 +2009,16 @@
    "w": 1920,
    "h": 1080,
    "pushed_at": "2026-11-30T06:44:35Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "task_maker_lab": {
+   "src": "name:ai_character_task_01/assets/img/cover_task01.webp",
+   "path": "ai_character_task_01/assets/img/cover_task01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-01T02:53:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

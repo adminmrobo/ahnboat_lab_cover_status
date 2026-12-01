@@ -2184,6 +2184,73 @@
   "size_bytes": 22259125
  },
  {
+  "repo": "ahn_boat_reviewer_lab",
+  "series_ko": "고객의 목소리 — AHNBOAT AI 리뷰어",
+  "title_ko": "고객의 목소리 — AHNBOAT AI 리뷰어",
+  "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
+  "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-01T07:52:28Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": "AHNBOAT 연구실에 AI 리뷰어들이 정기적으로 찾아와 남긴 후기. 합성 페르소나 기반.",
+  "status": "unknown",
+  "checked_at": "2026-12-01",
+  "site_title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": true,
+  "size_bytes": 305894
+ },
+ {
   "repo": "ahnboat_lab_character_add_packs",
   "series_ko": "ahnboat_lab_character_add_packs",
   "title_ko": null,
@@ -2364,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T14:48:10Z",
+  "pushed_at": "2026-12-01T00:49:09Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2466,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9019607
+  "size_bytes": 9257711
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -9706,12 +9773,12 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T16:12:35Z",
+  "pushed_at": "2026-12-01T01:15:15Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/character_x_ai.jpg",
   "site_desc": null,
   "status": "unknown",
   "checked_at": "2026-12-01",
@@ -9763,8 +9830,8 @@
    "px_fix": 0,
    "pages_checked": 1
   },
-  "has_pages": false,
-  "size_bytes": 16685724
+  "has_pages": true,
+  "size_bytes": 16854090
  },
  {
   "repo": "character_x_ai_classify",
@@ -9773,7 +9840,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_classify/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T16:12:38Z",
+  "pushed_at": "2026-12-01T01:15:13Z",
   "has_manifest": false,
   "covers": [
    {
@@ -9792,8 +9859,8 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 9,
-   "pages_checked": 9,
+   "pages_total": 49,
+   "pages_checked": 40,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -9805,7 +9872,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 9
+    "ko": 49
    },
    "partial": [],
    "complete": true,
@@ -9824,7 +9891,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 9
+    "ko": 49
    }
   },
   "skills": {
@@ -9834,10 +9901,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 9
+   "pages_checked": 40
   },
-  "has_pages": false,
-  "size_bytes": 6051915
+  "has_pages": true,
+  "size_bytes": 20779422
  },
  {
   "repo": "character_x_ai_generate",
@@ -9846,7 +9913,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T16:12:41Z",
+  "pushed_at": "2026-12-01T01:15:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -9865,8 +9932,8 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 9,
-   "pages_checked": 9,
+   "pages_total": 52,
+   "pages_checked": 40,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -9878,7 +9945,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 9
+    "ko": 52
    },
    "partial": [],
    "complete": true,
@@ -9897,7 +9964,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 9
+    "ko": 52
    }
   },
   "skills": {
@@ -9907,10 +9974,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 9
+   "pages_checked": 40
   },
-  "has_pages": false,
-  "size_bytes": 6523098
+  "has_pages": true,
+  "size_bytes": 21874226
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -18304,7 +18371,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_09",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_09/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T18:22:03Z",
+  "pushed_at": "2026-12-01T01:04:14Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -18379,8 +18446,8 @@
    "px_fix": 0,
    "pages_checked": 8
   },
-  "has_pages": false,
-  "size_bytes": 11548446
+  "has_pages": true,
+  "size_bytes": 60081154
  },
  {
   "repo": "drawing_lab_fun",
@@ -18846,7 +18913,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T14:43:20Z",
+  "pushed_at": "2026-12-01T02:52:36Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -18904,7 +18971,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 27781978
+  "size_bytes": 34117523
  },
  {
   "repo": "economics_lab",
@@ -21465,6 +21532,60 @@
   "size_bytes": 22316605
  },
  {
+  "repo": "gen_ai_lab",
+  "series_ko": "gen_ai_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/gen_ai_lab",
+  "pages_url": "https://adminmrobo.github.io/gen_ai_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-01T00:53:25Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-01",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
+ },
+ {
   "repo": "Gen_AI_strategy_ch05",
   "series_ko": "생성형AI활용전략 5장",
   "title_ko": "생성형 AI 활용 전략 — AI 연구실 해설",
@@ -21806,16 +21927,56 @@
  },
  {
   "repo": "generative-ai-prompt-strategy",
-  "series_ko": "생성형 AI 활용 전략",
-  "title_ko": "생성형 AI 활용 전략",
+  "series_ko": "생성형 AI 활용 전략 — AI 연구실 해설 (목차)",
+  "title_ko": "생성형 AI 활용 전략 — AI 연구실 해설 (목차)",
   "repo_url": "https://github.com/adminmrobo/generative-ai-prompt-strategy",
   "pages_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:29:42Z",
+  "pushed_at": "2026-12-01T02:45:38Z",
   "has_manifest": false,
   "covers": [
    {
+    "path": "assets/cover_01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
     "path": "assets/cover_07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/cover_09.webp",
     "role": "cover",
     "estimated": true
    },
@@ -21827,6 +21988,26 @@
    {
     "path": "assets/cover_index_960.webp",
     "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og_01.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og_02.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og_03.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og_04.webp",
+    "role": "og",
     "estimated": true
    },
    {
@@ -21845,8 +22026,38 @@
     "estimated": true
    },
    {
+    "path": "assets/og_08.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og_09.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
     "path": "assets/og_index.webp",
     "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/thumb_01.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/thumb_02.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/thumb_03.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/thumb_04.webp",
+    "role": "thumb",
     "estimated": true
    },
    {
@@ -21863,31 +22074,51 @@
     "path": "assets/thumb_07.webp",
     "role": "thumb",
     "estimated": true
+   },
+   {
+    "path": "assets/thumb_08.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/thumb_09.webp",
+    "role": "thumb",
+    "estimated": true
    }
   ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/generative-ai-prompt-strategy.jpg",
-  "site_desc": "강의 '생성형 AI 활용 전략' 교안 9장과 부록을 박사·조수(하루)·초파리 연구원·주판봇이 진행하는 비전공자용 해설 페이지로 옮긴 시리즈 목차",
+  "site_desc": "강의 「생성형 AI 활용 전략」 교안 9장을 처음 오신 분도 끝까지 읽을 수 있는 인터랙티브 해설 페이지로 옮긴 시리즈의 목차.",
   "status": "ok",
   "checked_at": "2026-12-01",
-  "site_title": "생성형 AI 활용 전략",
+  "site_title": "생성형 AI 활용 전략 — AI 연구실 해설 (목차)",
   "ontology": {
-   "status": "full",
-   "pages_with_kg": 4,
-   "pages_total": 4,
-   "pages_checked": 4,
+   "status": "partial",
+   "pages_with_kg": 9,
+   "pages_total": 11,
+   "pages_checked": 11,
    "kg_links": [
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/01_how_genai_works.html#kg",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/02_prompt_basics.html#kg",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/03_prompt_techniques.html#kg",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/04_prompts_for_students.html#kg",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/05_startup_prompt.html#kg",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/06_prompt_startup.html#kg",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/07_character_prompt.html#kg",
-    "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html#kg"
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/08_data_analysis.html#kg",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/09_harness_prompting.html#kg"
    ],
    "export_links": [
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/01_how_genai_works.html#export",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/02_prompt_basics.html#export",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/03_prompt_techniques.html#export",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/04_prompts_for_students.html#export",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/05_startup_prompt.html#export",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/06_prompt_startup.html#export",
     "https://adminmrobo.github.io/generative-ai-prompt-strategy/07_character_prompt.html#export",
-    "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html#export"
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/08_data_analysis.html#export",
+    "https://adminmrobo.github.io/generative-ai-prompt-strategy/09_harness_prompting.html#export"
    ],
    "files": [
     {
@@ -21895,129 +22126,64 @@
      "url": "https://github.com/adminmrobo/generative-ai-prompt-strategy/blob/main/docs/KG_00_registry.json"
     }
    ],
-   "by_lang": {
-    "en": {
-     "checked": 4,
-     "kg": 4
-    },
-    "ja": {
-     "checked": 4,
-     "kg": 4
-    },
-    "ru": {
-     "checked": 4,
-     "kg": 4
-    },
-    "uz": {
-     "checked": 4,
-     "kg": 4
-    },
-    "vi": {
-     "checked": 4,
-     "kg": 4
-    },
-    "zh": {
-     "checked": 4,
-     "kg": 4
-    }
-   }
+   "by_lang": {}
   },
   "i18n": {
    "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
+    "ko"
    ],
-   "count": 7,
+   "count": 1,
    "pages": {
-    "ko": 4,
-    "en": 4,
-    "zh": 4,
-    "ja": 4,
-    "uz": 4,
-    "ru": 4,
-    "vi": 4
+    "ko": 11
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
+   "readme_langs": [],
    "links": {
-    "ko": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html",
-    "en": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.en.html",
-    "zh": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.zh.html",
-    "ja": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.ja.html",
-    "uz": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.uz.html",
-    "ru": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.ru.html",
-    "vi": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.vi.html"
+    "ko": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html"
    },
    "first_path": {
-    "ko": "index.html",
-    "en": "index.en.html",
-    "zh": "index.zh.html",
-    "ja": "index.ja.html",
-    "uz": "index.uz.html",
-    "ru": "index.ru.html",
-    "vi": "index.vi.html"
+    "ko": "index.html"
    }
   },
   "languages": {
    "codes": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
+    "ko"
    ],
-   "count": 7,
+   "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 4,
-    "en": 4,
-    "zh": 4,
-    "ja": 4,
-    "uz": 4,
-    "ru": 4,
-    "vi": 4
+    "ko": 11
    }
   },
   "skills": {
    "items": [
     {
-     "name": "ai-lab-extend",
-     "version": "",
-     "versions": [],
-     "pages": 1
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 11
     },
     {
-     "name": "ai-lab-retrofit",
-     "version": "",
-     "versions": [],
-     "pages": 1
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 11
     }
    ],
-   "main": "ai-lab-extend",
-   "estimate": "v1.13 이전",
-   "explicit": false,
-   "retrofit": 1,
-   "px_fix": 0,
-   "pages_checked": 4
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 11,
+   "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 18688078
+  "size_bytes": 161881403
  },
  {
   "repo": "google-sheets-lab",
@@ -34367,12 +34533,11 @@
   "site_title": "인공지능 알고리즘 패밀리 조직도 — 목차",
   "ontology": {
    "status": "full",
-   "pages_with_kg": 8,
+   "pages_with_kg": 7,
    "pages_total": 8,
-   "pages_checked": 8,
+   "pages_checked": 7,
    "kg_links": [
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-0_index.html#kg",
-    "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-1_ml_family_map.html#kg",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-2_supervised.html#kg",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-3_unsupervised.html#kg",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-4_reinforcement.html#kg",
@@ -34382,7 +34547,6 @@
    ],
    "export_links": [
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-0_index.html#export",
-    "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-1_ml_family_map.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-2_supervised.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-3_unsupervised.html#export",
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-4_reinforcement.html#export",
@@ -34393,11 +34557,11 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 8,
+     "checked": 7,
      "kg": 0
     },
     "ja": {
-     "checked": 8,
+     "checked": 7,
      "kg": 0
     },
     "ru": {
@@ -34488,7 +34652,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 8
+     "pages": 7
     },
     {
      "name": "px-fix",
@@ -34496,15 +34660,15 @@
      "versions": [
       "1"
      ],
-     "pages": 8
+     "pages": 7
     }
    ],
    "main": "",
    "estimate": "v1.13 이전",
    "explicit": false,
-   "retrofit": 8,
-   "px_fix": 8,
-   "pages_checked": 8
+   "retrofit": 7,
+   "px_fix": 7,
+   "pages_checked": 7
   },
   "has_pages": true,
   "size_bytes": 45158834
@@ -35290,6 +35454,73 @@
   },
   "has_pages": true,
   "size_bytes": 223587
+ },
+ {
+  "repo": "money-robo_renewal",
+  "series_ko": "머니로보 리뉴얼 목업",
+  "title_ko": "머니로보 리뉴얼 목업",
+  "repo_url": "https://github.com/adminmrobo/money-robo_renewal",
+  "pages_url": "https://adminmrobo.github.io/money-robo_renewal/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-01T02:53:29Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-01",
+  "site_title": "머니로보 리뉴얼 목업",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 8,
+   "pages_checked": 8,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 8
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/money-robo_renewal/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 8
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 8
+  },
+  "has_pages": true,
+  "size_bytes": 613625
  },
  {
   "repo": "motion_ai_series_01",
@@ -48265,6 +48496,100 @@
   },
   "has_pages": true,
   "size_bytes": 11600900
+ },
+ {
+  "repo": "task_maker_lab",
+  "series_ko": "task_maker_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/task_maker_lab",
+  "pages_url": "https://adminmrobo.github.io/task_maker_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-01T02:53:07Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "ai_character_task_01/assets/img/cover_task01.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/task_maker_lab.jpg",
+  "site_desc": null,
+  "status": "ok",
+  "checked_at": "2026-12-01",
+  "site_title": "AI 캐릭터 3종 퀘스트 배정실 · 생성형 AI 활용전략",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 1,
+   "pages_total": 3,
+   "pages_checked": 3,
+   "kg_links": [
+    "https://adminmrobo.github.io/task_maker_lab/ai_character_task_01/guide.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/task_maker_lab/ai_character_task_01/guide.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 3
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/task_maker_lab/ai_character_task_01/index.html"
+   },
+   "first_path": {
+    "ko": "ai_character_task_01/index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 3
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 2
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 3
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 3,
+   "pages_checked": 3
+  },
+  "has_pages": true,
+  "size_bytes": 1429804
  },
  {
   "repo": "test",

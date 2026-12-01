@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 112,
+"count": 120,
 "items": [
 {
 "node": "lab:concept/autoregressive",
@@ -89,7 +89,7 @@
 "pages": [
 "AI_for_cement_produce/cement_quality.html",
 "Fish_Market_Data_Machine_Learning/index.html",
-"ML_00_Algorithm-family-build_01/4-1_ml_family_map.html"
+"ML_00_Algorithm-family-build_01/4-2_supervised.html"
 ]
 },
 {
@@ -180,6 +180,102 @@
 "pages": [
 "ai_crime_lab/index.html",
 "ai_crime_lab/page.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-01-how-genai-works/0",
+"ko": "토큰화",
+"topics": [
+"lab:topic/tokenization"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/01_how_genai_works.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-01-how-genai-works/11",
+"ko": "트랜스포머",
+"topics": [
+"lab:topic/transformer"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/01_how_genai_works.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-01-how-genai-works/9",
+"ko": "환각",
+"topics": [
+"lab:topic/hallucination"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/01_how_genai_works.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-06-startup-process/9",
+"ko": "자기 일관성",
+"topics": [
+"lab:topic/self-consistency"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/06_prompt_startup.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-07-character-prompt/11",
+"ko": "재현성",
+"topics": [
+"lab:topic/reproducibility"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/07_character_prompt.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-08-data-analysis/0",
+"ko": "분류",
+"topics": [
+"lab:topic/fi-classification"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"generative-ai-prompt-strategy/08_data_analysis.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-08-data-analysis/8",
+"ko": "혼동행렬",
+"topics": [
+"lab:topic/confusion-matrix"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/08_data_analysis.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-08-data-analysis/9",
+"ko": "정밀도·재현율",
+"topics": [
+"lab:topic/precision-recall"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/08_data_analysis.html"
 ]
 },
 {
@@ -387,8 +483,8 @@
 "confidence": "low",
 "pages": [
 "fintech_data_analysis/hands_on_01.html",
-"generative-ai-prompt-strategy/07_character_prompt.html",
-"likelihood_vs_probability/court.html"
+"likelihood_vs_probability/court.html",
+"likelihood_vs_probability/index.html"
 ]
 },
 {
@@ -436,8 +532,7 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"ai_rendering/2-1_why_photos_are_flat.html",
-"generative-ai-prompt-strategy/07_character_prompt.html"
+"ai_rendering/2-1_why_photos_are_flat.html"
 ]
 },
 {
@@ -819,7 +914,6 @@
 "confidence": "mid",
 "pages": [
 "Gen_AI_strategy_ch06/06_prompt_startup.html",
-"generative-ai-prompt-strategy/06_prompt_startup.html",
 "rulebase_to_agent/1-9_reasoning_model.html"
 ]
 },
