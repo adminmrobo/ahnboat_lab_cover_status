@@ -2,9 +2,9 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-01 04:06 KST**
+- 갱신: **2026-12-02 01:08 KST**
 - 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 209 · 포트폴리오 10 · 일정 18
+- GitHub 해설 콘텐츠 210 · 포트폴리오 10 · 일정 18
 - 기계용 원본: `data/site_contents.json`
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
@@ -163,7 +163,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 5장 논문 · 한 번에 쓰는 초안 (DFlash) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/ | ko |
 | 2장 후반 발표 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/ | ko |
 
-### 경제·수학·최적화 (34)
+### 경제·수학·최적화 (35)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -199,6 +199,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리 | 수학 / 좌표 공간(space) | https://adminmrobo.github.io/Distance-metrics-tutorial/ | ko en zh ja uz ru vi |
 | 두 장의 지도 — 라그랑지안 vs 해밀토니안 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrangian_hamiltonian_lab/ | ko en zh ja uz ru vi |
 | 좌표로 본 라그랑주 승수 — 울타리 안의 최적점 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrange_multiplier_lab/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/drawing_lab_09/ | ko |
 | 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화 | 최적화 방법 / 수학 응용 | https://adminmrobo.github.io/optimization_3d_map/ | ko en zh ja uz ru vi |
 | 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습 | 최적화 방법 / 실습 및 해설 | https://adminmrobo.github.io/optimization_test_lab/ | ko en zh ja uz ru vi |
 
@@ -278,7 +279,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | AI로 풀어보는 게임 시리즈 — 연구실 식구들과 게임으로 배우는 AI | 로봇·강화학습 | https://adminmrobo.github.io/ai_game_lab/ | ko en zh ja uz ru vi |
 | 잘 못들었습니다... 불완전한 텍스트 명령을 극복하는 로봇의 강화학습 및 베이지안 추론 | 로봇·강화학습 / AI·로봇 | https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ | ko |
 | 자율주행차 배터리 AI 공장 — 공장 목록 | 산업·인프라 / AI 제조업 및 스마트팩토리 | https://adminmrobo.github.io/how_to_make_ai_model_factory_version/ | ko en zh ja uz ru vi |
-| 생성형 AI 활용 전략 · 목차 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/generative-ai-prompt-strategy/ | ko en zh ja uz ru vi |
+| 생성형 AI 활용 전략 · 목차 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/generative-ai-prompt-strategy/ | ko |
 | 생성형 AI 활용전략 · 중간고사 시뮬레이션 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/Gen_AI_Hannam_univ/ | ko en zh ja uz ru vi |
 | 생성형 AI 활용전략 5장 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/Gen_AI_strategy_ch05/ | ko en zh ja uz ru vi |
 | 생성형 AI 활용전략 6장 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/Gen_AI_strategy_ch06/ | ko en zh ja uz ru vi |
