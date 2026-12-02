@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 12:42 KST",
+ "updated": "2026-12-03 00:30 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -68,7 +68,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-01T17:38:55Z",
+   "pushed_at": "2026-12-02T05:45:18Z",
    "langs": {
     "ko": "2026-12-02"
    },
@@ -85,7 +85,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-01T23:05:13Z",
+   "pushed_at": "2026-12-02T03:51:40Z",
    "langs": {
     "ko": "2026-12-01",
     "en": "2026-12-01",
@@ -108,7 +108,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-01T09:05:30Z",
+   "pushed_at": "2026-12-02T03:45:59Z",
    "langs": {
     "ko": "2026-11-27"
    },
@@ -435,23 +435,23 @@
    "onto": "2026-11-21"
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-01T22:28:04Z",
+   "pushed_at": "2026-12-02T11:33:27Z",
    "langs": {
     "ko": "2026-12-01"
    },
    "onto": null
   },
   "character_x_ai_classify": {
-   "pushed_at": "2026-12-01T22:28:00Z",
+   "pushed_at": "2026-12-02T11:33:25Z",
    "langs": {
     "ko": "2026-12-02"
    },
    "onto": "2026-12-02"
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-01T22:28:02Z",
+   "pushed_at": "2026-12-02T15:01:01Z",
    "langs": {
-    "ko": "2026-12-01"
+    "ko": "2026-12-03"
    },
    "onto": null
   },
