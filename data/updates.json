@@ -8,6 +8,22 @@
  },
  "log": [
   {
+   "date": "2026-12-02",
+   "repo": "generative-ai-prompt-strategy",
+   "kind": "update",
+   "title": "생성형 AI 활용 전략 · 목차",
+   "link": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+   "size": 4985717
+  },
+  {
+   "date": "2026-12-02",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 214834
+  },
+  {
    "date": "2026-12-01",
    "repo": "generative-ai-prompt-strategy",
    "kind": "update",
@@ -30,6 +46,14 @@
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
    "size": 238104
+  },
+  {
+   "date": "2026-12-01",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 66789
   },
   {
    "date": "2026-11-30",
@@ -3814,12 +3838,12 @@
    "size": 22259125
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-01T00:49:09Z",
-   "size": 9257711
+   "pushed_at": "2026-12-01T23:05:13Z",
+   "size": 9472545
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-11-30T14:42:02Z",
-   "size": 31561680
+   "pushed_at": "2026-12-01T09:05:30Z",
+   "size": 31628469
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-30T06:18:13Z",
@@ -4002,8 +4026,8 @@
    "size": 482166294
   },
   "generative-ai-prompt-strategy": {
-   "pushed_at": "2026-12-01T02:45:38Z",
-   "size": 161881403
+   "pushed_at": "2026-12-01T22:17:13Z",
+   "size": 166867120
   },
   "google-sheets-lab": {
    "pushed_at": "2026-11-30T06:30:06Z",
