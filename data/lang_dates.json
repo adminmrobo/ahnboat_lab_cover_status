@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 00:30 KST",
+ "updated": "2026-12-03 04:31 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -85,7 +85,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-02T03:51:40Z",
+   "pushed_at": "2026-12-02T18:11:01Z",
    "langs": {
     "ko": "2026-12-01",
     "en": "2026-12-01",
@@ -241,7 +241,7 @@
    "onto": "2026-11-29"
   },
   "ai_industry_lab": {
-   "pushed_at": "2026-12-01T10:57:48Z",
+   "pushed_at": "2026-12-02T17:29:19Z",
    "langs": {
     "ko": "2026-11-23"
    },
@@ -435,21 +435,21 @@
    "onto": "2026-11-21"
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-02T11:33:27Z",
+   "pushed_at": "2026-12-02T18:52:41Z",
    "langs": {
     "ko": "2026-12-01"
    },
    "onto": null
   },
   "character_x_ai_classify": {
-   "pushed_at": "2026-12-02T11:33:25Z",
+   "pushed_at": "2026-12-02T18:52:40Z",
    "langs": {
     "ko": "2026-12-02"
    },
-   "onto": "2026-12-02"
+   "onto": "2026-12-03"
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-02T15:01:01Z",
+   "pushed_at": "2026-12-02T18:52:37Z",
    "langs": {
     "ko": "2026-12-03"
    },
@@ -511,6 +511,13 @@
     "vi": "2026-11-30"
    },
    "onto": "2026-11-29"
+  },
+  "curved_space_lab": {
+   "pushed_at": "2026-12-02T18:18:31Z",
+   "langs": {
+    "ko": "2026-12-03"
+   },
+   "onto": "2026-12-03"
   },
   "data_base_design": {
    "pushed_at": "2026-11-30T06:24:18Z",
@@ -949,7 +956,7 @@
    "onto": "2026-11-30"
   },
   "g2b-bid-strategy": {
-   "pushed_at": "2026-12-01T09:47:15Z",
+   "pushed_at": "2026-12-02T16:27:33Z",
    "langs": {
     "ko": "2026-11-19"
    },
@@ -2059,6 +2066,13 @@
    },
    "onto": "2026-11-30"
   },
+  "Over_fitting_lab": {
+   "pushed_at": "2026-12-02T16:11:47Z",
+   "langs": {
+    "ko": "2026-12-03"
+   },
+   "onto": "2026-12-03"
+  },
   "pacing_problem_lab": {
    "pushed_at": "2026-11-30T06:41:53Z",
    "langs": {
@@ -2254,6 +2268,13 @@
    },
    "onto": "2026-11-29"
   },
+  "sphere_tag_lab": {
+   "pushed_at": "2026-12-02T18:15:12Z",
+   "langs": {
+    "ko": "2026-12-03"
+   },
+   "onto": "2026-12-03"
+  },
   "statistics_note": {
    "pushed_at": "2026-11-30T06:44:18Z",
    "langs": {
@@ -2297,6 +2318,11 @@
     "vi": "2026-11-30"
    },
    "onto": "2026-11-29"
+  },
+  "stokes_theorem_lab": {
+   "pushed_at": "2026-12-02T15:53:33Z",
+   "langs": {},
+   "onto": null
   },
   "structure_first_drawing_lab_01": {
    "pushed_at": "2026-11-30T06:44:30Z",
