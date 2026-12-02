@@ -2431,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T03:51:40Z",
+  "pushed_at": "2026-12-02T18:11:01Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9472545
+  "size_bytes": 9509778
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -6149,7 +6149,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-01T10:57:48Z",
+  "pushed_at": "2026-12-02T17:29:19Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6213,7 +6213,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6445284
+  "size_bytes": 6455563
  },
  {
   "repo": "AI_Model_Review",
@@ -9773,7 +9773,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T11:33:27Z",
+  "pushed_at": "2026-12-02T18:52:41Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -9831,7 +9831,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 17854830
+  "size_bytes": 18496946
  },
  {
   "repo": "character_x_ai_classify",
@@ -9840,7 +9840,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_classify/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T11:33:25Z",
+  "pushed_at": "2026-12-02T18:52:40Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10165,7 +10165,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 73497090
+  "size_bytes": 73536584
  },
  {
   "repo": "character_x_ai_generate",
@@ -10174,7 +10174,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T15:01:01Z",
+  "pushed_at": "2026-12-02T18:52:37Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10183,7 +10183,352 @@
     "estimated": true
    },
    {
+    "path": "assets/img/g0/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g0/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g0/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g0/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g0/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g0/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
     "path": "assets/img/g0/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_p7.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g1/cover_track.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p7.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g2/cover_p8.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p7.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g3/cover_p8.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p7.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g4/cover_p8.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p6.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p7.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g5/cover_p8.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g6/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g7/cover_p5.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_p1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_p2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_p3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_p4.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/g8/cover_p5.webp",
     "role": "cover",
     "estimated": true
    }
@@ -10198,7 +10543,7 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 52,
+   "pages_total": 70,
    "pages_checked": 40,
    "kg_links": [],
    "export_links": [],
@@ -10211,7 +10556,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 52
+    "ko": 70
    },
    "partial": [],
    "complete": true,
@@ -10230,7 +10575,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 52
+    "ko": 70
    }
   },
   "skills": {
@@ -10243,7 +10588,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 28288857
+  "size_bytes": 98365852
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -11689,6 +12034,119 @@
   },
   "has_pages": true,
   "size_bytes": 16044109
+ },
+ {
+  "repo": "curved_space_lab",
+  "series_ko": "굽은 공간 연구실",
+  "title_ko": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+  "repo_url": "https://github.com/adminmrobo/curved_space_lab",
+  "pages_url": "https://adminmrobo.github.io/curved_space_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-02T18:18:31Z",
+  "has_manifest": true,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/curved_space_lab.jpg",
+  "site_desc": "조수 하루와 인턴 시아·모아가 지구의 무인도 세 곳에서 조난 신호를 보냅니다. 구조대가 위치·거리·최단 항로·곡률·펼친 지도·지구 위 평균·쌍곡 연락망을 차례로 풀며, 굽은 공간의 기하가 인공지능에 주는 이점을 체험합니다.",
+  "status": "ok",
+  "checked_at": "2026-12-03",
+  "site_title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 1,
+   "pages_total": 2,
+   "pages_checked": 2,
+   "kg_links": [
+    "https://adminmrobo.github.io/curved_space_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/curved_space_lab/index.html#export"
+   ],
+   "files": [
+    {
+     "path": "build/kg_0.json",
+     "url": "https://github.com/adminmrobo/curved_space_lab/blob/main/build/kg_0.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 2
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/curved_space_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 2
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer",
+     "version": "1.14",
+     "versions": [
+      "1.14"
+     ],
+     "pages": 2
+    },
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 2
+    },
+    {
+     "name": "ai-lab-extend",
+     "version": "",
+     "versions": [],
+     "pages": 2
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 2
+    }
+   ],
+   "main": "ai-lab-explainer 1.14",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 2,
+   "pages_checked": 2
+  },
+  "has_pages": false,
+  "size_bytes": 1927589
  },
  {
   "repo": "data_base_design",
@@ -21580,7 +22038,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-01T09:47:15Z",
+  "pushed_at": "2026-12-02T16:27:33Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -21638,7 +22096,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 60700837
+  "size_bytes": 61023087
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -41421,6 +41879,191 @@
   "size_bytes": 7395202
  },
  {
+  "repo": "Over_fitting_lab",
+  "series_ko": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+  "title_ko": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+  "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
+  "pages_url": "https://adminmrobo.github.io/Over_fitting_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-02T16:11:47Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/cover_index.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part1.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part1.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part2.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part2.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part3.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_part3.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_practice.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_practice.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_index.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_part1.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_part2.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_part3.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_practice.webp",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/thumb_index.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/thumb_part1.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/thumb_part2.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/thumb_part3.webp",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/thumb_practice.webp",
+    "role": "thumb",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/Over_fitting_lab.jpg",
+  "site_desc": "머신러닝을 처음 배우는 분을 위한 과적합·교차검증 해설 시리즈. 시아·모아·하루가 각자 \"최적화했다\"고 발표했다가 평가단(주판봇·X1·X2·X3)에게 재검토 판정을 받고, 박사와 초파리에게 위로받으며 왜 훈련 데이터에 지나치게 맞추면 안 되는지, 왜 여러 번 검증하는지 배웁니다.",
+  "status": "ok",
+  "checked_at": "2026-12-03",
+  "site_title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 3,
+   "pages_total": 5,
+   "pages_checked": 5,
+   "kg_links": [
+    "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#kg",
+    "https://adminmrobo.github.io/Over_fitting_lab/part2_moa.html#kg",
+    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#export",
+    "https://adminmrobo.github.io/Over_fitting_lab/part2_moa.html#export",
+    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 5
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/Over_fitting_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 5
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 5
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 5
+  },
+  "has_pages": false,
+  "size_bytes": 2523069
+ },
+ {
   "repo": "pacing_problem_lab",
   "series_ko": "페이싱 문제 연구실",
   "title_ko": "페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도",
@@ -46571,6 +47214,138 @@
   "size_bytes": 20903669
  },
  {
+  "repo": "sphere_tag_lab",
+  "series_ko": "구슬 행성 술래잡기",
+  "title_ko": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+  "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
+  "pages_url": "https://adminmrobo.github.io/sphere_tag_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-02T18:15:12Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "",
+    "role": "",
+    "id": "cover_01",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "og_cover",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "thumb_01",
+    "status": "ok"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/sphere_tag_lab.jpg",
+  "site_desc": "반지름 100 m의 작은 공 모양 행성에서 아홉 식구가 술래잡기를 합니다. 위도·경도로 자리를 정하고, 큰 원으로 거리를 재고, 세 사람의 거리로 숨은 사람을 찾고, 움직이는 도망자를 쫓으며 둥근 땅의 기하와 인공지능 계산의 쓸모를 익힙니다.",
+  "status": "ok",
+  "checked_at": "2026-12-03",
+  "site_title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 1,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [
+    "https://adminmrobo.github.io/sphere_tag_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/sphere_tag_lab/index.html#export"
+   ],
+   "files": [
+    {
+     "path": "build/kg_0.json",
+     "url": "https://github.com/adminmrobo/sphere_tag_lab/blob/main/build/kg_0.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/sphere_tag_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer",
+     "version": "1.14",
+     "versions": [
+      "1.14"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-extend",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
+   "main": "ai-lab-explainer 1.14",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 1,
+   "pages_checked": 1
+  },
+  "has_pages": true,
+  "size_bytes": 1964732
+ },
+ {
   "repo": "statistics_note",
   "series_ko": "우연의 과학통계학",
   "title_ko": "우연의 과학통계학",
@@ -48049,6 +48824,60 @@
   },
   "has_pages": true,
   "size_bytes": 23315675
+ },
+ {
+  "repo": "stokes_theorem_lab",
+  "series_ko": "stokes_theorem_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
+  "pages_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-02T15:53:33Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-03",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
  },
  {
   "repo": "structure_first_drawing_lab_01",

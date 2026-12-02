@@ -5111,6 +5111,30 @@
  ],
  "subs": [
   {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 · 규칙으로 그리는 캐릭터",
+   "desc": "작화 선생님과 박사에게 작법서의 규칙(Rule base)으로 배웁니다 — 구조·옷·얼굴·표정·머리·콘티·유머를 편마다 하나씩, 같은 캐릭터를 원리부터 다르게 그려 봅니다.",
+   "keywords": [
+    "Rule base",
+    "작법서 원리",
+    "구조 먼저"
+   ],
+   "image": "thumbs/cats/subs/character-design.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "2관 · AI로 그리는 캐릭터",
+   "desc": "박사·작화 선생님과 AI 원리로 배웁니다 — 비지도·지도·강화학습과 에이전트로 캐릭터를 가르고(분류편) 그려 냅니다(생성편).",
+   "keywords": [
+    "캐릭터 × 인공지능",
+    "분류편",
+    "생성편"
+   ],
+   "image": "thumbs/repos/drawing_lab_07.jpg"
+  },
+  {
    "cat": "LLM·추론 엔지니어링",
    "mid": "LLM 이해",
    "name": "AI에이젠트",
@@ -6333,30 +6357,6 @@
     "3D 지도"
    ],
    "image": "thumbs/cats/subs/probability-statistics--probability-distribution-dictionary.webp"
-  },
-  {
-   "cat": "AI 감각·생성",
-   "mid": "캐릭터 디자인",
-   "name": "1관 · 규칙으로 그리는 캐릭터",
-   "desc": "작화 선생님과 박사에게 작법서의 규칙(Rule base)으로 배웁니다 — 구조·옷·얼굴·표정·머리·콘티·유머를 편마다 하나씩, 같은 캐릭터를 원리부터 다르게 그려 봅니다.",
-   "keywords": [
-    "Rule base",
-    "작법서 원리",
-    "구조 먼저"
-   ],
-   "image": "thumbs/cats/subs/character-design.webp"
-  },
-  {
-   "cat": "AI 감각·생성",
-   "mid": "캐릭터 디자인",
-   "name": "2관 · AI로 그리는 캐릭터",
-   "desc": "박사·작화 선생님과 AI 원리로 배웁니다 — 비지도·지도·강화학습과 에이전트로 캐릭터를 가르고(분류편) 그려 냅니다(생성편).",
-   "keywords": [
-    "캐릭터 × 인공지능",
-    "분류편",
-    "생성편"
-   ],
-   "image": "thumbs/repos/drawing_lab_07.jpg"
   }
  ]
 }
