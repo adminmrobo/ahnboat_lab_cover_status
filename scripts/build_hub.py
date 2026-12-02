@@ -145,11 +145,28 @@ def apply_rules(obj, keys, rules, fields, pub_k=None):
             obj[mid_k] = ru.get("mid", "")
             obj[sub_k] = ru.get("sub", "")
             changed = True
+        elif ru.get("force"):  # 같은 대분류 안에서도 중분류·소분류를 규칙대로 맞춘다 (소분류 재편용)
+            for k, v in ((mid_k, ru.get("mid", "")), (sub_k, ru.get("sub", ""))):
+                if obj.get(k) != v:
+                    obj[k] = v
+                    changed = True
         if pub_k and ru.get("open") and (obj.get(pub_k) or "").strip() in ("", "검토"):
             obj[pub_k] = "Y"
             changed = True
         return changed
     return False
+
+
+def card_extras(obj, keys, rules):
+    """규칙에 적은 카드 라벨(labels)과 묶음 안 순서(order)를 카탈로그 항목에 붙인다 (관리표 hub.csv에는 쓰지 않음)."""
+    for ru in rules:
+        if not any(k and re.search(ru["pattern"], k, re.I) for k in keys):
+            continue
+        if ru.get("labels"):
+            obj["labels"] = list(ru["labels"])
+        if isinstance(ru.get("order"), int):
+            obj["order"] = ru["order"]
+        return
 
 
 def rename_mid(obj, renames, fields):
@@ -347,6 +364,7 @@ def main():
     for it in items:
         migrate(it, {it["repo"], it["title"]}, MOVES, item_fields)
         apply_rules(it, [it["repo"], it["title"]], RULES, item_fields[:3])
+        card_extras(it, [it["repo"], it["title"]], RULES)
         rename_mid(it, RENAMES, item_fields[:3])
     # 카드 다듬기: 깨진 글자(&#x27; 등) · 빈 소개 · 빈/없는 그림 보완 (scripts/catalog_polish.py, data/catalog_fill.json)
     import sys as _s0
@@ -390,6 +408,8 @@ def main():
 
     def public_item(it):
         o = {k: it[k] for k in keep}
+        if it.get("labels"):
+            o["labels"] = it["labels"]
         if it.get("article"):
             o["article"] = it["article"]
         if it.get("lecture") == "Y":

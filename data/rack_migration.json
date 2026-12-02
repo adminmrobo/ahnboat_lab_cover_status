@@ -282,6 +282,215 @@
  "_규칙": "rules는 상시 규칙(2026-11-21 주인장 지시: 좌표(space)·벡터·라그랑지안·해밀토니안은 모두 RACK 05 경제·수학·최적화). 저장소 이름이나 제목이 pattern(정규식, 대소문자 무시)에 맞으면 빌드할 때마다 대분류를 cat으로 맞춘다(이미 그 대분류면 중분류·소분류는 건드리지 않음). 공개대상여부가 '검토'이거나 비어 있으면 Y로 연다(N은 그대로 둠). 위에서부터 처음 맞는 규칙 하나만 쓴다.",
  "rules": [
   {
+   "pattern": "^adminmrobo-structure_first_drawing_lab$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "구조"
+   ],
+   "order": 1
+  },
+  {
+   "pattern": "^structure_first_drawing_lab_01$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "옷"
+   ],
+   "order": 2
+  },
+  {
+   "pattern": "^structure_first_drawing_lab_02$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "옷"
+   ],
+   "order": 3
+  },
+  {
+   "pattern": "^drawing_lab_03$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "얼굴"
+   ],
+   "order": 4
+  },
+  {
+   "pattern": "^drawing_lab_04$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "얼굴"
+   ],
+   "order": 5
+  },
+  {
+   "pattern": "^drawing_lab_01$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "표정"
+   ],
+   "order": 6
+  },
+  {
+   "pattern": "^drawing_lab_06$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "표정"
+   ],
+   "order": 7
+  },
+  {
+   "pattern": "^drawing_lab_08$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "표정"
+   ],
+   "order": 8
+  },
+  {
+   "pattern": "^drawing_lab_02$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "머리"
+   ],
+   "order": 9
+  },
+  {
+   "pattern": "^drawing_lab_09$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "머리",
+    "AI 맛보기"
+   ],
+   "order": 10
+  },
+  {
+   "pattern": "^drawing_lab_05$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "콘티"
+   ],
+   "order": 11
+  },
+  {
+   "pattern": "^drawing_lab_fun$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "유머"
+   ],
+   "order": 12
+  },
+  {
+   "pattern": "^drawing_lab_fun_02$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "유머",
+    "AI 맛보기"
+   ],
+   "order": 13
+  },
+  {
+   "pattern": "^character_x_ai$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "시리즈 목차"
+   ],
+   "order": 14
+  },
+  {
+   "pattern": "^drawing_lab_07$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "생성",
+    "비지도"
+   ],
+   "order": 15
+  },
+  {
+   "pattern": "^character_x_ai_classify$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "분류",
+    "RULE BASE → 자기개선"
+   ],
+   "order": 16
+  },
+  {
+   "pattern": "^character_x_ai_generate$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "생성",
+    "특별편"
+   ],
+   "order": 17
+  },
+  {
    "pattern": "^ai_crime_lab$",
    "cat": "인공지능 응용",
    "mid": "이상탐지·보안",
@@ -341,5 +550,6 @@
    "from": "좌표·벡터 공간",
    "to": "좌표 공간(space)"
   }
- ]
+ ],
+ "_규칙_캐릭터디자인": "캐릭터 디자인(랙 03) 소분류는 두 묶음(1관 규칙·2관 AI)만 쓴다. force=같은 대분류여도 소분류를 맞춤, labels=카드 라벨, order=묶음 안 순서. 새 편은 이 목록 맨 앞쪽 규칙에 한 줄 더한다. 규칙은 위에서부터 처음 맞는 것 하나만 쓰므로 이 규칙들이 좌표 규칙보다 앞에 있어야 한다."
 }

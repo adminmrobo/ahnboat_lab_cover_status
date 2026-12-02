@@ -52,6 +52,7 @@ h2.sec{margin:0 0 4px;font-size:clamp(20px,3vw,26px)}
 .tile .n{margin-top:auto;font-size:13px;color:var(--ink)}
 .tile .n b{font-family:var(--mono);font-size:15px}
 .subs{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.card .labels{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 6px}.card .labels span{font-size:11.5px;font-weight:600;line-height:1.6;padding:0 8px;border-radius:999px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);border:1px solid color-mix(in srgb,var(--c) 35%,#fff)}
 .subs span{font-size:12px;color:var(--muted);border:1px solid var(--rule);border-radius:6px;padding:0 6px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:14px;overflow:hidden;min-width:0;box-shadow:var(--shadow)}
@@ -352,6 +353,7 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
     else th.appendChild(el('span','ph',T(S(i))));
     k.appendChild(th);
     var b=el('div','cbody');
+    if(i.labels&&i.labels.length){var lb=el('div','labels');i.labels.forEach(function(x){lb.appendChild(el('span','',T(x)));});b.appendChild(lb);}  /* 카드 라벨(rack_migration.json rules → labels) */
     b.appendChild(el('h3','',T(i.title)));
     if(i.summary)b.appendChild(el('p','',T(i.summary)));
     if(i.series&&i.series.chapters&&i.series.chapters.length){  /* 시리즈물: 공개된 챕터만 소개 */
