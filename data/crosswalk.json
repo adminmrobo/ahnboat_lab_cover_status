@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 125,
+"count": 131,
 "items": [
 {
 "node": "lab:concept/autoregressive",
@@ -586,6 +586,18 @@
 ]
 },
 {
+"node": "lab:concept/q-learning",
+"ko": "Q러닝",
+"topics": [
+"lab:topic/q-learning"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w13_reinforcement_learning.html"
+]
+},
+{
 "node": "lab:concept/quantization",
 "ko": "양자화",
 "topics": [
@@ -1086,8 +1098,19 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"Data_visuialization_lecture_lab/w11_smartcity-logistics.html",
-"Data_visuialization_lecture_lab/w13_qwen-prompt-chain-lab.html"
+"Data_visuialization_lecture_lab/w11_smartcity-logistics.html"
+]
+},
+{
+"node": "lab:term/bayes-theorem",
+"ko": "베이즈 정리",
+"topics": [
+"lab:topic/bayes-theorem"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w14_bayesian_and_language_models.html"
 ]
 },
 {
@@ -1117,6 +1140,18 @@
 ]
 },
 {
+"node": "lab:term/conditional-probability",
+"ko": "조건부 확률",
+"topics": [
+"lab:topic/conditional-probability"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w14_bayesian_and_language_models.html"
+]
+},
+{
 "node": "lab:term/connectome",
 "ko": "커넥톰",
 "topics": [
@@ -1128,6 +1163,18 @@
 "neural_network_atlas/1_neural_network_atlas_chart.html",
 "neural_network_atlas/2_neural_network_atlas_after.html",
 "neural_network_atlas/3_fruitfly_robot_rules.html"
+]
+},
+{
+"node": "lab:term/credible-interval",
+"ko": "95% 구간",
+"topics": [
+"lab:topic/credible-interval"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w14_bayesian_and_language_models.html"
 ]
 },
 {
@@ -1315,6 +1362,18 @@
 ]
 },
 {
+"node": "lab:term/naive-bayes",
+"ko": "나이브 베이즈",
+"topics": [
+"lab:topic/naive-bayes"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"python_machine_learning_lab/w14_bayesian_and_language_models.html"
+]
+},
+{
 "node": "lab:term/p-value",
 "ko": "p값",
 "topics": [
@@ -1335,7 +1394,8 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html"
+"ai-nlp-data-analysis/06-2_vector_visualization.html",
+"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
 ]
 },
 {
@@ -1372,7 +1432,20 @@
 "confidence": "low",
 "pages": [
 "ai-nlp-data-analysis/06-2_vector_visualization.html",
-"cnn_face_game_lab/index.html"
+"cnn_face_game_lab/index.html",
+"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
+]
+},
+{
+"node": "lab:term/q-learning",
+"ko": "Q러닝",
+"topics": [
+"lab:topic/q-learning"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w13_reinforcement_learning.html"
 ]
 },
 {
@@ -1385,18 +1458,6 @@
 "confidence": "mid",
 "pages": [
 "python_machine_learning_lab/w11_fish_trees_forest_gradient.html"
-]
-},
-{
-"node": "lab:term/reproducibility",
-"ko": "재현성",
-"topics": [
-"lab:topic/reproducibility"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"Data_visuialization_lecture_lab/w13_qwen-prompt-chain-lab.html"
 ]
 },
 {
@@ -1413,6 +1474,19 @@
 ]
 },
 {
+"node": "lab:term/reward",
+"ko": "보상",
+"topics": [
+"lab:topic/compensation",
+"lab:topic/reward"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"python_machine_learning_lab/w13_reinforcement_learning.html"
+]
+},
+{
 "node": "lab:term/rlhf",
 "ko": "사람 피드백 강화학습",
 "topics": [
@@ -1422,7 +1496,8 @@
 "confidence": "mid",
 "pages": [
 "agentic_ai_crash_guide/index.html",
-"ai-nlp-data-analysis/08-1_seq2seq_limits.html"
+"ai-nlp-data-analysis/08-1_seq2seq_limits.html",
+"python_machine_learning_lab/w13_reinforcement_learning.html"
 ]
 },
 {
@@ -1494,7 +1569,8 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"python_machine_learning_lab/w01_ai_model_overview.html"
+"python_machine_learning_lab/w01_ai_model_overview.html",
+"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
 ]
 },
 {
