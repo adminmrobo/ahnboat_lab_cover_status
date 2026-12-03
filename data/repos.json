@@ -2652,7 +2652,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T02:25:22Z",
+  "pushed_at": "2026-12-03T11:46:53Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2773,7 +2773,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 32074044
+  "size_bytes": 39807870
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -9773,7 +9773,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T04:41:58Z",
+  "pushed_at": "2026-12-03T09:14:11Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -9911,7 +9911,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 19121416
+  "size_bytes": 19123267
  },
  {
   "repo": "character_x_ai_classify",
@@ -9920,7 +9920,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_classify/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T04:42:25Z",
+  "pushed_at": "2026-12-03T11:04:17Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10184,7 +10184,7 @@
   "ontology": {
    "status": "full",
    "pages_with_kg": 18,
-   "pages_total": 38,
+   "pages_total": 39,
    "pages_checked": 18,
    "kg_links": [
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/index.html#kg",
@@ -10266,7 +10266,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 38,
+    "ko": 39,
     "en": 24,
     "zh": 24,
     "ja": 24,
@@ -10324,7 +10324,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 38,
+    "ko": 39,
     "en": 24,
     "zh": 24,
     "ja": 24,
@@ -10350,7 +10350,7 @@
    "pages_checked": 18
   },
   "has_pages": true,
-  "size_bytes": 87535234
+  "size_bytes": 88105250
  },
  {
   "repo": "character_x_ai_generate",
@@ -10359,7 +10359,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T04:42:52Z",
+  "pushed_at": "2026-12-03T11:54:53Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10728,7 +10728,7 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 13,
-   "pages_total": 58,
+   "pages_total": 59,
    "pages_checked": 16,
    "kg_links": [
     "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#kg",
@@ -10800,7 +10800,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 58,
+    "ko": 59,
     "en": 37,
     "zh": 37,
     "ja": 37,
@@ -10858,7 +10858,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 58,
+    "ko": 59,
     "en": 37,
     "zh": 37,
     "ja": 37,
@@ -10884,7 +10884,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 116827200
+  "size_bytes": 117639322
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -20140,7 +20140,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T05:06:52Z",
+  "pushed_at": "2026-12-03T09:13:36Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -20153,8 +20153,8 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 5,
-   "pages_checked": 5,
+   "pages_total": 6,
+   "pages_checked": 6,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -20166,7 +20166,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 5
+    "ko": 6
    },
    "partial": [],
    "complete": true,
@@ -20185,7 +20185,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 5
+    "ko": 6
    }
   },
   "skills": {
@@ -20195,10 +20195,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 5
+   "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 36651877
+  "size_bytes": 36717049
  },
  {
   "repo": "economics_lab",
@@ -37413,6 +37413,305 @@
   },
   "has_pages": true,
   "size_bytes": 16306522
+ },
+ {
+  "repo": "mrobo_legacy_01_kisa",
+  "series_ko": "KISA 핀테크 API 3종",
+  "title_ko": "KISA 핀테크 API 3종",
+  "repo_url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa",
+  "pages_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-03T12:16:33Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": "(주)M-Robo가 2017·2019·2021년 KISA 핀테크 API 개발지원사업에서 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현한 서비스 모음",
+  "status": "unknown",
+  "checked_at": "2026-12-03",
+  "site_title": "KISA 핀테크 API 3종",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 3,
+   "pages_total": 7,
+   "pages_checked": 7,
+   "kg_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/index.html#kg"
+   ],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 7
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 7
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 4
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 7
+  },
+  "has_pages": false,
+  "size_bytes": 1468064
+ },
+ {
+  "repo": "mrobo_legacy_02_kca",
+  "series_ko": "M-Robo 레거시 02 · kca2020",
+  "title_ko": "M-Robo 레거시 02 · KCA",
+  "repo_url": "https://github.com/adminmrobo/mrobo_legacy_02_kca",
+  "pages_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-03T12:31:14Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "kca2020/assets/img/cover_00.webp",
+    "role": "cover",
+    "id": "cover_00",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "robo",
+     "fly",
+     "sia",
+     "moa"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "draft"
+   },
+   {
+    "path": "kca2020/assets/img/cover_01.webp",
+    "role": "cover",
+    "id": "cover_01",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "robo",
+     "fly"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "draft"
+   },
+   {
+    "path": "kca2020/assets/img/cover_02.webp",
+    "role": "cover",
+    "id": "cover_02",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "doc",
+     "robo",
+     "fly"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "draft"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/mrobo_legacy_02_kca.jpg",
+  "site_desc": null,
+  "status": "ok",
+  "checked_at": "2026-12-03",
+  "site_title": "kca2020 — 방송·미디어 지원사업 두 편",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 2,
+   "pages_total": 3,
+   "pages_checked": 3,
+   "kg_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 3
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.html"
+   },
+   "first_path": {
+    "ko": "kca2020/index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 3
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 3
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 3
+  },
+  "has_pages": false,
+  "size_bytes": 6389212
+ },
+ {
+  "repo": "mrobo_legacy_03_bigkinds",
+  "series_ko": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+  "title_ko": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+  "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
+  "pages_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-03T12:19:47Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": "(주)M-Robo가 2017년 한국언론진흥재단 뉴스 빅데이터 스타트업 지원사업에서 만든 서비스를 당시 소스코드를 바탕으로 다시 구현한 모음",
+  "status": "unknown",
+  "checked_at": "2026-12-03",
+  "site_title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 6,
+   "pages_total": 7,
+   "pages_checked": 7,
+   "kg_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/index.html#kg"
+   ],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 7
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 7
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 7
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 7
+  },
+  "has_pages": false,
+  "size_bytes": 2207607
  },
  {
   "repo": "my_article_00_Korean_stockmarket_volatility_study",

@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-03T02:25:22Z",
+  "pushed_at": "2026-12-03T11:46:53Z",
   "made": "2026-12-03"
  },
  "ahnboat_server_room_guards": {
@@ -185,17 +185,17 @@
  },
  "character_x_ai": {
   "src": "file:shared/refs/judges_ref.png",
-  "pushed_at": "2026-12-03T04:41:58Z",
+  "pushed_at": "2026-12-03T09:14:11Z",
   "made": "2026-12-03"
  },
  "character_x_ai_classify": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-03T04:42:25Z",
+  "pushed_at": "2026-12-03T11:04:17Z",
   "made": "2026-12-03"
  },
  "character_x_ai_generate": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-03T04:42:52Z",
+  "pushed_at": "2026-12-03T11:54:53Z",
   "made": "2026-12-03"
  },
  "classic_ml_overview_01_lab": {
@@ -370,7 +370,7 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-03T05:06:52Z",
+  "pushed_at": "2026-12-03T09:13:36Z",
   "made": "2026-12-03"
  },
  "economics_lab": {
@@ -745,6 +745,19 @@
   "src": "manifest:img/cover.jpg",
   "pushed_at": "2026-11-30T06:39:58Z",
   "made": "2026-11-30"
+ },
+ "mrobo_legacy_01_kisa": {
+  "src": null,
+  "pushed_at": "2026-12-03T12:16:33Z"
+ },
+ "mrobo_legacy_02_kca": {
+  "src": "manifest:kca2020/assets/img/cover_00.webp",
+  "pushed_at": "2026-12-03T12:31:14Z",
+  "made": "2026-12-03"
+ },
+ "mrobo_legacy_03_bigkinds": {
+  "src": null,
+  "pushed_at": "2026-12-03T12:19:47Z"
  },
  "my_article_00_Korean_stockmarket_volatility_study": {
   "src": "redraw:R076:img/cover.jpg",

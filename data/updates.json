@@ -13,7 +13,7 @@
    "kind": "new",
    "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_generate/",
-   "size": 116827200
+   "size": 117639322
   },
   {
    "date": "2026-12-03",
@@ -29,7 +29,7 @@
    "kind": "new",
    "title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_classify/",
-   "size": 87535234
+   "size": 88105250
   },
   {
    "date": "2026-12-03",
@@ -37,7 +37,7 @@
    "kind": "new",
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "link": "https://adminmrobo.github.io/character_x_ai/",
-   "size": 19121416
+   "size": 19123267
   },
   {
    "date": "2026-12-03",
@@ -54,6 +54,14 @@
    "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
    "link": "https://adminmrobo.github.io/curved_space_lab/",
    "size": 8329140
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 8114575
   },
   {
    "date": "2026-12-03",
@@ -78,14 +86,6 @@
    "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
    "link": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
    "size": 1769701
-  },
-  {
-   "date": "2026-12-03",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 380749
   },
   {
    "date": "2026-12-03",
@@ -3938,8 +3938,8 @@
    "size": 9610299
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-03T02:25:22Z",
-   "size": 32074044
+   "pushed_at": "2026-12-03T11:46:53Z",
+   "size": 39807870
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-30T06:18:13Z",
@@ -4014,16 +4014,16 @@
    "size": 24749251
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-03T04:41:58Z",
-   "size": 19121416
+   "pushed_at": "2026-12-03T09:14:11Z",
+   "size": 19123267
   },
   "character_x_ai_classify": {
-   "pushed_at": "2026-12-03T04:42:25Z",
-   "size": 87535234
+   "pushed_at": "2026-12-03T11:04:17Z",
+   "size": 88105250
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-03T04:42:52Z",
-   "size": 116827200
+   "pushed_at": "2026-12-03T11:54:53Z",
+   "size": 117639322
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-11-30T06:23:38Z",
