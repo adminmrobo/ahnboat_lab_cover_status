@@ -431,6 +431,30 @@
   "smart_factory_world": [
    "ai",
    "biz"
+  ],
+  "drawing_lab_07": [
+   "art"
+  ],
+  "drawing_lab_08": [
+   "art"
+  ],
+  "drawing_lab_09": [
+   "art"
+  ],
+  "character_x_ai": [
+   "art",
+   "genai",
+   "ml"
+  ],
+  "character_x_ai_classify": [
+   "art",
+   "genai",
+   "ml"
+  ],
+  "character_x_ai_generate": [
+   "art",
+   "genai",
+   "ml"
   ]
  },
  "redirect": {

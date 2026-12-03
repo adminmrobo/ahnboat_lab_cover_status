@@ -160,7 +160,12 @@ def topic_index(taxo):
     return topics, keys
 
 
+EN_FILL = {}
+
+
 def main():
+    global EN_FILL
+    EN_FILL = load(os.path.join(DATA, "i18n", "concept_en.json"), {}).get("map", {})
     ap = argparse.ArgumentParser()
     ap.add_argument("--repos-dir")
     ap.add_argument("--skill-dir", help="스킬 저장소 사본(없으면 GitHub에서 읽음)")
@@ -220,6 +225,7 @@ def main():
                 d = d.get("ko") if isinstance(d, dict) else d
                 e = nodes.get(n["id"])
                 if not e:
+                    en = en or EN_FILL.get(n["id"]) or EN_FILL.get(ko, "")   # 영어 이름 없는 개념은 data/i18n/concept_en.json 으로 채움
                     e = nodes[n["id"]] = {"id": n["id"], "t": n.get("type") or "Concept", "ko": ko, "en": en,
                                           "def": short(d, MAX_DEF), "p": [], "c": []}
                 elif not e["def"] and d:
