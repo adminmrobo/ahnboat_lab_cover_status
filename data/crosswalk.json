@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 120,
+"count": 125,
 "items": [
 {
 "node": "lab:concept/autoregressive",
@@ -216,6 +216,18 @@
 "confidence": "mid",
 "pages": [
 "generative-ai-prompt-strategy/01_how_genai_works.html"
+]
+},
+{
+"node": "lab:concept/genai-strategy-03-prompt-techniques/5",
+"ko": "사고 사슬(CoT)",
+"topics": [
+"lab:topic/chain-of-thought"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"generative-ai-prompt-strategy/03_prompt_techniques.html"
 ]
 },
 {
@@ -607,6 +619,54 @@
 "confidence": "mid",
 "pages": [
 "ai_rendering/1-4_mask_and_predict.html"
+]
+},
+{
+"node": "lab:concept/sm-w02-02",
+"ko": "컴퓨터는 숫자만 처리한다 — 토큰화",
+"topics": [
+"lab:topic/tokenization"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"smart_product/index.html"
+]
+},
+{
+"node": "lab:concept/sm-w02-09",
+"ko": "트랜스포머 — 읽는 쪽과 쓰는 쪽",
+"topics": [
+"lab:topic/transformer"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"smart_product/index.html"
+]
+},
+{
+"node": "lab:concept/sm-w03-04",
+"ko": "오늘은 어제를 닮는다 — 자기상관",
+"topics": [
+"lab:topic/autocorrelation"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"smart_product/index.html"
+]
+},
+{
+"node": "lab:concept/sm-w03-05",
+"ko": "평균과 흔들림이 변하는가 — 정상성",
+"topics": [
+"lab:topic/stationarity"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"smart_product/index.html"
 ]
 },
 {

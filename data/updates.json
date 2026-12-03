@@ -21,7 +21,7 @@
    "kind": "new",
    "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_generate/",
-   "size": 98365852
+   "size": 103844242
   },
   {
    "date": "2026-12-03",
@@ -29,7 +29,7 @@
    "kind": "new",
    "title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_classify/",
-   "size": 73536584
+   "size": 74014290
   },
   {
    "date": "2026-12-03",
@@ -37,7 +37,31 @@
    "kind": "new",
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "link": "https://adminmrobo.github.io/character_x_ai/",
-   "size": 18496946
+   "size": 18519482
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "curved_space_lab",
+   "kind": "new",
+   "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+   "link": "https://adminmrobo.github.io/curved_space_lab/",
+   "size": 8329140
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "Data_visuialization_lecture_lab",
+   "kind": "update",
+   "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+   "link": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
+   "size": 1769701
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 380749
   },
   {
    "date": "2026-12-03",
@@ -45,7 +69,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 37233
+   "size": 71449
   },
   {
    "date": "2026-12-02",
@@ -3786,8 +3810,8 @@
    "size": 84884792
   },
   "Data_visuialization_lecture_lab": {
-   "pushed_at": "2026-11-30T06:15:31Z",
-   "size": 61881676
+   "pushed_at": "2026-12-03T01:35:52Z",
+   "size": 63651377
   },
   "Distance-metrics-tutorial": {
    "pushed_at": "2026-11-30T06:15:34Z",
@@ -3886,12 +3910,12 @@
    "size": 22259125
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-02T18:11:01Z",
-   "size": 9509778
+   "pushed_at": "2026-12-02T19:45:15Z",
+   "size": 9543994
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-02T03:45:59Z",
-   "size": 31629217
+   "pushed_at": "2026-12-02T19:38:52Z",
+   "size": 32009966
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-30T06:18:13Z",
@@ -3966,16 +3990,16 @@
    "size": 24749251
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-02T18:52:41Z",
-   "size": 18496946
+   "pushed_at": "2026-12-03T01:31:25Z",
+   "size": 18519482
   },
   "character_x_ai_classify": {
-   "pushed_at": "2026-12-02T18:52:40Z",
-   "size": 73536584
+   "pushed_at": "2026-12-03T01:31:23Z",
+   "size": 74014290
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-02T18:52:37Z",
-   "size": 98365852
+   "pushed_at": "2026-12-03T01:31:20Z",
+   "size": 103844242
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-11-30T06:23:38Z",
@@ -3988,6 +4012,10 @@
   "covariant_chase_lab": {
    "pushed_at": "2026-11-30T06:23:52Z",
    "size": 16044109
+  },
+  "curved_space_lab": {
+   "pushed_at": "2026-12-03T00:57:02Z",
+   "size": 8329140
   },
   "data_base_design": {
    "pushed_at": "2026-11-30T06:24:18Z",
