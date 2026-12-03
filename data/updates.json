@@ -9,19 +9,19 @@
  "log": [
   {
    "date": "2026-12-03",
-   "repo": "drawing_lab_08",
-   "kind": "new",
-   "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로",
-   "link": "https://adminmrobo.github.io/drawing_lab_08/",
-   "size": 109783608
-  },
-  {
-   "date": "2026-12-03",
    "repo": "character_x_ai_generate",
    "kind": "new",
    "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_generate/",
-   "size": 103844242
+   "size": 116827200
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "drawing_lab_08",
+   "kind": "new",
+   "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로",
+   "link": "https://adminmrobo.github.io/drawing_lab_08/",
+   "size": 115054695
   },
   {
    "date": "2026-12-03",
@@ -29,7 +29,7 @@
    "kind": "new",
    "title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_classify/",
-   "size": 74014290
+   "size": 87535234
   },
   {
    "date": "2026-12-03",
@@ -37,7 +37,15 @@
    "kind": "new",
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "link": "https://adminmrobo.github.io/character_x_ai/",
-   "size": 18519482
+   "size": 19121416
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "generative-ai-prompt-strategy",
+   "kind": "update",
+   "title": "생성형 AI 활용 전략 · 목차",
+   "link": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+   "size": 19089720
   },
   {
    "date": "2026-12-03",
@@ -46,6 +54,22 @@
    "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
    "link": "https://adminmrobo.github.io/curved_space_lab/",
    "size": 8329140
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "drawing_lab_07",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터",
+   "link": "https://adminmrobo.github.io/drawing_lab_07/",
+   "size": 4384624
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "drawing_lab_09",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로",
+   "link": "https://adminmrobo.github.io/drawing_lab_09/",
+   "size": 3432805
   },
   {
    "date": "2026-12-03",
@@ -69,7 +93,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 71449
+   "size": 137754
   },
   {
    "date": "2026-12-02",
@@ -3910,11 +3934,11 @@
    "size": 22259125
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-02T19:45:15Z",
-   "size": 9543994
+   "pushed_at": "2026-12-03T02:56:41Z",
+   "size": 9610299
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-02T19:38:52Z",
+   "pushed_at": "2026-12-03T02:25:22Z",
    "size": 32074044
   },
   "ahnboat_server_room_guards": {
@@ -3990,16 +4014,16 @@
    "size": 24749251
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-03T01:31:25Z",
-   "size": 18519482
+   "pushed_at": "2026-12-03T04:41:58Z",
+   "size": 19121416
   },
   "character_x_ai_classify": {
-   "pushed_at": "2026-12-03T01:31:23Z",
-   "size": 74014290
+   "pushed_at": "2026-12-03T04:42:25Z",
+   "size": 87535234
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-03T01:31:20Z",
-   "size": 103844242
+   "pushed_at": "2026-12-03T04:42:52Z",
+   "size": 116827200
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-11-30T06:23:38Z",
@@ -4078,16 +4102,16 @@
    "size": 131018025
   },
   "drawing_lab_07": {
-   "pushed_at": "2026-11-30T01:56:56Z",
-   "size": 25484651
+   "pushed_at": "2026-12-03T04:42:58Z",
+   "size": 29869275
   },
   "drawing_lab_08": {
-   "pushed_at": "2026-11-30T17:41:32Z",
-   "size": 109783608
+   "pushed_at": "2026-12-03T04:43:07Z",
+   "size": 115054695
   },
   "drawing_lab_09": {
-   "pushed_at": "2026-12-01T01:04:14Z",
-   "size": 60081154
+   "pushed_at": "2026-12-03T04:43:12Z",
+   "size": 63513959
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-11-30T06:27:19Z",
@@ -4118,8 +4142,8 @@
    "size": 482166294
   },
   "generative-ai-prompt-strategy": {
-   "pushed_at": "2026-12-01T22:17:13Z",
-   "size": 166867120
+   "pushed_at": "2026-12-03T04:43:31Z",
+   "size": 185956840
   },
   "google-sheets-lab": {
    "pushed_at": "2026-11-30T06:30:06Z",
