@@ -126,14 +126,17 @@
    "cat": "공공 사업",
    "mid": "수행 사업",
    "name": "방송 및 미디어 지원사업",
-   "desc": "2020 스마트미디어 상용화(아이디어 구현)에서 2021 비대면 스타트업 육성사업(서비스 완성)으로 이어진 두 사업. 당시 소스코드를 바탕으로 다시 구현한 서비스를 페이지 안에서 바로 돌려 볼 수 있습니다.",
+   "desc": "2017 뉴스 빅데이터 스타트업 지원사업(빅카인즈로 배운 로봇기자), 2020 스마트미디어 상용화(아이디어 구현), 2021 비대면 스타트업 육성사업(서비스 완성)으로 이어진 사업들. 당시 소스코드를 바탕으로 다시 구현한 서비스를 페이지 안에서 바로 돌려 볼 수 있습니다.",
    "keywords": [
     "스마트미디어 상용화",
     "비대면 스타트업",
     "이미지 추천",
     "유해 이미지 차단",
     "카드뉴스",
-    "무인 뉴스"
+    "무인 뉴스",
+    "뉴스 빅데이터",
+    "빅카인즈",
+    "로봇저널리즘"
    ],
    "image": "thumbs/portfolio/kca2020_media.webp"
   }
@@ -278,7 +281,12 @@
    "thumb": "thumbs/cats/C09.webp",
    "button": "소개 보기",
    "note": "한국언론진흥재단",
-   "links": []
+   "links": [
+    {
+     "label": "빅카인즈 2017 콘텐츠",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/"
+    }
+   ]
   },
   {
    "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
@@ -366,6 +374,275 @@
     {
      "label": "GitHub",
      "url": "https://github.com/adminmrobo/mrobo_legacy_02_kca"
+    }
+   ]
+  },
+  {
+   "title": "뉴스 빅데이터 스타트업 지원사업 — 빅카인즈로 배운 로봇기자",
+   "summary": "한국언론진흥재단 빅카인즈의 증권 기사로 로봇기자를 가르친 2017년 사업. 정보 딜레마부터 뉴스봇 1·2·3차, 기자용 API, 그 뒤 이야기까지 다섯 편의 문서와 실제로 돌아가는 서비스(당시 소스코드를 바탕으로 다시 구현)",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#뉴스빅데이터스타트업",
+    "#한국언론진흥재단",
+    "#빅카인즈",
+    "#2017",
+    "#로봇저널리즘",
+    "#증권뉴스봇"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_hub.webp",
+   "button": "콘텐츠 열기",
+   "note": "한국언론진흥재단 · 2017",
+   "links": [
+    {
+     "label": "문서 다섯 편",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/#docs"
+    },
+    {
+     "label": "서비스 실행",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/#service"
+    },
+    {
+     "label": "원자료 처리",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/#privacy"
+    },
+    {
+     "label": "M-Robo",
+     "url": "https://www.m-robo.com/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds/tree/main/bigkinds2017"
+    }
+   ]
+  },
+  {
+   "title": "01 · 개인 투자자의 정보 딜레마",
+   "summary": "부족한 건 데이터가 아니라 정보와 지식. 믿을 만하면 어렵고 쉬우면 못 믿는 딜레마, 대형주에 몰린 기사와 중소형주가 필요한 독자의 미스매칭을 사람 기자 계산기로 확인",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#정보딜레마",
+    "#데이터정보지식",
+    "#중소형주",
+    "#미스매칭",
+    "#개인투자자"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_01_dilemma.webp",
+   "button": "콘텐츠 열기",
+   "note": "빅카인즈 2017 · 문제 정의",
+   "links": [
+    {
+     "label": "데이터·정보·지식",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/#layers"
+    },
+    {
+     "label": "정보 딜레마",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/#dilemma"
+    },
+    {
+     "label": "미스매칭",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/#mismatch"
+    },
+    {
+     "label": "계산해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/#demo"
+    }
+   ]
+  },
+  {
+   "title": "02 · 로봇기자의 선생님, 빅카인즈",
+   "summary": "예시 기사에서 자주 쓰는 항목·금액 단위·증감 낱말의 경계·제목 틀을 배우는 과정. 읽힌 기사 수를 바꾸면 로봇기자의 낱말 선택이 달라지는 것을 페이지 안에서 직접 확인",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#빅카인즈",
+    "#패턴학습",
+    "#코퍼스",
+    "#템플릿",
+    "#낱말경계"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_02_teacher.webp",
+   "button": "콘텐츠 열기",
+   "note": "빅카인즈 2017 · 학습",
+   "links": [
+    {
+     "label": "항목 순위",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#step-1"
+    },
+    {
+     "label": "단위",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#step-2"
+    },
+    {
+     "label": "낱말 경계",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#step-3"
+    },
+    {
+     "label": "제목 틀",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#step-4"
+    },
+    {
+     "label": "직접 해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#demo"
+    },
+    {
+     "label": "AI 판단",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/#ai-check"
+    }
+   ]
+  },
+  {
+   "title": "03 · 증권뉴스 봇 1·2·3차",
+   "summary": "같은 공시를 학습 전(문법·그래프 오류)·학습 중반(교정)·학습 뒤(실제 증권 기사 형식) 봇이 어떻게 쓰는지 나란히 비교. 지분율 공시 기사까지 페이지 안에서 실제로 동작",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#증권뉴스봇",
+    "#기업공시",
+    "#흑자전환",
+    "#퍼센트포인트",
+    "#그래프오류"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_03_newsbot.webp",
+   "button": "콘텐츠 열기",
+   "note": "빅카인즈 2017 · 서비스",
+   "links": [
+    {
+     "label": "1차 버전",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/#v1"
+    },
+    {
+     "label": "2차 버전",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/#v2"
+    },
+    {
+     "label": "3차 버전",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/#v3"
+    },
+    {
+     "label": "지분 기사",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/#stake"
+    },
+    {
+     "label": "직접 비교",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/#demo"
+    }
+   ]
+  },
+  {
+   "title": "04 · 기자를 위한 API — 큐레이션과 굿/배드 뉴스 판별",
+   "summary": "공시 한 건으로 기사 재료를 묶어 배달하는 데이터 큐레이션(기능 1)과, 시장 모형으로 공시 뒤 주가 움직임을 재 굿 뉴스·배드 뉴스를 가리는 판별(기능 2). API 서버와 명세 포함",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#데이터큐레이션",
+    "#사건연구",
+    "#시장모형",
+    "#비정상수익률",
+    "#기자용API"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_04_api.webp",
+   "button": "콘텐츠 열기",
+   "note": "빅카인즈 2017 · API",
+   "links": [
+    {
+     "label": "데이터 큐레이션",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/#curation"
+    },
+    {
+     "label": "굿/배드 판별",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/#goodbad"
+    },
+    {
+     "label": "직접 해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/#demo"
+    },
+    {
+     "label": "API 명세",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/#api"
+    },
+    {
+     "label": "실행 방법",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/#run"
+    }
+   ]
+  },
+  {
+   "title": "05 · 성과와 그 뒤 이야기, 그리고 M-Robo",
+   "summary": "2017년 성과(공공데이터 품질 사례 발표, 말레이시아 핀테크 로드쇼)와 챗봇 계획, 스톡봇·Money-Robo로 이어진 길. Money-Robo 소개 페이지를 출처로 밝힌 회사 소개와 www.m-robo.com 이동",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "labels": [
+    "#M-Robo",
+    "#스톡봇",
+    "#Money-Robo",
+    "#MakeDataTalk",
+    "#출처명시"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/bigkinds2017_05_mrobo.webp",
+   "button": "콘텐츠 열기",
+   "note": "빅카인즈 2017 · 그 뒤",
+   "links": [
+    {
+     "label": "2017 성과",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/#performance"
+    },
+    {
+     "label": "다음 계획",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/#future"
+    },
+    {
+     "label": "그 뒤 이야기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/#after"
+    },
+    {
+     "label": "M-Robo 소개",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/#mrobo"
+    },
+    {
+     "label": "출처",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/#source"
+    },
+    {
+     "label": "www.m-robo.com",
+     "url": "https://www.m-robo.com/"
     }
    ]
   },
