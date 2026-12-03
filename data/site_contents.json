@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03 06:35 KST",
+ "fetched_at": "2026-12-03 16:10 KST",
  "site": "https://ahnboat.xyz",
  "errors": [],
  "wordpress": {
@@ -2693,6 +2693,19 @@
     "vi"
    ],
    "summary": "울타리(제약)가 있는 최적화를 좌표평면과 미분으로 함께 보는 연구실 해설. 원 위의 x + y, 공장의 최적 노동·자본 투입점(λ = 한계비용), 회귀의 경사하강과 릿지, 라쏘가 이 방법으로 풀리지 않는 이유까지."
+  },
+  {
+   "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "공간",
+   "site_url": "https://adminmrobo.github.io/curved_space_lab/",
+   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "조수 하루와 인턴 시아·모아가 지구의 무인도 세 곳에서 조난 신호를 보냅니다. 구조대가 위치·거리·최단 항로·곡률·펼친 지도·지구 위 평균·쌍곡 연락망을 차례로 풀며, 굽은 공간의 기하가 인공지능에 주는 이점을 체험합니다."
   },
   {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
