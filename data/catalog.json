@@ -1982,7 +1982,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_08/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_08.jpg",
    "labels": [
@@ -2024,7 +2030,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_09/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_09.jpg",
    "labels": [
@@ -2116,7 +2128,13 @@
    "site_url": "https://adminmrobo.github.io/character_x_ai/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/character_x_ai.jpg",
    "labels": [
@@ -2134,7 +2152,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_07/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_07.jpg",
    "labels": [
@@ -2153,7 +2177,13 @@
    "site_url": "https://adminmrobo.github.io/character_x_ai_classify/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/character_x_ai_classify.jpg",
    "labels": [
@@ -2172,7 +2202,13 @@
    "site_url": "https://adminmrobo.github.io/character_x_ai_generate/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/character_x_ai_generate.jpg",
    "labels": [
@@ -4677,7 +4713,13 @@
    "site_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/generative-ai-prompt-strategy.jpg",
    "lecture": "Y"

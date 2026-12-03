@@ -88,8 +88,8 @@
 "confidence": "low",
 "pages": [
 "AI_for_cement_produce/cement_quality.html",
-"Fish_Market_Data_Machine_Learning/index.html",
-"ML_00_Algorithm-family-build_01/4-1_ml_family_map.html"
+"character_x_ai/index.html",
+"character_x_ai_classify/index.html"
 ]
 },
 {
@@ -113,9 +113,9 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"insurtech__case_classification_model_01/1_claim_question.html",
-"insurtech__case_classification_model_01/4_threshold_lab.html",
-"insurtech__case_classification_model_01/6_judge_app.html"
+"character_x_ai_classify/index.html",
+"character_x_ai_generate/index.html",
+"insurtech__case_classification_model_01/1_claim_question.html"
 ]
 },
 {
@@ -1113,7 +1113,7 @@
 "pages": [
 "ai-nlp-data-analysis/07-1_nlp_ai_models.html",
 "AI_image_classification/index.html",
-"python_machine_learning_lab/w02_classification_and_regression.html"
+"generative-ai-prompt-strategy/index.html"
 ]
 },
 {
