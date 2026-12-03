@@ -2431,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:11:01Z",
+  "pushed_at": "2026-12-02T19:45:15Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9509778
+  "size_bytes": 9543994
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2652,7 +2652,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T03:45:59Z",
+  "pushed_at": "2026-12-02T19:38:52Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2773,7 +2773,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 31629217
+  "size_bytes": 32009966
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -9773,7 +9773,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:52:41Z",
+  "pushed_at": "2026-12-03T01:31:25Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -9831,7 +9831,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 18496946
+  "size_bytes": 18519482
  },
  {
   "repo": "character_x_ai_classify",
@@ -9840,7 +9840,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_classify/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:52:40Z",
+  "pushed_at": "2026-12-03T01:31:23Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10103,9 +10103,9 @@
   "site_title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 7,
-   "pages_total": 50,
-   "pages_checked": 40,
+   "pages_with_kg": 11,
+   "pages_total": 38,
+   "pages_checked": 18,
    "kg_links": [
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p1.html#kg",
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p2.html#kg",
@@ -10113,7 +10113,11 @@
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p4.html#kg",
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p5.html#kg",
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p6.html#kg",
-    "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p7.html#kg"
+    "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p7.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/part1.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/part2.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/part1.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/part2.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p1.html#export",
@@ -10122,7 +10126,11 @@
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p4.html#export",
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p5.html#export",
     "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p6.html#export",
-    "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p7.html#export"
+    "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p7.html#export",
+    "https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/part1.html#export",
+    "https://adminmrobo.github.io/character_x_ai_classify/01_unsupervised/part2.html#export",
+    "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/part1.html#export",
+    "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/part2.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -10133,7 +10141,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 50
+    "ko": 38
    },
    "partial": [],
    "complete": true,
@@ -10152,7 +10160,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 50
+    "ko": 38
    }
   },
   "skills": {
@@ -10162,10 +10170,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 40
+   "pages_checked": 18
   },
   "has_pages": true,
-  "size_bytes": 73536584
+  "size_bytes": 74014290
  },
  {
   "repo": "character_x_ai_generate",
@@ -10174,7 +10182,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:52:37Z",
+  "pushed_at": "2026-12-03T01:31:20Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10541,12 +10549,26 @@
   "checked_at": "2026-12-03",
   "site_title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 70,
-   "pages_checked": 40,
-   "kg_links": [],
-   "export_links": [],
+   "status": "partial",
+   "pages_with_kg": 6,
+   "pages_total": 58,
+   "pages_checked": 16,
+   "kg_links": [
+    "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part1.html#kg",
+    "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part2.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#export",
+    "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#export",
+    "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#export",
+    "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#export",
+    "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part1.html#export",
+    "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part2.html#export"
+   ],
    "files": [],
    "by_lang": {}
   },
@@ -10556,7 +10578,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 70
+    "ko": 58
    },
    "partial": [],
    "complete": true,
@@ -10575,7 +10597,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 70
+    "ko": 58
    }
   },
   "skills": {
@@ -10585,10 +10607,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 40
+   "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 98365852
+  "size_bytes": 103844242
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -12042,7 +12064,7 @@
   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
   "pages_url": "https://adminmrobo.github.io/curved_space_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:18:31Z",
+  "pushed_at": "2026-12-03T00:57:02Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -12145,8 +12167,8 @@
    "px_fix": 2,
    "pages_checked": 2
   },
-  "has_pages": false,
-  "size_bytes": 1927589
+  "has_pages": true,
+  "size_bytes": 8329140
  },
  {
   "repo": "data_base_design",
@@ -15714,7 +15736,7 @@
   "repo_url": "https://github.com/adminmrobo/Data_visuialization_lecture_lab",
   "pages_url": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:15:31Z",
+  "pushed_at": "2026-12-03T01:35:52Z",
   "has_manifest": true,
   "covers": [
    {
@@ -15950,7 +15972,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 61881676
+  "size_bytes": 63651377
  },
  {
   "repo": "database_01of04",
@@ -19637,7 +19659,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-12-01T02:52:36Z",
+  "pushed_at": "2026-12-03T01:19:12Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -19695,7 +19717,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 34117523
+  "size_bytes": 37111576
  },
  {
   "repo": "economics_lab",
@@ -41885,7 +41907,7 @@
   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
   "pages_url": "https://adminmrobo.github.io/Over_fitting_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T16:11:47Z",
+  "pushed_at": "2026-12-03T01:00:02Z",
   "has_manifest": false,
   "covers": [
    {
@@ -42060,8 +42082,8 @@
    "px_fix": 0,
    "pages_checked": 5
   },
-  "has_pages": false,
-  "size_bytes": 2523069
+  "has_pages": true,
+  "size_bytes": 15727010
  },
  {
   "repo": "pacing_problem_lab",
@@ -47220,7 +47242,7 @@
   "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
   "pages_url": "https://adminmrobo.github.io/sphere_tag_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T18:15:12Z",
+  "pushed_at": "2026-12-03T01:25:25Z",
   "has_manifest": true,
   "covers": [
    {
@@ -47239,6 +47261,167 @@
     "path": "",
     "role": "",
     "id": "thumb_01",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "map_overview",
+    "size": "1200x675",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "duel_wide",
+    "size": "1200x675",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_prologue",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv1",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv2",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv3",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv4",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv5",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_lv6",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_practice",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv1",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv2",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv3",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv4",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv5",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "coord_lv6",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "track_pure",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "track_lead",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "track_equal",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "track_zigzag",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "lab_intro",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "lab_success",
+    "size": "1200x800",
+    "status": "ok"
+   },
+   {
+    "path": "",
+    "role": "",
+    "id": "scene_outro",
+    "size": "1200x800",
     "status": "ok"
    }
   ],
@@ -47343,7 +47526,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 1964732
+  "size_bytes": 6029195
  },
  {
   "repo": "statistics_note",
@@ -48827,57 +49010,134 @@
  },
  {
   "repo": "stokes_theorem_lab",
-  "series_ko": "stokes_theorem_lab",
-  "title_ko": null,
+  "series_ko": "스토크스 정리 연구실",
+  "title_ko": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
   "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
   "pages_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-02T15:53:33Z",
-  "has_manifest": false,
+  "pushed_at": "2026-12-03T01:39:24Z",
+  "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
-  "site_desc": null,
-  "status": "unknown",
+  "thumb": "thumbs/repos/stokes_theorem_lab.jpg",
+  "site_desc": "연구실 식구들이 테마파크 \"하이퍼 파라미터\"의 안전 점검을 맡았습니다. 안쪽을 다 재는 팀과 테두리만 도는 팀의 숫자가 늘 같은 이유 — 스토크스 정리를 13개 놀이기구와 하루 따라 하기 3차원 실습으로 배웁니다.",
+  "status": "ok",
   "checked_at": "2026-12-03",
-  "site_title": null,
+  "site_title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 0,
-   "pages_checked": 0,
-   "kg_links": [],
-   "export_links": [],
-   "files": [],
+   "status": "full",
+   "pages_with_kg": 4,
+   "pages_total": 4,
+   "pages_checked": 4,
+   "kg_links": [
+    "https://adminmrobo.github.io/stokes_theorem_lab/index.html#kg",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#kg",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#kg",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part3.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/stokes_theorem_lab/index.html#export",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#export",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#export",
+    "https://adminmrobo.github.io/stokes_theorem_lab/part3.html#export"
+   ],
+   "files": [
+    {
+     "path": "build/kg_index.json",
+     "url": "https://github.com/adminmrobo/stokes_theorem_lab/blob/main/build/kg_index.json"
+    },
+    {
+     "path": "build/kg_part1.json",
+     "url": "https://github.com/adminmrobo/stokes_theorem_lab/blob/main/build/kg_part1.json"
+    },
+    {
+     "path": "build/kg_part2.json",
+     "url": "https://github.com/adminmrobo/stokes_theorem_lab/blob/main/build/kg_part2.json"
+    },
+    {
+     "path": "build/kg_part3.json",
+     "url": "https://github.com/adminmrobo/stokes_theorem_lab/blob/main/build/kg_part3.json"
+    }
+   ],
    "by_lang": {}
   },
   "i18n": {
-   "langs": [],
-   "count": 0,
-   "pages": {},
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 4
+   },
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {},
-   "first_path": {}
+   "links": {
+    "ko": "https://adminmrobo.github.io/stokes_theorem_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
   },
   "languages": {
-   "codes": [],
-   "count": 0,
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
    "complete": true,
-   "pages_by_lang": {}
+   "pages_by_lang": {
+    "ko": 4
+   }
   },
   "skills": {
-   "items": [],
-   "main": "",
+   "items": [
+    {
+     "name": "ai-lab-explainer",
+     "version": "1.14",
+     "versions": [
+      "1.14"
+     ],
+     "pages": 4
+    },
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 4
+    },
+    {
+     "name": "ai-lab-extend",
+     "version": "",
+     "versions": [],
+     "pages": 4
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 4
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 4
+    }
+   ],
+   "main": "ai-lab-explainer 1.14",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 0,
-   "px_fix": 0,
-   "pages_checked": 0
+   "explicit": true,
+   "retrofit": 4,
+   "px_fix": 4,
+   "pages_checked": 4
   },
-  "has_pages": false
+  "has_pages": true,
+  "size_bytes": 12214574
  },
  {
   "repo": "structure_first_drawing_lab_01",

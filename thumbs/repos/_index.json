@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-02T18:11:01Z"
+  "pushed_at": "2026-12-02T19:45:15Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-02T03:45:59Z",
+  "pushed_at": "2026-12-02T19:38:52Z",
   "made": "2026-12-03"
  },
  "ahnboat_server_room_guards": {
@@ -185,17 +185,17 @@
  },
  "character_x_ai": {
   "src": "file:shared/refs/judges_ref.png",
-  "pushed_at": "2026-12-02T18:52:41Z",
+  "pushed_at": "2026-12-03T01:31:25Z",
   "made": "2026-12-03"
  },
  "character_x_ai_classify": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-02T18:52:40Z",
+  "pushed_at": "2026-12-03T01:31:23Z",
   "made": "2026-12-03"
  },
  "character_x_ai_generate": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-02T18:52:37Z",
+  "pushed_at": "2026-12-03T01:31:20Z",
   "made": "2026-12-03"
  },
  "classic_ml_overview_01_lab": {
@@ -222,8 +222,8 @@
   "made": "2026-11-30"
  },
  "curved_space_lab": {
-  "src": "name:img/og_cover.png",
-  "pushed_at": "2026-12-02T18:18:31Z",
+  "src": "name:img/cover_01.webp",
+  "pushed_at": "2026-12-03T00:57:02Z",
   "made": "2026-12-03"
  },
  "data_base_design": {
@@ -272,8 +272,8 @@
  },
  "Data_visuialization_lecture_lab": {
   "src": "manifest:assets/img/cover_00.webp",
-  "pushed_at": "2026-11-30T06:15:31Z",
-  "made": "2026-11-30"
+  "pushed_at": "2026-12-03T01:35:52Z",
+  "made": "2026-12-03"
  },
  "database_01of04": {
   "src": null,
@@ -370,8 +370,8 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-01T02:52:36Z",
-  "made": "2026-12-01"
+  "pushed_at": "2026-12-03T01:19:12Z",
+  "made": "2026-12-03"
  },
  "economics_lab": {
   "src": null,
@@ -858,7 +858,7 @@
  },
  "Over_fitting_lab": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-12-02T16:11:47Z",
+  "pushed_at": "2026-12-03T01:00:02Z",
   "made": "2026-12-03"
  },
  "pacing_problem_lab": {
@@ -937,7 +937,7 @@
  },
  "sphere_tag_lab": {
   "src": "name:img/cover_01.webp",
-  "pushed_at": "2026-12-02T18:15:12Z",
+  "pushed_at": "2026-12-03T01:25:25Z",
   "made": "2026-12-03"
  },
  "statistics_note": {
@@ -959,8 +959,9 @@
   "made": "2026-11-30"
  },
  "stokes_theorem_lab": {
-  "src": null,
-  "pushed_at": "2026-12-02T15:53:33Z"
+  "src": "name:img/cover_index.webp",
+  "pushed_at": "2026-12-03T01:39:24Z",
+  "made": "2026-12-03"
  },
  "structure_first_drawing_lab_01": {
   "src": "manifest:assets/img/cover_index.webp",

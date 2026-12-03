@@ -394,6 +394,19 @@
   },
   {
    "cat": "경제·수학·최적화",
+   "name": "좌표 공간(space)",
+   "id": "C05-O4",
+   "desc": "유클리드·힐베르트·민코프스키 공간을 연구실의 방으로 꾸며, 좌표 위에서 거리와 각도가 무엇인지 직접 재 봅니다.",
+   "keywords": [
+    "유클리드 공간",
+    "힐베르트 공간",
+    "민코프스키 시공간",
+    "좌표"
+   ],
+   "image": "thumbs/cats/C05-O4.webp"
+  },
+  {
+   "cat": "경제·수학·최적화",
    "name": "선형대수",
    "id": "C05-O5",
    "desc": "벡터와 ∇(나블라)로 화살표 하나가 미분·적분과 여러 현장을 어떻게 잇는지 봅니다.",
@@ -3426,6 +3439,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/lagrange_multiplier_lab.jpg"
+  },
+  {
+   "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+   "summary": "조수 하루와 인턴 시아·모아가 지구의 무인도 세 곳에서 조난 신호를 보냅니다. 구조대가 위치·거리·최단 항로·곡률·펼친 지도·지구 위 평균·쌍곡 연락망을 차례로 풀며, 굽은 공간의 기하가 인공지능에 주는 이점을 체험합니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "공간",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
+   "site_url": "https://adminmrobo.github.io/curved_space_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/curved_space_lab.jpg"
   },
   {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
