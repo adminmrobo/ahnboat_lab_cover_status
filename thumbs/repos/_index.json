@@ -72,8 +72,8 @@
  },
  "ai_crime_lab": {
   "src": "manifest:assets/covers/index.webp",
-  "pushed_at": "2026-11-30T06:19:58Z",
-  "made": "2026-11-30"
+  "pushed_at": "2026-12-03T12:36:42Z",
+  "made": "2026-12-03"
  },
  "ai_cube_lab": {
   "src": "manifest:img/og/og_index.webp",
@@ -195,7 +195,7 @@
  },
  "character_x_ai_generate": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-03T11:54:53Z",
+  "pushed_at": "2026-12-03T12:49:08Z",
   "made": "2026-12-03"
  },
  "classic_ml_overview_01_lab": {
@@ -757,7 +757,7 @@
  },
  "mrobo_legacy_03_bigkinds": {
   "src": null,
-  "pushed_at": "2026-12-03T12:19:47Z"
+  "pushed_at": "2026-12-03T12:41:43Z"
  },
  "my_article_00_Korean_stockmarket_volatility_study": {
   "src": "redraw:R076:img/cover.jpg",

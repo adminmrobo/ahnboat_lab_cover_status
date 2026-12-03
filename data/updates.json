@@ -13,7 +13,7 @@
    "kind": "new",
    "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
    "link": "https://adminmrobo.github.io/character_x_ai_generate/",
-   "size": 117639322
+   "size": 117728245
   },
   {
    "date": "2026-12-03",
@@ -94,6 +94,14 @@
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
    "size": 137754
+  },
+  {
+   "date": "2026-12-03",
+   "repo": "ai_crime_lab",
+   "kind": "update",
+   "title": "목차 · AI 범죄 연구실",
+   "link": "https://adminmrobo.github.io/ai_crime_lab/",
+   "size": 53
   },
   {
    "date": "2026-12-02",
@@ -3939,7 +3947,7 @@
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-03T11:46:53Z",
-   "size": 39807870
+   "size": 39807861
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-11-30T06:18:13Z",
@@ -3950,8 +3958,8 @@
    "size": 154890956
   },
   "ai_crime_lab": {
-   "pushed_at": "2026-11-30T06:19:58Z",
-   "size": 18241898
+   "pushed_at": "2026-12-03T12:36:42Z",
+   "size": 18241951
   },
   "ai_cube_lab": {
    "pushed_at": "2026-11-30T06:20:08Z",
@@ -4022,8 +4030,8 @@
    "size": 88105250
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-03T11:54:53Z",
-   "size": 117639322
+   "pushed_at": "2026-12-03T12:49:08Z",
+   "size": 117728245
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-11-30T06:23:38Z",

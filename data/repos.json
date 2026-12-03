@@ -2773,7 +2773,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 39807870
+  "size_bytes": 39807861
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3746,7 +3746,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_crime_lab",
   "pages_url": "https://adminmrobo.github.io/ai_crime_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:19:58Z",
+  "pushed_at": "2026-12-03T12:36:42Z",
   "has_manifest": true,
   "covers": [
    {
@@ -4286,7 +4286,7 @@
    "pages_checked": 21
   },
   "has_pages": true,
-  "size_bytes": 18241898
+  "size_bytes": 18241951
  },
  {
   "repo": "ai_cube_lab",
@@ -10359,7 +10359,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T11:54:53Z",
+  "pushed_at": "2026-12-03T12:49:08Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10884,7 +10884,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 117639322
+  "size_bytes": 117728245
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -37637,7 +37637,7 @@
   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
   "pages_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T12:19:47Z",
+  "pushed_at": "2026-12-03T12:41:43Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,

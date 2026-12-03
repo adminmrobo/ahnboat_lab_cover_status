@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:47 KST",
+ "updated": "2026-12-03 22:03 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -178,7 +178,7 @@
    "path": "assets/covers/index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-30T06:19:58Z",
+   "pushed_at": "2026-12-03T12:36:42Z",
    "declared": 2,
    "declared_low": 1,
    "grade": "ok"
@@ -438,7 +438,7 @@
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-12-03T11:54:53Z",
+   "pushed_at": "2026-12-03T12:49:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1608,7 +1608,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-03T12:19:47Z",
+   "pushed_at": "2026-12-03T12:41:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
