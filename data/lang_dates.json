@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 16:52 KST",
+ "updated": "2026-12-04 17:08 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -902,7 +902,7 @@
    "onto": "2026-11-29"
   },
   "drug-crime-social-cost": {
-   "pushed_at": "2026-12-03T09:13:36Z",
+   "pushed_at": "2026-12-04T07:32:47Z",
    "langs": {
     "ko": "2026-12-03"
    },
@@ -1797,7 +1797,7 @@
    "onto": "2026-11-29"
   },
   "ml_project_lab": {
-   "pushed_at": "2026-12-04T05:17:23Z",
+   "pushed_at": "2026-12-04T07:37:24Z",
    "langs": {
     "ko": "2026-12-04"
    },
