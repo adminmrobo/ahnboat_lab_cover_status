@@ -14,15 +14,17 @@
    "image": "thumbs/cats/C06-M3.webp"
   },
   {
-   "name": "특허",
-   "label": "PATENT",
+   "name": "지식재산권",
+   "label": "IP · PATENT",
    "color": "#a07d12",
-   "desc": "로봇저널리즘, 블록체인 모니터링, 폭염 예측 등 등록 특허입니다.",
+   "desc": "특허 등 지식재산권입니다. 특허 5건을 연구실 식구들의 만담과 움직이는 대시보드로 소개합니다.",
    "keywords": [
     "특허",
+    "지식재산권",
     "로봇저널리즘",
     "블록체인",
-    "폭염 예측"
+    "폭염 예측",
+    "이미지 추천"
    ],
    "image": "thumbs/cats/C10-M2.webp"
   },
@@ -87,6 +89,17 @@
     "자연어 처리"
    ],
    "image": ""
+  },
+  {
+   "cat": "지식재산권",
+   "name": "특허",
+   "desc": "단독 또는 (주)M-Robo 연구진 대표로 개발한 특허 5건(등록 2 · 공개 3)입니다.",
+   "keywords": [
+    "등록특허",
+    "공개특허",
+    "특허 연구실"
+   ],
+   "image": "thumbs/portfolio/patent_hub.webp"
   }
  ],
  "subs": [
@@ -157,6 +170,21 @@
     "오픈데이터 해커톤"
    ],
    "image": "thumbs/portfolio/heatwave2018.webp"
+  },
+  {
+   "cat": "지식재산권",
+   "mid": "특허",
+   "name": "특허 연구실",
+   "desc": "주판봇(큰소리)과 초파리 연구원(짚기)의 만담으로 특허 5건의 원리를 풀고, 특허마다 움직이는 대시보드로 실험해 봅니다.",
+   "keywords": [
+    "주식 기사 생성",
+    "암호화폐 분석 뉴스",
+    "블록체인 이상징후",
+    "폭염피해 예측",
+    "이미지 추천",
+    "로보 뉴스룸"
+   ],
+   "image": "thumbs/portfolio/patent_hub.webp"
   }
  ],
  "hero": {},
@@ -177,6 +205,236 @@
    "button": "사이트 열기",
    "note": "",
    "links": []
+  },
+  {
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "summary": "박사(안상선)가 단독으로, 또는 (주)M-Robo 연구진 대표로 개발한 특허 5건을 주판봇과 초파리 연구원의 만담과 움직이는 대시보드로 쉽게 소개. 특허 5건을 묶은 가상 제품 「로보 뉴스룸」 설계도까지",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#특허",
+    "#지식재산권",
+    "#로봇저널리즘",
+    "#블록체인",
+    "#폭염예측",
+    "#이미지추천"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/",
+   "link": "https://adminmrobo.github.io/patent_lab/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_hub.webp",
+   "button": "콘텐츠 열기",
+   "note": "특허 5건 · 등록 2 · 공개 3",
+   "links": [
+    {
+     "label": "01 주식 기사 생성",
+     "url": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/"
+    },
+    {
+     "label": "03 블록체인 이상징후",
+     "url": "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/"
+    },
+    {
+     "label": "06 로보 뉴스룸",
+     "url": "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab"
+    }
+   ]
+  },
+  {
+   "title": "01 · 주식 기사 생성 장치 및 방법",
+   "summary": "기사가 되는 공시, 버려지는 공시 — 명성 지수·이벤트 중요도·시장 파급력으로 어떤 공시가 기사가 되는지 고르는 장치",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#등록특허",
+    "#주식기사생성",
+    "#로봇저널리즘",
+    "#공시"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/",
+   "link": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_01.webp",
+   "button": "콘텐츠 열기",
+   "note": "등록특허 10-2135712 · 2020",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/01_stock_article_robot"
+    }
+   ]
+  },
+  {
+   "title": "02 · 로봇 저널리즘 암호화폐 분석 뉴스",
+   "summary": "뉴스 반응으로 코인의 흔들림을 읽다 — 봇 수집, 단순 빈도, N-gram 동시 출현으로 암호화폐 분석 뉴스를 만드는 서비스 시스템",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#공개특허",
+    "#암호화폐",
+    "#로봇저널리즘",
+    "#Ngram"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/02_crypto_robot_journalism/",
+   "link": "https://adminmrobo.github.io/patent_lab/02_crypto_robot_journalism/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_02.webp",
+   "button": "콘텐츠 열기",
+   "note": "공개특허 10-2019-0134874 · 2019",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/02_crypto_robot_journalism"
+    }
+   ]
+  },
+  {
+   "title": "03 · 블록체인 이상징후 탐지 시스템",
+   "summary": "블록체인 마을의 야간 경비원 — 노드 주소와 시간별 패턴, 임계값으로 블록체인 데이터의 이상징후를 잡아내는 시스템",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#등록특허",
+    "#블록체인",
+    "#이상징후탐지",
+    "#모니터링"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/",
+   "link": "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_03.webp",
+   "button": "콘텐츠 열기",
+   "note": "등록특허 10-2555652 · 2023",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/03_blockchain_anomaly"
+    }
+   ]
+  },
+  {
+   "title": "04 · 태양광 데이터 폭염피해 예측",
+   "summary": "햇빛 발전소가 알려 주는 폭염 — 지역 특징과 태양광 발전량 기반 폭염 강도로 폭염 피해를 예측하는 시스템 (공공 프로젝트 폭염 연구실과 이어짐)",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#공개특허",
+    "#폭염피해예측",
+    "#태양광데이터"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/",
+   "link": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_04.webp",
+   "button": "콘텐츠 열기",
+   "note": "공개특허 10-2020-0064428 · 2020",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/04_solar_heatwave"
+    },
+    {
+     "label": "폭염 연구실",
+     "url": "https://adminmrobo.github.io/heat_wave_lab/"
+    }
+   ]
+  },
+  {
+   "title": "05 · 이미지 추천 방법",
+   "summary": "\"수출 급감\"에 오르는 그래프는 안 돼요 — 기사 속 키워드와 방향성 단어를 읽어 맞는 이미지를 추천하는 방법",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#공개특허",
+    "#이미지추천",
+    "#방향성단어",
+    "#스마트미디어"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/05_image_recommend/",
+   "link": "https://adminmrobo.github.io/patent_lab/05_image_recommend/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_05.webp",
+   "button": "콘텐츠 열기",
+   "note": "공개특허 10-2022-0070170 · 2022",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/05_image_recommend"
+    }
+   ]
+  },
+  {
+   "title": "06 · 가상 제품 「로보 뉴스룸」 설계도",
+   "summary": "특허 다섯 건이 한 제품이 되면 — 특허 5건을 묶은 가상 서비스의 운영 대시보드와 설계도 세 장(시스템 구성도·특허 대응표·머신러닝/딥러닝 설계도)",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "labels": [
+    "#가상제품",
+    "#로보뉴스룸",
+    "#시스템구성도",
+    "#특허대응표"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/",
+   "link": "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/patent_06.webp",
+   "button": "콘텐츠 열기",
+   "note": "특별 무대 · 가상 제품",
+   "links": [
+    {
+     "label": "특허 연구실 목차",
+     "url": "https://adminmrobo.github.io/patent_lab/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/patent_lab/tree/main/06_virtual_product_robonewsroom"
+    }
+   ]
   },
   {
    "title": "AI 범죄와 자기 방어",
