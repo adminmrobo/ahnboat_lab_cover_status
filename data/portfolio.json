@@ -93,12 +93,15 @@
    "cat": "공공 사업",
    "mid": "수행 사업",
    "name": "핀테크 지원사업",
-   "desc": "한국인터넷진흥원 핀테크 API 개발지원사업을 총괄 PM으로 수행했습니다.",
+   "desc": "한국인터넷진흥원(KISA) 핀테크 API 개발지원사업에서 2017·2019·2021년에 만든 API 세 가지입니다. 당시 만들어진 소스코드를 바탕으로 다시 구현해, 카드마다 3줄 요약·큰 그림·직접 해 보기·API 명세·당시 기록으로 바로 들어갈 수 있습니다.",
    "keywords": [
     "핀테크",
-    "API"
+    "API",
+    "로봇저널리즘",
+    "암호화폐 데이터",
+    "분산원장"
    ],
-   "image": ""
+   "image": "thumbs/cats/C09-KISA.webp"
   },
   {
    "cat": "공공 사업",
@@ -243,24 +246,191 @@
   },
   {
    "title": "핀테크 API 개발지원사업 (총괄 PM)",
-   "summary": "한국인터넷진흥원 핀테크 API 개발지원사업 총괄",
+   "summary": "한국인터넷진흥원 핀테크 API 개발지원사업 총괄. 2017·2019·2021년에 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현해 실제로 돌려 볼 수 있게 했습니다.",
    "cat": "공공 사업",
    "mid": "수행 사업",
    "sub": "핀테크 지원사업",
    "labels": [
     "#핀테크",
     "#API",
-    "#총괄PM"
+    "#총괄PM",
+    "#KISA"
    ],
    "kind": "portfolio",
    "repo_url": "",
-   "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
-   "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "langs": [],
-   "thumb": "thumbs/cats/C09.webp",
-   "button": "소개 보기",
+   "thumb": "thumbs/cats/C09-KISA.webp",
+   "button": "API 3종 모아 보기",
    "note": "2017·2019·2021년 수행",
-   "links": []
+   "links": [
+    {
+     "label": "이력 소개",
+     "url": "https://adminmrobo.github.io/who_am_i/who_am_i.html"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa"
+    }
+   ]
+  },
+  {
+   "title": "2017 · Money-Robo 투자비서 API",
+   "summary": "기업 공시와 거래소 시세를 모아 증권 기사로 바꾸는 로봇저널리즘 API. 이벤트 추출, 찾기용·내용용 DB, LOD 주소, 인증키까지 당시 설계 그대로 다시 구현했습니다.",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 지원사업",
+   "labels": [
+    "#KISA",
+    "#2017",
+    "#로봇저널리즘",
+    "#기업공시",
+    "#투자비서"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "langs": [],
+   "thumb": "thumbs/cats/C09-K2017.webp",
+   "button": "서비스 소개",
+   "note": "KISA 핀테크 API · 2017 · 공시→기사 자동 작성",
+   "links": [
+    {
+     "label": "3줄 요약",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#summary"
+    },
+    {
+     "label": "큰 그림",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#flow"
+    },
+    {
+     "label": "직접 해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#demo"
+    },
+    {
+     "label": "API 명세",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#api"
+    },
+    {
+     "label": "당시 기록",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#history"
+    },
+    {
+     "label": "실행 방법",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/#run"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2017"
+    }
+   ]
+  },
+  {
+   "title": "2019 · 암호화폐 Token 데이터 API",
+   "summary": "9개 코인의 시간별 시세와 변동성·보유 집중도(HHI) 지표를 주고, 매시간 시황 기사를 텔레그램으로 보내는 뉴스봇까지 다시 구현했습니다.",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 지원사업",
+   "labels": [
+    "#KISA",
+    "#2019",
+    "#암호화폐",
+    "#변동성",
+    "#HHI",
+    "#뉴스봇"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "langs": [],
+   "thumb": "thumbs/cats/C09-K2019.webp",
+   "button": "서비스 소개",
+   "note": "KISA 핀테크 API · 2019 · 코인 시세·지표·뉴스봇",
+   "links": [
+    {
+     "label": "3줄 요약",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#summary"
+    },
+    {
+     "label": "큰 그림",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#flow"
+    },
+    {
+     "label": "직접 해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#demo"
+    },
+    {
+     "label": "API 명세",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#api"
+    },
+    {
+     "label": "당시 기록",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#history"
+    },
+    {
+     "label": "실행 방법",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/#run"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2019"
+    }
+   ]
+  },
+  {
+   "title": "2021 · IT's Me 분산원장 신용 분석 API",
+   "summary": "출결·아르바이트 근태로 씬파일러의 성실도를 보여 주고, 오픈뱅킹 교차 확인과 해시 체인 분산원장으로 위·변조를 막는 API를 다시 구현했습니다.",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 지원사업",
+   "labels": [
+    "#KISA",
+    "#2021",
+    "#씬파일러",
+    "#오픈뱅킹",
+    "#분산원장"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "langs": [],
+   "thumb": "thumbs/cats/C09-K2021.webp",
+   "button": "서비스 소개",
+   "note": "KISA 핀테크 개발 지원 · 2021 · 생활데이터 신용 분석",
+   "links": [
+    {
+     "label": "3줄 요약",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#summary"
+    },
+    {
+     "label": "큰 그림",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#flow"
+    },
+    {
+     "label": "직접 해 보기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#demo"
+    },
+    {
+     "label": "API 명세",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#api"
+    },
+    {
+     "label": "당시 기록",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#history"
+    },
+    {
+     "label": "실행 방법",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/#run"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2021"
+    }
+   ]
   },
   {
    "title": "뉴스 빅데이터 스타트업 지원사업 (총괄 PM)",
