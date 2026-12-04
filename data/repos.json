@@ -2431,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T20:22:48Z",
+  "pushed_at": "2026-12-04T08:17:11Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9802757
+  "size_bytes": 9856004
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2652,7 +2652,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T20:18:09Z",
+  "pushed_at": "2026-12-04T07:55:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -20739,7 +20739,7 @@
   "repo_url": "https://github.com/adminmrobo/fintech_data_analysis",
   "pages_url": "https://adminmrobo.github.io/fintech_data_analysis/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T06:14:43Z",
+  "pushed_at": "2026-12-04T07:58:24Z",
   "has_manifest": true,
   "covers": [
    {
@@ -33801,12 +33801,103 @@
   "default_branch": "main",
   "pushed_at": "2026-12-04T07:09:48Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/img/cover_ch00.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch09.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch10.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch11.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch12.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch13.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch14.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ch15.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_practice.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/lock_and_key_lab.jpg",
   "site_desc": "비밀번호 저장에서 양자내성암호 전환까지 — 암호·인증·블록체인과 범죄의 계산을 비전공 독자 눈높이로 풀어 쓴 웹 연재",
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-04",
   "site_title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
   "ontology": {
@@ -33900,7 +33991,7 @@
    "pages_checked": 26
   },
   "has_pages": true,
-  "size_bytes": 2303924
+  "size_bytes": 28047163
  },
  {
   "repo": "LoRA-fine-tuning-tutorial",

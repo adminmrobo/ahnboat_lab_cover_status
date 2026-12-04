@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-03T20:22:48Z"
+  "pushed_at": "2026-12-04T08:17:11Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-03T20:18:09Z",
+  "pushed_at": "2026-12-04T07:55:01Z",
   "made": "2026-12-04"
  },
  "ahnboat_server_room_guards": {
@@ -394,7 +394,7 @@
  },
  "fintech_data_analysis": {
   "src": "manifest:index.html#img",
-  "pushed_at": "2026-12-04T06:14:43Z",
+  "pushed_at": "2026-12-04T07:58:24Z",
   "made": "2026-12-04"
  },
  "Fish_Market_Data_Machine_Learning": {
