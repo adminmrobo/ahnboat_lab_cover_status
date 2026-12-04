@@ -869,6 +869,24 @@
    "keywords": [],
    "image": "thumbs/repos/haru_3d_reinforcement_learning_01_lab.jpg",
    "auto": true
+  },
+  {
+   "cat": "인공지능 응용",
+   "name": "게이미피케이션",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/technomagia_chronicles.jpg",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
+   "name": "특허권",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/patent_lab.jpg",
+   "auto": true
   }
  ],
  "hero": {
@@ -3487,7 +3505,13 @@
    "site_url": "https://adminmrobo.github.io/curved_space_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/curved_space_lab.jpg"
   },
@@ -3502,7 +3526,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_10/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_10.jpg"
   },
@@ -4593,6 +4623,21 @@
    "thumb": "thumbs/repos/catch_phishing.jpg"
   },
   {
+   "title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
+   "summary": "연구실 식구들이 게임 세계로 전이했다. 돌아가려면 \"스스로 배우는 마법 기계\"를 완성해야 한다.",
+   "cat": "인공지능 응용",
+   "mid": "게이미피케이션",
+   "sub": "머신러닝 및 딥러닝",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/technomagia_chronicles",
+   "site_url": "https://adminmrobo.github.io/technomagia_chronicles/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/technomagia_chronicles.jpg"
+  },
+  {
    "title": "비즈니스를 위한 데이터 과학 연구실",
    "summary": "AI를 전혀 모르는 경영·사무직을 위한 15주 강의 해설. 가상 다국적 기업 「오션마켓 글로벌」 본사 15층을 한 층씩 오르며 데이터 수집·전처리, 분류·회귀·시계열, 시각화·BI·KPI, 군집·자연어 처리·딥러닝을 버튼으로 실험합니다. 8·15층은 연습(문제풀이).",
    "cat": "인공지능 응용",
@@ -4842,6 +4887,21 @@
    "lecture": "Y"
   },
   {
+   "title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
+   "summary": "비밀번호 저장에서 양자내성암호 전환까지 — 암호·인증·블록체인과 범죄의 계산을 비전공 독자 눈높이로 풀어 쓴 웹 연재",
+   "cat": "인공지능 응용",
+   "mid": "이상탐지·보안",
+   "sub": "AI 범죄·범죄경제학",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
+   "site_url": "https://adminmrobo.github.io/lock_and_key_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/lock_and_key_lab.jpg"
+  },
+  {
    "title": "SNS 은어와 이상탐지",
    "summary": "SNS에서 일상 언어로 위장한 불법 마약 거래를 AI가 어떻게 잡아내는지, 은어의 패턴과 맥락으로 의심 거래를 탐지하는 논문을 풀어 쓴 인터랙티브 해설.",
    "cat": "인공지능 응용",
@@ -5051,6 +5111,21 @@
    "link": "제 10-2486672 호",
    "langs": [],
    "thumb": ""
+  },
+  {
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "summary": "안상선 박사가 단독 또는 M-Robo 연구진 대표로 개발한 특허 5건을 주판봇과 초파리 연구원의 만담과 움직이는 대시보드로 쉽게 소개합니다.",
+   "cat": "공공·사회 프로젝트",
+   "mid": "특허권",
+   "sub": "머신러닝 및 딥러닝",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/patent_lab",
+   "site_url": "https://adminmrobo.github.io/patent_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/patent_lab.jpg"
   },
   {
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",

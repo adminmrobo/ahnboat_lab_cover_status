@@ -2431,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T08:17:11Z",
+  "pushed_at": "2026-12-04T10:06:31Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9856004
+  "size_bytes": 9877017
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2652,7 +2652,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:55:01Z",
+  "pushed_at": "2026-12-04T09:20:41Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6149,7 +6149,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T21:35:06Z",
+  "pushed_at": "2026-12-04T11:04:53Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6213,7 +6213,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6464796
+  "size_bytes": 6473988
  },
  {
   "repo": "AI_Model_Review",
@@ -10383,7 +10383,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:03:18Z",
+  "pushed_at": "2026-12-04T09:46:17Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10908,7 +10908,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 125491487
+  "size_bytes": 125570743
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -12362,7 +12362,7 @@
   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
   "pages_url": "https://adminmrobo.github.io/curved_space_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T00:57:02Z",
+  "pushed_at": "2026-12-04T11:16:00Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -12373,50 +12373,125 @@
   "checked_at": "2026-12-04",
   "site_title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
   "ontology": {
-   "status": "partial",
-   "pages_with_kg": 1,
+   "status": "full",
+   "pages_with_kg": 2,
    "pages_total": 2,
    "pages_checked": 2,
    "kg_links": [
-    "https://adminmrobo.github.io/curved_space_lab/index.html#kg"
+    "https://adminmrobo.github.io/curved_space_lab/index.html#kg",
+    "https://adminmrobo.github.io/curved_space_lab/practice/index.html#kg"
    ],
    "export_links": [
-    "https://adminmrobo.github.io/curved_space_lab/index.html#export"
+    "https://adminmrobo.github.io/curved_space_lab/index.html#export",
+    "https://adminmrobo.github.io/curved_space_lab/practice/index.html#export"
    ],
    "files": [
     {
      "path": "build/kg_0.json",
      "url": "https://github.com/adminmrobo/curved_space_lab/blob/main/build/kg_0.json"
+    },
+    {
+     "path": "build/kg_1.json",
+     "url": "https://github.com/adminmrobo/curved_space_lab/blob/main/build/kg_1.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 2
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 2
+    },
+    "vi": {
+     "checked": 2,
+     "kg": 2
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 2
+    "ko": 2,
+    "en": 2,
+    "zh": 2,
+    "ja": 2,
+    "uz": 2,
+    "ru": 2,
+    "vi": 2
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/curved_space_lab/index.html"
+    "ko": "https://adminmrobo.github.io/curved_space_lab/index.html",
+    "en": "https://adminmrobo.github.io/curved_space_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/curved_space_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/curved_space_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/curved_space_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/curved_space_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/curved_space_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 2
+    "ko": 2,
+    "en": 2,
+    "zh": 2,
+    "ja": 2,
+    "uz": 2,
+    "ru": 2,
+    "vi": 2
    }
   },
   "skills": {
@@ -12447,7 +12522,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "px-fix",
@@ -12461,12 +12536,12 @@
    "main": "ai-lab-explainer 1.14",
    "estimate": "",
    "explicit": true,
-   "retrofit": 1,
+   "retrofit": 2,
    "px_fix": 2,
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 8329140
+  "size_bytes": 22883278
  },
  {
   "repo": "data_base_design",
@@ -19717,7 +19792,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_10/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T18:58:50Z",
+  "pushed_at": "2026-12-04T11:15:58Z",
   "has_manifest": false,
   "covers": [
    {
@@ -19839,34 +19914,103 @@
     "https://adminmrobo.github.io/drawing_lab_10/practice/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 6,
+     "kg": 6
+    },
+    "ja": {
+     "checked": 6,
+     "kg": 6
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 5,
+     "kg": 5
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 5
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 8
+    "ko": 8,
+    "en": 8,
+    "zh": 8,
+    "ja": 8,
+    "uz": 8,
+    "ru": 8,
+    "vi": 8
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_10/index.html"
+    "ko": "https://adminmrobo.github.io/drawing_lab_10/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_10/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_10/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_10/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_10/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_10/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_10/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8
+    "ko": 8,
+    "en": 8,
+    "zh": 8,
+    "ja": 8,
+    "uz": 8,
+    "ru": 8,
+    "vi": 8
    }
   },
   "skills": {
@@ -19879,7 +20023,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 25463365
+  "size_bytes": 29306005
  },
  {
   "repo": "drawing_lab_fun",
@@ -24831,7 +24975,7 @@
   "repo_url": "https://github.com/adminmrobo/haru_3d_neural_net_learns_01_lab",
   "pages_url": "https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:30:24Z",
+  "pushed_at": "2026-12-04T09:03:23Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24939,7 +25083,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 5514625
+  "size_bytes": 5514929
  },
  {
   "repo": "haru_3d_optimization_01",
@@ -33799,7 +33943,7 @@
   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
   "pages_url": "https://adminmrobo.github.io/lock_and_key_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:09:48Z",
+  "pushed_at": "2026-12-04T10:00:42Z",
   "has_manifest": false,
   "covers": [
    {
@@ -33991,7 +34135,7 @@
    "pages_checked": 26
   },
   "has_pages": true,
-  "size_bytes": 28047163
+  "size_bytes": 28047282
  },
  {
   "repo": "LoRA-fine-tuning-tutorial",

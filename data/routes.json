@@ -62,7 +62,9 @@
   "케릭터 디자인": "character-design",
   "연구 설계": "research-design",
   "머신러닝 모델": "ml-models",
-  "기타": "etc"
+  "기타": "etc",
+  "특허권": "patent",
+  "게이미피케이션": "gamification"
  },
  "sub": {
   "머신러닝 모델 도감": "ml-model-atlas",
@@ -176,6 +178,7 @@
   "뉴스 빅데이터 지원사업": "news-bigdata-support",
   "AX 교육 사업": "ax-education",
   "공간": "space",
-  "5장 · 최적화 기법": "ch05-optimization-techniques"
+  "5장 · 최적화 기법": "ch05-optimization-techniques",
+  "머신러닝 및 딥러닝": "ml-and-dl"
  }
 }
