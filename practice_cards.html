@@ -52,9 +52,9 @@ a{color:inherit}
 .c-cls{--c:var(--cls)}.c-ins{--c:var(--ins)}.c-reg{--c:var(--reg)}.c-mkt{--c:var(--mkt)}.c-biz{--c:var(--biz)}
 
 /* ---------- 홈 막대(끼워 넣기) ---------- */
-.strip{display:grid;grid-template-columns:minmax(300px,340px) minmax(0,1fr);gap:16px;align-items:stretch;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:14px 18px 14px 14px}
-.lead{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:end}
-.duo{position:relative;width:104px;height:132px;align-self:end}
+.strip{display:grid;grid-template-columns:minmax(340px,390px) minmax(0,1fr);gap:16px;align-items:stretch;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:14px 18px 14px 14px}
+.lead{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:end}
+.duo{position:relative;width:122px;height:132px;align-self:end;flex:none}
 .duo img{position:absolute;bottom:0;height:126px;width:auto;image-rendering:pixelated}
 .duo .s{left:-2px}.duo .m{left:42px;height:122px}
 .lead .tx{display:flex;flex-direction:column;gap:5px;padding-bottom:2px}
@@ -69,7 +69,7 @@ a{color:inherit}
 
 /* ---------- 전체 보기 ---------- */
 .full .hero{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:18px 22px;margin-bottom:16px}
-.full .hero .duo{width:170px;height:210px}.full .hero .duo img{height:200px}.full .hero .duo .m{left:70px;height:194px}
+.full .hero .duo{width:194px;height:210px}.full .hero .duo img{height:200px}.full .hero .duo .m{left:70px;height:194px}
 .full h1{margin:6px 0 8px;font-size:26px;line-height:1.2}
 .talk{display:flex;flex-direction:column;gap:8px;margin:8px 0 10px}
 .say{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start}
@@ -166,7 +166,8 @@ dialog::backdrop{background:rgba(31,34,36,.45)}
       '<div class="bt"><a class="btn y" href="'+esc(self)+'?all=1" target="_blank" rel="noopener">🎫 '+esc(T('전체 카드 보기'))+'</a><a class="btn" href="'+esc(D.room)+'" target="_blank" rel="noopener">🛗 '+esc(T('지하 3층 실습실'))+'</a></div></div>';
     var rail=el('div','rail'); rail.setAttribute('aria-label',T('난이도 순 실습 카드'));
     var last=0;
-    D.cards.forEach(function(c){ if(c.level!==last){ last=c.level; rail.appendChild(el('span','lvtag','LV.'+c.level+' '+T(c.level_name))); } rail.appendChild(pass(c)); });
+    /* 홈 막대는 레벨마다 카드 1장(그 레벨의 첫 카드)만. 나머지는 '전체 카드 보기'에서 */
+    D.cards.forEach(function(c){ if(c.level===last)return; last=c.level; rail.appendChild(el('span','lvtag','LV.'+c.level+' '+T(c.level_name))); rail.appendChild(pass(c)); });
     var m=el('a','pass more'); m.href=self+'?all=1'; m.target='_blank'; m.rel='noopener';
     m.appendChild(el('span','n',String(D.cards.length))); m.appendChild(el('b',null,T('전체 카드 보기'))); m.appendChild(el('small',null,T('난이도·분야별로 모아 보기')));
     rail.appendChild(m);
