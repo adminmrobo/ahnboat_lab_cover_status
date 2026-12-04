@@ -2,9 +2,9 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-04 10:06 KST**
+- 갱신: **2026-12-04 23:46 KST**
 - 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 216 · 포트폴리오 18 · 일정 18
+- GitHub 해설 콘텐츠 219 · 포트폴리오 29 · 일정 18
 - 기계용 원본: `data/site_contents.json`
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
@@ -204,8 +204,8 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리 | 수학 / 좌표 공간(space) | https://adminmrobo.github.io/Distance-metrics-tutorial/ | ko en zh ja uz ru vi |
 | 두 장의 지도 — 라그랑지안 vs 해밀토니안 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrangian_hamiltonian_lab/ | ko en zh ja uz ru vi |
 | 좌표로 본 라그랑주 승수 — 울타리 안의 최적점 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrange_multiplier_lab/ | ko en zh ja uz ru vi |
-| 굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/curved_space_lab/ | ko |
-| 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/drawing_lab_10/ | ko |
+| 굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/curved_space_lab/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/drawing_lab_10/ | ko en zh ja uz ru vi |
 | 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화 | 최적화 방법 / 수학 응용 | https://adminmrobo.github.io/optimization_3d_map/ | ko en zh ja uz ru vi |
 | 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습 | 최적화 방법 / 실습 및 해설 | https://adminmrobo.github.io/optimization_test_lab/ | ko en zh ja uz ru vi |
 
@@ -258,7 +258,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 확률 vs 가능도(우도) — 초파리의 케이크 상자 \| 고급통계 연구실 | 확률·통계 / 통계 노트 | https://adminmrobo.github.io/likelihood_vs_probability/ | ko en zh ja uz ru vi |
 | 확률분포 딕셔너리와 분포표 연구실 | 확률·통계 / 확률분포 딕셔너리 | https://adminmrobo.github.io/probability_distribution_dictionary/ | ko en zh ja uz ru vi |
 
-### 인공지능 응용 (37)
+### 인공지능 응용 (39)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -279,6 +279,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 리포트·뉴스 검증 INDEX | AI 범죄학 / 리포트·뉴스 검증 | https://adminmrobo.github.io/ai_crime_lab/reports/ | ko |
 | 리포트 No.001 · 만들어진 신원과 딥페이크 사기 | AI 범죄학 / 리포트·뉴스 검증 | https://adminmrobo.github.io/ai_crime_lab/reports/2026-11-23_lnrs-synthetic-identity-deepfake/ | ko |
 | 가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실 | AI 범죄학 / 피싱 | https://adminmrobo.github.io/catch_phishing/ | ko en zh ja uz ru vi |
+| 테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험 | 게이미피케이션 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/technomagia_chronicles/ | ko |
 | 비즈니스를 위한 데이터 과학 연구실 | 경영·회계 / 비즈니스를 위한 데이터 과학 | https://adminmrobo.github.io/data_science_for_business/ | ko en zh ja uz ru vi |
 | AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석 | 경영·회계 / 파이썬과 회계데이터 분석 | https://adminmrobo.github.io/python-accounting-analytics/ | ko en zh ja uz ru vi |
 | 산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실 | 경제 연구 / 머신러닝  모델 | https://adminmrobo.github.io/industrial-accident-prediction/ | ko en zh ja uz ru vi |
@@ -291,6 +292,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 생성형 AI 활용전략 6장 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/Gen_AI_strategy_ch06/ | ko en zh ja uz ru vi |
 | AI 범죄와 자기 방어 | 외부_콘텐츠 / 저서 | 커뮤니케이션북스 · 인공지능총서 |  |
 | 보건통계 연구실 | 의료 및 보건통계학 / 의료AI | https://adminmrobo.github.io/health_stats_lab/ | ko en zh ja uz ru vi |
+| 자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라 | 이상탐지·보안 / AI 범죄·범죄경제학 | https://adminmrobo.github.io/lock_and_key_lab/ | ko |
 | SNS 은어와 이상탐지 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/my_article_03_drug-slang-detection/ | ko en zh ja uz ru vi |
 | 금융 이상탐지 모델 보안과 적대적 공격 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/ | ko en zh ja uz ru vi |
 | AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 \| 초파리 연구실 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/defense_for_ai_lab/ | ko en zh ja uz ru vi |
@@ -300,7 +302,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 시멘트 공정 AI · 설명가능 AI와 원가 최적화 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/ai_for_cement_produce_08/ |  |
 | 스마트 팩토리 World · 시멘트 제조업 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/smart_factory_world/ | ko en zh ja uz ru vi |
 
-### 공공·사회 프로젝트 (4)
+### 공공·사회 프로젝트 (5)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -308,6 +310,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 핀테크 API 개발지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 2017·2019·2021년 수행 |  |
 | 뉴스 빅데이터 스타트업 지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 한국언론진흥재단 |  |
 | 태양광 데이터를 이용한 폭염피해 예측 시스템 (특허) | 외부_콘텐츠 / 특허 | 제 10-2486672 호 |  |
+| 특허 연구실 — 주판봇과 초파리의 특허 만담 | 특허권 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/patent_lab/ | ko |
 
 ### 연구실 운영 (7)
 
@@ -326,11 +329,21 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 제목 | 분류 | 주소 |
 |---|---|---|
 | Money-Robo : 로봇저널리즘 프로젝트 | 프로젝트·서비스 | https://money-robo.com/ |
+| 특허 연구실 — 주판봇과 초파리의 특허 만담 | 지식재산권 | https://adminmrobo.github.io/patent_lab/ |
+| 01 · 주식 기사 생성 장치 및 방법 | 지식재산권 | https://adminmrobo.github.io/patent_lab/01_stock_article_robot/ |
+| 02 · 로봇 저널리즘 암호화폐 분석 뉴스 | 지식재산권 | https://adminmrobo.github.io/patent_lab/02_crypto_robot_journalism/ |
+| 03 · 블록체인 이상징후 탐지 시스템 | 지식재산권 | https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/ |
+| 04 · 태양광 데이터 폭염피해 예측 | 지식재산권 | https://adminmrobo.github.io/patent_lab/04_solar_heatwave/ |
+| 05 · 이미지 추천 방법 | 지식재산권 | https://adminmrobo.github.io/patent_lab/05_image_recommend/ |
+| 06 · 가상 제품 「로보 뉴스룸」 설계도 | 지식재산권 | https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/ |
 | AI 범죄와 자기 방어 | 저서·이러닝 | https://adminmrobo.github.io/who_am_i/who_am_i.html |
 | 핀테크 데이터분석 기초 | 저서·이러닝 | https://adminmrobo.github.io/fintech_data_analysis/ |
 | [K-디지털] 인공지능 자연어 처리 | 저서·이러닝 | https://adminmrobo.github.io/ai-nlp-data-analysis/ |
 | 데이터 사이언티스트를 위한 베이지안 통계학 | 저서·이러닝 | https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/ |
-| 핀테크 API 개발지원사업 (총괄 PM) | 공공 사업 | https://adminmrobo.github.io/who_am_i/who_am_i.html |
+| 핀테크 API 개발지원사업 — KISA 핀테크 API 3종 | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/ |
+| 2017 · Money-Robo 투자비서 API | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/ |
+| 2019 · 암호화폐 Token 데이터 API | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/ |
+| 2021 · IT's Me 신용 분석 API | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/ |
 | 뉴스 빅데이터 스타트업 지원사업 (총괄 PM) | 공공 사업 | https://adminmrobo.github.io/who_am_i/who_am_i.html |
 | 현장형 AX 전문강사 양성과정 — 제조현장 AX | 공공 사업 | https://adminmrobo.github.io/who_am_i/who_am_i.html |
 | 스마트미디어 상용화 지원사업 — Photo+BoT 이미지 추천 | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/ |
@@ -341,6 +354,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 03 · 증권뉴스 봇 1·2·3차 | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/ |
 | 04 · 기자를 위한 API — 큐레이션과 굿/배드 뉴스 판별 | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/ |
 | 05 · 성과와 그 뒤 이야기, 그리고 M-Robo | 공공 사업 | https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/ |
+| 폭염 피해 예보 — Hot-Visor · Sun-Bot (폭염 연구실) | 공공 사업 | https://adminmrobo.github.io/heat_wave_lab/ |
 | Global Business : 해외 비즈니스 블로그 | 블로그 | https://ahnboat.xyz/global_business/ |
 | Article & Study : 연구 및 분석 | 블로그 | https://ahnboat.xyz/articlestudy/ |
 

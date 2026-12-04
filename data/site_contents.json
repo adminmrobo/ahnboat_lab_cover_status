@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04 10:06 KST",
+ "fetched_at": "2026-12-04 23:46 KST",
  "site": "https://ahnboat.xyz",
  "errors": [],
  "wordpress": {
@@ -2739,7 +2739,13 @@
    "repo_url": "https://github.com/adminmrobo/curved_space_lab",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "조수 하루와 인턴 시아·모아가 지구의 무인도 세 곳에서 조난 신호를 보냅니다. 구조대가 위치·거리·최단 항로·곡률·펼친 지도·지구 위 평균·쌍곡 연락망을 차례로 풀며, 굽은 공간의 기하가 인공지능에 주는 이점을 체험합니다."
   },
@@ -2752,7 +2758,13 @@
    "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "같은 얼굴 과제를 작화 선생님은 관찰과 해부로, 주판봇은 벡터·비율·분류·보간으로 풀고, 초파리가 실험 결과로 판정합니다. 감정, 뼈와 근육, 아타리와 각도, 윤곽과 나이, 디폴메와 성격까지 — 얼굴 그리기의 기본을 두 관점으로 익힙니다."
   },
@@ -3715,6 +3727,19 @@
    "summary": "UCI 피싱 사이트 데이터 1,353개와 단서 아홉 개로 여는 AI 모델 대회. 인턴 시아·모아와 조수 하루가 출전하고 박사·주판봇·초파리가 심사하는 6장짜리 인터랙티브 해설."
   },
   {
+   "title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
+   "cat": "인공지능 응용",
+   "mid": "게이미피케이션",
+   "sub": "머신러닝 및 딥러닝",
+   "site_url": "https://adminmrobo.github.io/technomagia_chronicles/",
+   "repo_url": "https://github.com/adminmrobo/technomagia_chronicles",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "연구실 식구들이 게임 세계로 전이했다. 돌아가려면 \"스스로 배우는 마법 기계\"를 완성해야 한다."
+  },
+  {
    "title": "비즈니스를 위한 데이터 과학 연구실",
    "cat": "인공지능 응용",
    "mid": "경영·회계",
@@ -3929,6 +3954,19 @@
    "summary": "보건통계를 비전공 독자도 끝까지 읽게 만드는 연구실 해설 시리즈. 01편 「신약은 어떤 숫자로 허가받는가」 — 임상시험의 가설검정, 작은 표본의 신뢰구간, AI가 줄여 주는 곳과 못 줄이는 곳."
   },
   {
+   "title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
+   "cat": "인공지능 응용",
+   "mid": "이상탐지·보안",
+   "sub": "AI 범죄·범죄경제학",
+   "site_url": "https://adminmrobo.github.io/lock_and_key_lab/",
+   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "비밀번호 저장에서 양자내성암호 전환까지 — 암호·인증·블록체인과 범죄의 계산을 비전공 독자 눈높이로 풀어 쓴 웹 연재"
+  },
+  {
    "title": "SNS 은어와 이상탐지",
    "cat": "인공지능 응용",
    "mid": "이상탐지·보안",
@@ -4109,6 +4147,19 @@
    "summary": "태양광 데이터로 폭염 피해를 예측하는 시스템"
   },
   {
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "cat": "공공·사회 프로젝트",
+   "mid": "특허권",
+   "sub": "머신러닝 및 딥러닝",
+   "site_url": "https://adminmrobo.github.io/patent_lab/",
+   "repo_url": "https://github.com/adminmrobo/patent_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "안상선 박사가 단독 또는 M-Robo 연구진 대표로 개발한 특허 5건을 주판봇과 초파리 연구원의 만담과 움직이는 대시보드로 쉽게 소개합니다."
+  },
+  {
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "cat": "연구실 운영",
    "mid": "연구 설계",
@@ -4249,6 +4300,83 @@
    "summary": "공시·시세 데이터로 기사를 자동 작성하는 AI 뉴스 신문"
   },
   {
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/",
+   "langs": [],
+   "summary": "박사(안상선)가 단독으로, 또는 (주)M-Robo 연구진 대표로 개발한 특허 5건을 주판봇과 초파리 연구원의 만담과 움직이는 대시보드로 쉽게 소개. 특허 5건을 묶은 가상 제품 「로보 뉴스룸」 설계도까지"
+  },
+  {
+   "title": "01 · 주식 기사 생성 장치 및 방법",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/",
+   "langs": [],
+   "summary": "기사가 되는 공시, 버려지는 공시 — 명성 지수·이벤트 중요도·시장 파급력으로 어떤 공시가 기사가 되는지 고르는 장치"
+  },
+  {
+   "title": "02 · 로봇 저널리즘 암호화폐 분석 뉴스",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/02_crypto_robot_journalism/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/02_crypto_robot_journalism/",
+   "langs": [],
+   "summary": "뉴스 반응으로 코인의 흔들림을 읽다 — 봇 수집, 단순 빈도, N-gram 동시 출현으로 암호화폐 분석 뉴스를 만드는 서비스 시스템"
+  },
+  {
+   "title": "03 · 블록체인 이상징후 탐지 시스템",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/",
+   "langs": [],
+   "summary": "블록체인 마을의 야간 경비원 — 노드 주소와 시간별 패턴, 임계값으로 블록체인 데이터의 이상징후를 잡아내는 시스템"
+  },
+  {
+   "title": "04 · 태양광 데이터 폭염피해 예측",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/",
+   "langs": [],
+   "summary": "햇빛 발전소가 알려 주는 폭염 — 지역 특징과 태양광 발전량 기반 폭염 강도로 폭염 피해를 예측하는 시스템 (공공 프로젝트 폭염 연구실과 이어짐)"
+  },
+  {
+   "title": "05 · 이미지 추천 방법",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/05_image_recommend/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/05_image_recommend/",
+   "langs": [],
+   "summary": "\"수출 급감\"에 오르는 그래프는 안 돼요 — 기사 속 키워드와 방향성 단어를 읽어 맞는 이미지를 추천하는 방법"
+  },
+  {
+   "title": "06 · 가상 제품 「로보 뉴스룸」 설계도",
+   "cat": "지식재산권",
+   "mid": "특허",
+   "sub": "특허 연구실",
+   "site_url": "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/",
+   "langs": [],
+   "summary": "특허 다섯 건이 한 제품이 되면 — 특허 5건을 묶은 가상 서비스의 운영 대시보드와 설계도 세 장(시스템 구성도·특허 대응표·머신러닝/딥러닝 설계도)"
+  },
+  {
    "title": "AI 범죄와 자기 방어",
    "cat": "저서·이러닝",
    "mid": "저서",
@@ -4293,15 +4421,48 @@
    "summary": "13회차 베이지안 통계 강의를 가상 다국적 기업 본사 타워(3D)로 꾸민 해설 과정. 한 층에 한 부서가 그 회차의 베이지안 도구로 일하고, 7M 라운지와 옥상에서 중간·기말 퀴즈를 봅니다."
   },
   {
-   "title": "핀테크 API 개발지원사업 (총괄 PM)",
+   "title": "핀테크 API 개발지원사업 — KISA 핀테크 API 3종",
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "sub": "핀테크 지원사업",
-   "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "repo_url": "",
-   "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "langs": [],
-   "summary": "한국인터넷진흥원 핀테크 API 개발지원사업 총괄"
+   "summary": "한국인터넷진흥원(KISA) 핀테크 API 개발지원사업에서 2017·2019·2021년에 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현한 서비스 모음. 세 API 모두 실제로 실행되는 서버·시험·소개 페이지를 갖춤"
+  },
+  {
+   "title": "2017 · Money-Robo 투자비서 API",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "langs": [],
+   "summary": "공시·시세 데이터를 받아 증권 기사를 자동으로 쓰는 로봇저널리즘 API. 가상 기업 예시 데이터로 기사·공시·시세 API를 실제로 호출해 볼 수 있음"
+  },
+  {
+   "title": "2019 · 암호화폐 Token 데이터 API",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "langs": [],
+   "summary": "9개 코인의 시간별 시세와 변동성·보유 집중도(HHI)를 내주는 암호화폐 뉴스데이터 분석용 API와 텔레그램 뉴스봇(시뮬레이션 시세 예시)"
+  },
+  {
+   "title": "2021 · IT's Me 신용 분석 API",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "langs": [],
+   "summary": "대학생의 출결·근태 생활데이터를 오픈뱅킹으로 교차 확인하고 해시 체인 분산원장에 기록해 성실도 점수를 내는 신용 분석 API(가상 학생 예시)"
   },
   {
    "title": "뉴스 빅데이터 스타트업 지원사업 (총괄 PM)",
@@ -4412,6 +4573,17 @@
    "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/",
    "langs": [],
    "summary": "2017년 성과(공공데이터 품질 사례 발표, 말레이시아 핀테크 로드쇼)와 챗봇 계획, 스톡봇·Money-Robo로 이어진 길. Money-Robo 소개 페이지를 출처로 밝힌 회사 소개와 www.m-robo.com 이동"
+  },
+  {
+   "title": "폭염 피해 예보 — Hot-Visor · Sun-Bot (폭염 연구실)",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "공공 프로젝트",
+   "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/heat_wave_lab/",
+   "langs": [],
+   "summary": "폭염이 아니라 '폭염 피해'를 예보한 2018년 프로젝트. 태양광 발전량으로 더위의 세기를 재고 지역 정보를 더해 피해 위험 점수를 만든 뒤, 챗봇으로 안전한 장소를 안내하는 생각을 지도와 움직이는 실험으로 다시 풀어 봄"
   },
   {
    "title": "Global Business : 해외 비즈니스 블로그",
