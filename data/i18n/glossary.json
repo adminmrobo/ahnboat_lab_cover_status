@@ -151,12 +151,12 @@
   "ru": "Кто хозяин лаборатории?",
   "vi": "Chủ nhà là ai?"
  },
- "연구실 식구는 누구?": {
-  "en": "Who's in the lab family?",
-  "zh": "研究室成员都有谁？",
-  "ja": "研究室のメンバーはだれ？",
-  "uz": "Laboratoriya a’zolari kimlar?",
-  "ru": "Кто в семье лаборатории?",
-  "vi": "Cả nhà phòng nghiên cứu là ai?"
+ "연구실 멤버 소개": {
+  "en": "Meet the lab members",
+  "zh": "研究室成员介绍",
+  "ja": "研究室メンバー紹介",
+  "uz": "Laboratoriya a’zolari bilan tanishuv",
+  "ru": "Знакомьтесь: команда лаборатории",
+  "vi": "Giới thiệu thành viên phòng nghiên cứu"
  }
 }
