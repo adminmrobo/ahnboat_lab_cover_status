@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03 16:10 KST",
+ "fetched_at": "2026-12-04 10:06 KST",
  "site": "https://ahnboat.xyz",
  "errors": [],
  "wordpress": {
@@ -1423,7 +1423,13 @@
    "repo_url": "https://github.com/adminmrobo/drawing_lab_08",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "기쁨·분노·슬픔·놀람·공포·혐오, 기본 감정 여섯을 열쇠 신호로 읽고, 세기 손잡이 하나로 약·중·강을 그리고, 강한 감정이 얼굴 밖으로 번지는 순서와 그림자 과장을 실험으로 익힌 뒤, 감정 × 세기를 AI 문장으로 옮겨 같은 캐릭터의 표정 시트 18장을 만드는 방법까지."
   },
@@ -1455,7 +1461,13 @@
    "repo_url": "https://github.com/adminmrobo/drawing_lab_09",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "헤어스타일을 길이·묶음·정돈·대칭·실루엣 다섯 축의 좌표로 적고, 연구실 촬영장에서 주인공·빌런·라이벌·엑스트라의 헤어를 거리로 설계합니다. 평균·표준편차·가중치 거리·선형 보간·최근접 이웃·k-평균·임베딩을 배역 캐스팅으로 익힙니다."
   },
@@ -1525,7 +1537,13 @@
    "repo_url": "https://github.com/adminmrobo/character_x_ai",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "작화 선생님의 공식을 외우다 막힌 연구실 식구들이 조수 하루와 함께 AI로 캐릭터를 가르고 그려 보는 기획 시리즈의 목차 — 분류편·생성편 두 갈래를 RULE BASE부터 자기개선까지 따라갑니다."
   },
@@ -1538,7 +1556,13 @@
    "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "비지도학습의 원리 일곱 가지(군집화·오토인코더·차원 축소·보간·연관 규칙·이상치 탐지·밀도 추정)를 캐릭터 만드는 방법 일곱 가지(인물 구별·구조 먼저·외형 고정값·베리에이션·의상 소품·컷 점검·새 인물)와 짝지어 실험으로 익히고, 일일 알바 노을을 새로 만들기까지."
   },
@@ -1551,7 +1575,13 @@
    "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "캐릭터 그림을 숫자 벡터로 바꿔 하루·시아·모아·박사를 가려내는 눈을 RULE BASE → 비지도 → 지도 → 강화 → 에이전트 → 자기개선 순서로 키웁니다."
   },
@@ -1564,7 +1594,13 @@
    "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "같은 순서의 AI 원리로 캐릭터를 직접 그려 냅니다 — 실사풍, 3D 프린터 피규어, 게임 캐릭터 에셋 특별편까지."
   },
@@ -2708,6 +2744,19 @@
    "summary": "조수 하루와 인턴 시아·모아가 지구의 무인도 세 곳에서 조난 신호를 보냅니다. 구조대가 위치·거리·최단 항로·곡률·펼친 지도·지구 위 평균·쌍곡 연락망을 차례로 풀며, 굽은 공간의 기하가 인공지능에 주는 이점을 체험합니다."
   },
   {
+   "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "공간",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_10/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "같은 얼굴 과제를 작화 선생님은 관찰과 해부로, 주판봇은 벡터·비율·분류·보간으로 풀고, 초파리가 실험 결과로 판정합니다. 감정, 뼈와 근육, 아타리와 각도, 윤곽과 나이, 디폴메와 성격까지 — 얼굴 그리기의 기본을 두 관점으로 익힙니다."
+  },
+  {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
    "cat": "경제·수학·최적화",
    "mid": "최적화 방법",
@@ -3782,7 +3831,13 @@
    "repo_url": "https://github.com/adminmrobo/generative-ai-prompt-strategy",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "강의 「생성형 AI 활용 전략」 교안을 장마다 하나의 인터랙티브 해설 페이지로 옮긴 시리즈. 프롬프트로 창업 장부 미리 써 보기(5장), 8요소 프레임워크로 창업하기(6장), 캐릭터 프롬프트(7장)를 비전공자용으로 풀었습니다."
   },
@@ -4241,7 +4296,7 @@
    "title": "핀테크 API 개발지원사업 (총괄 PM)",
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "sub": "",
+   "sub": "핀테크 지원사업",
    "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
    "repo_url": "",
    "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
@@ -4252,7 +4307,7 @@
    "title": "뉴스 빅데이터 스타트업 지원사업 (총괄 PM)",
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "sub": "",
+   "sub": "뉴스 빅데이터 지원사업",
    "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
    "repo_url": "",
    "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
@@ -4263,12 +4318,100 @@
    "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "sub": "",
+   "sub": "AX 교육 사업",
    "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
    "repo_url": "",
    "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
    "langs": [],
    "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의"
+  },
+  {
+   "title": "스마트미디어 상용화 지원사업 — Photo+BoT 이미지 추천",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/",
+   "langs": [],
+   "summary": "기사 맥락을 분석해 맞는 사진을 추천하고 카드뉴스까지 자동으로 만드는 서비스(아이디어 구현 · 시제품). 페이지 안에서 실제로 동작"
+  },
+  {
+   "title": "비대면 스타트업 육성사업 — 무인 뉴스 봇·유해 이미지 차단",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/",
+   "langs": [],
+   "summary": "기사·사진을 자동 수집해 3줄 요약하고, 유해 이미지 차단 봇이 사진을 검사해 발행하거나 보류하는 메신저 서비스(서비스 완성). 페이지 안에서 실제로 동작"
+  },
+  {
+   "title": "뉴스 빅데이터 스타트업 지원사업 — 빅카인즈로 배운 로봇기자",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/",
+   "langs": [],
+   "summary": "한국언론진흥재단 빅카인즈의 증권 기사로 로봇기자를 가르친 2017년 사업. 정보 딜레마부터 뉴스봇 1·2·3차, 기자용 API, 그 뒤 이야기까지 다섯 편의 문서와 실제로 돌아가는 서비스(당시 소스코드를 바탕으로 다시 구현)"
+  },
+  {
+   "title": "01 · 개인 투자자의 정보 딜레마",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/01_dilemma/",
+   "langs": [],
+   "summary": "부족한 건 데이터가 아니라 정보와 지식. 믿을 만하면 어렵고 쉬우면 못 믿는 딜레마, 대형주에 몰린 기사와 중소형주가 필요한 독자의 미스매칭을 사람 기자 계산기로 확인"
+  },
+  {
+   "title": "02 · 로봇기자의 선생님, 빅카인즈",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/",
+   "langs": [],
+   "summary": "예시 기사에서 자주 쓰는 항목·금액 단위·증감 낱말의 경계·제목 틀을 배우는 과정. 읽힌 기사 수를 바꾸면 로봇기자의 낱말 선택이 달라지는 것을 페이지 안에서 직접 확인"
+  },
+  {
+   "title": "03 · 증권뉴스 봇 1·2·3차",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/03_newsbot/",
+   "langs": [],
+   "summary": "같은 공시를 학습 전(문법·그래프 오류)·학습 중반(교정)·학습 뒤(실제 증권 기사 형식) 봇이 어떻게 쓰는지 나란히 비교. 지분율 공시 기사까지 페이지 안에서 실제로 동작"
+  },
+  {
+   "title": "04 · 기자를 위한 API — 큐레이션과 굿/배드 뉴스 판별",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/04_api/",
+   "langs": [],
+   "summary": "공시 한 건으로 기사 재료를 묶어 배달하는 데이터 큐레이션(기능 1)과, 시장 모형으로 공시 뒤 주가 움직임을 재 굿 뉴스·배드 뉴스를 가리는 판별(기능 2). API 서버와 명세 포함"
+  },
+  {
+   "title": "05 · 성과와 그 뒤 이야기, 그리고 M-Robo",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "방송 및 미디어 지원사업",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/",
+   "repo_url": "",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/",
+   "langs": [],
+   "summary": "2017년 성과(공공데이터 품질 사례 발표, 말레이시아 핀테크 로드쇼)와 챗봇 계획, 스톡봇·Money-Robo로 이어진 길. Money-Robo 소개 페이지를 출처로 밝힌 회사 소개와 www.m-robo.com 이동"
   },
   {
    "title": "Global Business : 해외 비즈니스 블로그",
