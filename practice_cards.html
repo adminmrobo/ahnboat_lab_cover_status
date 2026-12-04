@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시아·모아의 데이터 실습 카드 · AHNBOAT LAB</title>
+<meta name="description" content="연구실 콘텐츠에서 배운 모델을 실제 금융 데이터로 직접 검증해 보는 출입카드 16장. 인턴 시아·모아가 순서와 판정 기준을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
+<style>
+/* 홈페이지 블록 '시아·모아의 데이터 실습 카드' — '조수 하루의 3차원 실험실'과 'SERIES(대표 시리즈)' 사이의 가로 막대.
+   높이는 대표 시리즈 상자 정도. 같은 흰 툰(크림 바탕 · 검은 외곽선 · 딱딱한 그림자).
+   카드 자료: data/practice_cards.json (fintech_data_analysis의 src/build/build_practice_cards.py가 코드를 실제로 돌려 만듦).
+   실습실 = 랩타운 지하 3층(데이터 실습실). 끼워 넣기: practice_cards.html?embed=1&theme=light · 전체 보기: ?all=1 · 카드 바로 열기: ?all=1#키 */
+:root{--bg:#ffffff;--paper:#fbfaf7;--ink:#1f2224;--muted:#5f6663;--line:#1f2224;--violet:#6b4fd6;--gold:#e0a92a;
+  --cls:#2f6fbf;--ins:#1f9e66;--reg:#c98a12;--mkt:#d9668f;--biz:#7a5cc4;
+  --font:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;overflow-x:hidden;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:10px max(14px,env(safe-area-inset-left,0px)) 14px}
+.embed .wrap{max-width:none;padding:0 6px 7px 0}
+.dots{background:radial-gradient(circle at 1px 1px,#e9e5dc 1px,transparent 1.5px) 0 0/18px 18px,var(--paper)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:#1f2224;font:700 13px var(--font);text-decoration:none;box-shadow:3px 3px 0 var(--line);cursor:pointer;white-space:nowrap}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}
+.btn.y{background:#f2c744}.btn.o{background:#f6a623}.btn.v{background:#d9ccff}
+.btn:focus-visible,.pass:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.kicker{display:inline-block;font:400 11px var(--mono);letter-spacing:.08em;border:1.5px solid var(--line);border-radius:99px;padding:2px 10px;background:#bfe6d2;color:#1f2224}
+
+/* ---------- 출입카드 ---------- */
+.pass{--c:var(--cls);position:relative;display:flex;flex-direction:column;width:200px;flex:none;aspect-ratio:1.62;background:#fff;border:2px solid var(--line);border-radius:11px;box-shadow:3px 3px 0 var(--line);
+  color:#1f2224;text-decoration:none;overflow:hidden;cursor:pointer;font:inherit;text-align:left;padding:0;transition:transform .15s,box-shadow .15s}
+.pass:hover{transform:translate(-2px,-2px) rotate(-.6deg);box-shadow:5px 5px 0 var(--line)}
+.pass .band{display:flex;align-items:center;justify-content:space-between;gap:6px;height:22px;padding:0 8px;background:var(--c);color:#fff;font:700 10px var(--mono);letter-spacing:.06em;border-bottom:2px solid var(--line)}
+.pass .slot{position:absolute;left:50%;top:5px;width:30px;height:7px;margin-left:-15px;border-radius:4px;background:#fff;border:1.5px solid var(--line)}
+.pass .bd{display:grid;grid-template-columns:60px 1fr;gap:8px;padding:7px 8px 0;flex:1}
+.pass .ph{width:60px;height:60px;border:1.5px solid var(--line);border-radius:6px;overflow:hidden;background:#dfe3ea}
+.pass .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pass .nm{display:flex;flex-direction:column;gap:2px}
+.pass .nm b{font-size:13px;line-height:1.25}
+.pass .lv{font:700 10.5px var(--mono);color:var(--c)}
+.pass .lv i{font-style:normal;letter-spacing:1px}
+.pass .ct{font-size:10.5px;color:var(--muted)}
+.pass .ft{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 8px 6px}
+.pass .bar{height:12px;flex:1;background:repeating-linear-gradient(90deg,#1f2224 0 2px,transparent 2px 3px,#1f2224 3px 4px,transparent 4px 7px,#1f2224 7px 10px,transparent 10px 11px)}
+.pass .by{font:700 9.5px var(--mono);color:var(--muted);white-space:nowrap}
+.pass.more{--c:#1f2224;align-items:center;justify-content:center;gap:4px;background:#d9ccff;text-align:center;padding:8px}
+.pass.more .n{font:700 28px/1 var(--mono)}
+.pass.more b{font-size:13.5px}.pass.more small{font-size:11px;color:#3d3f42}
+.c-cls{--c:var(--cls)}.c-ins{--c:var(--ins)}.c-reg{--c:var(--reg)}.c-mkt{--c:var(--mkt)}.c-biz{--c:var(--biz)}
+
+/* ---------- 홈 막대(끼워 넣기) ---------- */
+.strip{display:grid;grid-template-columns:minmax(300px,340px) minmax(0,1fr);gap:16px;align-items:stretch;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:14px 18px 14px 14px}
+.lead{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:end}
+.duo{position:relative;width:104px;height:132px;align-self:end}
+.duo img{position:absolute;bottom:0;height:126px;width:auto;image-rendering:pixelated}
+.duo .s{left:-2px}.duo .m{left:42px;height:122px}
+.lead .tx{display:flex;flex-direction:column;gap:5px;padding-bottom:2px}
+.lead h2{margin:0;font-size:17px;line-height:1.25}
+.lead p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.45}
+.lead .bt{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.lead .bt .btn{min-height:30px;font-size:12px;padding:0 9px;box-shadow:2px 2px 0 var(--line)}
+.rail{display:flex;gap:12px;align-items:center;overflow-x:auto;padding:6px 6px 8px 2px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.rail .pass,.rail .lvtag{scroll-snap-align:start}
+.lvtag{flex:none;writing-mode:vertical-rl;font:700 11px var(--mono);letter-spacing:.12em;border:1.5px solid var(--line);border-radius:8px;padding:8px 3px;background:#fff}
+@media (max-width:900px){.strip{grid-template-columns:1fr}.lead{grid-template-columns:auto 1fr}}
+
+/* ---------- 전체 보기 ---------- */
+.full .hero{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:18px 22px;margin-bottom:16px}
+.full .hero .duo{width:170px;height:210px}.full .hero .duo img{height:200px}.full .hero .duo .m{left:70px;height:194px}
+.full h1{margin:6px 0 8px;font-size:26px;line-height:1.2}
+.talk{display:flex;flex-direction:column;gap:8px;margin:8px 0 10px}
+.say{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start}
+.say img{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:#dfeaf6;object-fit:cover;object-position:50% 12%;image-rendering:pixelated}
+.say div{background:#fff;border:2px solid var(--line);border-radius:12px;padding:7px 11px;font-size:14px;box-shadow:2px 2px 0 var(--line)}
+.say b{display:block;font-size:12px;color:var(--muted)}
+.say.sia b{color:#3a3f8f}.say.moa b{color:#a15c12}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.filters{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.filters span{font-size:13px;color:var(--muted);margin-right:4px}
+.chip{border:1.5px solid var(--line);border-radius:99px;padding:3px 12px;background:#fff;font:700 13px var(--font);cursor:pointer}
+.chip[aria-pressed=true]{background:#1f2224;color:#fff}
+.chip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:var(--c);vertical-align:0}
+.lvrow{border:2px solid var(--line);border-radius:16px;padding:12px 14px 14px;margin:0 0 14px;background:#fff;box-shadow:3px 3px 0 var(--line)}
+.lvrow h2{margin:0 0 2px;font-size:17px}.lvrow h2 small{font:400 12px var(--mono);color:var(--muted);margin-left:6px}
+.lvrow p{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.grid{display:flex;flex-wrap:wrap;gap:14px}
+.grid:empty::after{content:"이 분야의 카드가 없어요";font-size:13px;color:var(--muted)}
+.note{font-size:12px;color:var(--muted);margin:14px 2px}
+@media (max-width:700px){.full .hero{grid-template-columns:1fr}.full .hero .duo{display:none}.grid{justify-content:center}}
+
+/* ---------- 카드 상세 ---------- */
+dialog{border:2px solid var(--line);border-radius:18px;box-shadow:6px 6px 0 var(--line);padding:0;width:min(980px,calc(100vw - 20px));max-height:calc(100vh - 24px);background:var(--paper)}
+dialog::backdrop{background:rgba(31,34,36,.45)}
+.dlg{display:grid;grid-template-columns:240px 1fr;gap:18px;padding:18px 20px 20px;max-height:calc(100vh - 28px);overflow:auto}
+.dlg .side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.dlg .side .pass{width:230px;cursor:default}.dlg .side .pass:hover{transform:none;box-shadow:3px 3px 0 var(--line)}
+.dlg .x{position:sticky;top:0;float:right;margin:-6px -6px 0 0;border:2px solid var(--line);background:#fff;border-radius:9px;width:34px;height:34px;font-size:18px;cursor:pointer;z-index:2}
+.dlg h3{padding-right:42px;margin:0 0 4px;font-size:20px;line-height:1.3}
+.dlg .src{font-size:13px;color:var(--muted);margin:0 0 8px}
+.dlg .same{font-size:14px;margin:0 0 6px}
+.step{display:grid;grid-template-columns:30px 1fr;gap:10px;margin:10px 0}
+.step>i{font:700 13px/28px var(--mono);font-style:normal;width:28px;height:28px;border-radius:50%;background:#1f2224;color:#f2c744;text-align:center}
+.step h4{margin:3px 0 4px;font-size:15px}
+.step p{margin:0 0 6px;font-size:14px}
+.ds{display:flex;flex-direction:column;gap:4px;margin:0 0 6px;padding:0;list-style:none}
+.ds li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px;border:1.5px solid var(--line);border-radius:9px;padding:5px 9px;background:#fff}
+.ds code{font-weight:700}
+.ds small{color:var(--muted)}
+.code{position:relative}
+.code pre{margin:0;max-height:300px;overflow:auto;background:#1d2433;color:#e6edf7;border-radius:10px;padding:12px 12px 12px 14px;font:11.5px/1.55 var(--mono);white-space:pre;border:2px solid var(--line)}
+.code .btn{position:absolute;right:8px;top:8px;min-height:28px;font-size:12px;background:#fff7e6}
+.code .btn.ok{background:#1f9e66;color:#fff}
+.res{margin:0;background:#fff;border:2px dashed var(--line);border-radius:10px;padding:9px 12px;font:12px/1.6 var(--mono);white-space:pre-wrap}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links .btn{min-height:30px;font-size:12.5px;box-shadow:2px 2px 0 var(--line)}
+.who2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.who2 div{border:2px solid var(--line);border-radius:12px;padding:9px 12px;background:#fff;font-size:13.5px}
+.who2 b{display:block;font-size:12px;margin-bottom:2px}
+.who2 .e b{color:#1f6fbf}.who2 .w b{color:#a15c12}
+@media (max-width:760px){.dlg{grid-template-columns:1fr}.dlg .side{align-items:center}.who2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.pass,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app" aria-live="polite"></div>
+<dialog id="dlg" aria-label="실습 카드"></dialog>
+<script src="i18n.js"></script>
+<script>
+(function(){
+  'use strict';
+  var Q=new URLSearchParams(location.search), EMBED=Q.get('embed')==='1', ALL=Q.get('all')==='1'||!EMBED;
+  if(EMBED)document.documentElement.classList.add('embed');
+  if(Q.get('theme')==='light')document.documentElement.setAttribute('data-theme','light');
+  var T=function(x){if(window.AhnI18n)return AhnI18n.t.apply(null,arguments);var a=[].slice.call(arguments,1);return String(x).replace(/\{(\d+)\}/g,function(m,n){return a[+n]!=null?a[+n]:m;});};
+  var POSE='https://adminmrobo.github.io/ahn_boat_lab_town/assets/pose/', FACE='thumbs/chars/idphoto/';
+  var app=document.getElementById('app'), dlg=document.getElementById('dlg'), D=null, CAT='all';
+  function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function post(){if(window.parent!==window){try{window.parent.postMessage({type:'ahnboat-catalog-height',height:Math.ceil(document.body.getBoundingClientRect().height),nav:false},'*');}catch(e){}}}
+  var self=location.href.split('#')[0].split('?')[0];
+  function stars(n){var s='';for(var i=1;i<=4;i++)s+=i<=n?'★':'☆';return s;}
+
+  function pass(c,tag){
+    var a=el(tag||'a','pass c-'+c.cat);
+    if(a.tagName==='A'){a.href=self+'?all=1#'+c.key; if(EMBED){a.target='_blank';a.rel='noopener';} else a.addEventListener('click',function(ev){ev.preventDefault();open(c.key);});}
+    a.setAttribute('aria-label',c.no+' '+T(c.short)+' · '+T(c.level_name)+' · '+T(c.cat_name));
+    a.innerHTML='<span class="slot" aria-hidden="true"></span><span class="band"><span>B3 PASS</span><span>'+esc(c.no)+'</span></span>'+
+      '<span class="bd"><span class="ph"><img src="'+esc(c.thumb)+'" alt="" loading="lazy"></span><span class="nm"><b>'+esc(T(c.short))+'</b>'+
+      '<span class="lv">Lv.'+c.level+' '+esc(T(c.level_name))+' <i>'+stars(c.level)+'</i></span><span class="ct">'+esc(T(c.cat_name))+'</span></span></span>'+
+      '<span class="ft"><span class="bar" aria-hidden="true"></span><span class="by">ISSUED · SIA &amp; MOA</span></span>';
+    var im=a.querySelector('img'); im.addEventListener('load',post); im.addEventListener('error',function(){im.remove();});
+    return a;
+  }
+
+  /* ---------- 홈 막대 ---------- */
+  function renderStrip(){
+    app.textContent='';
+    var s=el('section','strip dots'); s.setAttribute('aria-labelledby','pt');
+    var lead=el('div','lead');
+    lead.innerHTML='<div class="duo" aria-hidden="true"><img class="s" src="'+POSE+'sia_wave.webp" alt=""><img class="m" src="'+POSE+'moa_wave.webp" alt=""></div>'+
+      '<div class="tx"><span><span class="kicker">'+esc(T(D.kicker))+'</span></span><h2 id="pt">'+esc(T(D.title))+'</h2>'+
+      '<p>'+esc(T('배운 모델을 실제 금융 데이터로 검증하는 출입카드 {0}장. 난이도·분야별로 골라 보세요.',D.cards.length))+'</p>'+
+      '<div class="bt"><a class="btn y" href="'+esc(self)+'?all=1" target="_blank" rel="noopener">🎫 '+esc(T('전체 카드 보기'))+'</a><a class="btn" href="'+esc(D.room)+'" target="_blank" rel="noopener">🛗 '+esc(T('지하 3층 실습실'))+'</a></div></div>';
+    var rail=el('div','rail'); rail.setAttribute('aria-label',T('난이도 순 실습 카드'));
+    var last=0;
+    D.cards.forEach(function(c){ if(c.level!==last){ last=c.level; rail.appendChild(el('span','lvtag','LV.'+c.level+' '+T(c.level_name))); } rail.appendChild(pass(c)); });
+    var m=el('a','pass more'); m.href=self+'?all=1'; m.target='_blank'; m.rel='noopener';
+    m.appendChild(el('span','n',String(D.cards.length))); m.appendChild(el('b',null,T('전체 카드 보기'))); m.appendChild(el('small',null,T('난이도·분야별로 모아 보기')));
+    rail.appendChild(m);
+    s.appendChild(lead); s.appendChild(rail); app.appendChild(s); post();
+  }
+
+  /* ---------- 전체 보기 ---------- */
+  var LVDESC={1:'데이터를 처음 열어 보는 분. 숫자를 세고 그림 두 장으로 답해요.',2:'모델 하나를 처음 검증해 보는 분. 기준선과 비교하는 습관을 들여요.',3:'교차검증·그룹별 오차·시계열 나누기처럼 "제대로 재는 법"을 다뤄요.',4:'정답이 없거나, 공격이 들어오거나, 주장이 그럴듯할 때 숫자로 따져요.'};
+  function renderAll(){
+    document.body.classList.add('full'); app.textContent='';
+    var h=el('header','hero dots');
+    h.innerHTML='<div class="duo" aria-hidden="true"><img class="s" src="'+POSE+'sia_wave.webp" alt=""><img class="m" src="'+POSE+'moa_cheer.webp" alt=""></div>'+
+      '<div><span class="kicker">'+esc(T(D.kicker))+'</span><h1>'+esc(T(D.title))+'</h1>'+
+      '<div class="talk"><div class="say sia"><img src="'+FACE+'sia_E13.webp" alt=""><div><b>'+esc(T('인턴 시아'))+'</b>'+esc(T('카드 한 장이 실습 하나예요. 카드를 누르면 받을 데이터, Colab에 붙여 넣을 코드, 그리고 무엇을 보고 판정할지 순서대로 알려 드릴게요.'))+'</div></div>'+
+      '<div class="say moa"><img src="'+FACE+'moa_E13.webp" alt=""><div><b>'+esc(T('인턴 모아'))+'</b>'+esc(T('결과가 나오면 카드 아래 「연구실이 돌려 본 결과」와 맞춰 보세요! 데이터는 지하 데이터센터에, 실습실은 랩타운 지하 3층에 있어요. X1·X2·X3 조교도 기다려요~'))+'</div></div></div>'+
+      '<div class="tools"><a class="btn y" href="'+esc(D.room)+'" target="_blank" rel="noopener">🛗 '+esc(T('랩타운 지하 3층 데이터 실습실'))+'</a><a class="btn" href="'+esc(D.datacenter)+'" target="_blank" rel="noopener">🗄 '+esc(T('지하 데이터센터 1F · 데이터 내역서'))+'</a><a class="btn o" href="'+esc(D.colab_new)+'" target="_blank" rel="noopener">Colab '+esc(T('새 노트'))+' ↗</a></div></div>';
+    app.appendChild(h);
+    var f=el('div','filters'); f.appendChild(el('span',null,T('분야')));
+    [{id:'all',name:'전체'}].concat(D.cats).forEach(function(c){ var b=el('button','chip c-'+c.id); b.type='button'; b.setAttribute('aria-pressed',String(CAT===c.id));
+      if(c.id!=='all'){ var i=el('i'); b.appendChild(i); } b.appendChild(document.createTextNode(T(c.name)));
+      b.addEventListener('click',function(){CAT=c.id; renderAll();}); f.appendChild(b); });
+    app.appendChild(f);
+    D.levels.forEach(function(L){
+      var cs=D.cards.filter(function(c){return c.level===L.id&&(CAT==='all'||c.cat===CAT);});
+      var r=el('section','lvrow'); r.innerHTML='<h2>Lv.'+L.id+' '+esc(T(L.name))+' <small>'+stars(L.id)+' · '+esc(T('{0}장',cs.length))+'</small></h2><p>'+esc(T(LVDESC[L.id]))+'</p>';
+      var g=el('div','grid'); cs.forEach(function(c){g.appendChild(pass(c));}); r.appendChild(g); app.appendChild(r);
+    });
+    app.appendChild(el('p','note',T('모든 결과는 {0}에 지하 데이터센터의 실제 파일로 코드를 돌려 확인한 값이에요. 교육용 실습이며 투자 자문이 아닙니다.',D.checked)));
+    post();
+  }
+
+  /* ---------- 카드 상세 ---------- */
+  function open(key){
+    var c=D.cards.filter(function(x){return x.key===key;})[0]; if(!c)return;
+    if(location.hash!=='#'+key)history.replaceState(null,'','#'+key);
+    var fl=c.floors.map(function(f){return '<a class="btn" href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.label)+' '+esc(T(f.dept))+'</a>';}).join('');
+    var ds=c.data.map(function(d){return '<li><code>'+esc(d.name)+'</code><small>'+(d.rows?esc(d.rows.toLocaleString())+T('행')+' × '+d.cols+T('열')+' · '+esc(d.size):'')+'</small><a class="btn" style="min-height:26px;font-size:12px;box-shadow:none" href="'+esc(d.url)+'" target="_blank" rel="noopener" download>CSV</a></li>';}).join('');
+    dlg.innerHTML='<div class="dlg"><div class="side" id="dside"></div><div><button class="x" type="button" aria-label="'+esc(T('닫기'))+'">✕</button>'+
+      '<h3>'+esc(T(c.task))+'</h3><p class="src">'+esc(c.no)+' · '+esc(T(c.title))+'</p><p class="same">'+esc(T(c.same))+'</p>'+
+      '<div class="talk"><div class="say sia"><img src="'+FACE+'sia_E07.webp" alt=""><div><b>'+esc(T('인턴 시아 · 순서와 판정 기준'))+'</b>'+esc(T(c.sia))+'</div></div>'+
+      '<div class="say moa"><img src="'+FACE+'moa_E12.webp" alt=""><div><b>'+esc(T('인턴 모아 · 결과 읽기'))+'</b>'+esc(T(c.moa))+'</div></div></div>'+
+      '<div class="step"><i>1</i><div><h4>'+esc(T('데이터 받기'))+'</h4><ul class="ds">'+ds+'</ul><div class="links"><a class="btn" href="'+esc(D.datacenter)+'" target="_blank" rel="noopener">🗄 '+esc(T('1F 데이터 내역서에서 보기'))+'</a></div></div></div>'+
+      '<div class="step"><i>2</i><div><h4>'+esc(T('Colab에 붙여 넣고 실행'))+'</h4><p>'+esc(T('새 노트를 열고 아래 코드를 첫 셀에 붙여 넣은 뒤 Shift+Enter. 파일을 내려받지 않아도 저장소에서 바로 읽어 와요.'))+'</p>'+
+        '<div class="links" style="margin-bottom:6px"><a class="btn o" href="'+esc(D.colab_new)+'" target="_blank" rel="noopener">Colab '+esc(T('새 노트 열기'))+' ↗</a></div>'+
+        '<div class="code"><button class="btn" type="button" data-copy>'+esc(T('코드 복사'))+'</button><pre>'+esc(c.code)+'</pre></div></div></div>'+
+      '<div class="step"><i>3</i><div><h4>'+esc(T('무엇을 보고 판정하나'))+'</h4><p>'+esc(T(c.look))+'</p></div></div>'+
+      '<div class="step"><i>4</i><div><h4>'+esc(T('연구실이 돌려 본 결과'))+' <small style="font:400 12px var(--mono);color:var(--muted)">'+esc(D.checked)+'</small></h4><pre class="res">'+esc(c.result)+'</pre></div></div>'+
+      '<div class="step"><i>5</i><div><h4>'+esc(T('이어서 보기'))+'</h4><div class="links"><a class="btn y" href="'+esc(c.url)+'" target="_blank" rel="noopener">📘 '+esc(T(c.title))+'</a>'+fl+'</div></div></div>'+
+      '<div class="who2"><div class="e"><b>🧑‍🏫 '+esc(T('교육자라면'))+'</b>'+esc(T(c.edu))+'</div><div class="w"><b>💼 '+esc(T('실무자라면'))+'</b>'+esc(T(c.work))+'</div></div></div></div>';
+    var side=dlg.querySelector('#dside'), p=pass(c,'div'); side.appendChild(p);
+    var lv=el('p','src',T('Lv.{0} {1} · {2}',c.level,T(c.level_name),T(c.cat_name))); side.appendChild(lv);
+    dlg.querySelector('.x').onclick=function(){dlg.close();};
+    var cb=dlg.querySelector('[data-copy]');
+    cb.onclick=function(){ var done=function(){cb.textContent=T('복사됨 ✓');cb.classList.add('ok');setTimeout(function(){cb.textContent=T('코드 복사');cb.classList.remove('ok');},1800);};
+      if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(c.code).then(done,function(){cb.textContent=T('직접 선택해 복사');});
+      else{var t=document.createElement('textarea');t.value=c.code;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}t.remove();} };
+    if(typeof dlg.showModal==='function'){ if(!dlg.open)dlg.showModal(); } else dlg.setAttribute('open','');
+    dlg.querySelector('.dlg').scrollTop=0;
+  }
+  dlg.addEventListener('close',function(){ if(location.hash)history.replaceState(null,'',location.pathname+location.search); });
+  dlg.addEventListener('click',function(e){ if(e.target===dlg)dlg.close(); });
+
+  function render(d){
+    D=d;
+    if(EMBED&&!ALL)renderStrip(); else { renderAll(); var k=location.hash.slice(1); if(k)open(k); }
+  }
+  window.addEventListener('hashchange',function(){ if(D&&!EMBED){var k=location.hash.slice(1); if(k)open(k);} });
+  fetch('data/practice_cards.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){return (window.AhnI18n?AhnI18n.ready:Promise.resolve()).then(function(){render(d);});}).catch(post);
+  if(window.AhnI18n)AhnI18n.onChange(function(){if(D)render(D);});
+  window.addEventListener('resize',post);
+  if(window.ResizeObserver)new ResizeObserver(post).observe(document.body);
+  post();
+})();
+</script>
+</body>
+</html>
