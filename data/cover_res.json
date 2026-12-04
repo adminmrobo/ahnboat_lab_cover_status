@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 03:01 KST",
+ "updated": "2026-12-05 03:36 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,7 +7,7 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 145,
+  "ok": 146,
   "none": 52,
   "warn": 20,
   "low": 13
@@ -332,6 +332,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
+  },
+  "ax_for_product_lab": {
+   "src": "name:assets/img/og/cover_01.png",
+   "path": "assets/img/og/cover_01.png",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-04T17:56:14Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
   },
   "backprop_lab": {
    "src": null,

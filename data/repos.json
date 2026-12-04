@@ -2777,7 +2777,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 40242775
+  "size_bytes": 40471538
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -7556,6 +7556,60 @@
   },
   "has_pages": true,
   "size_bytes": 4214758
+ },
+ {
+  "repo": "ax_for_product_lab",
+  "series_ko": "ax_for_product_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
+  "pages_url": "https://adminmrobo.github.io/ax_for_product_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-04T17:56:14Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/ax_for_product_lab.jpg",
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-05",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
  },
  {
   "repo": "backprop_lab",
@@ -44873,8 +44927,8 @@
   "checked_at": "2026-12-05",
   "site_title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
   "ontology": {
-   "status": "partial",
-   "pages_with_kg": 6,
+   "status": "full",
+   "pages_with_kg": 7,
    "pages_total": 7,
    "pages_checked": 7,
    "kg_links": [
@@ -44883,7 +44937,8 @@
     "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/index.html#kg",
     "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/index.html#kg",
     "https://adminmrobo.github.io/patent_lab/05_image_recommend/index.html#kg",
-    "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/index.html#kg"
+    "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/index.html#kg",
+    "https://adminmrobo.github.io/patent_lab/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/index.html#export",
@@ -44891,9 +44946,15 @@
     "https://adminmrobo.github.io/patent_lab/03_blockchain_anomaly/index.html#export",
     "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/index.html#export",
     "https://adminmrobo.github.io/patent_lab/05_image_recommend/index.html#export",
-    "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/index.html#export"
+    "https://adminmrobo.github.io/patent_lab/06_virtual_product_robonewsroom/index.html#export",
+    "https://adminmrobo.github.io/patent_lab/index.html#export"
    ],
-   "files": [],
+   "files": [
+    {
+     "path": "kg/index/kg.json",
+     "url": "https://github.com/adminmrobo/patent_lab/blob/main/kg/index/kg.json"
+    }
+   ],
    "by_lang": {}
   },
   "i18n": {
@@ -44938,7 +44999,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 6
+     "pages": 7
     },
     {
      "name": "px-fix",
@@ -44952,12 +45013,12 @@
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 6,
+   "retrofit": 7,
    "px_fix": 7,
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 7402698
+  "size_bytes": 7513791
  },
  {
   "repo": "polygon_series_lab",
@@ -52993,11 +53054,13 @@
   "checked_at": "2026-12-05",
   "site_title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
   "ontology": {
-   "status": "partial",
-   "pages_with_kg": 34,
+   "status": "full",
+   "pages_with_kg": 40,
    "pages_total": 97,
    "pages_checked": 40,
    "kg_links": [
+    "https://adminmrobo.github.io/technomagia_chronicles/answers.html#kg",
+    "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#kg",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html#kg",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-2_endless_exceptions.html#kg",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html#kg",
@@ -53031,9 +53094,15 @@
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-1_three_rooms.html#kg",
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-2_peeked.html#kg",
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-3_lying_accuracy.html#kg",
-    "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html#kg"
+    "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html#kg",
+    "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#kg",
+    "https://adminmrobo.github.io/technomagia_chronicles/index.html#kg",
+    "https://adminmrobo.github.io/technomagia_chronicles/journal.html#kg",
+    "https://adminmrobo.github.io/technomagia_chronicles/teacher.html#kg"
    ],
    "export_links": [
+    "https://adminmrobo.github.io/technomagia_chronicles/answers.html#export",
+    "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-2_endless_exceptions.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html#export",
@@ -53067,9 +53136,38 @@
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-1_three_rooms.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-2_peeked.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-3_lying_accuracy.html#export",
-    "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html#export"
+    "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html#export",
+    "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#export",
+    "https://adminmrobo.github.io/technomagia_chronicles/index.html#export",
+    "https://adminmrobo.github.io/technomagia_chronicles/journal.html#export",
+    "https://adminmrobo.github.io/technomagia_chronicles/teacher.html#export"
    ],
-   "files": [],
+   "files": [
+    {
+     "path": "kg/answers/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/answers/kg.json"
+    },
+    {
+     "path": "kg/appendix_glossary/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/appendix_glossary/kg.json"
+    },
+    {
+     "path": "kg/epilogue/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/epilogue/kg.json"
+    },
+    {
+     "path": "kg/index/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/index/kg.json"
+    },
+    {
+     "path": "kg/journal/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/journal/kg.json"
+    },
+    {
+     "path": "kg/teacher/kg.json",
+     "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/teacher/kg.json"
+    }
+   ],
    "by_lang": {}
   },
   "i18n": {
@@ -53104,16 +53202,23 @@
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 6
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
-   "retrofit": 0,
+   "retrofit": 6,
    "px_fix": 0,
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 68708669
+  "size_bytes": 69434719
  },
  {
   "repo": "test",
