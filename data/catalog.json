@@ -483,6 +483,18 @@
   },
   {
    "cat": "논문 해설",
+   "name": "기타 논문·발표",
+   "id": "ART-ETC",
+   "desc": "주인장이 직접 쓴 논문·발표·강연 가운데 아직 갈래를 정하지 않은 것입니다.",
+   "keywords": [
+    "논문",
+    "발표",
+    "강연"
+   ],
+   "image": ""
+  },
+  {
+   "cat": "논문 해설",
    "name": "강의",
    "id": "LEC",
    "desc": "주인장이 대학과 기관에서 직접 한 강의를 연구실 해설로 옮겼습니다. 강의 교안과 실습이 이어집니다.",
@@ -881,11 +893,38 @@
   },
   {
    "cat": "공공·사회 프로젝트",
+   "name": "보험·핀테크",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/cats/C09.webp",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
+   "name": "빅데이터 및 공공데이터 분석",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/mrobo_legacy_02_kca.jpg",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
    "name": "특허권",
    "id": "",
    "desc": "",
    "keywords": [],
    "image": "thumbs/repos/patent_lab.jpg",
+   "auto": true
+  },
+  {
+   "cat": "연구실 운영",
+   "name": "LLM 이해",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/ahn_boat_reviewer_lab.jpg",
    "auto": true
   }
  ],
@@ -1253,6 +1292,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/haru_3d_unsupervised_learning_01_lab.jpg"
+  },
+  {
+   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+   "summary": "머신러닝을 처음 배우는 분을 위한 과적합·교차검증 해설 시리즈. 시아·모아·하루가 각자 \"최적화했다\"고 발표했다가 평가단(주판봇·X1·X2·X3)에게 재검토 판정을 받고, 박사와 초파리에게 위로받으며 왜 훈련 데이터에 지나치게 맞추면 안 되는지, 왜 여러 번 검증하는지 배웁니다.",
+   "cat": "머신러닝",
+   "mid": "머신러닝 모델",
+   "sub": "최적화 방법",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
+   "site_url": "https://adminmrobo.github.io/Over_fitting_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/Over_fitting_lab.jpg"
   },
   {
    "title": "Fish Market Data로 쉽게 따라하는 머신러닝",
@@ -3537,6 +3591,36 @@
    "thumb": "thumbs/repos/drawing_lab_10.jpg"
   },
   {
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "summary": "반지름 100 m의 작은 공 모양 행성에서 아홉 식구가 술래잡기를 합니다. 위도·경도로 자리를 정하고, 큰 원으로 거리를 재고, 세 사람의 거리로 숨은 사람을 찾고, 움직이는 도망자를 쫓으며 둥근 땅의 기하와 인공지능 계산의 쓸모를 익힙니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "좌표 공간(space)",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
+   "site_url": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/sphere_tag_lab.jpg"
+  },
+  {
+   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
+   "summary": "연구실 식구들이 테마파크 \"하이퍼 파라미터\"의 안전 점검을 맡았습니다. 안쪽을 다 재는 팀과 테두리만 도는 팀의 숫자가 늘 같은 이유 — 스토크스 정리를 13개 놀이기구와 하루 따라 하기 3차원 실습으로 배웁니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "좌표 공간(space)",
+   "sub": "좌표 공간(space)",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
+   "site_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/stokes_theorem_lab.jpg"
+  },
+  {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
    "summary": "가중치를 좌표축으로, 오차를 높이로 놓은 3D 지도 위에서 기울기·굽음·안장점·야코비안(1편), 배치·학습률·에포크(2편), 화살표 밭과 ∇(3편)를 연구실 식구와 함께 보는 해설. 입문 세 편 「최적화 첫걸음」(⓪ 인공지능 모델에서의 최적화 · ① 혹시… 미분 좋아하세요? · ② 공장에서 인공지능까지)이 함께 있습니다.",
    "cat": "경제·수학·최적화",
@@ -5061,6 +5145,70 @@
    "lecture": "Y"
   },
   {
+   "title": "KISA 핀테크 API 3종",
+   "summary": "(주)M-Robo가 2017·2019·2021년 KISA 핀테크 API 개발지원사업에서 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현한 서비스 모음",
+   "cat": "공공·사회 프로젝트",
+   "mid": "보험·핀테크",
+   "sub": "핀테크 및 데이터 분석",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/cats/C09.webp",
+   "article": "기타 논문·발표"
+  },
+  {
+   "title": "M-Robo 레거시 02 · KCA",
+   "summary": "",
+   "cat": "공공·사회 프로젝트",
+   "mid": "빅데이터 및 공공데이터 분석",
+   "sub": "방송 및 미디어기술",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_02_kca",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/mrobo_legacy_02_kca.jpg",
+   "article": "기타 논문·발표"
+  },
+  {
+   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+   "summary": "(주)M-Robo가 2017년 한국언론진흥재단 뉴스 빅데이터 스타트업 지원사업에서 만든 서비스를 당시 소스코드를 바탕으로 다시 구현한 모음",
+   "cat": "공공·사회 프로젝트",
+   "mid": "빅데이터 및 공공데이터 분석",
+   "sub": "방송 및 미디어기술",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/mrobo_legacy_03_bigkinds.jpg",
+   "article": "기타 논문·발표"
+  },
+  {
+   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
+   "summary": "2018년 (주)M-Robo의 폭염 피해 예보 프로젝트(Hot-Visor · Sun-Bot)를 지도와 움직이는 실험으로 다시 풀어 본 연구실 해설. 태양광 발전량으로 더위의 세기를 재고, 지역 정보를 더해 피해 위험 점수를 만들고, 챗봇으로 안전한 장소를 안내하는 생각을 따라가 봅니다.",
+   "cat": "공공·사회 프로젝트",
+   "mid": "빅데이터 및 공공데이터 분석",
+   "sub": "에너지·전력",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/heat_wave_lab",
+   "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/heat_wave_lab.jpg",
+   "article": "기타 논문·발표"
+  },
+  {
    "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
    "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의",
    "cat": "공공·사회 프로젝트",
@@ -5126,6 +5274,21 @@
     "ko"
    ],
    "thumb": "thumbs/repos/patent_lab.jpg"
+  },
+  {
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "summary": "AHNBOAT 연구실을 정기적으로 찾아오는 AI 리뷰어들의 방문록. 방문할수록 기록이 쌓여 성장합니다. 합성 페르소나 기반.",
+   "cat": "연구실 운영",
+   "mid": "LLM 이해",
+   "sub": "AI에이젠트",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
+   "site_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/ahn_boat_reviewer_lab.jpg"
   },
   {
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",

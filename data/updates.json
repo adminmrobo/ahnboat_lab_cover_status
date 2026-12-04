@@ -8,6 +8,70 @@
  },
  "log": [
   {
+   "date": "2026-12-05",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "new",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 29855646
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "Over_fitting_lab",
+   "kind": "new",
+   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+   "link": "https://adminmrobo.github.io/Over_fitting_lab/",
+   "size": 15727010
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "stokes_theorem_lab",
+   "kind": "new",
+   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
+   "link": "https://adminmrobo.github.io/stokes_theorem_lab/",
+   "size": 12214574
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "mrobo_legacy_02_kca",
+   "kind": "new",
+   "title": "M-Robo 레거시 02 · KCA",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+   "size": 9456261
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "sphere_tag_lab",
+   "kind": "new",
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "link": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "size": 6029195
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "mrobo_legacy_03_bigkinds",
+   "kind": "new",
+   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+   "size": 5302972
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "heat_wave_lab",
+   "kind": "new",
+   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
+   "link": "https://adminmrobo.github.io/heat_wave_lab/",
+   "size": 3142539
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "mrobo_legacy_01_kisa",
+   "kind": "new",
+   "title": "KISA 핀테크 API 3종",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "size": 1468064
+  },
+  {
    "date": "2026-12-04",
    "repo": "technomagia_chronicles",
    "kind": "new",
@@ -4529,6 +4593,10 @@
    "pushed_at": "2026-12-03T16:58:17Z",
    "size": 222857298
   },
+  "Over_fitting_lab": {
+   "pushed_at": "2026-12-03T01:00:02Z",
+   "size": 15727010
+  },
   "Recursive-Self-Improvement": {
    "pushed_at": "2026-12-03T16:58:16Z",
    "size": 18794486
@@ -4572,6 +4640,10 @@
   "ahn_boat_lab_town": {
    "pushed_at": "2026-12-04T07:14:35Z",
    "size": 22294917
+  },
+  "ahn_boat_reviewer_lab": {
+   "pushed_at": "2026-12-04T05:45:22Z",
+   "size": 29855646
   },
   "ahnboat_lab_gallery": {
    "pushed_at": "2026-12-04T14:21:17Z",
@@ -4829,6 +4901,10 @@
    "pushed_at": "2026-12-03T16:58:08Z",
    "size": 9131622
   },
+  "heat_wave_lab": {
+   "pushed_at": "2026-12-04T06:13:39Z",
+   "size": 3142539
+  },
   "hello_space_lab": {
    "pushed_at": "2026-12-03T16:58:07Z",
    "size": 32371702
@@ -4956,6 +5032,18 @@
   "moving_factory_dashboard": {
    "pushed_at": "2026-11-30T06:39:58Z",
    "size": 16306522
+  },
+  "mrobo_legacy_01_kisa": {
+   "pushed_at": "2026-12-04T07:30:47Z",
+   "size": 1468064
+  },
+  "mrobo_legacy_02_kca": {
+   "pushed_at": "2026-12-03T18:14:09Z",
+   "size": 9456261
+  },
+  "mrobo_legacy_03_bigkinds": {
+   "pushed_at": "2026-12-03T18:12:47Z",
+   "size": 5302972
   },
   "my_article_00_Korean_stockmarket_volatility_study": {
    "pushed_at": "2026-11-30T06:40:37Z",
@@ -5093,6 +5181,10 @@
    "pushed_at": "2026-11-30T06:43:40Z",
    "size": 20903669
   },
+  "sphere_tag_lab": {
+   "pushed_at": "2026-12-03T01:25:25Z",
+   "size": 6029195
+  },
   "statistics_note": {
    "pushed_at": "2026-11-30T06:44:18Z",
    "size": 78354964
@@ -5100,6 +5192,10 @@
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-11-30T06:44:24Z",
    "size": 10668908
+  },
+  "stokes_theorem_lab": {
+   "pushed_at": "2026-12-03T01:39:24Z",
+   "size": 12214574
   },
   "structure_first_drawing_lab_01": {
    "pushed_at": "2026-11-30T06:44:30Z",
