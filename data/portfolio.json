@@ -49,7 +49,8 @@
     "핀테크 API",
     "뉴스 빅데이터",
     "AX 강사",
-    "방송·미디어"
+    "방송·미디어",
+    "공공 프로젝트"
    ],
    "image": "thumbs/cats/C09.webp"
   },
@@ -92,13 +93,17 @@
   {
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "name": "핀테크 지원사업",
-   "desc": "한국인터넷진흥원 핀테크 API 개발지원사업을 총괄 PM으로 수행했습니다.",
+   "name": "핀테크 API 개발지원사업 (총괄 PM)",
+   "desc": "한국인터넷진흥원(KISA) 핀테크 API 개발지원사업을 총괄 PM으로 수행했습니다. 2017 투자비서 API, 2019 암호화폐 Token 데이터 API, 2021 IT's Me 신용 분석 API를 당시 소스코드를 바탕으로 다시 구현해 실제로 돌려 볼 수 있습니다.",
    "keywords": [
-    "핀테크",
-    "API"
+    "핀테크 API",
+    "KISA",
+    "로봇저널리즘",
+    "암호화폐",
+    "신용 분석",
+    "분산원장"
    ],
-   "image": ""
+   "image": "thumbs/portfolio/kisa_hub.webp"
   },
   {
    "cat": "공공 사업",
@@ -139,6 +144,19 @@
     "로봇저널리즘"
    ],
    "image": "thumbs/portfolio/kca2020_media.webp"
+  },
+  {
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "name": "공공 프로젝트",
+   "desc": "공공데이터로 사회 문제를 푼 프로젝트입니다. 2018년 폭염 피해 예보(Hot-Visor · Sun-Bot)를 연구실 해설로 다시 풀었습니다.",
+   "keywords": [
+    "공공데이터",
+    "폭염 피해 예보",
+    "태양광 데이터",
+    "오픈데이터 해커톤"
+   ],
+   "image": "thumbs/portfolio/heatwave2018.webp"
   }
  ],
  "hero": {},
@@ -242,25 +260,148 @@
    "links": []
   },
   {
-   "title": "핀테크 API 개발지원사업 (총괄 PM)",
-   "summary": "한국인터넷진흥원 핀테크 API 개발지원사업 총괄",
+   "title": "핀테크 API 개발지원사업 — KISA 핀테크 API 3종",
+   "summary": "한국인터넷진흥원(KISA) 핀테크 API 개발지원사업에서 2017·2019·2021년에 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현한 서비스 모음. 세 API 모두 실제로 실행되는 서버·시험·소개 페이지를 갖춤",
    "cat": "공공 사업",
    "mid": "수행 사업",
-   "sub": "핀테크 지원사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
    "labels": [
-    "#핀테크",
-    "#API",
-    "#총괄PM"
+    "#핀테크API",
+    "#KISA",
+    "#한국인터넷진흥원",
+    "#총괄PM",
+    "#2017",
+    "#2019",
+    "#2021"
    ],
    "kind": "portfolio",
    "repo_url": "",
-   "site_url": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
-   "link": "https://adminmrobo.github.io/who_am_i/who_am_i.html",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "langs": [],
-   "thumb": "thumbs/cats/C09.webp",
-   "button": "소개 보기",
-   "note": "2017·2019·2021년 수행",
-   "links": []
+   "thumb": "thumbs/portfolio/kisa_hub.webp",
+   "button": "콘텐츠 열기",
+   "note": "한국인터넷진흥원 · 2017·2019·2021",
+   "links": [
+    {
+     "label": "2017 투자비서 API",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/"
+    },
+    {
+     "label": "2019 Token 데이터 API",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/"
+    },
+    {
+     "label": "2021 IT's Me 신용 분석 API",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/"
+    },
+    {
+     "label": "M-Robo",
+     "url": "https://www.m-robo.com/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa"
+    }
+   ]
+  },
+  {
+   "title": "2017 · Money-Robo 투자비서 API",
+   "summary": "공시·시세 데이터를 받아 증권 기사를 자동으로 쓰는 로봇저널리즘 API. 가상 기업 예시 데이터로 기사·공시·시세 API를 실제로 호출해 볼 수 있음",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "labels": [
+    "#2017",
+    "#로봇저널리즘",
+    "#투자비서API",
+    "#공시",
+    "#증권기사자동작성"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/kisa_2017.webp",
+   "button": "콘텐츠 열기",
+   "note": "KISA 핀테크 API · 2017",
+   "links": [
+    {
+     "label": "KISA 3종 목차",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2017"
+    }
+   ]
+  },
+  {
+   "title": "2019 · 암호화폐 Token 데이터 API",
+   "summary": "9개 코인의 시간별 시세와 변동성·보유 집중도(HHI)를 내주는 암호화폐 뉴스데이터 분석용 API와 텔레그램 뉴스봇(시뮬레이션 시세 예시)",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "labels": [
+    "#2019",
+    "#암호화폐",
+    "#TokenAPI",
+    "#변동성",
+    "#HHI",
+    "#텔레그램뉴스봇"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/kisa_2019.webp",
+   "button": "콘텐츠 열기",
+   "note": "KISA 핀테크 API · 2019",
+   "links": [
+    {
+     "label": "KISA 3종 목차",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2019"
+    }
+   ]
+  },
+  {
+   "title": "2021 · IT's Me 신용 분석 API",
+   "summary": "대학생의 출결·근태 생활데이터를 오픈뱅킹으로 교차 확인하고 해시 체인 분산원장에 기록해 성실도 점수를 내는 신용 분석 API(가상 학생 예시)",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "핀테크 API 개발지원사업 (총괄 PM)",
+   "labels": [
+    "#2021",
+    "#ITsMe",
+    "#신용분석",
+    "#생활데이터",
+    "#오픈뱅킹",
+    "#분산원장"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/kisa_2021.webp",
+   "button": "콘텐츠 열기",
+   "note": "KISA 핀테크 API · 2021",
+   "links": [
+    {
+     "label": "KISA 3종 목차",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa/tree/main/KISA_API_2021"
+    }
+   ]
   },
   {
    "title": "뉴스 빅데이터 스타트업 지원사업 (총괄 PM)",
@@ -643,6 +784,40 @@
     {
      "label": "www.m-robo.com",
      "url": "https://www.m-robo.com/"
+    }
+   ]
+  },
+  {
+   "title": "폭염 피해 예보 — Hot-Visor · Sun-Bot (폭염 연구실)",
+   "summary": "폭염이 아니라 '폭염 피해'를 예보한 2018년 프로젝트. 태양광 발전량으로 더위의 세기를 재고 지역 정보를 더해 피해 위험 점수를 만든 뒤, 챗봇으로 안전한 장소를 안내하는 생각을 지도와 움직이는 실험으로 다시 풀어 봄",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "공공 프로젝트",
+   "labels": [
+    "#폭염피해예보",
+    "#공공데이터",
+    "#태양광데이터",
+    "#HotVisor",
+    "#SunBot",
+    "#2018",
+    "#오픈데이터해커톤"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
+   "link": "https://adminmrobo.github.io/heat_wave_lab/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/heatwave2018.webp",
+   "button": "콘텐츠 열기",
+   "note": "2018 · 공공데이터 공모전 우수상 · 아시아 오픈 데이터 해커톤 대상",
+   "links": [
+    {
+     "label": "머니로보 데이터 저널리즘",
+     "url": "https://money-robo.com/datajournalism/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/heat_wave_lab"
     }
    ]
   },

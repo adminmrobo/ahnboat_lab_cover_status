@@ -150,5 +150,13 @@
   "uz": "Laboratoriya egasi kim?",
   "ru": "Кто хозяин лаборатории?",
   "vi": "Chủ nhà là ai?"
+ },
+ "연구실 식구는 누구?": {
+  "en": "Who's in the lab family?",
+  "zh": "研究室成员都有谁？",
+  "ja": "研究室のメンバーはだれ？",
+  "uz": "Laboratoriya a’zolari kimlar?",
+  "ru": "Кто в семье лаборатории?",
+  "vi": "Cả nhà phòng nghiên cứu là ai?"
  }
 }
