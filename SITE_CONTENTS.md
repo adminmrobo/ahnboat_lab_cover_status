@@ -2,14 +2,10 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-05 16:48 KST**
-- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
-- GitHub 해설 콘텐츠 227 · 포트폴리오 29 · 일정 18
+- 갱신: **2026-12-06 00:34 KST**
+- 홈페이지 글 32 · 페이지 4
+- GitHub 해설 콘텐츠 229 · 포트폴리오 29 · 일정 18
 - 기계용 원본: `data/site_contents.json`
-
-> ⚠ 이번에 읽지 못한 곳
-
-> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -50,7 +46,12 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-(없음 또는 읽지 못함)
+| 제목 | 주소 | 고친 날 |
+|---|---|---|
+| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
+| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
+| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-10-19 |
+| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
@@ -104,7 +105,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
-### AI 감각·생성 (22)
+### AI 감각·생성 (25)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -118,12 +119,15 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/structure_first_drawing_lab_02/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_03/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_04/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_10/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_12/ | ko |
 | 그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_01/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 06 표정 편 — 감정 낱말보다 부품 먼저 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_06/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_08/ | ko en zh ja uz ru vi |
 | 그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_02/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_09/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_05/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_11/ | ko |
 | 구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_fun/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_fun_02/ | ko en zh ja uz ru vi |
 | 캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai/ | ko en zh ja uz ru vi |
@@ -168,7 +172,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 5장 논문 · 한 번에 쓰는 초안 (DFlash) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/ | ko |
 | 2장 후반 발표 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/ | ko |
 
-### 경제·수학·최적화 (38)
+### 경제·수학·최적화 (37)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -205,7 +209,6 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 두 장의 지도 — 라그랑지안 vs 해밀토니안 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrangian_hamiltonian_lab/ | ko en zh ja uz ru vi |
 | 좌표로 본 라그랑주 승수 — 울타리 안의 최적점 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrange_multiplier_lab/ | ko en zh ja uz ru vi |
 | 굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/curved_space_lab/ | ko en zh ja uz ru vi |
-| 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/drawing_lab_10/ | ko en zh ja uz ru vi |
 | 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/sphere_tag_lab/ | ko |
 | 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/stokes_theorem_lab/ | ko |
 | 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화 | 최적화 방법 / 수학 응용 | https://adminmrobo.github.io/optimization_3d_map/ | ko en zh ja uz ru vi |
