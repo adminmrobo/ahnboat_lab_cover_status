@@ -2,10 +2,14 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-04 23:46 KST**
-- 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 219 · 포트폴리오 29 · 일정 18
+- 갱신: **2026-12-05 16:48 KST**
+- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
+- GitHub 해설 콘텐츠 227 · 포트폴리오 29 · 일정 18
 - 기계용 원본: `data/site_contents.json`
+
+> ⚠ 이번에 읽지 못한 곳
+
+> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -46,16 +50,11 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-| 제목 | 주소 | 고친 날 |
-|---|---|---|
-| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
-| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
-| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-10-19 |
-| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
+(없음 또는 읽지 못함)
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
-### 머신러닝 (23)
+### 머신러닝 (24)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -76,6 +75,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.08 1부 : 박사의 과제 — 최적화 연습 — 기울기 나침반 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_optimization_01/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.12 : 생선 가게 영점 잡기 — 학습률 · 배치 · 에포크와 앙상블 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_fish_market_tuning_01_lab/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.09 : 가격표가 사라진 하숙집 — 비지도학습 다섯 장면 | 머신러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_unsupervised_learning_01_lab/ | ko en zh ja uz ru vi |
+| 과적합 연구실 — "제 모델이 최적이에요!"의 함정 · 과적합 연구실 | 머신러닝 모델 / 최적화 방법 | https://adminmrobo.github.io/Over_fitting_lab/ | ko |
 | Fish Market Data로 쉽게 따라하는 머신러닝 | 실습으로 배우기 / Fish Market 머신러닝 | https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/ | ko en zh ja uz ru vi |
 | Fish Market 연구실 · 머신러닝 핵심 개념 2 | 실습으로 배우기 / Fish Market 머신러닝 | https://adminmrobo.github.io/fish_market_learning_epoch_etc/ | ko en zh ja uz ru vi |
 | 릿지와 라쏘 · 농어 무게로 배우는 과적합 막기 | 실습으로 배우기 / 규제 회귀 | https://adminmrobo.github.io/Regression_ridge_lasso/ | ko en zh ja uz ru vi |
@@ -168,7 +168,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 5장 논문 · 한 번에 쓰는 초안 (DFlash) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/ | ko |
 | 2장 후반 발표 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/ | ko |
 
-### 경제·수학·최적화 (36)
+### 경제·수학·최적화 (38)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -206,6 +206,8 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 좌표로 본 라그랑주 승수 — 울타리 안의 최적점 | 수학 / 최적화 방법 | https://adminmrobo.github.io/lagrange_multiplier_lab/ | ko en zh ja uz ru vi |
 | 굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/curved_space_lab/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/drawing_lab_10/ | ko en zh ja uz ru vi |
+| 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/sphere_tag_lab/ | ko |
+| 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/stokes_theorem_lab/ | ko |
 | 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화 | 최적화 방법 / 수학 응용 | https://adminmrobo.github.io/optimization_3d_map/ | ko en zh ja uz ru vi |
 | 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습 | 최적화 방법 / 실습 및 해설 | https://adminmrobo.github.io/optimization_test_lab/ | ko en zh ja uz ru vi |
 
@@ -279,7 +281,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 리포트·뉴스 검증 INDEX | AI 범죄학 / 리포트·뉴스 검증 | https://adminmrobo.github.io/ai_crime_lab/reports/ | ko |
 | 리포트 No.001 · 만들어진 신원과 딥페이크 사기 | AI 범죄학 / 리포트·뉴스 검증 | https://adminmrobo.github.io/ai_crime_lab/reports/2026-11-23_lnrs-synthetic-identity-deepfake/ | ko |
 | 가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실 | AI 범죄학 / 피싱 | https://adminmrobo.github.io/catch_phishing/ | ko en zh ja uz ru vi |
-| 테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험 | 게이미피케이션 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/technomagia_chronicles/ | ko |
+| 테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험 | 게이미피케이션 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/technomagia_chronicles/ | ko en zh ja uz ru vi |
 | 비즈니스를 위한 데이터 과학 연구실 | 경영·회계 / 비즈니스를 위한 데이터 과학 | https://adminmrobo.github.io/data_science_for_business/ | ko en zh ja uz ru vi |
 | AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석 | 경영·회계 / 파이썬과 회계데이터 분석 | https://adminmrobo.github.io/python-accounting-analytics/ | ko en zh ja uz ru vi |
 | 산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실 | 경제 연구 / 머신러닝  모델 | https://adminmrobo.github.io/industrial-accident-prediction/ | ko en zh ja uz ru vi |
@@ -292,7 +294,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 생성형 AI 활용전략 6장 | 생성형 AI 활용 / 생성형AI활용전략 | https://adminmrobo.github.io/Gen_AI_strategy_ch06/ | ko en zh ja uz ru vi |
 | AI 범죄와 자기 방어 | 외부_콘텐츠 / 저서 | 커뮤니케이션북스 · 인공지능총서 |  |
 | 보건통계 연구실 | 의료 및 보건통계학 / 의료AI | https://adminmrobo.github.io/health_stats_lab/ | ko en zh ja uz ru vi |
-| 자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라 | 이상탐지·보안 / AI 범죄·범죄경제학 | https://adminmrobo.github.io/lock_and_key_lab/ | ko |
+| 자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라 | 이상탐지·보안 / AI 범죄·범죄경제학 | https://adminmrobo.github.io/lock_and_key_lab/ | ko en zh ja uz ru vi |
 | SNS 은어와 이상탐지 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/my_article_03_drug-slang-detection/ | ko en zh ja uz ru vi |
 | 금융 이상탐지 모델 보안과 적대적 공격 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/ | ko en zh ja uz ru vi |
 | AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 \| 초파리 연구실 | 이상탐지·보안 / AI·보안 | https://adminmrobo.github.io/defense_for_ai_lab/ | ko en zh ja uz ru vi |
@@ -302,20 +304,25 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 시멘트 공정 AI · 설명가능 AI와 원가 최적화 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/ai_for_cement_produce_08/ |  |
 | 스마트 팩토리 World · 시멘트 제조업 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/smart_factory_world/ | ko en zh ja uz ru vi |
 
-### 공공·사회 프로젝트 (5)
+### 공공·사회 프로젝트 (9)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
+| KISA 핀테크 API 3종 | 보험·핀테크 / 핀테크 및 데이터 분석 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/ | ko |
+| M-Robo 레거시 02 · KCA | 빅데이터 및 공공데이터 분석 / 방송 및 미디어기술 | https://adminmrobo.github.io/mrobo_legacy_02_kca/ | ko |
+| M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업 | 빅데이터 및 공공데이터 분석 / 방송 및 미디어기술 | https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/ | ko |
+| 폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 \| 폭염 연구실 | 빅데이터 및 공공데이터 분석 / 에너지·전력 | https://adminmrobo.github.io/heat_wave_lab/ | ko |
 | 현장형 AX 전문강사 양성과정 — 제조현장 AX | 외부_콘텐츠 / 공공 사업 | 한국IT여성기업인협회 · 정보통신산업진흥원 |  |
 | 핀테크 API 개발지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 2017·2019·2021년 수행 |  |
 | 뉴스 빅데이터 스타트업 지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 한국언론진흥재단 |  |
 | 태양광 데이터를 이용한 폭염피해 예측 시스템 (특허) | 외부_콘텐츠 / 특허 | 제 10-2486672 호 |  |
-| 특허 연구실 — 주판봇과 초파리의 특허 만담 | 특허권 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/patent_lab/ | ko |
+| 특허 연구실 — 주판봇과 초파리의 특허 만담 | 특허권 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/patent_lab/ | ko en zh ja uz ru vi |
 
-### 연구실 운영 (7)
+### 연구실 운영 (8)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
+| 고객의 목소리 — AHNBOAT AI 리뷰어 | LLM 이해 / AI에이젠트 | https://adminmrobo.github.io/ahn_boat_reviewer_lab/ | ko |
 | 내 아이디어 검증하기 — ahnboat lab 온톨로지 피드 | 연구 설계 / 온톨로지 활용 | https://adminmrobo.github.io/ahnboat_ontology_feed/ | ko |
 | 서버실 지킴이 — AHNBOAT LAB Server | 연구실 소개 / 랩 당직 | https://adminmrobo.github.io/ahnboat_server_room_guards/ | ko en zh ja uz ru vi |
 | 안보트 연구실 타운 (Ahn Lab Town) | 연구실 소개 / 랩타운 | https://adminmrobo.github.io/ahn_boat_lab_town/ | ko en zh ja uz ru vi |
