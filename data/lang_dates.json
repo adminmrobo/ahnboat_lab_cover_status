@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 19:39 KST",
+ "updated": "2026-12-05 19:56 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -338,7 +338,7 @@
    "onto": "2026-12-05"
   },
   "ax_for_ulsan_lab": {
-   "pushed_at": "2026-12-05T10:15:10Z",
+   "pushed_at": "2026-12-05T10:44:00Z",
    "langs": {
     "ko": "2026-12-05"
    },

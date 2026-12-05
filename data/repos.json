@@ -2784,7 +2784,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 40960378
+  "size_bytes": 41320982
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -8089,7 +8089,7 @@
   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T10:15:10Z",
+  "pushed_at": "2026-12-05T10:44:00Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -8101,18 +8101,30 @@
   "site_title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 3,
+   "pages_with_kg": 9,
    "pages_total": 100,
    "pages_checked": 40,
    "kg_links": [
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch01_genai_intro.html#kg",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch02_llm.html#kg",
-    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#kg"
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch04_prompt_design.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch05_prompt_advanced.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch06_chatgpt.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch07_practice1.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch08_claude_gemini.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch09_image_ai.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch01_genai_intro.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch02_llm.html#export",
-    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#export"
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch04_prompt_design.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch05_prompt_advanced.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch06_chatgpt.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch07_practice1.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch08_claude_gemini.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch09_image_ai.html#export"
    ],
    "files": [
     {
@@ -8172,18 +8184,18 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 3
+     "pages": 9
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 3,
+   "retrofit": 9,
    "px_fix": 0,
    "pages_checked": 40
   },
   "has_pages": false,
-  "size_bytes": 23470329
+  "size_bytes": 25641301
  },
  {
   "repo": "backprop_lab",
