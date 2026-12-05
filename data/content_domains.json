@@ -455,6 +455,43 @@
    "art",
    "genai",
    "ml"
+  ],
+  "Over_fitting_lab": [
+   "ml"
+  ],
+  "drawing_lab_11": [
+   "art"
+  ],
+  "drawing_lab_12": [
+   "art"
+  ],
+  "sphere_tag_lab": [
+   "math",
+   "geom"
+  ],
+  "stokes_theorem_lab": [
+   "math",
+   "ml"
+  ],
+  "mrobo_legacy_01_kisa": [
+   "fin",
+   "data"
+  ],
+  "mrobo_legacy_02_kca": [
+   "biz",
+   "data"
+  ],
+  "mrobo_legacy_03_bigkinds": [
+   "data",
+   "biz"
+  ],
+  "heat_wave_lab": [
+   "data",
+   "stats"
+  ],
+  "ahn_boat_reviewer_lab": [
+   "llm",
+   "ai"
   ]
  },
  "redirect": {
