@@ -1996,6 +1996,50 @@
    ]
   },
   {
+   "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
+   "summary": "같은 얼굴 과제를 작화 선생님은 관찰과 해부로, 주판봇은 벡터·비율·분류·보간으로 풀고, 초파리가 실험 결과로 판정합니다. 감정, 뼈와 근육, 아타리와 각도, 윤곽과 나이, 디폴메와 성격까지 — 얼굴 그리기의 기본을 두 관점으로 익힙니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_10/",
+   "link": "",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_10.jpg",
+   "labels": [
+    "얼굴",
+    "AI 맛보기"
+   ]
+  },
+  {
+   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+   "summary": "작화선생이 교사이자 모델로 서서 하루·시아·모아와 함께 얼굴·머리카락·몸의 비율·손·옷·몸짓을 보여 주고, 박사·초파리·주판봇·X1~X3가 수강생으로 그립니다. 마지막 부에서 배운 원리를 AI에게 건네는 드로잉 규칙서로 묶습니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_12",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_12/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_12.jpg",
+   "labels": [
+    "인체",
+    "드로잉 규칙"
+   ]
+  },
+  {
    "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
    "summary": "얼굴이 안 보여도 읽히는 몸의 기분, 喜怒哀楽+驚虚 여섯 감정, 공 위에 그리는 눈, 기분을 더하는 빛과 그림자를 실험으로 익히고, AI 표정 문장·가림 영역·VFX 표정 값으로 옮겨 봅니다. 표정 그림 실패 8종 진단까지.",
    "cat": "AI 감각·생성",
@@ -2138,6 +2182,25 @@
    "thumb": "thumbs/repos/drawing_lab_05.jpg",
    "labels": [
     "콘티"
+   ]
+  },
+  {
+   "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+   "summary": "캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도)를 작화 선생님은 눈과 손으로, 주판봇은 숫자와 표로 풀고, 초파리가 실험 결과로 판정합니다. 연구실 다섯 명의 축제 코스튬을 디자인하고, 마지막에 AI에게 건네는 드로잉 규칙서로 묶습니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_11",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_11/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_11.jpg",
+   "labels": [
+    "캐릭터 디자인",
+    "드로잉 규칙"
    ]
   },
   {
@@ -3568,27 +3631,6 @@
     "vi"
    ],
    "thumb": "thumbs/repos/curved_space_lab.jpg"
-  },
-  {
-   "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
-   "summary": "같은 얼굴 과제를 작화 선생님은 관찰과 해부로, 주판봇은 벡터·비율·분류·보간으로 풀고, 초파리가 실험 결과로 판정합니다. 감정, 뼈와 근육, 아타리와 각도, 윤곽과 나이, 디폴메와 성격까지 — 얼굴 그리기의 기본을 두 관점으로 익힙니다.",
-   "cat": "경제·수학·최적화",
-   "mid": "좌표 공간(space)",
-   "sub": "공간",
-   "kind": "repo",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_10/",
-   "link": "",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "thumb": "thumbs/repos/drawing_lab_10.jpg"
   },
   {
    "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
