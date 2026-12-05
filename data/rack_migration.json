@@ -342,31 +342,33 @@
    "order": 5
   },
   {
-   "pattern": "^drawing_lab_01$",
+   "pattern": "^drawing_lab_10$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
    "sub": "1관 · 규칙으로 그리는 캐릭터",
    "open": true,
    "force": true,
    "labels": [
-    "표정"
+    "얼굴",
+    "AI 맛보기"
    ],
    "order": 6
   },
   {
-   "pattern": "^drawing_lab_06$",
+   "pattern": "^drawing_lab_12$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
    "sub": "1관 · 규칙으로 그리는 캐릭터",
    "open": true,
    "force": true,
    "labels": [
-    "표정"
+    "인체",
+    "드로잉 규칙"
    ],
    "order": 7
   },
   {
-   "pattern": "^drawing_lab_08$",
+   "pattern": "^drawing_lab_01$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
    "sub": "1관 · 규칙으로 그리는 캐릭터",
@@ -378,6 +380,30 @@
    "order": 8
   },
   {
+   "pattern": "^drawing_lab_06$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "표정"
+   ],
+   "order": 9
+  },
+  {
+   "pattern": "^drawing_lab_08$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "표정"
+   ],
+   "order": 10
+  },
+  {
    "pattern": "^drawing_lab_02$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
@@ -387,7 +413,7 @@
    "labels": [
     "머리"
    ],
-   "order": 9
+   "order": 11
   },
   {
    "pattern": "^drawing_lab_09$",
@@ -400,7 +426,7 @@
     "머리",
     "AI 맛보기"
    ],
-   "order": 10
+   "order": 12
   },
   {
    "pattern": "^drawing_lab_05$",
@@ -412,7 +438,20 @@
    "labels": [
     "콘티"
    ],
-   "order": 11
+   "order": 13
+  },
+  {
+   "pattern": "^drawing_lab_11$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "open": true,
+   "force": true,
+   "labels": [
+    "캐릭터 디자인",
+    "드로잉 규칙"
+   ],
+   "order": 14
   },
   {
    "pattern": "^drawing_lab_fun$",
@@ -424,7 +463,7 @@
    "labels": [
     "유머"
    ],
-   "order": 12
+   "order": 15
   },
   {
    "pattern": "^drawing_lab_fun_02$",
@@ -437,7 +476,7 @@
     "유머",
     "AI 맛보기"
    ],
-   "order": 13
+   "order": 16
   },
   {
    "pattern": "^character_x_ai$",
@@ -449,7 +488,7 @@
    "labels": [
     "시리즈 목차"
    ],
-   "order": 14
+   "order": 17
   },
   {
    "pattern": "^drawing_lab_07$",
@@ -462,7 +501,7 @@
     "생성",
     "비지도"
    ],
-   "order": 15
+   "order": 18
   },
   {
    "pattern": "^character_x_ai_classify$",
@@ -475,7 +514,7 @@
     "분류",
     "RULE BASE → 자기개선"
    ],
-   "order": 16
+   "order": 19
   },
   {
    "pattern": "^character_x_ai_generate$",
@@ -488,7 +527,7 @@
     "생성",
     "특별편"
    ],
-   "order": 17
+   "order": 20
   },
   {
    "pattern": "^ai_crime_lab$",
