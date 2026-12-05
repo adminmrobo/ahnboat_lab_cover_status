@@ -552,7 +552,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:17:55Z",
+  "pushed_at": "2026-12-05T08:19:08Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1498,10 +1498,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#kg",
@@ -1525,12 +1525,12 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -1562,16 +1562,23 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 10,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -1611,15 +1618,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 10,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -1629,10 +1636,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 12000812
+  "size_bytes": 21784267
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2190,7 +2197,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T05:45:22Z",
+  "pushed_at": "2026-12-05T05:45:38Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2248,7 +2255,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 29855646
+  "size_bytes": 29860093
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2431,7 +2438,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T18:17:23Z",
+  "pushed_at": "2026-12-05T10:05:16Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2540,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9877815
+  "size_bytes": 9909954
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2652,7 +2659,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T18:46:40Z",
+  "pushed_at": "2026-12-05T01:56:56Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2777,7 +2784,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 40565721
+  "size_bytes": 40960378
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -6153,7 +6160,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T11:04:53Z",
+  "pushed_at": "2026-12-05T03:40:07Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6217,7 +6224,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6473988
+  "size_bytes": 6483265
  },
  {
   "repo": "AI_Model_Review",
@@ -7564,56 +7571,366 @@
   "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_product_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T22:34:57Z",
+  "pushed_at": "2026-12-05T09:23:17Z",
   "has_manifest": false,
   "covers": [
    {
-    "path": "assets/img/og/cover_01.png",
+    "path": "assets/img/cover/cover_01.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_02.png",
+    "path": "assets/img/cover/cover_02.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_03.png",
+    "path": "assets/img/cover/cover_03.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_04.png",
+    "path": "assets/img/cover/cover_04.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_05.png",
+    "path": "assets/img/cover/cover_05.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_06.png",
+    "path": "assets/img/cover/cover_06.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_07.png",
+    "path": "assets/img/cover/cover_07.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_08.png",
+    "path": "assets/img/cover/cover_08.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_index.png",
+    "path": "assets/img/cover/cover_09.webp",
     "role": "cover",
     "estimated": true
    },
    {
-    "path": "assets/img/og/cover_practice.png",
+    "path": "assets/img/cover/cover_10.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_11.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_12.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_13.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_14.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_15.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_16.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_17.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_18.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_19.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_20.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_21.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_22.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_23.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_24.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_25.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_26.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_27.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_28.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_29.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_30.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_31.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_32.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_33.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_34.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_practice.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_01.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_02.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_03.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_04.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_05.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_06.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_07.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_08.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_09.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_10.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_11.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_12.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_13.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_14.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_15.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_16.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_17.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_18.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_19.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_20.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_21.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_22.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_23.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_24.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_25.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_26.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_27.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_28.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_29.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_30.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_31.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_32.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_33.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_34.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_index.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_practice.jpg",
     "role": "cover",
     "estimated": true
    }
@@ -7627,7 +7944,7 @@
   "site_title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 8,
+   "pages_with_kg": 34,
    "pages_total": 36,
    "pages_checked": 36,
    "kg_links": [
@@ -7638,7 +7955,33 @@
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch05_why_ax_fails.html#kg",
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch06_harness1.html#kg",
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch07_harness2_news.html#kg",
-    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#kg"
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch09_harness_all.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch10_my_slides.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch11_harness_limits.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch12_bottleneck.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch13_telegram1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch14_telegram2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch15_n8n1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch16_n8n2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch17_report1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch18_report2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch19_sop.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch20_analysis_design.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch21_checkpoint2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch22_m1_review.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch23_m1_m2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch24_classifier.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch25_comments.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch26_eda.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch27_defect_cause.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch28_anomaly.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch29_vision1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch30_vision2.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch31_dashboard.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch32_final_project.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch33_curriculum.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch34_demo_day.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch01_orientation.html#export",
@@ -7648,7 +7991,33 @@
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch05_why_ax_fails.html#export",
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch06_harness1.html#export",
     "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch07_harness2_news.html#export",
-    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#export"
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch09_harness_all.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch10_my_slides.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch11_harness_limits.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch12_bottleneck.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch13_telegram1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch14_telegram2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch15_n8n1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch16_n8n2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch17_report1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch18_report2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch19_sop.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch20_analysis_design.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch21_checkpoint2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch22_m1_review.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch23_m1_m2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch24_classifier.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch25_comments.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch26_eda.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch27_defect_cause.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch28_anomaly.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch29_vision1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch30_vision2.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch31_dashboard.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch32_final_project.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch33_curriculum.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch34_demo_day.html#export"
    ],
    "files": [
     {
@@ -7700,18 +8069,121 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 8
+     "pages": 34
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 8,
+   "retrofit": 34,
    "px_fix": 0,
    "pages_checked": 36
   },
+  "has_pages": true,
+  "size_bytes": 32728041
+ },
+ {
+  "repo": "ax_for_ulsan_lab",
+  "series_ko": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+  "title_ko": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+  "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
+  "pages_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-05T10:15:10Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": "울산 AX 전문강사 양성 과정의 세 해설 연구실 — 공통과정, 경영지원, 제조업으로 바로 가기.",
+  "status": "unknown",
+  "checked_at": "2026-12-05",
+  "site_title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 3,
+   "pages_total": 100,
+   "pages_checked": 40,
+   "kg_links": [
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch01_genai_intro.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch02_llm.html#kg",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch01_genai_intro.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch02_llm.html#export",
+    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#export"
+   ],
+   "files": [
+    {
+     "path": "common/data/KG_00_registry.json",
+     "url": "https://github.com/adminmrobo/ax_for_ulsan_lab/blob/main/common/data/KG_00_registry.json"
+    },
+    {
+     "path": "management/data/KG_00_registry.json",
+     "url": "https://github.com/adminmrobo/ax_for_ulsan_lab/blob/main/management/data/KG_00_registry.json"
+    },
+    {
+     "path": "manufacturing/data/KG_00_registry.json",
+     "url": "https://github.com/adminmrobo/ax_for_ulsan_lab/blob/main/manufacturing/data/KG_00_registry.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 100
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 100
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 39
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 3
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 3,
+   "px_fix": 0,
+   "pages_checked": 40
+  },
   "has_pages": false,
-  "size_bytes": 9526517
+  "size_bytes": 23470329
  },
  {
   "repo": "backprop_lab",
@@ -18554,7 +19026,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:26:41Z",
+  "pushed_at": "2026-12-05T08:18:34Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -18565,10 +19037,10 @@
   "checked_at": "2026-12-05",
   "site_title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_01/01_body_mood.html#kg",
     "https://adminmrobo.github.io/drawing_lab_01/02_six_emotions.html#kg",
@@ -18596,8 +19068,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -18629,13 +19101,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -18680,13 +19152,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -18696,10 +19168,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 27163703
+  "size_bytes": 28149994
  },
  {
   "repo": "drawing_lab_02",
@@ -18708,7 +19180,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:26:47Z",
+  "pushed_at": "2026-12-05T08:18:36Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -18719,10 +19191,10 @@
   "checked_at": "2026-12-05",
   "site_title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_02/01_hair_frame.html#kg",
     "https://adminmrobo.github.io/drawing_lab_02/02_hair_bundles.html#kg",
@@ -18750,8 +19222,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -18783,13 +19255,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -18834,13 +19306,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -18850,10 +19322,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 32152958
+  "size_bytes": 33242788
  },
  {
   "repo": "drawing_lab_03",
@@ -18862,7 +19334,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_03",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_03/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:26:52Z",
+  "pushed_at": "2026-12-05T08:18:38Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -18873,10 +19345,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_03/01_front_female.html#kg",
     "https://adminmrobo.github.io/drawing_lab_03/02_front_male.html#kg",
@@ -18904,8 +19376,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -18937,13 +19409,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -18988,13 +19460,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -19004,10 +19476,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 44970144
+  "size_bytes": 46007961
  },
  {
   "repo": "drawing_lab_04",
@@ -19016,7 +19488,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_04",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_04/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:26:58Z",
+  "pushed_at": "2026-12-05T08:18:40Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -19027,10 +19499,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_04/01_eye_shape.html#kg",
     "https://adminmrobo.github.io/drawing_lab_04/02_eye_paint.html#kg",
@@ -19058,8 +19530,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -19091,13 +19563,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -19142,13 +19614,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -19158,10 +19630,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 32019071
+  "size_bytes": 33122554
  },
  {
   "repo": "drawing_lab_05",
@@ -19170,7 +19642,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_05",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_05/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:27:05Z",
+  "pushed_at": "2026-12-05T08:18:42Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -19183,8 +19655,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 9,
-   "pages_total": 10,
-   "pages_checked": 10,
+   "pages_total": 11,
+   "pages_checked": 11,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_05/01_beats.html#kg",
     "https://adminmrobo.github.io/drawing_lab_05/02_camera.html#kg",
@@ -19206,164 +19678,6 @@
     "https://adminmrobo.github.io/drawing_lab_05/08_conti_book.html#export",
     "https://adminmrobo.github.io/drawing_lab_05/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_05/practice/index.html#export"
-   ],
-   "files": [],
-   "by_lang": {
-    "en": {
-     "checked": 5,
-     "kg": 5
-    },
-    "ja": {
-     "checked": 5,
-     "kg": 5
-    },
-    "ru": {
-     "checked": 5,
-     "kg": 5
-    },
-    "uz": {
-     "checked": 5,
-     "kg": 5
-    },
-    "vi": {
-     "checked": 5,
-     "kg": 5
-    },
-    "zh": {
-     "checked": 5,
-     "kg": 5
-    }
-   }
-  },
-  "i18n": {
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "count": 7,
-   "pages": {
-    "ko": 10,
-    "en": 10,
-    "zh": 10,
-    "ja": 10,
-    "uz": 10,
-    "ru": 10,
-    "vi": 10
-   },
-   "partial": [],
-   "complete": true,
-   "readme_langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_05/index.html",
-    "en": "https://adminmrobo.github.io/drawing_lab_05/index.en.html",
-    "zh": "https://adminmrobo.github.io/drawing_lab_05/index.zh.html",
-    "ja": "https://adminmrobo.github.io/drawing_lab_05/index.ja.html",
-    "uz": "https://adminmrobo.github.io/drawing_lab_05/index.uz.html",
-    "ru": "https://adminmrobo.github.io/drawing_lab_05/index.ru.html",
-    "vi": "https://adminmrobo.github.io/drawing_lab_05/index.vi.html"
-   },
-   "first_path": {
-    "ko": "index.html",
-    "en": "index.en.html",
-    "zh": "index.zh.html",
-    "ja": "index.ja.html",
-    "uz": "index.uz.html",
-    "ru": "index.ru.html",
-    "vi": "index.vi.html"
-   }
-  },
-  "languages": {
-   "codes": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "count": 7,
-   "complete": true,
-   "pages_by_lang": {
-    "ko": 10,
-    "en": 10,
-    "zh": 10,
-    "ja": 10,
-    "uz": 10,
-    "ru": 10,
-    "vi": 10
-   }
-  },
-  "skills": {
-   "items": [],
-   "main": "",
-   "estimate": "",
-   "explicit": false,
-   "retrofit": 0,
-   "px_fix": 0,
-   "pages_checked": 10
-  },
-  "has_pages": true,
-  "size_bytes": 34753552
- },
- {
-  "repo": "drawing_lab_06",
-  "series_ko": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
-  "title_ko": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
-  "repo_url": "https://github.com/adminmrobo/drawing_lab_06",
-  "pages_url": "https://adminmrobo.github.io/drawing_lab_06/",
-  "default_branch": "main",
-  "pushed_at": "2026-11-30T06:27:14Z",
-  "has_manifest": true,
-  "covers": [],
-  "redraw_count": 0,
-  "redraw_ids": [],
-  "thumb": "thumbs/repos/drawing_lab_06.jpg",
-  "site_desc": "눈썹·눈·입·기호 네 부품과 기본 감정 섞기로 복합 표정을 읽고 그리는 원리를 실험으로 익히고, 그 원리를 문장으로 옮겨 그림 생성 AI로 같은 캐릭터의 표정 시트를 만드는 방법까지. 애정·믿음·흔들림·몸 상태·극적인 장면의 표정 40여 가지와 실패 8종 진단.",
-  "status": "ok",
-  "checked_at": "2026-12-05",
-  "site_title": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
-  "ontology": {
-   "status": "partial",
-   "pages_with_kg": 10,
-   "pages_total": 11,
-   "pages_checked": 11,
-   "kg_links": [
-    "https://adminmrobo.github.io/drawing_lab_06/01_parts.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/02_love.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/03_trust.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/04_unease.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/05_body.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/06_drama.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/07_ai_faces.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/08_failure_lab.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/index.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_06/practice/index.html#kg"
-   ],
-   "export_links": [
-    "https://adminmrobo.github.io/drawing_lab_06/01_parts.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/02_love.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/03_trust.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/04_unease.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/05_body.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/06_drama.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/07_ai_faces.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/08_failure_lab.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/index.html#export",
-    "https://adminmrobo.github.io/drawing_lab_06/practice/index.html#export"
    ],
    "files": [],
    "by_lang": {
@@ -19425,13 +19739,13 @@
     "vi"
    ],
    "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_06/index.html",
-    "en": "https://adminmrobo.github.io/drawing_lab_06/index.en.html",
-    "zh": "https://adminmrobo.github.io/drawing_lab_06/index.zh.html",
-    "ja": "https://adminmrobo.github.io/drawing_lab_06/index.ja.html",
-    "uz": "https://adminmrobo.github.io/drawing_lab_06/index.uz.html",
-    "ru": "https://adminmrobo.github.io/drawing_lab_06/index.ru.html",
-    "vi": "https://adminmrobo.github.io/drawing_lab_06/index.vi.html"
+    "ko": "https://adminmrobo.github.io/drawing_lab_05/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_05/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_05/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_05/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_05/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_05/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_05/index.vi.html"
    },
    "first_path": {
     "ko": "index.html",
@@ -19475,7 +19789,165 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 131018025
+  "size_bytes": 35874025
+ },
+ {
+  "repo": "drawing_lab_06",
+  "series_ko": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
+  "title_ko": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_06",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_06/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-05T08:18:44Z",
+  "has_manifest": true,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_06.jpg",
+  "site_desc": "눈썹·눈·입·기호 네 부품과 기본 감정 섞기로 복합 표정을 읽고 그리는 원리를 실험으로 익히고, 그 원리를 문장으로 옮겨 그림 생성 AI로 같은 캐릭터의 표정 시트를 만드는 방법까지. 애정·믿음·흔들림·몸 상태·극적인 장면의 표정 40여 가지와 실패 8종 진단.",
+  "status": "ok",
+  "checked_at": "2026-12-05",
+  "site_title": "구조 먼저 그리기 연구실 06 · 표정 편 — 감정 낱말보다 부품 먼저",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 10,
+   "pages_total": 12,
+   "pages_checked": 12,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_06/01_parts.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/02_love.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/03_trust.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/04_unease.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/05_body.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/06_drama.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/07_ai_faces.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/08_failure_lab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_06/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_06/01_parts.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/02_love.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/03_trust.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/04_unease.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/05_body.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/06_drama.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/07_ai_faces.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/08_failure_lab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_06/practice/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
+  },
+  "i18n": {
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "count": 7,
+   "pages": {
+    "ko": 12,
+    "en": 12,
+    "zh": 12,
+    "ja": 12,
+    "uz": 12,
+    "ru": 12,
+    "vi": 12
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_06/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_06/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_06/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_06/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_06/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_06/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_06/index.vi.html"
+   },
+   "first_path": {
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "count": 7,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 12,
+    "en": 12,
+    "zh": 12,
+    "ja": 12,
+    "uz": 12,
+    "ru": 12,
+    "vi": 12
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 12
+  },
+  "has_pages": true,
+  "size_bytes": 132190145
  },
  {
   "repo": "drawing_lab_07",
@@ -19640,7 +20112,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_08",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_08/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T06:20:05Z",
+  "pushed_at": "2026-12-05T08:18:46Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -19653,8 +20125,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 10,
-   "pages_total": 11,
-   "pages_checked": 11,
+   "pages_total": 12,
+   "pages_checked": 12,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#kg",
     "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#kg",
@@ -19698,8 +20170,8 @@
      "kg": 5
     },
     "vi": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "zh": {
      "checked": 4,
@@ -19719,13 +20191,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 11,
-    "en": 11,
-    "zh": 11,
-    "ja": 11,
-    "uz": 11,
-    "ru": 11,
-    "vi": 11
+    "ko": 12,
+    "en": 12,
+    "zh": 12,
+    "ja": 12,
+    "uz": 12,
+    "ru": 12,
+    "vi": 12
    },
    "partial": [],
    "complete": true,
@@ -19770,13 +20242,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 11,
-    "en": 11,
-    "zh": 11,
-    "ja": 11,
-    "uz": 11,
-    "ru": 11,
-    "vi": 11
+    "ko": 12,
+    "en": 12,
+    "zh": 12,
+    "ja": 12,
+    "uz": 12,
+    "ru": 12,
+    "vi": 12
    }
   },
   "skills": {
@@ -19786,10 +20258,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 11
+   "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 119107119
+  "size_bytes": 120237353
  },
  {
   "repo": "drawing_lab_09",
@@ -19798,7 +20270,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_09",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_09/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T04:43:12Z",
+  "pushed_at": "2026-12-05T08:18:48Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -19809,10 +20281,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_09/01_audition.html#kg",
     "https://adminmrobo.github.io/drawing_lab_09/02_hero.html#kg",
@@ -19840,8 +20312,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -19873,13 +20345,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -19924,13 +20396,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -19940,10 +20412,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 63513959
+  "size_bytes": 64613153
  },
  {
   "repo": "drawing_lab_10",
@@ -20186,13 +20658,297 @@
   "size_bytes": 29306005
  },
  {
+  "repo": "drawing_lab_11",
+  "series_ko": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+  "title_ko": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_11",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_11/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-05T08:26:35Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/cover_01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_09.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/refs/pixel_style_ref_prev_cover.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_01.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_02.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_03.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_04.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_05.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_06.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_07.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_08.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_09.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_index.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_11.jpg",
+  "site_desc": "캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도)를 작화 선생님은 눈과 손으로, 주판봇은 숫자와 표로 풀고, 초파리가 실험 결과로 판정합니다. 연구실 다섯 명의 축제 코스튬을 디자인하고, 마지막에 AI에게 건네는 드로잉 규칙서로 묶습니다.",
+  "status": "ok",
+  "checked_at": "2026-12-05",
+  "site_title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 10,
+   "pages_total": 10,
+   "pages_checked": 10,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_11/01_order.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/02_silhouette.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/03_shape.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/04_color.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/05_turn_pose.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/06_failure_lab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/08_next_version.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/09_drawing_rules.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_11/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_11/01_order.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/02_silhouette.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/03_shape.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/04_color.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/05_turn_pose.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/06_failure_lab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/08_next_version.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/09_drawing_rules.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_11/practice/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 10
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_11/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 10
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 10
+  },
+  "has_pages": true,
+  "size_bytes": 35501506
+ },
+ {
+  "repo": "drawing_lab_12",
+  "series_ko": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+  "title_ko": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_12",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_12/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-05T08:25:30Z",
+  "has_manifest": true,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_12.jpg",
+  "site_desc": "작화선생이 교사이자 모델로 서서 하루·시아·모아와 함께 얼굴·머리카락·몸의 비율·손·옷·몸짓을 보여 주고, 박사·초파리·주판봇·X1~X3가 수강생으로 그립니다. 마지막 부에서 배운 원리를 AI에게 건네는 드로잉 규칙서로 묶습니다.",
+  "status": "ok",
+  "checked_at": "2026-12-05",
+  "site_title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 10,
+   "pages_total": 10,
+   "pages_checked": 10,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_12/01_face.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/02_hair.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/03_body.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/04_hand.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/05_clothes.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/06_gesture.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/07_failure_lab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_12/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_12/01_face.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/02_hair.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/03_body.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/04_hand.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/05_clothes.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/06_gesture.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/07_failure_lab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_12/practice/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 10
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_12/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 10
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 10
+  },
+  "has_pages": true,
+  "size_bytes": 39502410
+ },
+ {
   "repo": "drawing_lab_fun",
   "series_ko": "연구실 특별편 · 그리기와 렌더링",
   "title_ko": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
   "repo_url": "https://github.com/adminmrobo/drawing_lab_fun",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_fun/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:27:19Z",
+  "pushed_at": "2026-12-05T08:18:49Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -20203,10 +20959,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_fun/01_exaggeration.html#kg",
     "https://adminmrobo.github.io/drawing_lab_fun/02_reaction.html#kg",
@@ -20234,8 +20990,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -20267,13 +21023,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -20318,13 +21074,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -20334,10 +21090,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 28040001
+  "size_bytes": 29115049
  },
  {
   "repo": "drawing_lab_fun_02",
@@ -20346,7 +21102,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_fun_02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_fun_02/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:27:25Z",
+  "pushed_at": "2026-12-05T08:18:51Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -20357,10 +21113,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 9,
-   "pages_total": 9,
-   "pages_checked": 9,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_fun_02/01_era.html#kg",
     "https://adminmrobo.github.io/drawing_lab_fun_02/02_line.html#kg",
@@ -20386,8 +21142,8 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ja": {
      "checked": 5,
@@ -20423,13 +21179,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 9,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    },
    "partial": [],
    "complete": true,
@@ -20474,13 +21230,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 9,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    }
   },
   "skills": {
@@ -20490,10 +21246,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 9
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 21135883
+  "size_bytes": 22237624
  },
  {
   "repo": "Dropout-neural-network-tutorial",
@@ -23050,7 +23806,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T20:56:27Z",
+  "pushed_at": "2026-12-05T02:50:18Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -23108,7 +23864,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 61334374
+  "size_bytes": 61609371
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -27908,7 +28664,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:05Z",
+  "pushed_at": "2026-12-05T08:09:50Z",
   "has_manifest": true,
   "covers": [
    {
@@ -28200,6 +28956,50 @@
     ],
     "robot": "jupanbot-v2",
     "status": "todo"
+   },
+   {
+    "path": "week_07_article_01/index.html#cover",
+    "role": "cover",
+    "id": "week_07_article_01/cover_sglang",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "todo"
+   },
+   {
+    "path": "week_07_textbook_ch05_02/index.html#cover",
+    "role": "cover",
+    "id": "week_07_textbook_ch05_02/cover_ch05b",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "todo"
    }
   ],
   "redraw_count": 0,
@@ -28211,9 +29011,9 @@
   "site_title": "인퍼런스 스터디 북",
   "ontology": {
    "status": "full",
-   "pages_with_kg": 19,
-   "pages_total": 19,
-   "pages_checked": 19,
+   "pages_with_kg": 21,
+   "pages_total": 21,
+   "pages_checked": 21,
    "kg_links": [
     "https://adminmrobo.github.io/inference_engineering_study/index.html#kg",
     "https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/index.html#kg",
@@ -28233,7 +29033,9 @@
     "https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/index.html#kg",
     "https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/index.html#kg",
     "https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/index.html#kg",
-    "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/index.html#kg"
+    "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/index.html#kg",
+    "https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/index.html#kg",
+    "https://adminmrobo.github.io/inference_engineering_study/week_07_textbook_ch05_02/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/inference_engineering_study/index.html#export",
@@ -28254,7 +29056,9 @@
     "https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/index.html#export",
     "https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/index.html#export",
     "https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/index.html#export",
-    "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/index.html#export"
+    "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/index.html#export",
+    "https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/index.html#export",
+    "https://adminmrobo.github.io/inference_engineering_study/week_07_textbook_ch05_02/index.html#export"
    ],
    "files": [
     {
@@ -28280,12 +29084,12 @@
      "kg": 4
     },
     "ja": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "ru": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "uz": {
      "checked": 3,
@@ -28313,7 +29117,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 19,
+    "ko": 21,
     "en": 19,
     "zh": 19,
     "ja": 19,
@@ -28321,8 +29125,15 @@
     "ru": 19,
     "vi": 19
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -28362,9 +29173,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 19,
+    "ko": 21,
     "en": 19,
     "zh": 19,
     "ja": 19,
@@ -28381,7 +29192,7 @@
      "versions": [
       "1.14"
      ],
-     "pages": 18
+     "pages": 20
     },
     {
      "name": "ai-lab-explainer-plain",
@@ -28389,7 +29200,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 2
+     "pages": 4
     },
     {
      "name": "ai-lab-extend",
@@ -28409,18 +29220,18 @@
      "versions": [
       "1"
      ],
-     "pages": 19
+     "pages": 21
     }
    ],
    "main": "ai-lab-explainer 1.14",
    "estimate": "",
    "explicit": true,
    "retrofit": 1,
-   "px_fix": 19,
-   "pages_checked": 19
+   "px_fix": 21,
+   "pages_checked": 21
   },
   "has_pages": true,
-  "size_bytes": 124611580
+  "size_bytes": 126532851
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -51799,7 +52610,7 @@
   "repo_url": "https://github.com/adminmrobo/structure_first_drawing_lab_01",
   "pages_url": "https://adminmrobo.github.io/structure_first_drawing_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-11-30T06:44:30Z",
+  "pushed_at": "2026-12-05T08:18:53Z",
   "has_manifest": true,
   "covers": [
    {
@@ -52241,10 +53052,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 01 · 옷장 편 — 같은 원리, 다른 옷",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [
     "https://adminmrobo.github.io/structure_first_drawing_lab_01/01_photo_to_drawing.html#kg",
     "https://adminmrobo.github.io/structure_first_drawing_lab_01/02_fit.html#kg",
@@ -52272,8 +53083,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 5,
@@ -52305,13 +53116,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    },
    "partial": [],
    "complete": true,
@@ -52356,13 +53167,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8,
-    "en": 8,
-    "zh": 8,
-    "ja": 8,
-    "uz": 8,
-    "ru": 8,
-    "vi": 8
+    "ko": 9,
+    "en": 9,
+    "zh": 9,
+    "ja": 9,
+    "uz": 9,
+    "ru": 9,
+    "vi": 9
    }
   },
   "skills": {
@@ -52372,10 +53183,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 23757003
+  "size_bytes": 24823491
  },
  {
   "repo": "structure_first_drawing_lab_02",
@@ -52384,7 +53195,7 @@
   "repo_url": "https://github.com/adminmrobo/structure_first_drawing_lab_02",
   "pages_url": "https://adminmrobo.github.io/structure_first_drawing_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:57:56Z",
+  "pushed_at": "2026-12-05T08:18:55Z",
   "has_manifest": false,
   "covers": [
    {
@@ -52414,6 +53225,11 @@
    },
    {
     "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/runway_cover.webp",
     "role": "cover",
     "estimated": true
    },
@@ -52456,10 +53272,10 @@
   "checked_at": "2026-12-05",
   "site_title": "구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 6,
-   "pages_total": 6,
-   "pages_checked": 6,
+   "pages_total": 7,
+   "pages_checked": 7,
    "kg_links": [
     "https://adminmrobo.github.io/structure_first_drawing_lab_02/01_standing.html#kg",
     "https://adminmrobo.github.io/structure_first_drawing_lab_02/02_frills.html#kg",
@@ -52491,8 +53307,8 @@
      "kg": 6
     },
     "uz": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "vi": {
      "checked": 5,
@@ -52516,13 +53332,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 6,
-    "en": 6,
-    "zh": 6,
-    "ja": 6,
-    "uz": 6,
-    "ru": 6,
-    "vi": 6
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    },
    "partial": [],
    "complete": true,
@@ -52567,13 +53383,13 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 6,
-    "en": 6,
-    "zh": 6,
-    "ja": 6,
-    "uz": 6,
-    "ru": 6,
-    "vi": 6
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    }
   },
   "skills": {
@@ -52592,10 +53408,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 6,
-   "pages_checked": 6
+   "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 11602007
+  "size_bytes": 14328452
  },
  {
   "repo": "task_maker_lab",

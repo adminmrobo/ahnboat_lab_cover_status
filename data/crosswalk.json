@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 146,
+"count": 147,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -478,6 +478,7 @@
 "confidence": "mid",
 "pages": [
 "inference_engineering_study/index.html",
+"inference_engineering_study/index.html",
 "inference_engineering_study/index.html"
 ]
 },
@@ -565,6 +566,18 @@
 "industrial-accident-prediction/ch3_models.html",
 "python_machine_learning_lab/w06_logistic_perceptron_svm.html",
 "Reinforcement-Learning-lab_project_01/ch2_text.html"
+]
+},
+{
+"node": "lab:concept/long-context",
+"ko": "긴 문맥",
+"topics": [
+"lab:topic/long-context"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"inference_engineering_study/index.html"
 ]
 },
 {
