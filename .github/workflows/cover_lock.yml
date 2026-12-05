@@ -1,0 +1,56 @@
+name: 표지 현황 잠그기
+
+# 표지 현황판(index.html)의 관리용 내용(진행 상태·옛 로봇·GitHub 밖 시리즈·그림 지시문·옛 그림·기준 그림)을
+# 관리자 키로 잠근다. 예전처럼 평문 파일을 올리면 바로 잠금 묶음에 합치고 평문은 지운다.
+# 자동 수집(scan.yml)과 다른 페이지는 건드리지 않는다.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/redraw_status.json"
+      - "data/old_robot.json"
+      - "data/external.json"
+      - "data/redraw.json"
+      - "thumbs/before/**"
+      - "thumbs/refs/**"
+      - "scripts/cover_lock.py"
+      - ".github/workflows/cover_lock.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cover-lock
+  cancel-in-progress: false
+
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 잠그기
+        env:
+          HUB_KEY: ${{ secrets.ADMIN_PASSWORD || secrets.HUB_KEY }}   # 현황판·관리실과 같은 관리자 키
+        run: |
+          pip install --quiet cryptography
+          python scripts/cover_lock.py
+
+      - name: 커밋
+        run: |
+          git add -A data/ thumbs/
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "표지 현황 잠금 갱신"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1

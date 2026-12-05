@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ahnboat lab 이미지 표지 현황</title>
-<meta name="description" content="안상선(adminmrobo) 해설 사이트들의 표지·장면 그림 현황과 주판봇 다시 그리기 진행 상황">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="관리용 페이지 (비밀번호 필요)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -142,14 +143,24 @@ dl.facts details ul{margin:4px 0 0;padding-left:16px}
 dl.facts details li{overflow-wrap:anywhere}
 .langs{display:flex;flex-wrap:wrap;gap:4px}
 .langs a,.langs span{font-family:var(--mono);font-size:12px;text-decoration:none;border:1px solid var(--rule);border-radius:6px;padding:0 6px;color:var(--ink);background:var(--bg);white-space:nowrap}
+.gate{max-width:420px;width:calc(100% - 32px);margin:48px auto;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.gate[hidden]{display:none}
+.gate h2{font-size:18px}
+.gate form{display:flex;gap:8px;flex-wrap:wrap}
+.gate input[type=password]{flex:1;min-width:0;font:inherit;font-size:15px;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:8px 10px}
+.gate label{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.gate .msg{min-height:1.4em;margin:0;font-size:14px}
+.gate .msg.err{color:var(--p1)}
+body.locked .view,body.locked footer,body.locked nav.tabs{display:none}
+.lockbtn{margin-left:auto}
 .langs .part{border-color:var(--p2);color:var(--p2);background:var(--p2-soft)}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
-<body>
+<body class="locked">
 <header class="site wrap">
   <div class="titlerow">
     <h1>ahnboat lab 이미지 표지 현황</h1>
-    <button class="themebtn" id="themeBtn" type="button" aria-label="화면 테마 바꾸기">테마: 자동</button>
+    <div style="display:flex;gap:6px;flex:none"><button class="themebtn" id="lockBtn" type="button" hidden>잠그기</button><button class="themebtn" id="themeBtn" type="button" aria-label="화면 테마 바꾸기">테마: 자동</button></div>
   </div>
   <nav class="tabs" aria-label="페이지">
     <a href="#all" id="tabAll">전체 표지 현황</a>
@@ -158,6 +169,19 @@ dl.facts details li{overflow-wrap:anywhere}
     <a href="catalog.html">공개 카탈로그</a>
   </nav>
 </header>
+
+<!-- ================= 비밀번호 ================= -->
+<section class="gate" id="gate" aria-labelledby="gateH">
+  <h2 id="gateH">관리자 비밀번호</h2>
+  <p class="note" style="margin:0">관리용 페이지입니다. 콘텐츠 현황판·관리실과 같은 관리자 비밀번호를 넣으세요. 비밀번호는 이 브라우저 안에서만 쓰이고 어디로도 보내지 않습니다.</p>
+  <form id="gateForm" autocomplete="on">
+    <input type="text" name="username" value="ahnboat-admin" autocomplete="username" hidden>
+    <input type="password" id="pw" placeholder="비밀번호" aria-label="비밀번호" autocomplete="current-password" required>
+    <button class="btn copy" type="submit" id="gateBtn">열기</button>
+  </form>
+  <label><input type="checkbox" id="remember" checked> 이 창을 닫을 때까지 기억</label>
+  <p class="msg" id="gateMsg" role="status"></p>
+</section>
 
 <!-- ================= 전체 표지 현황 ================= -->
 <div class="view" id="viewAll">
@@ -199,12 +223,12 @@ dl.facts details li{overflow-wrap:anywhere}
   <section class="refs wrap" aria-labelledby="refsH">
     <h2 id="refsH">참조 그림</h2>
     <div class="refrow">
-      <figure class="ref"><img src="thumbs/refs/jupanbot_ref.jpg" alt="주판봇 기준 그림 (기본 표정)" loading="lazy"><span>주판봇 · 기준 (jupanbot)</span></figure>
-      <figure class="ref"><img src="thumbs/refs/lineup_ref.jpg" alt="네 캐릭터 단체 사진" loading="lazy"><span>네 캐릭터 키 비율</span></figure>
-      <figure class="ref"><img src="thumbs/refs/turnaround8_ref.jpg" alt="네 캐릭터 8방향 사진" loading="lazy"><span>8방향 (옆·뒷모습)</span></figure>
-      <figure class="ref"><img src="thumbs/refs/doc_ref.jpg" alt="박사 표정 시트" loading="lazy"><span>박사 (doc)</span></figure>
-      <figure class="ref"><img src="thumbs/refs/asst_ref.jpg" alt="조수 하루 표정 시트" loading="lazy"><span>조수 하루 (asst)</span></figure>
-      <figure class="ref"><img src="thumbs/refs/fly_ref.jpg" alt="초파리 연구원 표정 시트" loading="lazy"><span>초파리 연구원 (fly)</span></figure>
+      <figure class="ref"><img data-ref="jupanbot_ref.jpg" alt="주판봇 기준 그림 (기본 표정)" loading="lazy"><span>주판봇 · 기준 (jupanbot)</span></figure>
+      <figure class="ref"><img data-ref="lineup_ref.jpg" alt="네 캐릭터 단체 사진" loading="lazy"><span>네 캐릭터 키 비율</span></figure>
+      <figure class="ref"><img data-ref="turnaround8_ref.jpg" alt="네 캐릭터 8방향 사진" loading="lazy"><span>8방향 (옆·뒷모습)</span></figure>
+      <figure class="ref"><img data-ref="doc_ref.jpg" alt="박사 표정 시트" loading="lazy"><span>박사 (doc)</span></figure>
+      <figure class="ref"><img data-ref="asst_ref.jpg" alt="조수 하루 표정 시트" loading="lazy"><span>조수 하루 (asst)</span></figure>
+      <figure class="ref"><img data-ref="fly_ref.jpg" alt="초파리 연구원 표정 시트" loading="lazy"><span>초파리 연구원 (fly)</span></figure>
     </div>
     <p class="note">원본 크기 참조 그림은 캐릭터 저장소(fruitfly-lab-expressions)에 있습니다.</p>
   </section>
@@ -221,7 +245,7 @@ dl.facts details li{overflow-wrap:anywhere}
   <main class="wrap list" id="jbList" aria-live="polite"></main>
 </div>
 
-<footer class="wrap" id="foot">진행 상태는 <code>data/redraw_status.json</code>에서 읽습니다. 그림을 받거나 사이트에 반영하면 관리자가 이 저장소에 커밋해 갱신합니다.</footer>
+<footer class="wrap" id="foot">진행 상태·그림 지시문·옛 그림은 관리자 비밀번호로 잠긴 <code>data/cover_lock.json.enc</code>에서 읽습니다. 예전처럼 <code>data/redraw_status.json</code> 등을 올리면 자동으로 잠금 묶음에 합쳐지고 평문은 지워집니다.</footer>
 
 <script>
 (function(){
@@ -464,7 +488,7 @@ dl.facts details li{overflow-wrap:anywhere}
     c.appendChild(el('p','title',x.title_ko));
     c.appendChild(thumbImg('thumbs/'+x.id+'.jpg',x.id+(s==='applied'?' 반영된 새 그림':' 지금 그림')));
     if(s==='applied'){var od=el('details','thumb-old');od.appendChild(el('summary','','이전 그림 보기'));
-      od.addEventListener('toggle',function(){if(od.open&&!od.querySelector('img')){var i=el('img');i.src='thumbs/before/'+x.id+'.jpg';i.alt=x.id+' 이전(옛) 그림';i.loading='lazy';od.appendChild(i);}});c.appendChild(od);}
+      od.addEventListener('toggle',function(){if(od.open&&!od.querySelector('img,.ph')){var i=el('img');i.alt=x.id+' 이전(옛) 그림';od.appendChild(i);lockedImg('before',x.id+'.jpg').then(function(u){i.src=u;},function(){i.replaceWith(el('div','ph','이전 그림 없음'));});}});c.appendChild(od);}
     var m=el('div','meta');m.appendChild(el('span','ratio','비율 '+x.ratio));
     if(x.min_px)m.appendChild(el('span','','최소 '+x.min_px[0]+'×'+x.min_px[1]));
     m.appendChild(el('span','','참조: '+(x.refs||[]).map(function(r){return REF[r]||r;}).join(' · ')));
@@ -523,18 +547,61 @@ dl.facts details li{overflow-wrap:anywhere}
   }
   window.addEventListener('hashchange',route);
 
+  /* ---------- 잠금: AES-256-GCM + PBKDF2-SHA256 (scripts/hubcrypt.py · cover_lock.py와 같은 형식) ---------- */
+  var enc=new TextEncoder(),dec=new TextDecoder(),IMGKEY=null,URLS={};
+  var SS='cover-status-pw',OTHER_SS=['ahnboat-admin-pw','hub-admin-key'];
+  function b64d(t){var b=atob(t),u=new Uint8Array(b.length);for(var k=0;k<b.length;k++)u[k]=b.charCodeAt(k);return u;}
+  function unlock(o,pass){
+    if(!window.crypto||!crypto.subtle)return Promise.reject(new Error('https 주소로 열어야 풀 수 있습니다'));
+    return crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']).then(function(base){
+      return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:b64d(o.salt),iterations:o.iter},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    }).then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(o.iv)},k,b64d(o.ct));});}
+  function lockedImg(dir,name){
+    var key=dir+'/'+name;if(URLS[key])return Promise.resolve(URLS[key]);
+    if(!IMGKEY)return Promise.reject(new Error('잠김'));
+    return fetch('thumbs/lock/'+dir+'/'+encodeURIComponent(name)+'.enc',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.arrayBuffer();})
+      .then(function(buf){var u=new Uint8Array(buf);return crypto.subtle.decrypt({name:'AES-GCM',iv:u.subarray(0,12)},IMGKEY,u.subarray(12));})
+      .then(function(b){var t=/\.png$/i.test(name)?'image/png':/\.webp$/i.test(name)?'image/webp':'image/jpeg';return URLS[key]=URL.createObjectURL(new Blob([b],{type:t}));});}
+  function showRefs(){document.querySelectorAll('img[data-ref]').forEach(function(i){
+    lockedImg('refs',i.getAttribute('data-ref')).then(function(u){i.src=u;},function(){i.replaceWith(el('div','ph','그림 없음'));});});}
+
   /* ---------- 데이터 읽기 ---------- */
   function get(p,fallback){return fetch(p,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(p+' '+r.status);return r.json();}).catch(function(e){if(fallback!==undefined){console.warn(e);return fallback;}throw e;});}
-  Promise.all([get('data/repos.json',[]),get('data/external.json',[]),get('data/redraw.json'),get('data/redraw_status.json',{}),get('data/old_robot.json',{})]).then(function(v){
-    D.repos=v[0]||[];D.ext=v[1]||[];D.redraw=v[2]||[];D.status=v[3]||{};D.old=(v[4]&&v[4].repos)||{};
-    D.redraw.forEach(function(x){byId[x.id]=x;if(order.indexOf(x.series_ko)<0)order.push(x.series_ko);});
-    order.forEach(function(s){var n=D.redraw.filter(function(x){return x.series_ko===s;}).length;var o=el('option','',s+' ('+n+')');o.value=s;sel.appendChild(o);});
-    if(!D.redraw.some(function(x){return st(x.id)!=='applied';}))setLeft(false);
-    fillLangSelect();allStats();renderAll();progress();renderJb();route();
-  }).catch(function(e){
-    var msg='데이터를 읽지 못했습니다 ('+e.message+'). 파일을 바로 열었다면 로컬 웹 서버(python3 -m http.server)로 여세요.';
-    ['allList','jbList'].forEach(function(id){document.getElementById(id).appendChild(el('p','err',msg));});route();
-  });
+  var BUNDLE=null;
+  function gmsg(t,err){var m=document.getElementById('gateMsg');m.textContent=t;m.className='msg'+(err?' err':'');}
+  function openWith(pw,quiet){
+    if(!pw)return Promise.resolve(false);
+    if(!quiet)gmsg('여는 중…');
+    var bp=BUNDLE?Promise.resolve(BUNDLE):get('data/cover_lock.json.enc').then(function(o){return BUNDLE=o;});
+    return bp.then(function(o){return unlock(o,pw);}).then(function(b){
+      var L=JSON.parse(dec.decode(b));
+      return crypto.subtle.importKey('raw',b64d(L.imgkey),'AES-GCM',false,['decrypt']).then(function(k){IMGKEY=k;return L;});
+    },function(e){if(/\.enc 404/.test(e.message))throw new Error('잠금 묶음이 아직 없습니다. 몇 분 뒤 다시 열어 주세요.');if(/https/.test(e.message))throw e;return null;})
+    .then(function(L){
+      if(!L){if(!quiet)gmsg('비밀번호가 맞지 않습니다.',true);return false;}
+      try{if(document.getElementById('remember').checked)sessionStorage.setItem(SS,pw);}catch(e){}
+      document.getElementById('pw').value='';
+      document.body.classList.remove('locked');document.getElementById('gate').hidden=true;document.getElementById('lockBtn').hidden=false;
+      showRefs();load(L);return true;
+    }).catch(function(e){gmsg(e.message,true);return false;});}
+  function load(L){
+    Promise.all([get('data/repos.json',[]),get('data/redraw.json')]).then(function(v){
+      D.repos=v[0]||[];D.ext=L.external||[];D.redraw=v[1]||[];D.status=L.status||{};D.old=(L.old_robot&&L.old_robot.repos)||{};
+      var P=L.prompts||{};D.redraw.forEach(function(x){if(x.prompt==null)x.prompt=P[x.id]||'';});
+      D.redraw.forEach(function(x){byId[x.id]=x;if(order.indexOf(x.series_ko)<0)order.push(x.series_ko);});
+      order.forEach(function(s){var n=D.redraw.filter(function(x){return x.series_ko===s;}).length;var o=el('option','',s+' ('+n+')');o.value=s;sel.appendChild(o);});
+      if(!D.redraw.some(function(x){return st(x.id)!=='applied';}))setLeft(false);
+      fillLangSelect();allStats();renderAll();progress();renderJb();route();
+    }).catch(function(e){
+      var msg='데이터를 읽지 못했습니다 ('+e.message+'). 파일을 바로 열었다면 로컬 웹 서버(python3 -m http.server)로 여세요.';
+      ['allList','jbList'].forEach(function(id){document.getElementById(id).appendChild(el('p','err',msg));});route();
+    });}
+  document.getElementById('gateForm').addEventListener('submit',function(ev){ev.preventDefault();
+    var b=document.getElementById('gateBtn');b.disabled=true;openWith(document.getElementById('pw').value).then(function(){b.disabled=false;});});
+  document.getElementById('lockBtn').addEventListener('click',function(){
+    try{sessionStorage.removeItem(SS);}catch(e){}Object.keys(URLS).forEach(function(k){URL.revokeObjectURL(URLS[k]);});location.reload();});
+  (function auto(){var tries=[];try{[SS].concat(OTHER_SS).forEach(function(k){var v=sessionStorage.getItem(k);if(v&&tries.indexOf(v)<0)tries.push(v);});}catch(e){}
+    tries.reduce(function(p,pw){return p.then(function(ok){return ok||openWith(pw,true);});},Promise.resolve(false)).then(function(ok){if(!ok)document.getElementById('pw').focus();});})();
   if(!location.hash)history.replaceState(null,'','#all');
   route();
 })();

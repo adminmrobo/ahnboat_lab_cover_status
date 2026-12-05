@@ -13,6 +13,19 @@
 | ↳ 번역 현황 | `#all` 카드 | 언어 수와 언어별 페이지 수(ko·en·zh·ja·uz·ru·vi, 일부만 번역된 언어 표시), 언어별 첫 페이지 링크, README 언어 수. "한국어만"·"언어 빠짐" 필터 |
 | 주판봇 변환 상황 | `#jupanbot` | 옛 하얀 로봇(Money-Robo)을 주판봇으로 다시 그릴 그림 (옛 그림은 따로 보관). 프롬프트 복사, 시리즈·우선순위 필터 |
 
+## 비밀번호 잠금 (표지 현황판)
+
+표지 현황판(`index.html`)은 관리용이라 **관리자 비밀번호**(콘텐츠 현황판·관리실과 같은 비밀번호)를 넣어야 열립니다. 화면에서 비밀번호만 확인하는 것이 아니라 **내용 자체를 암호화**하므로 저장소가 공개여도 잠긴 내용은 읽을 수 없습니다.
+
+- 잠긴 것: 그림별 진행 상태, 옛 로봇 목록, GitHub 밖 시리즈, 그림 지시문(프롬프트), 옛 그림(`before`), 참조 그림(`refs`)
+  - 묶음: `data/cover_lock.json.enc` (AES-256-GCM + PBKDF2, `scripts/hubcrypt.py`와 같은 형식)
+  - 그림: `thumbs/lock/before/*.enc`, `thumbs/lock/refs/*.enc` (묶음 안의 그림 키로 잠금)
+- 평문 그대로인 것: `data/repos.json`, `thumbs/repos/`, 지금 사이트에 걸린 그림 `thumbs/R001.jpg`…, 그리고 지시문을 뺀 `data/redraw.json`(자동 수집이 읽음)
+- **고치는 방법은 예전과 같습니다.** `data/redraw_status.json`·`data/old_robot.json`·`data/external.json`을 새로 올리거나, `data/redraw.json`에 `prompt`가 든 항목을 더하거나, `thumbs/before/`·`thumbs/refs/`에 그림을 올리면 `.github/workflows/cover_lock.yml`(표지 현황 잠그기)이 1~2분 안에 잠금 묶음에 합치고 평문을 지웁니다.
+  - 올리는 파일에는 **바꿀 줄만** 넣으면 됩니다. 같은 번호·id는 새 값으로 바뀌고, 없던 것은 더해집니다. 지우려면 값에 `"_delete": true`를 넣습니다.
+  - 올린 평문은 지워져도 git 이력에는 남습니다.
+- 관리자 키가 바뀌면 자동 수집의 `scripts/rekey.py`가 `data/cover_lock.json.enc`도 새 키로 다시 잠급니다.
+
 ## 매일 자동 수집
 
 `.github/workflows/scan.yml`이 하루 두 번(예약 03:27·15:27 KST — GitHub 사정으로 몇 시간 밀려 보통 아침·저녁에 실행)과 Actions 탭의 수동 실행 때 `scripts/scan_repos.py`를 돌립니다.
@@ -32,11 +45,11 @@
 |---|---|---|
 | `data/repos.json` | 자동 수집 | 저장소별 현황 |
 | `data/series_cards.json`, `data/series/` | 관리자 · 자동 수집 | **장(챕터)별 시리즈 카드** — 한 저장소 안 여러 편(예: 인퍼런스 스터디 북)을 카탈로그에서 장별 소분류로 묶는다. 제목·소개·썸네일은 시리즈 저장소의 `catalog_cards.json`이 기준이며 매일 수집 때 새로 받는다. 키 없이 바로 반영: `python3 scripts/series_cards.py` |
-| `data/external.json` | 관리자 | **GitHub 밖 시리즈** — 웹 결과물 페이지, zip으로만 전달한 시리즈(DLSS 3부작 등). 새 시리즈가 생기면 여기에 한 줄 더합니다 |
-| `data/redraw.json` | 관리자 | 다시 그릴 그림 (R·A 번호, 프롬프트, 비율, 반영 위치 `targets`). 2026-11-07에 R107~R121(15장) 추가 |
-| `data/redraw_status.json` | 관리자 (커밋) | 그림별 진행 상태 `todo` / `received` / `applied`, 날짜, 메모 |
-| `data/old_robot.json` | 관리자 | 옛 하얀 로봇의 글 표기·표정 그림이 남은 저장소. 카드에 "옛 로봇 글·표정 남음" 표시 |
-| `thumbs/` | 관리자·자동 수집 | 카드 썸네일. `R001.jpg`…·`A001.jpg`…는 지금 사이트에 걸린 그림, `before/`는 바꾸기 전 옛 그림, `repos/<저장소>.jpg`는 저장소 대표 그림(자동), `refs/`는 참조 그림 |
+| `data/external.json` → 잠금 | 관리자 | **GitHub 밖 시리즈** — 웹 결과물 페이지, zip으로만 전달한 시리즈(DLSS 3부작 등). 새 시리즈가 생기면 여기에 한 줄 더합니다 |
+| `data/redraw.json` | 관리자 | 다시 그릴 그림 (R·A 번호, 비율, 반영 위치 `targets`). 프롬프트는 잠금 묶음으로 옮겨집니다. 2026-11-07에 R107~R121(15장) 추가 |
+| `data/redraw_status.json` → 잠금 | 관리자 (커밋) | 그림별 진행 상태 `todo` / `received` / `applied`, 날짜, 메모 |
+| `data/old_robot.json` → 잠금 | 관리자 | 옛 하얀 로봇의 글 표기·표정 그림이 남은 저장소. 카드에 "옛 로봇 글·표정 남음" 표시 |
+| `thumbs/` | 관리자·자동 수집 | 카드 썸네일. `R001.jpg`…·`A001.jpg`…는 지금 사이트에 걸린 그림, `before/`는 바꾸기 전 옛 그림(→ 잠금), `repos/<저장소>.jpg`는 저장소 대표 그림(자동), `refs/`는 참조 그림(→ 잠금) |
 
 ## GitHub Pages 켜기
 
