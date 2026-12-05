@@ -9,6 +9,14 @@
  "log": [
   {
    "date": "2026-12-05",
+   "repo": "technomagia_chronicles",
+   "kind": "update",
+   "title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
+   "link": "https://adminmrobo.github.io/technomagia_chronicles/",
+   "size": 148117702
+  },
+  {
+   "date": "2026-12-05",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "new",
    "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
@@ -17,11 +25,27 @@
   },
   {
    "date": "2026-12-05",
+   "repo": "patent_lab",
+   "kind": "update",
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "link": "https://adminmrobo.github.io/patent_lab/",
+   "size": 21562954
+  },
+  {
+   "date": "2026-12-05",
    "repo": "Over_fitting_lab",
    "kind": "new",
    "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
    "link": "https://adminmrobo.github.io/Over_fitting_lab/",
    "size": 15727010
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "lock_and_key_lab",
+   "kind": "update",
+   "title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
+   "link": "https://adminmrobo.github.io/lock_and_key_lab/",
+   "size": 14554998
   },
   {
    "date": "2026-12-05",
@@ -70,6 +94,22 @@
    "title": "KISA 핀테크 API 3종",
    "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "size": 1468064
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 94183
+  },
+  {
+   "date": "2026-12-05",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 564
   },
   {
    "date": "2026-12-04",
@@ -4646,12 +4686,12 @@
    "size": 29855646
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-04T14:21:17Z",
-   "size": 9877251
+   "pushed_at": "2026-12-04T18:17:23Z",
+   "size": 9877815
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-04T14:15:56Z",
-   "size": 40471538
+   "pushed_at": "2026-12-04T18:46:40Z",
+   "size": 40565721
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -4998,8 +5038,8 @@
    "size": 51775193
   },
   "lock_and_key_lab": {
-   "pushed_at": "2026-12-04T10:00:42Z",
-   "size": 28047282
+   "pushed_at": "2026-12-04T22:47:36Z",
+   "size": 42602280
   },
   "machine_learning_in_3d": {
    "pushed_at": "2026-11-30T06:36:24Z",
@@ -5138,8 +5178,8 @@
    "size": 12197344
   },
   "patent_lab": {
-   "pushed_at": "2026-12-04T07:32:28Z",
-   "size": 7513791
+   "pushed_at": "2026-12-04T21:08:39Z",
+   "size": 29076745
   },
   "polygon_series_lab": {
    "pushed_at": "2026-11-30T06:41:57Z",
@@ -5206,8 +5246,8 @@
    "size": 11602007
   },
   "technomagia_chronicles": {
-   "pushed_at": "2026-12-04T07:30:24Z",
-   "size": 69434719
+   "pushed_at": "2026-12-04T23:28:04Z",
+   "size": 217552421
   },
   "timer_ver001": {
    "pushed_at": "2026-11-23T07:30:43Z",

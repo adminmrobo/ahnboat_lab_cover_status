@@ -4717,7 +4717,13 @@
    "site_url": "https://adminmrobo.github.io/technomagia_chronicles/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/technomagia_chronicles.jpg"
   },
@@ -4981,7 +4987,13 @@
    "site_url": "https://adminmrobo.github.io/lock_and_key_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/lock_and_key_lab.jpg"
   },
@@ -5271,7 +5283,13 @@
    "site_url": "https://adminmrobo.github.io/patent_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/patent_lab.jpg"
   },

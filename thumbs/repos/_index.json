@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-04T14:21:17Z"
+  "pushed_at": "2026-12-04T18:17:23Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-04T14:15:56Z",
+  "pushed_at": "2026-12-04T18:46:40Z",
   "made": "2026-12-05"
  },
  "ahnboat_server_room_guards": {
@@ -150,7 +150,7 @@
  },
  "ax_for_product_lab": {
   "src": "name:assets/img/og/cover_01.png",
-  "pushed_at": "2026-12-04T17:56:14Z",
+  "pushed_at": "2026-12-04T22:34:57Z",
   "made": "2026-12-05"
  },
  "backprop_lab": {
@@ -380,8 +380,8 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-04T07:32:47Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-04T23:54:31Z",
+  "made": "2026-12-05"
  },
  "economics_lab": {
   "src": null,
@@ -683,8 +683,8 @@
  },
  "lock_and_key_lab": {
   "src": "name:assets/img/cover_ch00.webp",
-  "pushed_at": "2026-12-04T10:00:42Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-04T22:47:36Z",
+  "made": "2026-12-05"
  },
  "LoRA-fine-tuning-tutorial": {
   "src": null,
@@ -907,8 +907,8 @@
  },
  "patent_lab": {
   "src": "name:01_stock_article_robot/cover/cover_1600.webp",
-  "pushed_at": "2026-12-04T07:32:28Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-04T21:08:39Z",
+  "made": "2026-12-05"
  },
  "polygon_series_lab": {
   "src": "manifest:img/cover_01.webp",
@@ -1024,8 +1024,8 @@
  },
  "technomagia_chronicles": {
   "src": "manifest:art/gen/cover_index.webp",
-  "pushed_at": "2026-12-04T07:30:24Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-04T23:28:04Z",
+  "made": "2026-12-05"
  },
  "test": {
   "src": null,

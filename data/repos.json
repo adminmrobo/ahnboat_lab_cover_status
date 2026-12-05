@@ -2431,7 +2431,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T14:21:17Z",
+  "pushed_at": "2026-12-04T18:17:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2533,7 +2533,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9877251
+  "size_bytes": 9877815
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2652,7 +2652,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T14:15:56Z",
+  "pushed_at": "2026-12-04T18:46:40Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2777,7 +2777,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 40471538
+  "size_bytes": 40565721
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -7559,57 +7559,159 @@
  },
  {
   "repo": "ax_for_product_lab",
-  "series_ko": "ax_for_product_lab",
-  "title_ko": null,
+  "series_ko": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
+  "title_ko": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
   "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_product_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T17:56:14Z",
+  "pushed_at": "2026-12-04T22:34:57Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/img/og/cover_01.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_02.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_03.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_04.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_05.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_06.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_07.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_08.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_index.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og/cover_practice.png",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/ax_for_product_lab.jpg",
-  "site_desc": null,
-  "status": "unknown",
+  "site_desc": "AI 활용 제조현장 AX 실무 전문강사 양성과정(온라인)을 처음 접하는 분을 위한 해설 연구실. 35챕터 지도, 3D 공장 캠퍼스, 챕터별 실험·퀴즈·팀 대항전, 실전 연습장.",
+  "status": "ok",
   "checked_at": "2026-12-05",
-  "site_title": null,
+  "site_title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 0,
-   "pages_checked": 0,
-   "kg_links": [],
-   "export_links": [],
-   "files": [],
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 36,
+   "pages_checked": 36,
+   "kg_links": [
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch01_orientation.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch02_ai_map.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch03_checkpoint1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch04_prompt_mass.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch05_why_ax_fails.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch06_harness1.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch07_harness2_news.html#kg",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch01_orientation.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch02_ai_map.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch03_checkpoint1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch04_prompt_mass.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch05_why_ax_fails.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch06_harness1.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch07_harness2_news.html#export",
+    "https://adminmrobo.github.io/ax_for_product_lab/chapters/ch08_harness3_hallucination.html#export"
+   ],
+   "files": [
+    {
+     "path": "data/KG_00_registry.json",
+     "url": "https://github.com/adminmrobo/ax_for_product_lab/blob/main/data/KG_00_registry.json"
+    }
+   ],
    "by_lang": {}
   },
   "i18n": {
-   "langs": [],
-   "count": 0,
-   "pages": {},
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 36
+   },
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {},
-   "first_path": {}
+   "links": {
+    "ko": "https://adminmrobo.github.io/ax_for_product_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
   },
   "languages": {
-   "codes": [],
-   "count": 0,
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
    "complete": true,
-   "pages_by_lang": {}
+   "pages_by_lang": {
+    "ko": 36
+   }
   },
   "skills": {
-   "items": [],
-   "main": "",
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 36
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 8
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 0,
+   "explicit": true,
+   "retrofit": 8,
    "px_fix": 0,
-   "pages_checked": 0
+   "pages_checked": 36
   },
-  "has_pages": false
+  "has_pages": false,
+  "size_bytes": 9526517
  },
  {
   "repo": "backprop_lab",
@@ -20547,7 +20649,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:32:47Z",
+  "pushed_at": "2026-12-04T23:54:31Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -20605,7 +20707,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 36717049
+  "size_bytes": 39152138
  },
  {
   "repo": "economics_lab",
@@ -34001,7 +34103,7 @@
   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
   "pages_url": "https://adminmrobo.github.io/lock_and_key_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T10:00:42Z",
+  "pushed_at": "2026-12-04T22:47:36Z",
   "has_manifest": false,
   "covers": [
    {
@@ -34103,8 +34205,8 @@
   "checked_at": "2026-12-05",
   "site_title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
   "ontology": {
-   "status": "partial",
-   "pages_with_kg": 16,
+   "status": "full",
+   "pages_with_kg": 26,
    "pages_total": 26,
    "pages_checked": 26,
    "kg_links": [
@@ -34123,7 +34225,17 @@
     "https://adminmrobo.github.io/lock_and_key_lab/ch12.html#kg",
     "https://adminmrobo.github.io/lock_and_key_lab/ch13.html#kg",
     "https://adminmrobo.github.io/lock_and_key_lab/ch14.html#kg",
-    "https://adminmrobo.github.io/lock_and_key_lab/ch15.html#kg"
+    "https://adminmrobo.github.io/lock_and_key_lab/ch15.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/data.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/index.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/references.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/signals.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/teach.html#kg",
+    "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/lock_and_key_lab/ch00.html#export",
@@ -34141,7 +34253,17 @@
     "https://adminmrobo.github.io/lock_and_key_lab/ch12.html#export",
     "https://adminmrobo.github.io/lock_and_key_lab/ch13.html#export",
     "https://adminmrobo.github.io/lock_and_key_lab/ch14.html#export",
-    "https://adminmrobo.github.io/lock_and_key_lab/ch15.html#export"
+    "https://adminmrobo.github.io/lock_and_key_lab/ch15.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/data.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/index.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/references.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/signals.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/teach.html#export",
+    "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#export"
    ],
    "files": [
     {
@@ -34151,49 +34273,165 @@
     {
      "path": "data/kg.json",
      "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/data/kg.json"
+    },
+    {
+     "path": "kg/data/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/data/kg.json"
+    },
+    {
+     "path": "kg/glossary/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/glossary/kg.json"
+    },
+    {
+     "path": "kg/index/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/index/kg.json"
+    },
+    {
+     "path": "kg/ontology/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/ontology/kg.json"
+    },
+    {
+     "path": "kg/practice_index/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/practice_index/kg.json"
+    },
+    {
+     "path": "kg/references/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/references/kg.json"
+    },
+    {
+     "path": "kg/reports_index/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/reports_index/kg.json"
+    },
+    {
+     "path": "kg/signals/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/signals/kg.json"
+    },
+    {
+     "path": "kg/teach/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/teach/kg.json"
+    },
+    {
+     "path": "kg/workbook/kg.json",
+     "url": "https://github.com/adminmrobo/lock_and_key_lab/blob/main/kg/workbook/kg.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 26
+    "ko": 26,
+    "en": 26,
+    "zh": 26,
+    "ja": 26,
+    "uz": 26,
+    "ru": 26,
+    "vi": 26
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/lock_and_key_lab/index.html"
+    "ko": "https://adminmrobo.github.io/lock_and_key_lab/index.html",
+    "en": "https://adminmrobo.github.io/lock_and_key_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/lock_and_key_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/lock_and_key_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/lock_and_key_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/lock_and_key_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/lock_and_key_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 26
+    "ko": 26,
+    "en": 26,
+    "zh": 26,
+    "ja": 26,
+    "uz": 26,
+    "ru": 26,
+    "vi": 26
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 10
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
-   "retrofit": 0,
+   "retrofit": 10,
    "px_fix": 0,
    "pages_checked": 26
   },
   "has_pages": true,
-  "size_bytes": 28047282
+  "size_bytes": 42602280
  },
  {
   "repo": "LoRA-fine-tuning-tutorial",
@@ -44855,7 +45093,7 @@
   "repo_url": "https://github.com/adminmrobo/patent_lab",
   "pages_url": "https://adminmrobo.github.io/patent_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:32:28Z",
+  "pushed_at": "2026-12-04T21:08:39Z",
   "has_manifest": false,
   "covers": [
    {
@@ -44955,34 +45193,103 @@
      "url": "https://github.com/adminmrobo/patent_lab/blob/main/kg/index/kg.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 6,
+     "kg": 6
+    },
+    "ja": {
+     "checked": 6,
+     "kg": 6
+    },
+    "ru": {
+     "checked": 6,
+     "kg": 6
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 5,
+     "kg": 5
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 5
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/patent_lab/index.html"
+    "ko": "https://adminmrobo.github.io/patent_lab/index.html",
+    "en": "https://adminmrobo.github.io/patent_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/patent_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/patent_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/patent_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/patent_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/patent_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    }
   },
   "skills": {
@@ -45018,7 +45325,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 7513791
+  "size_bytes": 29076745
  },
  {
   "repo": "polygon_series_lab",
@@ -52391,7 +52698,7 @@
   "repo_url": "https://github.com/adminmrobo/technomagia_chronicles",
   "pages_url": "https://adminmrobo.github.io/technomagia_chronicles/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:30:24Z",
+  "pushed_at": "2026-12-04T23:28:04Z",
   "has_manifest": true,
   "covers": [
    {
@@ -53168,37 +53475,103 @@
      "url": "https://github.com/adminmrobo/technomagia_chronicles/blob/main/kg/teacher/kg.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 2
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 2
+    },
+    "vi": {
+     "checked": 2,
+     "kg": 2
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 97
+    "ko": 97,
+    "en": 97,
+    "zh": 97,
+    "ja": 97,
+    "uz": 97,
+    "ru": 97,
+    "vi": 97
    },
    "partial": [],
    "complete": true,
    "readme_langs": [
     "ko",
-    "en"
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "links": {
-    "ko": "https://adminmrobo.github.io/technomagia_chronicles/index.html"
+    "ko": "https://adminmrobo.github.io/technomagia_chronicles/index.html",
+    "en": "https://adminmrobo.github.io/technomagia_chronicles/index.en.html",
+    "zh": "https://adminmrobo.github.io/technomagia_chronicles/index.zh.html",
+    "ja": "https://adminmrobo.github.io/technomagia_chronicles/index.ja.html",
+    "uz": "https://adminmrobo.github.io/technomagia_chronicles/index.uz.html",
+    "ru": "https://adminmrobo.github.io/technomagia_chronicles/index.ru.html",
+    "vi": "https://adminmrobo.github.io/technomagia_chronicles/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 97
+    "ko": 97,
+    "en": 97,
+    "zh": 97,
+    "ja": 97,
+    "uz": 97,
+    "ru": 97,
+    "vi": 97
    }
   },
   "skills": {
@@ -53218,7 +53591,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 69434719
+  "size_bytes": 217552421
  },
  {
   "repo": "test",
