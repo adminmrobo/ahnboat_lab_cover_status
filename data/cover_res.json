@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 09:46 KST",
+ "updated": "2026-12-07 01:15 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-05T20:40:47Z",
+   "pushed_at": "2026-12-06T05:46:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-05T16:21:39Z",
+   "pushed_at": "2026-12-06T08:22:55Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-05T18:28:38Z",
+   "pushed_at": "2026-12-06T00:52:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -338,7 +338,7 @@
    "path": "assets/img/cover/cover_01.webp",
    "w": 1280,
    "h": 720,
-   "pushed_at": "2026-12-05T21:36:05Z",
+   "pushed_at": "2026-12-06T07:09:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -348,7 +348,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-05T21:50:13Z",
+   "pushed_at": "2026-12-06T07:23:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -848,7 +848,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-12-04T23:54:31Z",
+   "pushed_at": "2026-12-06T11:18:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -938,7 +938,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-05T02:50:18Z",
+   "pushed_at": "2026-12-06T01:58:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
