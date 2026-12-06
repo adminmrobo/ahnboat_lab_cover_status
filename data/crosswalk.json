@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 147,
+"count": 146,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -504,18 +504,6 @@
 "confidence": "low",
 "pages": [
 "ai_game_lab/index.html"
-]
-},
-{
-"node": "lab:concept/leakage",
-"ko": "정보 새기(데이터 누수)",
-"topics": [
-"lab:topic/data-leakage"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Over_fitting_lab/part3_haru.html"
 ]
 },
 {

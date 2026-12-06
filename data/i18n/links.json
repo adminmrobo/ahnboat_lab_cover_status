@@ -1474,5 +1474,85 @@
   "uz": "https://adminmrobo.github.io/technomagia_chronicles/index.uz.html",
   "ru": "https://adminmrobo.github.io/technomagia_chronicles/index.ru.html",
   "vi": "https://adminmrobo.github.io/technomagia_chronicles/index.vi.html"
+ },
+ "Over_fitting_lab": {
+  "en": "https://adminmrobo.github.io/Over_fitting_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/Over_fitting_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/Over_fitting_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/Over_fitting_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/Over_fitting_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/Over_fitting_lab/index.vi.html"
+ },
+ "ahn_boat_reviewer_lab": {
+  "en": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.vi.html"
+ },
+ "drawing_lab_11": {
+  "en": "https://adminmrobo.github.io/drawing_lab_11/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_11/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_11/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_11/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_11/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_11/index.vi.html"
+ },
+ "drawing_lab_12": {
+  "en": "https://adminmrobo.github.io/drawing_lab_12/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_12/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_12/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_12/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_12/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_12/index.vi.html"
+ },
+ "heat_wave_lab": {
+  "en": "https://adminmrobo.github.io/heat_wave_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/heat_wave_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/heat_wave_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/heat_wave_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/heat_wave_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/heat_wave_lab/index.vi.html"
+ },
+ "mrobo_legacy_01_kisa": {
+  "en": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.en.html",
+  "zh": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.zh.html",
+  "ja": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.ja.html",
+  "uz": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.uz.html",
+  "ru": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.ru.html",
+  "vi": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.vi.html"
+ },
+ "mrobo_legacy_02_kca": {
+  "en": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.en.html",
+  "zh": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.zh.html",
+  "ja": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.ja.html",
+  "uz": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.uz.html",
+  "ru": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.ru.html",
+  "vi": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.vi.html"
+ },
+ "mrobo_legacy_03_bigkinds": {
+  "en": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.en.html",
+  "zh": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.zh.html",
+  "ja": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ja.html",
+  "uz": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.uz.html",
+  "ru": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ru.html",
+  "vi": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.vi.html"
+ },
+ "sphere_tag_lab": {
+  "en": "https://adminmrobo.github.io/sphere_tag_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/sphere_tag_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/sphere_tag_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/sphere_tag_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/sphere_tag_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/sphere_tag_lab/index.vi.html"
+ },
+ "stokes_theorem_lab": {
+  "en": "https://adminmrobo.github.io/stokes_theorem_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/stokes_theorem_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/stokes_theorem_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/stokes_theorem_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/stokes_theorem_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/stokes_theorem_lab/index.vi.html"
  }
 }

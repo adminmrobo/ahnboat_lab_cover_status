@@ -1304,7 +1304,13 @@
    "site_url": "https://adminmrobo.github.io/Over_fitting_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/Over_fitting_lab.jpg"
   },
@@ -2031,7 +2037,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_12/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_12.jpg",
    "labels": [
@@ -2195,7 +2207,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_11/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_11.jpg",
    "labels": [
@@ -3673,7 +3691,13 @@
    "site_url": "https://adminmrobo.github.io/sphere_tag_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/sphere_tag_lab.jpg"
   },
@@ -3688,7 +3712,13 @@
    "site_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/stokes_theorem_lab.jpg"
   },
@@ -5239,7 +5269,13 @@
    "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C09.webp",
    "article": "기타 논문·발표"
@@ -5255,7 +5291,13 @@
    "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/mrobo_legacy_02_kca.jpg",
    "article": "기타 논문·발표"
@@ -5271,7 +5313,13 @@
    "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/mrobo_legacy_03_bigkinds.jpg",
    "article": "기타 논문·발표"
@@ -5287,7 +5335,13 @@
    "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/heat_wave_lab.jpg",
    "article": "기타 논문·발표"
@@ -5376,7 +5430,13 @@
    "site_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ahn_boat_reviewer_lab.jpg"
   },

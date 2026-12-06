@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-05T05:45:38Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-05T20:40:47Z",
+  "made": "2026-12-06"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-05T10:54:34Z"
+  "pushed_at": "2026-12-05T16:21:39Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-05T10:46:07Z",
+  "pushed_at": "2026-12-05T18:28:38Z",
   "made": "2026-12-06"
  },
  "ahnboat_server_room_guards": {
@@ -59,7 +59,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-04T07:32:08Z"
+  "pushed_at": "2026-12-05T20:41:58Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -150,12 +150,12 @@
  },
  "ax_for_product_lab": {
   "src": "name:assets/img/cover/cover_01.webp",
-  "pushed_at": "2026-12-05T09:23:17Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-05T21:36:05Z",
+  "made": "2026-12-06"
  },
  "ax_for_ulsan_lab": {
   "src": null,
-  "pushed_at": "2026-12-05T13:37:54Z"
+  "pushed_at": "2026-12-05T21:50:13Z"
  },
  "backprop_lab": {
   "src": null,
@@ -204,8 +204,8 @@
  },
  "character_x_ai_generate": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-04T09:46:17Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-05T20:41:18Z",
+  "made": "2026-12-06"
  },
  "classic_ml_overview_01_lab": {
   "src": null,
@@ -370,13 +370,13 @@
  },
  "drawing_lab_11": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-05T08:26:35Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-05T20:41:26Z",
+  "made": "2026-12-06"
  },
  "drawing_lab_12": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-05T08:25:30Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-05T20:41:34Z",
+  "made": "2026-12-06"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -520,8 +520,8 @@
  },
  "heat_wave_lab": {
   "src": "manifest:assets/cover/cover_01.webp",
-  "pushed_at": "2026-12-04T06:13:39Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-05T20:41:37Z",
+  "made": "2026-12-06"
  },
  "hello_space_lab": {
   "src": "name:img/cover_ch1.webp",
@@ -787,17 +787,17 @@
  },
  "mrobo_legacy_01_kisa": {
   "src": null,
-  "pushed_at": "2026-12-04T07:30:47Z"
+  "pushed_at": "2026-12-05T20:41:40Z"
  },
  "mrobo_legacy_02_kca": {
   "src": "manifest:kca2020/assets/img/cover_00.webp",
-  "pushed_at": "2026-12-03T18:14:09Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-05T20:41:43Z",
+  "made": "2026-12-06"
  },
  "mrobo_legacy_03_bigkinds": {
   "src": "name:bigkinds2017/img/cover_hub.webp",
-  "pushed_at": "2026-12-03T18:12:47Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-05T20:41:46Z",
+  "made": "2026-12-06"
  },
  "my_article_00_Korean_stockmarket_volatility_study": {
   "src": "redraw:R076:img/cover.jpg",
@@ -911,8 +911,8 @@
  },
  "Over_fitting_lab": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-12-03T01:00:02Z",
-  "made": "2026-12-03"
+  "pushed_at": "2026-12-05T20:40:44Z",
+  "made": "2026-12-06"
  },
  "pacing_problem_lab": {
   "src": "manifest:index.html#cover",
@@ -921,8 +921,8 @@
  },
  "patent_lab": {
   "src": "name:01_stock_article_robot/cover/cover_1600.webp",
-  "pushed_at": "2026-12-04T21:08:39Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-05T16:22:43Z",
+  "made": "2026-12-06"
  },
  "polygon_series_lab": {
   "src": "manifest:img/cover_01.webp",
@@ -995,8 +995,8 @@
  },
  "sphere_tag_lab": {
   "src": "name:img/cover_01.webp",
-  "pushed_at": "2026-12-03T01:25:25Z",
-  "made": "2026-12-03"
+  "pushed_at": "2026-12-05T20:41:50Z",
+  "made": "2026-12-06"
  },
  "statistics_note": {
   "src": "name:ch01/assets/og_ch01_1.png",
@@ -1018,8 +1018,8 @@
  },
  "stokes_theorem_lab": {
   "src": "name:img/cover_index.webp",
-  "pushed_at": "2026-12-03T01:39:24Z",
-  "made": "2026-12-03"
+  "pushed_at": "2026-12-05T20:41:56Z",
+  "made": "2026-12-06"
  },
  "structure_first_drawing_lab_01": {
   "src": "manifest:assets/img/cover_index.webp",

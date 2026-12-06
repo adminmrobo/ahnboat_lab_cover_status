@@ -8,6 +8,118 @@
  },
  "log": [
   {
+   "date": "2026-12-06",
+   "repo": "stokes_theorem_lab",
+   "kind": "update",
+   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
+   "link": "https://adminmrobo.github.io/stokes_theorem_lab/",
+   "size": 13002903
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "drawing_lab_12",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+   "link": "https://adminmrobo.github.io/drawing_lab_12/",
+   "size": 5329261
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "drawing_lab_11",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+   "link": "https://adminmrobo.github.io/drawing_lab_11/",
+   "size": 5019910
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "sphere_tag_lab",
+   "kind": "update",
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "link": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "size": 4936934
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "Over_fitting_lab",
+   "kind": "update",
+   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+   "link": "https://adminmrobo.github.io/Over_fitting_lab/",
+   "size": 3226612
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "heat_wave_lab",
+   "kind": "update",
+   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
+   "link": "https://adminmrobo.github.io/heat_wave_lab/",
+   "size": 2700038
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "mrobo_legacy_01_kisa",
+   "kind": "update",
+   "title": "KISA 핀테크 API 3종",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "size": 1749935
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "mrobo_legacy_03_bigkinds",
+   "kind": "update",
+   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+   "size": 1672281
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "character_x_ai_generate",
+   "kind": "update",
+   "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+   "link": "https://adminmrobo.github.io/character_x_ai_generate/",
+   "size": 1575098
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "mrobo_legacy_02_kca",
+   "kind": "update",
+   "title": "M-Robo 레거시 02 · KCA",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+   "size": 1230503
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 241834
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 3366
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 1830
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "patent_lab",
+   "kind": "update",
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "link": "https://adminmrobo.github.io/patent_lab/",
+   "size": 1637
+  },
+  {
    "date": "2026-12-05",
    "repo": "technomagia_chronicles",
    "kind": "update",
@@ -4762,8 +4874,8 @@
    "size": 222857298
   },
   "Over_fitting_lab": {
-   "pushed_at": "2026-12-03T01:00:02Z",
-   "size": 15727010
+   "pushed_at": "2026-12-05T20:40:44Z",
+   "size": 18953622
   },
   "Recursive-Self-Improvement": {
    "pushed_at": "2026-12-03T16:58:16Z",
@@ -4810,16 +4922,16 @@
    "size": 22294917
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-05T05:45:38Z",
-   "size": 29860093
+   "pushed_at": "2026-12-05T20:40:47Z",
+   "size": 30101927
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-05T10:54:34Z",
-   "size": 10374115
+   "pushed_at": "2026-12-05T16:21:39Z",
+   "size": 10377481
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-05T10:46:07Z",
-   "size": 41320982
+   "pushed_at": "2026-12-05T18:28:38Z",
+   "size": 41322812
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -4902,8 +5014,8 @@
    "size": 88105250
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-04T09:46:17Z",
-   "size": 125570743
+   "pushed_at": "2026-12-05T20:41:18Z",
+   "size": 127145841
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-12-03T16:58:12Z",
@@ -4998,12 +5110,12 @@
    "size": 29306005
   },
   "drawing_lab_11": {
-   "pushed_at": "2026-12-05T08:26:35Z",
-   "size": 35501506
+   "pushed_at": "2026-12-05T20:41:26Z",
+   "size": 40521416
   },
   "drawing_lab_12": {
-   "pushed_at": "2026-12-05T08:25:30Z",
-   "size": 39502410
+   "pushed_at": "2026-12-05T20:41:34Z",
+   "size": 44831671
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-05T08:18:49Z",
@@ -5078,8 +5190,8 @@
    "size": 9131622
   },
   "heat_wave_lab": {
-   "pushed_at": "2026-12-04T06:13:39Z",
-   "size": 3142539
+   "pushed_at": "2026-12-05T20:41:37Z",
+   "size": 5842577
   },
   "hello_space_lab": {
    "pushed_at": "2026-12-03T16:58:07Z",
@@ -5210,16 +5322,16 @@
    "size": 16306522
   },
   "mrobo_legacy_01_kisa": {
-   "pushed_at": "2026-12-04T07:30:47Z",
-   "size": 1468064
+   "pushed_at": "2026-12-05T20:41:40Z",
+   "size": 3217999
   },
   "mrobo_legacy_02_kca": {
-   "pushed_at": "2026-12-03T18:14:09Z",
-   "size": 9456261
+   "pushed_at": "2026-12-05T20:41:43Z",
+   "size": 10686764
   },
   "mrobo_legacy_03_bigkinds": {
-   "pushed_at": "2026-12-03T18:12:47Z",
-   "size": 5302972
+   "pushed_at": "2026-12-05T20:41:46Z",
+   "size": 6975253
   },
   "my_article_00_Korean_stockmarket_volatility_study": {
    "pushed_at": "2026-11-30T06:40:37Z",
@@ -5314,8 +5426,8 @@
    "size": 12197344
   },
   "patent_lab": {
-   "pushed_at": "2026-12-04T21:08:39Z",
-   "size": 29076745
+   "pushed_at": "2026-12-05T16:22:43Z",
+   "size": 29078382
   },
   "polygon_series_lab": {
    "pushed_at": "2026-11-30T06:41:57Z",
@@ -5358,8 +5470,8 @@
    "size": 20903669
   },
   "sphere_tag_lab": {
-   "pushed_at": "2026-12-03T01:25:25Z",
-   "size": 6029195
+   "pushed_at": "2026-12-05T20:41:50Z",
+   "size": 10966129
   },
   "statistics_note": {
    "pushed_at": "2026-11-30T06:44:18Z",
@@ -5370,8 +5482,8 @@
    "size": 10668908
   },
   "stokes_theorem_lab": {
-   "pushed_at": "2026-12-03T01:39:24Z",
-   "size": 12214574
+   "pushed_at": "2026-12-05T20:41:56Z",
+   "size": 25217477
   },
   "structure_first_drawing_lab_01": {
    "pushed_at": "2026-12-05T08:18:53Z",

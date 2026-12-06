@@ -2197,7 +2197,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T05:45:38Z",
+  "pushed_at": "2026-12-05T20:40:47Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2219,43 +2219,96 @@
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.html"
+    "ko": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.html",
+    "en": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 0,
+   "px_fix": 1,
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 29860093
+  "size_bytes": 30101927
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2438,7 +2491,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T10:54:34Z",
+  "pushed_at": "2026-12-05T16:21:39Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2540,7 +2593,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 10374115
+  "size_bytes": 10377481
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2659,7 +2712,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T10:46:07Z",
+  "pushed_at": "2026-12-05T18:28:38Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2784,7 +2837,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 41320982
+  "size_bytes": 41322812
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -2913,7 +2966,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:32:08Z",
+  "pushed_at": "2026-12-05T20:41:58Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3096,7 +3149,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 509530723
+  "size_bytes": 533639288
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -7571,7 +7624,7 @@
   "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_product_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T09:23:17Z",
+  "pushed_at": "2026-12-05T21:36:05Z",
   "has_manifest": false,
   "covers": [
    {
@@ -8080,7 +8133,7 @@
    "pages_checked": 36
   },
   "has_pages": true,
-  "size_bytes": 32728041
+  "size_bytes": 34442690
  },
  {
   "repo": "ax_for_ulsan_lab",
@@ -8089,7 +8142,7 @@
   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T13:37:54Z",
+  "pushed_at": "2026-12-05T21:50:13Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -8249,7 +8302,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 52612148
+  "size_bytes": 55846633
  },
  {
   "repo": "backprop_lab",
@@ -11081,7 +11134,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
   "pages_url": "https://adminmrobo.github.io/character_x_ai_generate/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T09:46:17Z",
+  "pushed_at": "2026-12-05T20:41:18Z",
   "has_manifest": false,
   "covers": [
    {
@@ -11596,17 +11649,25 @@
      "version": "",
      "versions": [],
      "pages": 13
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 16
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 13,
-   "px_fix": 0,
+   "px_fix": 16,
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 125570743
+  "size_bytes": 127145841
  },
  {
   "repo": "classic_ml_overview_01_lab",
@@ -20730,7 +20791,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_11",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_11/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T08:26:35Z",
+  "pushed_at": "2026-12-05T20:41:26Z",
   "has_manifest": false,
   "covers": [
    {
@@ -20876,47 +20937,125 @@
     "https://adminmrobo.github.io/drawing_lab_11/practice/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 5,
+     "kg": 5
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 5
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 10
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_11/index.html"
+    "ko": "https://adminmrobo.github.io/drawing_lab_11/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_11/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_11/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_11/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_11/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_11/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_11/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 10
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 10
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 0,
+   "px_fix": 10,
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 35501506
+  "size_bytes": 40521416
  },
  {
   "repo": "drawing_lab_12",
@@ -20925,7 +21064,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_12",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_12/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T08:25:30Z",
+  "pushed_at": "2026-12-05T20:41:34Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -20965,47 +21104,125 @@
     "https://adminmrobo.github.io/drawing_lab_12/practice/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 5,
+     "kg": 5
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 5
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 10
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_12/index.html"
+    "ko": "https://adminmrobo.github.io/drawing_lab_12/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_12/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_12/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_12/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_12/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_12/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_12/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 10
+    "ko": 10,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 10
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 0,
+   "px_fix": 10,
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 39502410
+  "size_bytes": 44831671
  },
  {
   "repo": "drawing_lab_fun",
@@ -26895,7 +27112,7 @@
   "repo_url": "https://github.com/adminmrobo/heat_wave_lab",
   "pages_url": "https://adminmrobo.github.io/heat_wave_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T06:13:39Z",
+  "pushed_at": "2026-12-05T20:41:37Z",
   "has_manifest": true,
   "covers": [
    {
@@ -27003,34 +27220,103 @@
      "url": "https://github.com/adminmrobo/heat_wave_lab/blob/main/kg/kg.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/heat_wave_lab/index.html"
+    "ko": "https://adminmrobo.github.io/heat_wave_lab/index.html",
+    "en": "https://adminmrobo.github.io/heat_wave_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/heat_wave_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/heat_wave_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/heat_wave_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/heat_wave_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/heat_wave_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    }
   },
   "skills": {
@@ -27066,7 +27352,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 3142539
+  "size_bytes": 5842577
  },
  {
   "repo": "hello_space_lab",
@@ -39724,7 +40010,7 @@
   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa",
   "pages_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T07:30:47Z",
+  "pushed_at": "2026-12-05T20:41:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -39736,44 +40022,119 @@
   "site_title": "KISA 핀테크 API 3종",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 3,
+   "pages_with_kg": 4,
    "pages_total": 7,
    "pages_checked": 7,
    "kg_links": [
     "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/index.html#kg",
     "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/index.html#kg",
-    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/index.html#kg"
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.html#kg"
    ],
-   "export_links": [],
+   "export_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2017/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2019/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.html#export"
+   ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.html"
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.html",
+    "en": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.en.html",
+    "zh": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.zh.html",
+    "ja": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.ja.html",
+    "uz": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.uz.html",
+    "ru": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.ru.html",
+    "vi": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    }
   },
   "skills": {
@@ -39785,17 +40146,23 @@
       "1.6"
      ],
      "pages": 4
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 4
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 0,
+   "retrofit": 4,
    "px_fix": 0,
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 1468064
+  "size_bytes": 3217999
  },
  {
   "repo": "mrobo_legacy_02_kca",
@@ -39804,7 +40171,7 @@
   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_02_kca",
   "pages_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T18:14:09Z",
+  "pushed_at": "2026-12-05T20:41:43Z",
   "has_manifest": true,
   "covers": [
    {
@@ -39942,34 +40309,103 @@
     "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ja": {
+     "checked": 2,
+     "kg": 2
+    },
+    "ru": {
+     "checked": 2,
+     "kg": 2
+    },
+    "uz": {
+     "checked": 2,
+     "kg": 2
+    },
+    "vi": {
+     "checked": 2,
+     "kg": 2
+    },
+    "zh": {
+     "checked": 2,
+     "kg": 2
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 3
+    "ko": 3,
+    "en": 3,
+    "zh": 3,
+    "ja": 3,
+    "uz": 3,
+    "ru": 3,
+    "vi": 3
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.html"
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.html",
+    "en": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.en.html",
+    "zh": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.zh.html",
+    "ja": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.ja.html",
+    "uz": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.uz.html",
+    "ru": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.ru.html",
+    "vi": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/index.vi.html"
    },
    "first_path": {
-    "ko": "kca2020/index.html"
+    "ko": "kca2020/index.html",
+    "en": "kca2020/index.en.html",
+    "zh": "kca2020/index.zh.html",
+    "ja": "kca2020/index.ja.html",
+    "uz": "kca2020/index.uz.html",
+    "ru": "kca2020/index.ru.html",
+    "vi": "kca2020/index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 3
+    "ko": 3,
+    "en": 3,
+    "zh": 3,
+    "ja": 3,
+    "uz": 3,
+    "ru": 3,
+    "vi": 3
    }
   },
   "skills": {
@@ -39981,17 +40417,23 @@
       "1.6"
      ],
      "pages": 3
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 0,
+   "retrofit": 2,
    "px_fix": 0,
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 9456261
+  "size_bytes": 10686764
  },
  {
   "repo": "mrobo_legacy_03_bigkinds",
@@ -40000,7 +40442,7 @@
   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
   "pages_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T18:12:47Z",
+  "pushed_at": "2026-12-05T20:41:46Z",
   "has_manifest": false,
   "covers": [
    {
@@ -40084,36 +40526,108 @@
     "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/index.html#kg",
     "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/index.html#kg"
    ],
-   "export_links": [],
+   "export_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/02_teacher/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/bigkinds2017/05_mrobo/index.html#export"
+   ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.html"
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.html",
+    "en": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.en.html",
+    "zh": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.zh.html",
+    "ja": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ja.html",
+    "uz": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.uz.html",
+    "ru": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ru.html",
+    "vi": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 7,
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    }
   },
   "skills": {
@@ -40125,17 +40639,23 @@
       "1.6"
      ],
      "pages": 7
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 0,
+   "retrofit": 2,
    "px_fix": 0,
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 5302972
+  "size_bytes": 6975253
  },
  {
   "repo": "my_article_00_Korean_stockmarket_volatility_study",
@@ -45196,7 +45716,7 @@
   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
   "pages_url": "https://adminmrobo.github.io/Over_fitting_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T01:00:02Z",
+  "pushed_at": "2026-12-05T20:40:44Z",
   "has_manifest": false,
   "covers": [
    {
@@ -45308,49 +45828,122 @@
   "checked_at": "2026-12-06",
   "site_title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
   "ontology": {
-   "status": "partial",
-   "pages_with_kg": 3,
+   "status": "full",
+   "pages_with_kg": 5,
    "pages_total": 5,
    "pages_checked": 5,
    "kg_links": [
+    "https://adminmrobo.github.io/Over_fitting_lab/index.html#kg",
     "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#kg",
     "https://adminmrobo.github.io/Over_fitting_lab/part2_moa.html#kg",
-    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#kg"
+    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#kg",
+    "https://adminmrobo.github.io/Over_fitting_lab/practice/index.html#kg"
    ],
    "export_links": [
+    "https://adminmrobo.github.io/Over_fitting_lab/index.html#export",
     "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#export",
     "https://adminmrobo.github.io/Over_fitting_lab/part2_moa.html#export",
-    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#export"
+    "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#export",
+    "https://adminmrobo.github.io/Over_fitting_lab/practice/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ja": {
+     "checked": 5,
+     "kg": 5
+    },
+    "ru": {
+     "checked": 5,
+     "kg": 5
+    },
+    "uz": {
+     "checked": 5,
+     "kg": 5
+    },
+    "vi": {
+     "checked": 5,
+     "kg": 5
+    },
+    "zh": {
+     "checked": 5,
+     "kg": 5
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 5
+    "ko": 5,
+    "en": 5,
+    "zh": 5,
+    "ja": 5,
+    "uz": 5,
+    "ru": 5,
+    "vi": 5
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/Over_fitting_lab/index.html"
+    "ko": "https://adminmrobo.github.io/Over_fitting_lab/index.html",
+    "en": "https://adminmrobo.github.io/Over_fitting_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/Over_fitting_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/Over_fitting_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/Over_fitting_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/Over_fitting_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/Over_fitting_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 5
+    "ko": 5,
+    "en": 5,
+    "zh": 5,
+    "ja": 5,
+    "uz": 5,
+    "ru": 5,
+    "vi": 5
    }
   },
   "skills": {
@@ -45362,17 +45955,23 @@
       "1.6"
      ],
      "pages": 5
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 0,
+   "retrofit": 2,
    "px_fix": 0,
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 15727010
+  "size_bytes": 18953622
  },
  {
   "repo": "pacing_problem_lab",
@@ -45970,7 +46569,7 @@
   "repo_url": "https://github.com/adminmrobo/patent_lab",
   "pages_url": "https://adminmrobo.github.io/patent_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-04T21:08:39Z",
+  "pushed_at": "2026-12-05T16:22:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -46202,7 +46801,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 29076745
+  "size_bytes": 29078382
  },
  {
   "repo": "polygon_series_lab",
@@ -50772,7 +51371,7 @@
   "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
   "pages_url": "https://adminmrobo.github.io/sphere_tag_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T01:25:25Z",
+  "pushed_at": "2026-12-05T20:41:50Z",
   "has_manifest": true,
   "covers": [
    {
@@ -50979,34 +51578,103 @@
      "url": "https://github.com/adminmrobo/sphere_tag_lab/blob/main/build/kg_0.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ja": {
+     "checked": 1,
+     "kg": 1
+    },
+    "ru": {
+     "checked": 1,
+     "kg": 1
+    },
+    "uz": {
+     "checked": 1,
+     "kg": 1
+    },
+    "vi": {
+     "checked": 1,
+     "kg": 1
+    },
+    "zh": {
+     "checked": 1,
+     "kg": 1
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/sphere_tag_lab/index.html"
+    "ko": "https://adminmrobo.github.io/sphere_tag_lab/index.html",
+    "en": "https://adminmrobo.github.io/sphere_tag_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/sphere_tag_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/sphere_tag_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/sphere_tag_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/sphere_tag_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/sphere_tag_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    }
   },
   "skills": {
@@ -51056,7 +51724,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 6029195
+  "size_bytes": 10966129
  },
  {
   "repo": "statistics_note",
@@ -52545,7 +53213,7 @@
   "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
   "pages_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T01:39:24Z",
+  "pushed_at": "2026-12-05T20:41:56Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -52590,34 +53258,103 @@
      "url": "https://github.com/adminmrobo/stokes_theorem_lab/blob/main/build/kg_part3.json"
     }
    ],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 4
+    "ko": 4,
+    "en": 4,
+    "zh": 4,
+    "ja": 4,
+    "uz": 4,
+    "ru": 4,
+    "vi": 4
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/stokes_theorem_lab/index.html"
+    "ko": "https://adminmrobo.github.io/stokes_theorem_lab/index.html",
+    "en": "https://adminmrobo.github.io/stokes_theorem_lab/index.en.html",
+    "zh": "https://adminmrobo.github.io/stokes_theorem_lab/index.zh.html",
+    "ja": "https://adminmrobo.github.io/stokes_theorem_lab/index.ja.html",
+    "uz": "https://adminmrobo.github.io/stokes_theorem_lab/index.uz.html",
+    "ru": "https://adminmrobo.github.io/stokes_theorem_lab/index.ru.html",
+    "vi": "https://adminmrobo.github.io/stokes_theorem_lab/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 4
+    "ko": 4,
+    "en": 4,
+    "zh": 4,
+    "ja": 4,
+    "uz": 4,
+    "ru": 4,
+    "vi": 4
    }
   },
   "skills": {
@@ -52667,7 +53404,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 12214574
+  "size_bytes": 25217477
  },
  {
   "repo": "structure_first_drawing_lab_01",
