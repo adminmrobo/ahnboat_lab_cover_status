@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-06T05:46:18Z",
-  "made": "2026-12-07"
+  "pushed_at": "2026-12-07T05:46:19Z",
+  "made": "2026-12-08"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-06T08:22:55Z"
+  "pushed_at": "2026-12-07T04:41:29Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -394,8 +394,8 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-06T11:18:12Z",
-  "made": "2026-12-07"
+  "pushed_at": "2026-12-07T06:22:08Z",
+  "made": "2026-12-08"
  },
  "economics_lab": {
   "src": null,
@@ -438,7 +438,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-06T01:58:35Z"
+  "pushed_at": "2026-12-07T02:08:36Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
