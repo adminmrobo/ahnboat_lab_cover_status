@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 15:37 KST",
+ "updated": "2026-12-09 04:20 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-07T04:41:29Z",
+   "pushed_at": "2026-12-08T06:49:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -198,7 +198,7 @@
    "path": "ch08_timeseries_lag_preprocessing/img/COVER.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-03T16:58:19Z",
+   "pushed_at": "2026-12-08T09:24:37Z",
    "declared": 3,
    "declared_low": 0,
    "grade": "ok"
@@ -258,7 +258,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-05T03:40:07Z",
+   "pushed_at": "2026-12-08T07:44:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -848,7 +848,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-12-08T03:24:45Z",
+   "pushed_at": "2026-12-08T13:12:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -938,7 +938,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-07T02:08:36Z",
+   "pushed_at": "2026-12-08T07:17:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"

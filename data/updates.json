@@ -9,11 +9,27 @@
  "log": [
   {
    "date": "2026-12-08",
+   "repo": "AI_for_cement_produce",
+   "kind": "update",
+   "title": "AI를 활용한 시멘트 공정 최적화 · 강의 목차",
+   "link": "https://adminmrobo.github.io/AI_for_cement_produce/",
+   "size": 3326479
+  },
+  {
+   "date": "2026-12-08",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
    "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
    "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
    "size": 3662
+  },
+  {
+   "date": "2026-12-08",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 0
   },
   {
    "date": "2026-12-07",
@@ -4818,8 +4834,8 @@
    "size": 24374925
   },
   "AI_for_cement_produce": {
-   "pushed_at": "2026-12-03T16:58:19Z",
-   "size": 27729638
+   "pushed_at": "2026-12-08T09:24:37Z",
+   "size": 31056117
   },
   "AI_image_classification": {
    "pushed_at": "2026-12-03T16:58:19Z",
@@ -4950,7 +4966,7 @@
    "size": 30113502
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-07T04:41:29Z",
+   "pushed_at": "2026-12-08T06:49:48Z",
    "size": 10391217
   },
   "ahnboat_ontology_feed": {
