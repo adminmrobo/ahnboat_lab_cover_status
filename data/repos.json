@@ -2197,7 +2197,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-07T05:46:19Z",
+  "pushed_at": "2026-12-08T05:44:59Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2308,7 +2308,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30109840
+  "size_bytes": 30113502
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -8142,7 +8142,7 @@
   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
   "pages_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-06T07:23:39Z",
+  "pushed_at": "2026-12-08T02:30:50Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -8302,7 +8302,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 73323711
+  "size_bytes": 73690359
  },
  {
   "repo": "backprop_lab",
@@ -21688,7 +21688,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-12-07T06:22:08Z",
+  "pushed_at": "2026-12-08T03:24:45Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -21746,7 +21746,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 42158748
+  "size_bytes": 44457057
  },
  {
   "repo": "economics_lab",

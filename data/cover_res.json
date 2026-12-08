@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 05:32 KST",
+ "updated": "2026-12-08 15:37 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-07T05:46:19Z",
+   "pushed_at": "2026-12-08T05:44:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -348,7 +348,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-06T07:23:39Z",
+   "pushed_at": "2026-12-08T02:30:50Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -848,7 +848,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-12-07T06:22:08Z",
+   "pushed_at": "2026-12-08T03:24:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

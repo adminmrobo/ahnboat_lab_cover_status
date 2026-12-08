@@ -8,6 +8,14 @@
  },
  "log": [
   {
+   "date": "2026-12-08",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3662
+  },
+  {
    "date": "2026-12-07",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
@@ -4938,8 +4946,8 @@
    "size": 22294917
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-07T05:46:19Z",
-   "size": 30109840
+   "pushed_at": "2026-12-08T05:44:59Z",
+   "size": 30113502
   },
   "ahnboat_lab_gallery": {
    "pushed_at": "2026-12-07T04:41:29Z",
