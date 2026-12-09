@@ -8,6 +8,14 @@
  },
  "log": [
   {
+   "date": "2026-12-09",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 305
+  },
+  {
    "date": "2026-12-08",
    "repo": "AI_for_cement_produce",
    "kind": "update",
@@ -4970,8 +4978,8 @@
    "size": 10391217
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-06T00:52:07Z",
-   "size": 41376856
+   "pushed_at": "2026-12-08T19:24:48Z",
+   "size": 41377161
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",

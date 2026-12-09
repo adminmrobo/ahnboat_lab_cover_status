@@ -2712,7 +2712,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-06T00:52:07Z",
+  "pushed_at": "2026-12-08T19:24:48Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2837,7 +2837,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 41376856
+  "size_bytes": 41377161
  },
  {
   "repo": "ahnboat_server_room_guards",

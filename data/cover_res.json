@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 04:20 KST",
+ "updated": "2026-12-09 13:13 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-06T00:52:07Z",
+   "pushed_at": "2026-12-08T19:24:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
