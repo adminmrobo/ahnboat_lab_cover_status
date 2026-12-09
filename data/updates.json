@@ -8,12 +8,52 @@
  },
  "log": [
   {
+   "date": "2026-12-10",
+   "repo": "Gen_AI_Hannam_univ",
+   "kind": "update",
+   "title": "생성형 AI 활용전략 · 중간고사 시뮬레이션",
+   "link": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/",
+   "size": 6042492
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "inference_engineering_study",
+   "kind": "update",
+   "title": "목차 · 인퍼런스 스터디 북",
+   "link": "https://adminmrobo.github.io/inference_engineering_study/",
+   "size": 260167
+  },
+  {
+   "date": "2026-12-09",
+   "repo": "generative-ai-prompt-strategy",
+   "kind": "update",
+   "title": "생성형 AI 활용 전략 · 목차",
+   "link": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+   "size": 16842036
+  },
+  {
+   "date": "2026-12-09",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3137
+  },
+  {
    "date": "2026-12-09",
    "repo": "ahnboat_ontology_feed",
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
    "size": 305
+  },
+  {
+   "date": "2026-12-09",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 0
   },
   {
    "date": "2026-12-08",
@@ -4882,8 +4922,8 @@
    "size": 25865800
   },
   "Gen_AI_Hannam_univ": {
-   "pushed_at": "2026-12-03T16:58:18Z",
-   "size": 22317712
+   "pushed_at": "2026-12-09T15:25:12Z",
+   "size": 28360204
   },
   "Gen_AI_strategy_ch05": {
    "pushed_at": "2026-12-03T16:59:12Z",
@@ -4970,11 +5010,11 @@
    "size": 22294917
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-08T05:44:59Z",
-   "size": 30113502
+   "pushed_at": "2026-12-09T05:45:56Z",
+   "size": 30116639
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-08T06:49:48Z",
+   "pushed_at": "2026-12-09T04:25:17Z",
    "size": 10391217
   },
   "ahnboat_ontology_feed": {
@@ -5194,8 +5234,8 @@
    "size": 489624498
   },
   "generative-ai-prompt-strategy": {
-   "pushed_at": "2026-12-03T04:43:31Z",
-   "size": 185956840
+   "pushed_at": "2026-12-09T14:51:01Z",
+   "size": 202798876
   },
   "google-sheets-lab": {
    "pushed_at": "2026-12-03T16:58:08Z",
@@ -5266,8 +5306,8 @@
    "size": 26050915
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-05T08:09:50Z",
-   "size": 126532851
+   "pushed_at": "2026-12-09T17:22:24Z",
+   "size": 126793018
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
    "pushed_at": "2026-12-03T16:58:04Z",

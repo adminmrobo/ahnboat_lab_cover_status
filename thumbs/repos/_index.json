@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-08T05:44:59Z",
-  "made": "2026-12-08"
+  "pushed_at": "2026-12-09T05:45:56Z",
+  "made": "2026-12-10"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-08T06:49:48Z"
+  "pushed_at": "2026-12-09T04:25:17Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -111,8 +111,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-08T07:44:14Z",
-  "made": "2026-12-09"
+  "pushed_at": "2026-12-09T06:47:15Z",
+  "made": "2026-12-10"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -436,14 +436,19 @@
   "pushed_at": "2026-12-03T16:58:09Z",
   "made": "2026-12-04"
  },
+ "functional_analysis_lab": {
+  "src": "file:img/source/src01.webp",
+  "pushed_at": "2026-12-09T17:15:23Z",
+  "made": "2026-12-10"
+ },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-08T07:17:34Z"
+  "pushed_at": "2026-12-09T05:39:19Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
-  "pushed_at": "2026-12-03T16:58:18Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-09T15:25:12Z",
+  "made": "2026-12-10"
  },
  "gen_ai_lab": {
   "src": null,
@@ -461,8 +466,8 @@
  },
  "generative-ai-prompt-strategy": {
   "src": "og:assets/og_index.webp",
-  "pushed_at": "2026-12-03T04:43:31Z",
-  "made": "2026-12-03"
+  "pushed_at": "2026-12-09T14:51:01Z",
+  "made": "2026-12-10"
  },
  "google-sheets-lab": {
   "src": "redraw:R025:assets/covers/cover-index.webp",
@@ -553,8 +558,8 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-12-05T08:09:50Z",
-  "made": "2026-12-05"
+  "pushed_at": "2026-12-09T17:22:24Z",
+  "made": "2026-12-10"
  },
  "inference_engineering_study_week_01_article_01": {
   "src": "redraw:R037:images/sc_lb_hero.png",
@@ -851,6 +856,11 @@
   "src": "og:assets/og/index.webp",
   "pushed_at": "2026-12-03T16:58:00Z",
   "made": "2026-12-04"
+ },
+ "neural_net_from_scratch_lab": {
+  "src": "name:images/cover.webp",
+  "pushed_at": "2026-12-09T21:15:20Z",
+  "made": "2026-12-10"
  },
  "neural_network_atlas": {
   "src": null,
