@@ -2,9 +2,9 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-10 23:29 KST**
+- 갱신: **2026-12-11 07:35 KST**
 - 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
-- GitHub 해설 콘텐츠 231 · 포트폴리오 29 · 일정 18
+- GitHub 해설 콘텐츠 232 · 포트폴리오 29 · 일정 18
 - 기계용 원본: `data/site_contents.json`
 
 > ⚠ 이번에 읽지 못한 곳
@@ -308,15 +308,16 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 시멘트 공정 AI · 설명가능 AI와 원가 최적화 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/ai_for_cement_produce_08/ |  |
 | 스마트 팩토리 World · 시멘트 제조업 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/smart_factory_world/ | ko en zh ja uz ru vi |
 
-### 공공·사회 프로젝트 (9)
+### 공공·사회 프로젝트 (10)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
+| 현장형 AX 전문강사 양성과정 — 제조현장 AX | 교육사업 / 인공지능 | 한국IT여성기업인협회 · 정보통신산업진흥원 |  |
+| 울산 AX 연구소 — 공통과정 · 경영지원 · 제조업 | 교육사업 / 인공지능 | https://adminmrobo.github.io/ax_for_ulsan_lab/ | ko |
 | KISA 핀테크 API 3종 | 보험·핀테크 / 핀테크 및 데이터 분석 | https://adminmrobo.github.io/mrobo_legacy_01_kisa/ | ko en zh ja uz ru vi |
 | M-Robo 레거시 02 · KCA | 빅데이터 및 공공데이터 분석 / 방송 및 미디어기술 | https://adminmrobo.github.io/mrobo_legacy_02_kca/ | ko en zh ja uz ru vi |
 | M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업 | 빅데이터 및 공공데이터 분석 / 방송 및 미디어기술 | https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/ | ko en zh ja uz ru vi |
 | 폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 \| 폭염 연구실 | 빅데이터 및 공공데이터 분석 / 에너지·전력 | https://adminmrobo.github.io/heat_wave_lab/ | ko en zh ja uz ru vi |
-| 현장형 AX 전문강사 양성과정 — 제조현장 AX | 외부_콘텐츠 / 공공 사업 | 한국IT여성기업인협회 · 정보통신산업진흥원 |  |
 | 핀테크 API 개발지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 2017·2019·2021년 수행 |  |
 | 뉴스 빅데이터 스타트업 지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 한국언론진흥재단 |  |
 | 태양광 데이터를 이용한 폭염피해 예측 시스템 (특허) | 외부_콘텐츠 / 특허 | 제 10-2486672 호 |  |

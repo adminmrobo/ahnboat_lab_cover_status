@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10 23:29 KST",
+ "fetched_at": "2026-12-11 07:35 KST",
  "site": "https://ahnboat.xyz",
  "errors": [
   "워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests"
@@ -4490,6 +4490,30 @@
    "summary": "업종별 3D 공장과 동적 대시보드. 시멘트 공장 World(가마 37분 지연·병목 신호판·결정 기록)와 28일 타임머신(생산일 강도 예측 → 28일 압축 시험). AI가 제안하고 사람이 승인하는 흐름을 3D로 본다."
   },
   {
+   "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
+   "cat": "공공·사회 프로젝트",
+   "mid": "교육사업",
+   "sub": "인공지능",
+   "site_url": "",
+   "repo_url": "",
+   "link": "한국IT여성기업인협회 · 정보통신산업진흥원",
+   "langs": [],
+   "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의"
+  },
+  {
+   "title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+   "cat": "공공·사회 프로젝트",
+   "mid": "교육사업",
+   "sub": "인공지능",
+   "site_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "울산 AX 전문강사 양성 과정의 세 해설 연구실 — 공통과정, 경영지원, 제조업으로 바로 가기."
+  },
+  {
    "title": "KISA 핀테크 API 3종",
    "cat": "공공·사회 프로젝트",
    "mid": "보험·핀테크",
@@ -4564,17 +4588,6 @@
     "vi"
    ],
    "summary": "2018년 (주)M-Robo의 폭염 피해 예보 프로젝트(Hot-Visor · Sun-Bot)를 지도와 움직이는 실험으로 다시 풀어 본 연구실 해설. 태양광 발전량으로 더위의 세기를 재고, 지역 정보를 더해 피해 위험 점수를 만들고, 챗봇으로 안전한 장소를 안내하는 생각을 따라가 봅니다."
-  },
-  {
-   "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
-   "cat": "공공·사회 프로젝트",
-   "mid": "외부_콘텐츠",
-   "sub": "공공 사업",
-   "site_url": "",
-   "repo_url": "",
-   "link": "한국IT여성기업인협회 · 정보통신산업진흥원",
-   "langs": [],
-   "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의"
   },
   {
    "title": "핀테크 API 개발지원사업 (총괄 PM)",
