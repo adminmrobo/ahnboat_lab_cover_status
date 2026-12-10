@@ -226,6 +226,8 @@ def main():
                 d = d.get("ko") if isinstance(d, dict) else d
                 e = nodes.get(n["id"])
                 if not e:
+                    if re.search("[\uac00-\ud7a3]", en or ""):   # 영어 자리에 한국어가 들어간 경우도 비어 있는 것으로 본다
+                        en = ""
                     en = en or EN_FILL.get(n["id"]) or EN_KO.get(ko, "")   # 영어 이름 없는 개념은 data/i18n/concept_en.json 으로 채움
                     e = nodes[n["id"]] = {"id": n["id"], "t": n.get("type") or "Concept", "ko": ko, "en": en,
                                           "def": short(d, MAX_DEF), "p": [], "c": []}
