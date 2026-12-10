@@ -17,11 +17,51 @@
   },
   {
    "date": "2026-12-10",
+   "repo": "python_machine_learning_lab",
+   "kind": "update",
+   "title": "파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설",
+   "link": "https://adminmrobo.github.io/python_machine_learning_lab/",
+   "size": 1320456
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "Data_visuialization_lecture_lab",
+   "kind": "update",
+   "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+   "link": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
+   "size": 1088016
+  },
+  {
+   "date": "2026-12-10",
    "repo": "inference_engineering_study",
    "kind": "update",
    "title": "목차 · 인퍼런스 스터디 북",
    "link": "https://adminmrobo.github.io/inference_engineering_study/",
    "size": 260167
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 9881
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3211
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 19
   },
   {
    "date": "2026-12-09",
@@ -4906,8 +4946,8 @@
    "size": 84884792
   },
   "Data_visuialization_lecture_lab": {
-   "pushed_at": "2026-12-03T18:15:45Z",
-   "size": 125508048
+   "pushed_at": "2026-12-10T05:05:39Z",
+   "size": 126596064
   },
   "Distance-metrics-tutorial": {
    "pushed_at": "2026-12-03T16:59:07Z",
@@ -5010,16 +5050,16 @@
    "size": 22294917
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-09T05:45:56Z",
-   "size": 30116639
+   "pushed_at": "2026-12-10T05:45:43Z",
+   "size": 30119850
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-09T04:25:17Z",
-   "size": 10391217
+   "pushed_at": "2026-12-09T22:07:23Z",
+   "size": 10391236
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-08T19:24:48Z",
-   "size": 41377161
+   "pushed_at": "2026-12-09T22:00:43Z",
+   "size": 41387042
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -5534,8 +5574,8 @@
    "size": 8431139
   },
   "python_machine_learning_lab": {
-   "pushed_at": "2026-12-03T18:18:02Z",
-   "size": 102600835
+   "pushed_at": "2026-12-10T02:19:25Z",
+   "size": 103921291
   },
   "riemann_frontiers_lab": {
    "pushed_at": "2026-11-30T06:43:12Z",

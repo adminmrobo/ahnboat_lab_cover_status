@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:55 KST",
+ "updated": "2026-12-10 17:00 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-09T05:45:56Z",
+   "pushed_at": "2026-12-10T05:45:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-09T04:25:17Z",
+   "pushed_at": "2026-12-09T22:07:23Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-08T19:24:48Z",
+   "pushed_at": "2026-12-09T22:00:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -148,7 +148,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-05T20:41:58Z",
+   "pushed_at": "2026-12-10T02:35:30Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -618,7 +618,7 @@
    "path": "assets/img/cover_00.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-03T18:15:45Z",
+   "pushed_at": "2026-12-10T05:05:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -938,8 +938,8 @@
    "path": "img/source/src01.webp",
    "w": 1440,
    "h": 803,
-   "pushed_at": "2026-12-09T17:15:23Z",
-   "declared": 14,
+   "pushed_at": "2026-12-10T01:42:23Z",
+   "declared": 15,
    "declared_low": 0,
    "grade": "ok"
   },
@@ -1818,7 +1818,7 @@
    "path": "images/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-09T21:15:20Z",
+   "pushed_at": "2026-12-10T02:29:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2018,7 +2018,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-03T18:18:02Z",
+   "pushed_at": "2026-12-10T02:19:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

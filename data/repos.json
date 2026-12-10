@@ -2197,7 +2197,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-09T05:45:56Z",
+  "pushed_at": "2026-12-10T05:45:43Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2308,7 +2308,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30116639
+  "size_bytes": 30119850
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2491,7 +2491,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-09T04:25:17Z",
+  "pushed_at": "2026-12-09T22:07:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2593,7 +2593,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 10391217
+  "size_bytes": 10391236
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2712,7 +2712,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-08T19:24:48Z",
+  "pushed_at": "2026-12-09T22:00:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2837,7 +2837,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 41377161
+  "size_bytes": 41387042
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -2966,7 +2966,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-05T20:41:58Z",
+  "pushed_at": "2026-12-10T02:35:30Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3149,7 +3149,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 533639288
+  "size_bytes": 534789716
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -16875,7 +16875,7 @@
   "repo_url": "https://github.com/adminmrobo/Data_visuialization_lecture_lab",
   "pages_url": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T18:15:45Z",
+  "pushed_at": "2026-12-10T05:05:39Z",
   "has_manifest": true,
   "covers": [
    {
@@ -16961,7 +16961,7 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 11,
-   "pages_total": 14,
+   "pages_total": 15,
    "pages_checked": 13,
    "kg_links": [
     "https://adminmrobo.github.io/Data_visuialization_lecture_lab/index.html#kg",
@@ -17034,9 +17034,9 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 14,
+    "ko": 17,
     "en": 35,
-    "zh": 37,
+    "zh": 39,
     "ja": 35,
     "uz": 35,
     "ru": 35,
@@ -17087,9 +17087,9 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 14,
+    "ko": 17,
     "en": 35,
-    "zh": 37,
+    "zh": 39,
     "ja": 35,
     "uz": 35,
     "ru": 35,
@@ -17121,7 +17121,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 125508048
+  "size_bytes": 126596064
  },
  {
   "repo": "database_01of04",
@@ -24096,7 +24096,7 @@
   "repo_url": "https://github.com/adminmrobo/functional_analysis_lab",
   "pages_url": "https://adminmrobo.github.io/functional_analysis_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-09T17:15:23Z",
+  "pushed_at": "2026-12-10T01:42:23Z",
   "has_manifest": true,
   "covers": [
    {
@@ -24153,7 +24153,7 @@
      "sia"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "03_functional_dual.html#top",
@@ -24170,7 +24170,7 @@
      "moa"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "04_bounded_operator.html#top",
@@ -24186,7 +24186,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "05_unbounded_operator.html#top",
@@ -24203,7 +24203,7 @@
      "x1"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "06_four_pillars.html#top",
@@ -24220,7 +24220,7 @@
      "moa"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "07_weak_convergence.html#top",
@@ -24237,7 +24237,7 @@
      "x2"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "08_compact_operator.html#top",
@@ -24254,7 +24254,7 @@
      "x3"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "09_spectrum.html#top",
@@ -24271,7 +24271,7 @@
      "sia"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "10_sobolev_fem.html#top",
@@ -24288,7 +24288,7 @@
      "x1"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "11_variational.html#top",
@@ -24305,7 +24305,7 @@
      "asst"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "12_rkhs_operator.html#top",
@@ -24322,7 +24322,7 @@
      "moa"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
    },
    {
     "path": "13_quantum_grand_map.html#top",
@@ -24339,7 +24339,29 @@
      "sia"
     ],
     "robot": "jupanbot-v2",
-    "status": "planned"
+    "status": "missing"
+   },
+   {
+    "path": "practice/index.html#top",
+    "role": "cover",
+    "id": "cover_practice",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "asst",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "missing"
    }
   ],
   "redraw_count": 0,
@@ -24351,14 +24373,38 @@
   "site_title": "무한 차원 교실 · 함수해석학과 연산자 13장 + 실전 연습장",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 1,
-   "pages_total": 2,
-   "pages_checked": 2,
+   "pages_with_kg": 13,
+   "pages_total": 15,
+   "pages_checked": 15,
    "kg_links": [
-    "https://adminmrobo.github.io/functional_analysis_lab/01_norm_banach.html#kg"
+    "https://adminmrobo.github.io/functional_analysis_lab/01_norm_banach.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/02_inner_hilbert.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/03_functional_dual.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/04_bounded_operator.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/05_unbounded_operator.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/06_four_pillars.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/07_weak_convergence.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/08_compact_operator.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/09_spectrum.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/10_sobolev_fem.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/11_variational.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/12_rkhs_operator.html#kg",
+    "https://adminmrobo.github.io/functional_analysis_lab/13_quantum_grand_map.html#kg"
    ],
    "export_links": [
-    "https://adminmrobo.github.io/functional_analysis_lab/01_norm_banach.html#export"
+    "https://adminmrobo.github.io/functional_analysis_lab/01_norm_banach.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/02_inner_hilbert.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/03_functional_dual.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/04_bounded_operator.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/05_unbounded_operator.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/06_four_pillars.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/07_weak_convergence.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/08_compact_operator.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/09_spectrum.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/10_sobolev_fem.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/11_variational.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/12_rkhs_operator.html#export",
+    "https://adminmrobo.github.io/functional_analysis_lab/13_quantum_grand_map.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -24369,7 +24415,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 2
+    "ko": 15
    },
    "partial": [],
    "complete": true,
@@ -24388,7 +24434,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 2
+    "ko": 15
    }
   },
   "skills": {
@@ -24399,7 +24445,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 2
+     "pages": 15
     },
     {
      "name": "px-fix",
@@ -24407,18 +24453,18 @@
      "versions": [
       "1"
      ],
-     "pages": 2
+     "pages": 15
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
    "retrofit": 0,
-   "px_fix": 2,
-   "pages_checked": 2
+   "px_fix": 15,
+   "pages_checked": 15
   },
-  "has_pages": false,
-  "size_bytes": 3037662
+  "has_pages": true,
+  "size_bytes": 4442716
  },
  {
   "repo": "g2b-bid-strategy",
@@ -42882,7 +42928,7 @@
   "repo_url": "https://github.com/adminmrobo/neural_net_from_scratch_lab",
   "pages_url": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-09T21:15:20Z",
+  "pushed_at": "2026-12-10T02:29:36Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -42894,13 +42940,17 @@
   "site_title": "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)",
   "ontology": {
    "status": "full",
-   "pages_with_kg": 1,
-   "pages_total": 1,
-   "pages_checked": 1,
+   "pages_with_kg": 3,
+   "pages_total": 3,
+   "pages_checked": 3,
    "kg_links": [
+    "https://adminmrobo.github.io/neural_net_from_scratch_lab/ep02_learning_rate.html#kg",
+    "https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html#kg",
     "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.html#kg"
    ],
    "export_links": [
+    "https://adminmrobo.github.io/neural_net_from_scratch_lab/ep02_learning_rate.html#export",
+    "https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html#export",
     "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.html#export"
    ],
    "files": [],
@@ -42912,7 +42962,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 1
+    "ko": 3
    },
    "partial": [],
    "complete": true,
@@ -42934,7 +42984,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 3
    }
   },
   "skills": {
@@ -42945,7 +42995,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 1
+     "pages": 3
     },
     {
      "name": "px-fix",
@@ -42953,18 +43003,18 @@
      "versions": [
       "1"
      ],
-     "pages": 1
+     "pages": 3
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
    "retrofit": 0,
-   "px_fix": 1,
-   "pages_checked": 1
+   "px_fix": 3,
+   "pages_checked": 3
   },
-  "has_pages": false,
-  "size_bytes": 782875
+  "has_pages": true,
+  "size_bytes": 1739102
  },
  {
   "repo": "neural_network_atlas",
@@ -48223,7 +48273,7 @@
   "repo_url": "https://github.com/adminmrobo/python_machine_learning_lab",
   "pages_url": "https://adminmrobo.github.io/python_machine_learning_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T18:18:02Z",
+  "pushed_at": "2026-12-10T02:19:25Z",
   "has_manifest": false,
   "covers": [
    {
@@ -48571,16 +48621,22 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 17,
+    "ko": 18,
     "en": 17,
-    "zh": 17,
+    "zh": 18,
     "ja": 17,
     "uz": 17,
     "ru": 17,
     "vi": 17
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "zh"
@@ -48615,11 +48671,11 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 17,
+    "ko": 18,
     "en": 17,
-    "zh": 17,
+    "zh": 18,
     "ja": 17,
     "uz": 17,
     "ru": 17,
@@ -48643,7 +48699,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 102600835
+  "size_bytes": 103921291
  },
  {
   "repo": "Recursive-Self-Improvement",
