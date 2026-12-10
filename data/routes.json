@@ -65,7 +65,8 @@
   "기타": "etc",
   "특허권": "patent",
   "게이미피케이션": "gamification",
-  "빅데이터 및 공공데이터 분석": "big-and-public-data-analysis"
+  "빅데이터 및 공공데이터 분석": "big-and-public-data-analysis",
+  "교육사업": "education-business"
  },
  "sub": {
   "머신러닝 모델 도감": "ml-model-atlas",
@@ -182,6 +183,7 @@
   "5장 · 최적화 기법": "ch05-optimization-techniques",
   "머신러닝 및 딥러닝": "ml-and-dl",
   "핀테크 및 데이터 분석": "fintech-and-data-analysis",
-  "방송 및 미디어기술": "broadcasting-and-media-technology"
+  "방송 및 미디어기술": "broadcasting-and-media-technology",
+  "인공지능": "ai"
  }
 }

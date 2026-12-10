@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-09T22:07:23Z"
+  "pushed_at": "2026-12-10T08:09:10Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,8 +50,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-09T22:00:43Z",
-  "made": "2026-12-10"
+  "pushed_at": "2026-12-10T08:03:23Z",
+  "made": "2026-12-11"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-10T02:35:30Z"
+  "pushed_at": "2026-12-10T17:30:09Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -111,8 +111,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-09T06:47:15Z",
-  "made": "2026-12-10"
+  "pushed_at": "2026-12-10T10:26:33Z",
+  "made": "2026-12-11"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -443,7 +443,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-09T05:39:19Z"
+  "pushed_at": "2026-12-10T09:59:00Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -859,8 +859,8 @@
  },
  "neural_net_from_scratch_lab": {
   "src": "name:images/cover.webp",
-  "pushed_at": "2026-12-10T02:29:36Z",
-  "made": "2026-12-10"
+  "pushed_at": "2026-12-10T16:58:03Z",
+  "made": "2026-12-11"
  },
  "neural_network_atlas": {
   "src": null,

@@ -8,6 +8,14 @@
  },
  "log": [
   {
+   "date": "2026-12-11",
+   "repo": "ax_for_ulsan_lab",
+   "kind": "new",
+   "title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+   "link": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+   "size": 73690359
+  },
+  {
    "date": "2026-12-10",
    "repo": "Gen_AI_Hannam_univ",
    "kind": "update",
@@ -45,7 +53,15 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 9881
+   "size": 9990
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 3256
   },
   {
    "date": "2026-12-10",
@@ -54,14 +70,6 @@
    "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
    "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
    "size": 3211
-  },
-  {
-   "date": "2026-12-10",
-   "repo": "ahnboat_lab_gallery",
-   "kind": "update",
-   "title": "Ahn-boat Lab 식구 갤러리",
-   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 19
   },
   {
    "date": "2026-12-09",
@@ -5011,11 +5019,11 @@
   },
   "Regression_model_lab_01": {
    "pushed_at": "2026-11-30T06:17:14Z",
-   "size": 15313007
+   "size": 15314114
   },
   "Regression_ridge_lasso": {
    "pushed_at": "2026-11-29T07:51:47Z",
-   "size": 7278242
+   "size": 7285991
   },
   "Reinforcement-Learning-lab_project_01": {
    "pushed_at": "2026-12-03T16:58:16Z",
@@ -5023,11 +5031,11 @@
   },
   "Stochastic_labs": {
    "pushed_at": "2026-11-30T06:17:40Z",
-   "size": 23315675
+   "size": 23316782
   },
   "Tokenization-BPE-tutorial": {
    "pushed_at": "2026-11-30T06:17:43Z",
-   "size": 6514031
+   "size": 6515138
   },
   "adminmrobo-lhopital_lab": {
    "pushed_at": "2026-11-30T06:17:50Z",
@@ -5054,12 +5062,12 @@
    "size": 30119850
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-09T22:07:23Z",
-   "size": 10391236
+   "pushed_at": "2026-12-10T08:09:10Z",
+   "size": 10394473
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-09T22:00:43Z",
-   "size": 41387042
+   "pushed_at": "2026-12-10T08:03:23Z",
+   "size": 41387151
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -5099,11 +5107,15 @@
   },
   "ai_text_read_ability": {
    "pushed_at": "2026-11-29T07:54:47Z",
-   "size": 7865028
+   "size": 7872777
+  },
+  "ax_for_ulsan_lab": {
+   "pushed_at": "2026-12-08T02:30:50Z",
+   "size": 73690359
   },
   "backprop_lab": {
    "pushed_at": "2026-11-30T06:20:26Z",
-   "size": 2051215
+   "size": 2052322
   },
   "basic_economic_lab": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -5111,23 +5123,23 @@
   },
   "bayesian-statistics-for-data-scientists": {
    "pushed_at": "2026-11-30T06:22:59Z",
-   "size": 99014671
+   "size": 99147511
   },
   "blockchain_finance_ch01": {
    "pushed_at": "2026-11-30T06:23:04Z",
-   "size": 9749508
+   "size": 9812607
   },
   "blockchain_finance_ch02": {
    "pushed_at": "2026-11-30T06:23:09Z",
-   "size": 10340092
+   "size": 10403191
   },
   "blockchain_finance_ch03": {
    "pushed_at": "2026-11-30T06:23:14Z",
-   "size": 10962890
+   "size": 11025989
   },
   "cashflow-lab": {
    "pushed_at": "2026-11-30T06:23:19Z",
-   "size": 5849130
+   "size": 5850237
   },
   "catch_phishing": {
    "pushed_at": "2026-12-03T16:58:13Z",
@@ -5135,11 +5147,11 @@
   },
   "character_x_ai": {
    "pushed_at": "2026-12-03T15:51:50Z",
-   "size": 19123449
+   "size": 19124556
   },
   "character_x_ai_classify": {
    "pushed_at": "2026-12-03T11:04:17Z",
-   "size": 88105250
+   "size": 88333292
   },
   "character_x_ai_generate": {
    "pushed_at": "2026-12-05T20:41:18Z",
@@ -5151,7 +5163,7 @@
   },
   "cost_theory_economic_view_lab": {
    "pushed_at": "2026-11-30T06:23:45Z",
-   "size": 48710274
+   "size": 48711381
   },
   "covariant_chase_lab": {
    "pushed_at": "2026-12-03T16:58:11Z",
@@ -5175,7 +5187,7 @@
   },
   "data_visualization_lab": {
    "pushed_at": "2026-11-30T06:26:04Z",
-   "size": 10986779
+   "size": 10995635
   },
   "database_01of04": {
    "pushed_at": "2026-11-19T16:27:02Z",
@@ -5183,59 +5195,59 @@
   },
   "deep_learning_00_neural_net_learns": {
    "pushed_at": "2026-11-29T10:03:25Z",
-   "size": 30595398
+   "size": 30657390
   },
   "deep_learning_model_design_lab_01": {
    "pushed_at": "2026-12-04T05:02:36Z",
-   "size": 13297592
+   "size": 13298699
   },
   "defense_for_ai_lab": {
    "pushed_at": "2026-11-30T06:26:16Z",
-   "size": 7793579
+   "size": 7810184
   },
   "discrete_topology_lab": {
    "pushed_at": "2026-11-30T06:26:35Z",
-   "size": 65849164
+   "size": 65850271
   },
   "drawing_lab_01": {
    "pushed_at": "2026-12-05T08:18:34Z",
-   "size": 28149994
+   "size": 28151101
   },
   "drawing_lab_02": {
    "pushed_at": "2026-12-05T08:18:36Z",
-   "size": 33242788
+   "size": 33243895
   },
   "drawing_lab_03": {
    "pushed_at": "2026-12-05T08:18:38Z",
-   "size": 46007961
+   "size": 46009068
   },
   "drawing_lab_04": {
    "pushed_at": "2026-12-05T08:18:40Z",
-   "size": 33122554
+   "size": 33123661
   },
   "drawing_lab_05": {
    "pushed_at": "2026-12-05T08:18:42Z",
-   "size": 35874025
+   "size": 35875132
   },
   "drawing_lab_06": {
    "pushed_at": "2026-12-05T08:18:44Z",
-   "size": 132190145
+   "size": 132191252
   },
   "drawing_lab_07": {
    "pushed_at": "2026-12-03T04:42:58Z",
-   "size": 29869275
+   "size": 29870382
   },
   "drawing_lab_08": {
    "pushed_at": "2026-12-05T08:18:46Z",
-   "size": 120237353
+   "size": 120238460
   },
   "drawing_lab_09": {
    "pushed_at": "2026-12-05T08:18:48Z",
-   "size": 64613153
+   "size": 64614260
   },
   "drawing_lab_10": {
    "pushed_at": "2026-12-04T11:15:58Z",
-   "size": 29306005
+   "size": 29369104
   },
   "drawing_lab_11": {
    "pushed_at": "2026-12-05T20:41:26Z",
@@ -5247,11 +5259,11 @@
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-05T08:18:49Z",
-   "size": 29115049
+   "size": 29116156
   },
   "drawing_lab_fun_02": {
    "pushed_at": "2026-12-05T08:18:51Z",
-   "size": 22237624
+   "size": 22238731
   },
   "euclidean_space_lab": {
    "pushed_at": "2026-11-23T23:25:40Z",
@@ -5263,7 +5275,7 @@
   },
   "fish_market_learning_epoch_etc": {
    "pushed_at": "2026-11-30T06:29:05Z",
-   "size": 43000837
+   "size": 43001944
   },
   "fof-money-meridian-": {
    "pushed_at": "2026-12-03T16:58:08Z",
@@ -5275,7 +5287,7 @@
   },
   "generative-ai-prompt-strategy": {
    "pushed_at": "2026-12-09T14:51:01Z",
-   "size": 202798876
+   "size": 202885222
   },
   "google-sheets-lab": {
    "pushed_at": "2026-12-03T16:58:08Z",
@@ -5283,35 +5295,35 @@
   },
   "graph_theory_lab": {
    "pushed_at": "2026-11-30T06:30:13Z",
-   "size": 15889527
+   "size": 15890634
   },
   "haru_3d_classic_learning_model_01_lab": {
    "pushed_at": "2026-11-30T06:30:16Z",
-   "size": 5822174
+   "size": 5823281
   },
   "haru_3d_classic_learning_model_02_lab": {
    "pushed_at": "2026-11-30T06:30:19Z",
-   "size": 6061615
+   "size": 6062722
   },
   "haru_3d_fish_market_tuning_01_lab": {
    "pushed_at": "2026-11-30T06:30:21Z",
-   "size": 5896670
+   "size": 5897777
   },
   "haru_3d_neural_net_learns_01_lab": {
    "pushed_at": "2026-12-04T09:03:23Z",
-   "size": 5514929
+   "size": 5516036
   },
   "haru_3d_optimization_01": {
    "pushed_at": "2026-11-30T06:30:27Z",
-   "size": 7430180
+   "size": 7431287
   },
   "haru_3d_reinforcement_learning_01_lab": {
    "pushed_at": "2026-11-30T06:30:30Z",
-   "size": 8824699
+   "size": 8825806
   },
   "haru_3d_unsupervised_learning_01_lab": {
    "pushed_at": "2026-11-30T06:30:33Z",
-   "size": 5816291
+   "size": 5817398
   },
   "health_stats_lab": {
    "pushed_at": "2026-12-03T16:58:08Z",
@@ -5327,15 +5339,15 @@
   },
   "hilbert_space_lab": {
    "pushed_at": "2026-11-30T06:30:59Z",
-   "size": 16572503
+   "size": 16573610
   },
   "how_to_make_ai_model_factory_version": {
    "pushed_at": "2026-11-30T06:31:27Z",
-   "size": 55214293
+   "size": 55215400
   },
   "how_to_start_db": {
    "pushed_at": "2026-11-30T06:31:30Z",
-   "size": 4605993
+   "size": 4607100
   },
   "iclr2027_top3_lab_review": {
    "pushed_at": "2026-12-03T16:58:05Z",
@@ -5347,7 +5359,7 @@
   },
   "inference_engineering_study": {
    "pushed_at": "2026-12-09T17:22:24Z",
-   "size": 126793018
+   "size": 126794125
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
    "pushed_at": "2026-12-03T16:58:04Z",
@@ -5375,23 +5387,23 @@
   },
   "karpathy_method_korean": {
    "pushed_at": "2026-11-30T06:34:08Z",
-   "size": 12893209
+   "size": 12894316
   },
   "knn_svc_svm_lab": {
    "pushed_at": "2026-11-30T06:34:12Z",
-   "size": 10364087
+   "size": 10411688
   },
   "labor_economics": {
    "pushed_at": "2026-11-30T06:35:18Z",
-   "size": 95391059
+   "size": 95392166
   },
   "lagrange_multiplier_lab": {
    "pushed_at": "2026-11-30T06:35:22Z",
-   "size": 8368440
+   "size": 8377296
   },
   "lagrangian_hamiltonian_lab": {
    "pushed_at": "2026-11-30T06:35:26Z",
-   "size": 8275370
+   "size": 8276477
   },
   "learn-pandas-visually_korean": {
    "pushed_at": "2026-12-03T16:58:03Z",
@@ -5403,31 +5415,31 @@
   },
   "likelihood_vs_probability": {
    "pushed_at": "2026-11-30T06:35:47Z",
-   "size": 35093891
+   "size": 35094998
   },
   "llm_applied_lab": {
    "pushed_at": "2026-11-30T06:35:57Z",
-   "size": 18418420
+   "size": 18419527
   },
   "llm_memory_trilogy": {
    "pushed_at": "2026-11-30T06:36:21Z",
-   "size": 51775193
+   "size": 51923531
   },
   "lock_and_key_lab": {
    "pushed_at": "2026-12-04T22:47:36Z",
-   "size": 42602280
+   "size": 42803754
   },
   "machine_learning_in_3d": {
    "pushed_at": "2026-11-30T06:36:24Z",
-   "size": 4924064
+   "size": 4925171
   },
   "machine_learning_model_atlas": {
    "pushed_at": "2026-11-30T06:36:26Z",
-   "size": 3430765
+   "size": 3431872
   },
   "math_basic_for_ai_dictionary": {
    "pushed_at": "2026-11-30T06:36:57Z",
-   "size": 90160265
+   "size": 90161372
   },
   "math_for_ai_lab": {
    "pushed_at": "2026-12-03T16:58:03Z",
@@ -5439,7 +5451,7 @@
   },
   "minkowski_space_lab": {
    "pushed_at": "2026-11-30T06:39:43Z",
-   "size": 18031451
+   "size": 18032558
   },
   "motion_ai_series_01": {
    "pushed_at": "2026-12-03T16:58:02Z",
@@ -5447,7 +5459,7 @@
   },
   "moving_factory_dashboard": {
    "pushed_at": "2026-11-30T06:39:58Z",
-   "size": 16306522
+   "size": 16307629
   },
   "mrobo_legacy_01_kisa": {
    "pushed_at": "2026-12-05T20:41:40Z",
@@ -5463,11 +5475,11 @@
   },
   "my_article_00_Korean_stockmarket_volatility_study": {
    "pushed_at": "2026-11-30T06:40:37Z",
-   "size": 73660891
+   "size": 73661998
   },
   "my_article_01_bitcoin_price_analytics": {
    "pushed_at": "2026-11-05T11:18:23Z",
-   "size": 3735949
+   "size": 3743698
   },
   "my_article_02_crypto_predict_model_analytics": {
    "pushed_at": "2026-11-23T07:30:58Z",
@@ -5483,7 +5495,7 @@
   },
   "my_article_05_consumer_expenditure_predict": {
    "pushed_at": "2026-11-06T12:34:43Z",
-   "size": 31943016
+   "size": 31950765
   },
   "my_article_06_AI_effect_to_labor_demand": {
    "pushed_at": "2026-11-23T23:25:29Z",
@@ -5495,7 +5507,7 @@
   },
   "my_article_08_poll_reweighting_lab": {
    "pushed_at": "2026-11-30T06:40:45Z",
-   "size": 10896757
+   "size": 10897864
   },
   "nabla_field_lab": {
    "pushed_at": "2026-12-03T16:58:00Z",
@@ -5503,19 +5515,19 @@
   },
   "neural_network_atlas": {
    "pushed_at": "2026-11-29T08:12:52Z",
-   "size": 10203106
+   "size": 10241851
   },
   "neural_see_lab": {
    "pushed_at": "2026-11-30T06:40:52Z",
-   "size": 7690808
+   "size": 7699664
   },
   "neuralink_animal_brain_ai": {
    "pushed_at": "2026-11-30T06:40:56Z",
-   "size": 7245287
+   "size": 7246394
   },
   "neuron_reaction": {
    "pushed_at": "2026-11-30T06:41:07Z",
-   "size": 28093810
+   "size": 28138090
   },
   "nlp20_five_floor_map": {
    "pushed_at": "2026-12-03T16:58:00Z",
@@ -5523,7 +5535,7 @@
   },
   "numpy_basic_lab": {
    "pushed_at": "2026-11-30T06:41:13Z",
-   "size": 6577089
+   "size": 6578196
   },
   "one_day_deep_learning": {
    "pushed_at": "2026-12-04T05:27:06Z",
@@ -5547,11 +5559,11 @@
   },
   "optimization_test_lab": {
    "pushed_at": "2026-11-30T06:41:48Z",
-   "size": 7395202
+   "size": 7404058
   },
   "pacing_problem_lab": {
    "pushed_at": "2026-11-30T06:41:53Z",
-   "size": 12197344
+   "size": 12198451
   },
   "patent_lab": {
    "pushed_at": "2026-12-05T16:22:43Z",
@@ -5559,7 +5571,7 @@
   },
   "polygon_series_lab": {
    "pushed_at": "2026-11-30T06:41:57Z",
-   "size": 7547336
+   "size": 7548443
   },
   "probability_distribution_dictionary": {
    "pushed_at": "2026-12-03T16:57:58Z",
@@ -5571,19 +5583,19 @@
   },
   "python_library_lab": {
    "pushed_at": "2026-11-30T06:42:39Z",
-   "size": 8431139
+   "size": 8432246
   },
   "python_machine_learning_lab": {
    "pushed_at": "2026-12-10T02:19:25Z",
-   "size": 103921291
+   "size": 104054131
   },
   "riemann_frontiers_lab": {
    "pushed_at": "2026-11-30T06:43:12Z",
-   "size": 6445175
+   "size": 6446282
   },
   "riemann_hypothesis_lab": {
    "pushed_at": "2026-11-30T06:43:16Z",
-   "size": 14021950
+   "size": 14023057
   },
   "rulebase_to_agent": {
    "pushed_at": "2026-11-29T08:15:18Z",
@@ -5591,11 +5603,11 @@
   },
   "smart_factory_world": {
    "pushed_at": "2026-11-30T06:43:26Z",
-   "size": 7992273
+   "size": 7993380
   },
   "smart_product": {
    "pushed_at": "2026-11-30T06:43:40Z",
-   "size": 20903669
+   "size": 20904776
   },
   "sphere_tag_lab": {
    "pushed_at": "2026-12-05T20:41:50Z",
@@ -5603,11 +5615,11 @@
   },
   "statistics_note": {
    "pushed_at": "2026-11-30T06:44:18Z",
-   "size": 78354964
+   "size": 78356071
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-11-30T06:44:24Z",
-   "size": 10668908
+   "size": 10685513
   },
   "stokes_theorem_lab": {
    "pushed_at": "2026-12-05T20:41:56Z",
@@ -5615,15 +5627,15 @@
   },
   "structure_first_drawing_lab_01": {
    "pushed_at": "2026-12-05T08:18:53Z",
-   "size": 24823491
+   "size": 24824598
   },
   "structure_first_drawing_lab_02": {
    "pushed_at": "2026-12-05T08:18:55Z",
-   "size": 14328452
+   "size": 14336201
   },
   "technomagia_chronicles": {
    "pushed_at": "2026-12-04T23:28:04Z",
-   "size": 217552421
+   "size": 218304074
   },
   "timer_ver001": {
    "pushed_at": "2026-11-23T07:30:43Z",
@@ -5631,11 +5643,11 @@
   },
   "timeseries-trilogy": {
    "pushed_at": "2026-11-30T06:44:59Z",
-   "size": 93227008
+   "size": 93406342
   },
   "topology_ai_lab": {
    "pushed_at": "2026-11-30T06:45:10Z",
-   "size": 23421043
+   "size": 23422150
   },
   "unsupervised_fish_lab": {
    "pushed_at": "2026-12-03T16:57:55Z",
@@ -5643,7 +5655,7 @@
   },
   "valuation_without_revenue": {
    "pushed_at": "2026-11-30T06:45:31Z",
-   "size": 13163159
+   "size": 13195262
   },
   "vector_analysis_lab": {
    "pushed_at": "2026-12-03T16:57:56Z",
@@ -5659,15 +5671,15 @@
   },
   "what_is_p_value_lab": {
    "pushed_at": "2026-11-30T06:46:16Z",
-   "size": 8346774
+   "size": 8347881
   },
   "what_is_tensor": {
    "pushed_at": "2026-11-30T06:46:29Z",
-   "size": 35960523
+   "size": 35969379
   },
   "who_am_i": {
    "pushed_at": "2026-11-30T06:46:31Z",
-   "size": 5882914
+   "size": 5884021
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "categories": [
   {
    "name": "머신러닝",
@@ -889,6 +889,15 @@
    "desc": "",
    "keywords": [],
    "image": "thumbs/repos/technomagia_chronicles.jpg",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
+   "name": "교육사업",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/cats/C09.webp",
    "auto": true
   },
   {
@@ -5259,6 +5268,36 @@
    "lecture": "Y"
   },
   {
+   "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
+   "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의",
+   "cat": "공공·사회 프로젝트",
+   "mid": "교육사업",
+   "sub": "인공지능",
+   "kind": "ext",
+   "repo_url": "",
+   "site_url": "",
+   "link": "한국IT여성기업인협회 · 정보통신산업진흥원",
+   "langs": [],
+   "thumb": "",
+   "lecture": "Y"
+  },
+  {
+   "title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+   "summary": "울산 AX 전문강사 양성 과정의 세 해설 연구실 — 공통과정, 경영지원, 제조업으로 바로 가기.",
+   "cat": "공공·사회 프로젝트",
+   "mid": "교육사업",
+   "sub": "인공지능",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
+   "site_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/cats/C09.webp",
+   "lecture": "Y"
+  },
+  {
    "title": "KISA 핀테크 API 3종",
    "summary": "(주)M-Robo가 2017·2019·2021년 KISA 핀테크 API 개발지원사업에서 만든 API 세 가지를 당시 소스코드를 바탕으로 다시 구현한 서비스 모음",
    "cat": "공공·사회 프로젝트",
@@ -5345,19 +5384,6 @@
    ],
    "thumb": "thumbs/repos/heat_wave_lab.jpg",
    "article": "기타 논문·발표"
-  },
-  {
-   "title": "현장형 AX 전문강사 양성과정 — 제조현장 AX",
-   "summary": "제조업·경영지원 분야 AX 과정 교안 설계와 강의",
-   "cat": "공공·사회 프로젝트",
-   "mid": "외부_콘텐츠",
-   "sub": "공공 사업",
-   "kind": "ext",
-   "repo_url": "",
-   "site_url": "",
-   "link": "한국IT여성기업인협회 · 정보통신산업진흥원",
-   "langs": [],
-   "thumb": ""
   },
   {
    "title": "핀테크 API 개발지원사업 (총괄 PM)",

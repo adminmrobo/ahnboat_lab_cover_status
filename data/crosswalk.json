@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 146,
+"count": 153,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -765,6 +765,18 @@
 ]
 },
 {
+"node": "lab:concept/prompting-patterns",
+"ko": "프롬프트 패턴",
+"topics": [
+"lab:topic/prompt-patterns"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch05_prompt_advanced.html"
+]
+},
+{
 "node": "lab:concept/q-learning",
 "ko": "Q러닝",
 "topics": [
@@ -798,6 +810,18 @@
 "confidence": "mid",
 "pages": [
 "rulebase_to_agent/1-7_scaling.html"
+]
+},
+{
+"node": "lab:concept/self-consistency",
+"ko": "자기 일관성(Self-Consistency)",
+"topics": [
+"lab:topic/self-consistency"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch12_genai_lab.html"
 ]
 },
 {
@@ -882,6 +906,18 @@
 "confidence": "mid",
 "pages": [
 "lagrange_multiplier_lab/index.html"
+]
+},
+{
+"node": "lab:concept/structured-extraction-table",
+"ko": "구조화 출력",
+"topics": [
+"lab:topic/structured-output"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch15_planning2.html"
 ]
 },
 {
@@ -1305,6 +1341,18 @@
 ]
 },
 {
+"node": "lab:term/chain-of-thought",
+"ko": "사고 사슬",
+"topics": [
+"lab:topic/chain-of-thought"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch05_prompt_advanced.html"
+]
+},
+{
 "node": "lab:term/classification",
 "ko": "분류",
 "topics": [
@@ -1357,6 +1405,18 @@
 ]
 },
 {
+"node": "lab:term/cross-check",
+"ko": "교차 검증",
+"topics": [
+"lab:topic/cross-validation"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch08_claude_gemini.html"
+]
+},
+{
 "node": "lab:term/cross-validation",
 "ko": "교차검증",
 "topics": [
@@ -1377,6 +1437,7 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"ax_for_ulsan_lab/ch21_viz2.html",
 "Data_visuialization_lecture_lab/w04_industry-fintech.html",
 "riemann_hypothesis_lab/index.html"
 ]
@@ -1450,7 +1511,9 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"ai-nlp-data-analysis/01-3_business_cases.html"
+"ai-nlp-data-analysis/01-3_business_cases.html",
+"ax_for_ulsan_lab/ch03_prompt_basic.html",
+"ax_for_ulsan_lab/ch06_chatgpt.html"
 ]
 },
 {
@@ -1562,6 +1625,18 @@
 "confidence": "low",
 "pages": [
 "python_machine_learning_lab/w09_reading_regression_models.html"
+]
+},
+{
+"node": "lab:term/payback-period",
+"ko": "회수 기간",
+"topics": [
+"lab:topic/payback-period"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch14_planning1.html"
 ]
 },
 {
@@ -1677,6 +1752,19 @@
 "agentic_ai_crash_guide/index.html",
 "ai-nlp-data-analysis/08-1_seq2seq_limits.html",
 "python_machine_learning_lab/w13_reinforcement_learning.html"
+]
+},
+{
+"node": "lab:term/self-consistency",
+"ko": "자기일관성",
+"topics": [
+"lab:topic/self-consistency"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ax_for_ulsan_lab/ch05_prompt_advanced.html",
+"ax_for_ulsan_lab/ch12_genai_lab.html"
 ]
 },
 {
