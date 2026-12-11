@@ -53,7 +53,15 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 8987
+   "size": 11763
+  },
+  {
+   "date": "2026-12-11",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 6116
   },
   {
    "date": "2026-12-11",
@@ -5842,12 +5850,12 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-10T05:45:43Z",
-   "size": 30119850
+   "pushed_at": "2026-12-11T05:45:20Z",
+   "size": 30125966
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-10T18:32:52Z",
-   "size": 10403460
+   "pushed_at": "2026-12-10T23:39:41Z",
+   "size": 10400684
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-10T19:16:59Z",
