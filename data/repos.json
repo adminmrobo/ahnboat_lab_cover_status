@@ -2215,7 +2215,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-11T05:45:20Z",
+  "pushed_at": "2026-12-12T05:44:58Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2326,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30125966
+  "size_bytes": 30129669
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-11T10:10:59Z",
+  "pushed_at": "2026-12-12T00:27:45Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3002,7 +3002,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-11T08:40:54Z",
+  "pushed_at": "2026-12-12T08:57:27Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3185,7 +3185,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 583568869
+  "size_bytes": 583572596
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -23437,7 +23437,7 @@
   "repo_url": "https://github.com/adminmrobo/Fish_Market_Data_Machine_Learning",
   "pages_url": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:18Z",
+  "pushed_at": "2026-12-12T05:37:59Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 1,
@@ -39794,7 +39794,7 @@
   "repo_url": "https://github.com/adminmrobo/ml_project_lab",
   "pages_url": "https://adminmrobo.github.io/ml_project_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:40:09Z",
+  "pushed_at": "2026-12-12T06:45:03Z",
   "has_manifest": false,
   "covers": [
    {
@@ -40062,9 +40062,9 @@
   "site_title": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 17,
-   "pages_total": 22,
-   "pages_checked": 22,
+   "pages_with_kg": 16,
+   "pages_total": 24,
+   "pages_checked": 24,
    "kg_links": [
     "https://adminmrobo.github.io/ml_project_lab/floors/f01_ai_model_overview.html#kg",
     "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html#kg",
@@ -40080,7 +40080,6 @@
     "https://adminmrobo.github.io/ml_project_lab/floors/f12_review_phishing_unsupervised.html#kg",
     "https://adminmrobo.github.io/ml_project_lab/floors/f13_supervised_unsupervised_perceptron.html#kg",
     "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html#kg",
-    "https://adminmrobo.github.io/ml_project_lab/floors/f15_final_app_checkpoint.html#kg",
     "https://adminmrobo.github.io/ml_project_lab/index.html#kg",
     "https://adminmrobo.github.io/ml_project_lab/practice/index.html#kg"
    ],
@@ -40099,7 +40098,6 @@
     "https://adminmrobo.github.io/ml_project_lab/floors/f12_review_phishing_unsupervised.html#export",
     "https://adminmrobo.github.io/ml_project_lab/floors/f13_supervised_unsupervised_perceptron.html#export",
     "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html#export",
-    "https://adminmrobo.github.io/ml_project_lab/floors/f15_final_app_checkpoint.html#export",
     "https://adminmrobo.github.io/ml_project_lab/index.html#export",
     "https://adminmrobo.github.io/ml_project_lab/practice/index.html#export"
    ],
@@ -40112,7 +40110,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 22
+    "ko": 24
    },
    "partial": [],
    "complete": true,
@@ -40131,7 +40129,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 22
+    "ko": 24
    }
   },
   "skills": {
@@ -40158,10 +40156,10 @@
    "explicit": true,
    "retrofit": 0,
    "px_fix": 1,
-   "pages_checked": 22
+   "pages_checked": 24
   },
   "has_pages": true,
-  "size_bytes": 30864387
+  "size_bytes": 32020949
  },
  {
   "repo": "money-robo_news_rebuild",

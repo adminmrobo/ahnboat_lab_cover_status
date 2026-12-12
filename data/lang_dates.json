@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 09:19 KST",
+ "updated": "2026-12-12 19:06 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -68,7 +68,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-11T05:45:20Z",
+   "pushed_at": "2026-12-12T05:44:58Z",
    "langs": {
     "ko": "2026-12-06",
     "en": "2026-12-06",
@@ -91,7 +91,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-11T10:10:59Z",
+   "pushed_at": "2026-12-12T00:27:45Z",
    "langs": {
     "ko": "2026-12-11",
     "en": "2026-12-11",
@@ -134,7 +134,7 @@
    "onto": null
   },
   "ahnboat_translations": {
-   "pushed_at": "2026-12-11T08:40:54Z",
+   "pushed_at": "2026-12-12T08:57:27Z",
    "langs": {},
    "onto": null
   },
@@ -1019,7 +1019,7 @@
    "onto": "2026-11-24"
   },
   "Fish_Market_Data_Machine_Learning": {
-   "pushed_at": "2026-12-03T16:58:18Z",
+   "pushed_at": "2026-12-12T05:37:59Z",
    "langs": {
     "ko": "2026-11-29",
     "en": "2026-11-29",
@@ -1888,11 +1888,11 @@
    "onto": "2026-11-29"
   },
   "ml_project_lab": {
-   "pushed_at": "2026-12-10T17:40:09Z",
+   "pushed_at": "2026-12-12T06:45:03Z",
    "langs": {
-    "ko": "2026-12-04"
+    "ko": "2026-12-12"
    },
-   "onto": "2026-12-04"
+   "onto": "2026-12-12"
   },
   "money-robo_news_rebuild": {
    "pushed_at": "2026-12-10T17:37:26Z",
