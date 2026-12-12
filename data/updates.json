@@ -17,6 +17,14 @@
   },
   {
    "date": "2026-12-12",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 243
+  },
+  {
+   "date": "2026-12-12",
    "repo": "Fish_Market_Data_Machine_Learning",
    "kind": "update",
    "title": "Fish Market Data로 쉽게 따라하는 머신러닝",
@@ -5882,8 +5890,8 @@
    "size": 10403460
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-10T19:16:59Z",
-   "size": 42259190
+   "pushed_at": "2026-12-12T10:09:07Z",
+   "size": 42259433
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
