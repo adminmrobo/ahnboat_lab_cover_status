@@ -1,0 +1,71 @@
+name: 그림 보정 순찰 (px-fix)
+
+# 모든 콘텐츠 저장소에서 픽셀 깨짐 보정 코드가 빠진 페이지를 찾아 다시 넣는다.
+# 순찰 코드는 ahnboat_translations/tools/pxfix_patrol.py.
+# 여기서 도는 이유: 콘텐츠 저장소에 올릴 토큰(관리실 토큰, data/admin_vault.enc)을
+# 여는 관리자 비밀번호(ADMIN_PASSWORD)가 이 저장소 Secrets에 있기 때문.
+on:
+  schedule:
+    - cron: "37 17 * * *"   # 매일 02:37 (서울)
+  push:
+    branches: [main]
+    paths: [".github/workflows/pxfix_patrol.yml"]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "몇 곳만 (쉼표로, 비우면 전부)"
+        required: false
+        default: ""
+      dry:
+        description: "찾기만 하고 고치지 않기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pxfix-patrol
+  cancel-in-progress: false
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: adminmrobo/ahnboat_translations
+          path: tr
+          fetch-depth: 5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 토큰 고르기 (PUSH_TOKEN → 관리실 토큰)
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+          HUB_KEY: ${{ secrets.ADMIN_PASSWORD || secrets.HUB_KEY }}
+        run: pip install -q cryptography && python3 tr/tools/pick_token.py
+      - name: 찾기·고치기·올리기
+        working-directory: tr
+        env:
+          PUSH_TOKEN: ${{ env.GOOD_TOKEN }}
+        run: |
+          git config --global user.name  adminmrobo
+          git config --global user.email sangsun.ahn@gmail.com
+          ARGS=""
+          [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ inputs.dry }}" = "true" ] && ARGS="$ARGS --dry"
+          python3 tools/pxfix_patrol.py $ARGS
+      - name: 순찰 기록 남기기 (ahnboat_translations/logs)
+        if: always() && env.GOOD_TOKEN != ''
+        working-directory: tr
+        env:
+          T: ${{ env.GOOD_TOKEN }}
+        run: |
+          git add logs/pxfix_state.json logs/pxfix_patrol_log.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "그림 보정 순찰 기록 $(date -u +%F)"
+          git remote set-url origin "https://x-access-token:${T}@github.com/adminmrobo/ahnboat_translations.git"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
