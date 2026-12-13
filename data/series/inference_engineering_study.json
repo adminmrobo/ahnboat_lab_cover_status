@@ -30,7 +30,13 @@
    "title": "서문 · 추론은 이제 모두의 일",
    "summary": "이 편을 읽으면 추론이 왜 모두의 일이 됐는지 지연시간 · 가용성 · 비용 세 저울로 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_01_textbook_preface",
@@ -44,7 +50,13 @@
    "title": "0장 · 추론이란 무엇인가",
    "summary": "이 편을 읽으면 학습과 추론을 나누고, 추론 일이 놓인 세 층(런타임 · 인프라 · 도구)을 짚을 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_01_textbook_ch00",
@@ -58,7 +70,13 @@
    "title": "1장 · 시작 전에 정할 것",
    "summary": "이 편을 읽으면 우리 앱에 맞는 모델과 목표 눈금(TTFT · TPS · P99)을 정할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_01_textbook_ch01",
@@ -72,7 +90,13 @@
    "title": "1장 논문 · 라이브벤치 (LiveBench)",
    "summary": "이 편을 읽으면 문제가 새어 나간 시험지와 매달 바뀌는 새 시험지의 차이로, 모델 성적을 믿을 만하게 재는 법을 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_01_article_01",
@@ -126,7 +150,13 @@
    "title": "2장 후반 · 병목을 찾아라",
    "summary": "이 편을 읽으면 느린 원인이 계산(요리사)인지 메모리 통로(재료 통로)인지 판정할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_03_textbook_ch02_p3_to_end",
@@ -140,7 +170,13 @@
    "title": "2장 논문 · 번개 어텐션 (FlashAttention)",
    "summary": "이 편을 읽으면 답은 그대로 두고 작은 창고와 큰 창고 사이 왕복만 줄여 어텐션을 빠르게 하는 원리를 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_03_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_03_article_01",
@@ -154,7 +190,13 @@
    "title": "3장 · GPU 기계실",
    "summary": "이 편을 읽으면 모델이 어떤 GPU에 들어가고 얼마나 빠를지 VRAM과 메모리 대역폭으로 어림할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_04_textbook_ch03",
@@ -168,7 +210,13 @@
    "title": "3장 논문 · 루프라인 (Roofline)",
    "summary": "이 편을 읽으면 지붕선 두 개로 성능의 상한을 그리고, 어떤 최적화부터 할지 고를 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_04_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_04_article_01",
@@ -182,7 +230,13 @@
    "title": "4장 · 엔진 제어실",
    "summary": "이 편을 읽으면 CUDA부터 추론 엔진 · Dynamo까지 추론 소프트웨어 네 층을 구분하고, 우리 일에 맞는 엔진과 측정 방법을 고를 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_05_textbook_ch04",
@@ -196,7 +250,13 @@
    "title": "4장 논문 · 페이지드 어텐션 (PagedAttention)",
    "summary": "이 편을 읽으면 KV 캐시를 작은 블록으로 나눠 담아 메모리 낭비를 줄이고, 같은 GPU로 동시에 더 많은 요청을 받는 원리를 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_05_article_01",
@@ -210,7 +270,13 @@
    "title": "5장 전반 · 튜닝 공방 ①",
    "summary": "이 편을 읽으면 숫자를 작게 담는 양자화로 무엇을 얻고 무엇을 조심할지, 작은 모델이 초안을 쓰고 큰 모델이 검수하는 추측 디코딩이 언제 빨라지는지 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_06_textbook_ch05_01",
@@ -224,7 +290,13 @@
    "title": "5장 논문 · 한 번에 쓰는 초안 (DFlash)",
    "summary": "이 편을 읽으면 추측 디코딩의 초안을 빈자리 채우기(디퓨전)로 한 번에 쓰고, 큰 모델의 속 메모를 건네 품질 손해 없이 최대 6배 남짓 빨라지는 원리와 그 조건을 설명할 수 있습니다.",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_06_article_01",
@@ -257,6 +329,62 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_07_article_01",
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/thumb.jpg"
+  },
+  {
+   "folder": "week_08_textbook_ch06",
+   "kind": "textbook",
+   "chap": "6장",
+   "order": 17,
+   "title": "6장 · 다품종 라인",
+   "summary": "이 편을 읽으면 그림 · 임베딩 · 음성 인식 · 음성 합성 · 그림 · 영상 생성이 각각 어디서 막히고, 어떤 눈금(첫 토큰 대신 첫 단어 · 실시간 배율 · 동시 사용자 수)으로 재고, 어떤 다이얼을 돌리는지 설명할 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_textbook_ch06",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/thumb.jpg"
+  },
+  {
+   "folder": "week_08_article_01",
+   "kind": "article",
+   "chap": "6장",
+   "order": 18,
+   "title": "6장 논문 · 그림을 글 토큰으로 (LLaVA)",
+   "summary": "이 편을 읽으면 그림 조각을 얇은 표 하나로 글 토큰 자리에 옮겨 LLM에게 보여 주는 원리와, 글만 읽는 GPT-4로 그림 지시 데이터를 만들어 두 단계로 가르치는 방법, 그림 한 장이 추론 비용을 얼마나 늘리는지 설명할 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_article_01",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/thumb.jpg"
+  },
+  {
+   "folder": "week_09_textbook_ch07",
+   "kind": "textbook",
+   "chap": "7장",
+   "order": 19,
+   "title": "7장 · 출하 준비 · 운영 관제실",
+   "summary": "이 편을 읽으면 모델을 컨테이너로 포장하고, 손님 수에 맞춰 복제본을 늘리고 줄이고(콜드 스타트 · 배치 · 길 안내), 여러 클라우드로 안 멈추게 하고, 카나리로 배포하고 비용을 총액으로 비교하는 법을 설명할 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_textbook_ch07",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/thumb.jpg"
+  },
+  {
+   "folder": "week_09_article_01",
+   "kind": "article",
+   "chap": "7장",
+   "order": 20,
+   "title": "7장 논문 · 도구 결과에 숨은 명령 (AgentDojo)",
+   "summary": "이 편을 읽으면 도구를 쓰는 AI 에이전트가 남이 쓴 글 속 숨은 명령(프롬프트 인젝션)에 얼마나 넘어가는지 세 점수로 재고, 필요한 도구만 열어 주는 방어가 왜 통하고 어디서 한계가 있는지 설명할 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_article_01",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/thumb.jpg"
   }
  ],
  "related": [

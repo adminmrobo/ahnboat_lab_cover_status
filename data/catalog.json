@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "categories": [
   {
    "name": "머신러닝",
@@ -1576,6 +1576,21 @@
    "thumb": "thumbs/cats/C02-M2.webp"
   },
   {
+   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
+   "summary": "초파리와 주판봇이 폭주했다! 하루를 본뜬 가상인간의 두뇌를 뉴런 하나부터 GPT까지 15주 동안 조립하며 배우는 딥러닝 기본서. 식과 코드를 한 줄씩 맞대고, 물고기 데이터로 직접 실행합니다.",
+   "cat": "딥러닝·뇌과학",
+   "mid": "딥러닝 모델",
+   "sub": "딥러닝 A to Z",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
+   "site_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/deep_learning_class_lab.jpg"
+  },
+  {
    "title": "하루에 다 끝내는 딥러닝 서머리 노트 · 오후반",
    "summary": "딥러닝 필기 노트 열한 장을 6교시와 종례 모의고사 열 문제로 줄였습니다. 뉴런, 활성화 함수, 역전파, 과적합, CNN, RNN, 트랜스포머까지 비전공자용. 머신러닝 서머리 노트의 자매편.",
    "cat": "딥러닝·뇌과학",
@@ -2280,6 +2295,36 @@
    ]
   },
   {
+   "title": "구조 먼저 그리기 연구실 14 · 몸 부품 편 — 손·발·팔다리·비율·포즈·렌즈·옷 주름",
+   "summary": "손을 미톤으로, 발을 두 선과 상자로, 팔다리를 같은 마디와 근육 덩어리로 만들고, 머리 몇 개로 키를 쌓아 꼬마까지 줄인 뒤, 밑그림·포즈·렌즈·구도·옷 주름과 소품을 실험하고, 여섯 조각 문장으로 AI에게 몸을 건네는 방법까지.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_14",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_14/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_14.jpg"
+  },
+  {
+   "title": "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트",
+   "summary": "인물은 그대로 두고 카메라만 옮긴다. 옆 회전·위아래·거리 세 숫자로 캐릭터의 인상을 바꾸고, 시선과 빛, 표정 세기를 함께 적고, 샷 시트로 다시 찍을 수 있게 남기는 피팅몰 촬영 실습.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 · 규칙으로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_15",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_15/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_15.jpg"
+  },
+  {
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "summary": "작화 선생님의 공식을 외우다 막힌 연구실 식구들이 조수 하루와 함께 AI로 캐릭터를 가르고 그려 보는 기획 시리즈의 목차 — 분류편·생성편 두 갈래를 RULE BASE부터 자기개선까지 따라갑니다.",
    "cat": "AI 감각·생성",
@@ -2742,7 +2787,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/thumb.jpg"
   },
@@ -2757,7 +2808,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/thumb.jpg"
   },
@@ -2772,7 +2829,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/thumb.jpg"
   },
@@ -2787,7 +2850,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/thumb.jpg"
   },
@@ -2844,7 +2913,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/thumb.jpg"
   },
@@ -2859,7 +2934,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_03_article_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_03_article_01/thumb.jpg"
   },
@@ -2874,7 +2955,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/thumb.jpg"
   },
@@ -2889,7 +2976,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_04_article_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_04_article_01/thumb.jpg"
   },
@@ -2904,7 +2997,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/thumb.jpg"
   },
@@ -2919,7 +3018,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/thumb.jpg"
   },
@@ -2934,7 +3039,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/thumb.jpg"
   },
@@ -2949,7 +3060,13 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/thumb.jpg"
   },
@@ -2982,6 +3099,66 @@
     "ko"
    ],
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/thumb.jpg"
+  },
+  {
+   "title": "6장 · 다품종 라인",
+   "summary": "이 편을 읽으면 그림 · 임베딩 · 음성 인식 · 음성 합성 · 그림 · 영상 생성이 각각 어디서 막히고, 어떤 눈금(첫 토큰 대신 첫 단어 · 실시간 배율 · 동시 사용자 수)으로 재고, 어떤 다이얼을 돌리는지 설명할 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "6장 · 입출력 유형",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_textbook_ch06",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/thumb.jpg"
+  },
+  {
+   "title": "6장 논문 · 그림을 글 토큰으로 (LLaVA)",
+   "summary": "이 편을 읽으면 그림 조각을 얇은 표 하나로 글 토큰 자리에 옮겨 LLM에게 보여 주는 원리와, 글만 읽는 GPT-4로 그림 지시 데이터를 만들어 두 단계로 가르치는 방법, 그림 한 장이 추론 비용을 얼마나 늘리는지 설명할 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "6장 · 입출력 유형",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_article_01",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/thumb.jpg"
+  },
+  {
+   "title": "7장 · 출하 준비 · 운영 관제실",
+   "summary": "이 편을 읽으면 모델을 컨테이너로 포장하고, 손님 수에 맞춰 복제본을 늘리고 줄이고(콜드 스타트 · 배치 · 길 안내), 여러 클라우드로 안 멈추게 하고, 카나리로 배포하고 비용을 총액으로 비교하는 법을 설명할 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "7장 · 운영",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_textbook_ch07",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/thumb.jpg"
+  },
+  {
+   "title": "7장 논문 · 도구 결과에 숨은 명령 (AgentDojo)",
+   "summary": "이 편을 읽으면 도구를 쓰는 AI 에이전트가 남이 쓴 글 속 숨은 명령(프롬프트 인젝션)에 얼마나 넘어가는지 세 점수로 재고, 필요한 도구만 열어 주는 방어가 왜 통하고 어디서 한계가 있는지 설명할 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "7장 · 운영",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_article_01",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/thumb.jpg"
   },
   {
    "title": "2장 후반 발표 · 병목을 찾아라",
