@@ -2,9 +2,9 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-13 22:29 KST**
+- 갱신: **2026-12-14 06:27 KST**
 - 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 232 · 포트폴리오 29 · 일정 18
+- GitHub 해설 콘텐츠 239 · 포트폴리오 29 · 일정 18
 - 기계용 원본: `data/site_contents.json`
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
@@ -84,7 +84,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | rule base에서 일하는 AI까지 | 인공지능 역사 / rule base에서 에이전트까지 | https://adminmrobo.github.io/rulebase_to_agent/ | ko en zh ja uz ru vi |
 | 비지도학습 물고기 연구실 — 라벨링 없이 맞추는 AI (목차) | 프로그래밍 / 머신러닝  모델 | https://adminmrobo.github.io/unsupervised_fish_lab/ | ko en zh ja uz ru vi |
 
-### 딥러닝·뇌과학 (16)
+### 딥러닝·뇌과학 (17)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -94,6 +94,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 초파리 연구실의 딥러닝 A to Z | 딥러닝 모델 / 딥러닝 A to Z | https://adminmrobo.github.io/AI_Model_Review/ | ko en zh ja uz ru vi |
 | 신경망은 틀리면서 배운다 | 딥러닝 모델 / 딥러닝 A to Z | https://adminmrobo.github.io/deep_learning_00_neural_net_learns/ | ko en zh ja uz ru vi |
 | 신경망 구조 도감 · 초파리 로봇 대전 | 딥러닝 모델 / 딥러닝 A to Z | https://adminmrobo.github.io/neural_network_atlas/ | ko en zh ja uz ru vi |
+| 하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서 | 딥러닝 모델 / 딥러닝 A to Z | https://adminmrobo.github.io/deep_learning_class_lab/ | ko |
 | 하루에 다 끝내는 딥러닝 서머리 노트 · 오후반 | 딥러닝 모델 / 서머리 노트 | https://adminmrobo.github.io/one_day_deep_learning/ | ko en zh ja uz ru vi |
 | 신경망 연구소 · 3D로 설명하는 AI | 딥러닝 모델 / 신경망 연구소 | https://adminmrobo.github.io/ai_in_3d/ | ko en zh ja uz ru vi |
 | 신경망은 고양이를 어떻게  볼까? — 쪽지시험 대비반 \| 신경망이 보는 법 | 딥러닝 모델 / 실습 및 해설 | https://adminmrobo.github.io/neural_see_lab/ | ko en zh ja uz ru vi |
@@ -105,7 +106,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
-### AI 감각·생성 (25)
+### AI 감각·생성 (27)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -130,12 +131,14 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_11/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_fun/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_fun_02/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 14 · 몸 부품 편 — 손·발·팔다리·비율·포즈·렌즈·옷 주름 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_14/ | ko |
+| 구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트 | 캐릭터 디자인 / 1관 · 규칙으로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_15/ | ko |
 | 캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_07/ | ko en zh ja uz ru vi |
 | 분류편 · 가르는 눈 — 캐릭터 × 인공지능 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai_classify/ | ko en zh ja uz ru vi |
 | 생성편 · 그리는 손 — 캐릭터 × 인공지능 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai_generate/ | ko en zh ja uz ru vi |
 
-### LLM·추론 엔지니어링 (34)
+### LLM·추론 엔지니어링 (38)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -156,22 +159,26 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설 | LLM 이해 / 재귀적 자기개선 | https://adminmrobo.github.io/Recursive-Self-Improvement/ | ko en zh ja uz ru vi |
 | 목차 · 인퍼런스 스터디 북 | 추론 엔지니어링 스터디 / 스터디 북 · 보드 | https://adminmrobo.github.io/inference_engineering_study/ | ko en zh ja ru uz vi |
 | 스터디 보드 · Inference Korea | 추론 엔지니어링 스터디 / 스터디 북 · 보드 | https://adminmrobo.github.io/inference_korea_study_page/ | ko en zh |
-| 서문 · 추론은 이제 모두의 일 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/ | ko |
-| 0장 · 추론이란 무엇인가 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/ | ko |
-| 1장 · 시작 전에 정할 것 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/ | ko |
-| 1장 논문 · 라이브벤치 (LiveBench) | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/ | ko |
+| 서문 · 추론은 이제 모두의 일 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/ | ko en zh ja ru uz vi |
+| 0장 · 추론이란 무엇인가 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/ | ko en zh ja ru uz vi |
+| 1장 · 시작 전에 정할 것 | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/ | ko en zh ja ru uz vi |
+| 1장 논문 · 라이브벤치 (LiveBench) | 추론 엔지니어링 스터디 / 1장 · 시작 전에 정할 것 (서문·0장 포함) | https://adminmrobo.github.io/inference_engineering_study/week_01_article_01/ | ko en zh ja ru uz vi |
 | 2장 전반 · 모델 속 들여다보기 | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_02_textbook_ch02_p1_p2/ | ko en zh ja ru uz vi |
 | 2장 논문 · 트랜스포머 (Transformer) | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/ | ko en zh ja ru uz vi |
-| 2장 후반 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/ | ko |
-| 2장 논문 · 번개 어텐션 (FlashAttention) | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_03_article_01/ | ko |
-| 3장 · GPU 기계실 | 추론 엔지니어링 스터디 / 3장 · 하드웨어 | https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/ | ko |
-| 3장 논문 · 루프라인 (Roofline) | 추론 엔지니어링 스터디 / 3장 · 하드웨어 | https://adminmrobo.github.io/inference_engineering_study/week_04_article_01/ | ko |
-| 4장 · 엔진 제어실 | 추론 엔지니어링 스터디 / 4장 · 소프트웨어 | https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/ | ko |
-| 4장 논문 · 페이지드 어텐션 (PagedAttention) | 추론 엔지니어링 스터디 / 4장 · 소프트웨어 | https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/ | ko |
-| 5장 전반 · 튜닝 공방 ① | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/ | ko |
-| 5장 논문 · 한 번에 쓰는 초안 (DFlash) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/ | ko |
+| 2장 후반 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/ | ko en zh ja ru uz vi |
+| 2장 논문 · 번개 어텐션 (FlashAttention) | 추론 엔지니어링 스터디 / 2장 · 모델 | https://adminmrobo.github.io/inference_engineering_study/week_03_article_01/ | ko en zh ja ru uz vi |
+| 3장 · GPU 기계실 | 추론 엔지니어링 스터디 / 3장 · 하드웨어 | https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/ | ko en zh ja ru uz vi |
+| 3장 논문 · 루프라인 (Roofline) | 추론 엔지니어링 스터디 / 3장 · 하드웨어 | https://adminmrobo.github.io/inference_engineering_study/week_04_article_01/ | ko en zh ja ru uz vi |
+| 4장 · 엔진 제어실 | 추론 엔지니어링 스터디 / 4장 · 소프트웨어 | https://adminmrobo.github.io/inference_engineering_study/week_05_textbook_ch04/ | ko en zh ja ru uz vi |
+| 4장 논문 · 페이지드 어텐션 (PagedAttention) | 추론 엔지니어링 스터디 / 4장 · 소프트웨어 | https://adminmrobo.github.io/inference_engineering_study/week_05_article_01/ | ko en zh ja ru uz vi |
+| 5장 전반 · 튜닝 공방 ① | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_textbook_ch05_01/ | ko en zh ja ru uz vi |
+| 5장 논문 · 한 번에 쓰는 초안 (DFlash) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_06_article_01/ | ko en zh ja ru uz vi |
 | 5장 후반 · 튜닝 공방 ② | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_07_textbook_ch05_02/ | ko |
 | 5장 논문 · 같은 앞부분은 한 번만 (SGLang) | 추론 엔지니어링 스터디 / 5장 · 최적화 기법 | https://adminmrobo.github.io/inference_engineering_study/week_07_article_01/ | ko |
+| 6장 · 다품종 라인 | 추론 엔지니어링 스터디 / 6장 · 입출력 유형 | https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/ | ko |
+| 6장 논문 · 그림을 글 토큰으로 (LLaVA) | 추론 엔지니어링 스터디 / 6장 · 입출력 유형 | https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/ | ko |
+| 7장 · 출하 준비 · 운영 관제실 | 추론 엔지니어링 스터디 / 7장 · 운영 | https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/ | ko |
+| 7장 논문 · 도구 결과에 숨은 명령 (AgentDojo) | 추론 엔지니어링 스터디 / 7장 · 운영 | https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/ | ko |
 | 2장 후반 발표 · 병목을 찾아라 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/ | ko |
 
 ### 경제·수학·최적화 (37)
