@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>온톨로지로 본 지식 좌표 · AHNBOAT LAB</title>
+<meta name="description" content="관점은 면을 넓히고, 주제의 전환은 층을 바꾼다. 석궁 파는 NPC 이야기에서 출발해 연구실 온톨로지를 층·관점·통로로 다시 놓아 본 글.">
+<meta property="og:title" content="온톨로지로 본 지식 좌표 · AHNBOAT LAB">
+<meta property="og:description" content="같은 주제를 같은 시각으로만 물으면 AI의 답은 상한에 수렴한다. 관점은 같은 층을 넓히고, 주제의 전환은 층을 바꾼다.">
+<meta property="og:image" content="https://adminmrobo.github.io/ahnboat_lab_cover_status/assets/coords/fig3.webp">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
+<style>
+/* 'AHNBOAT LAB 지식 노드 현황'(growth.html) 자세히 보기에서 이어지는 글.
+   그림: assets/coords/fig1~4.webp · 숫자: ahnboat_ontology_feed/feeds/layers.json(실시간, 못 읽으면 2026-12-13 값) */
+:root{--bg:#fff;--paper:#fbfaf7;--ink:#1f2224;--muted:#5f6663;--line:#1f2224;--violet:#6b4fd6;--orange:#b45309;--blue:#2f5bd3;
+  --font:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;word-break:keep-all;overflow-x:hidden}
+.wrap{max-width:820px;margin:0 auto;padding:18px max(18px,env(safe-area-inset-left,0px)) 60px}
+.top{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:22px;font-size:14px}
+.top a{color:var(--ink);text-decoration:none;border:2px solid var(--line);border-radius:99px;padding:4px 14px;font-weight:700;background:var(--bg)}
+.top a:hover{box-shadow:3px 3px 0 var(--line)}
+.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px}
+h1{margin:10px 0 6px;font-size:clamp(30px,5vw,42px);line-height:1.2}
+.by{color:var(--muted);font-size:14px;margin:0 0 20px}
+.lede{font-size:19px;line-height:1.75;margin:0 0 18px}
+.three{border:2px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);background:var(--paper);padding:14px 18px;margin:20px 0 26px}
+.three b.t{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;margin-bottom:4px}
+.three ol{margin:0;padding-left:22px}
+.three li{margin:2px 0}
+h2{font-size:24px;line-height:1.35;margin:52px 0 10px;padding-top:12px;border-top:1.5px solid #e6e3dc}
+h2 .n{font-family:var(--mono);font-size:14px;color:var(--violet);display:block;letter-spacing:.06em}
+p{margin:0 0 14px}
+blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--line);background:var(--paper);border-radius:0 12px 12px 0;font-size:16px;color:#33383a}
+blockquote cite{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:4px}
+figure{margin:22px -6px 26px}
+figure img{width:100%;height:auto;display:block;border:2px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding:0 6px;line-height:1.6}
+figcaption b{color:var(--ink)}
+.em{background:linear-gradient(transparent 62%,#ffe2a8 0)}
+.box{border:2px solid var(--line);border-radius:16px;padding:14px 18px;margin:18px 0;background:#fff}
+.box h3{margin:0 0 6px;font-size:17px}
+.box ul{margin:0;padding-left:20px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.num{border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff}
+.num b{display:block;font-size:26px;line-height:1.15;font-family:var(--mono)}
+.num span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
+.num.red b{color:#c23b3b}.num.org b{color:var(--orange)}.num.vio b{color:#5b3fd6}
+.nums-note{font-size:12.5px;color:var(--muted);margin:-8px 0 16px}
+@media (max-width:620px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}body{font-size:16px}.lede{font-size:17.5px}}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.cta a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border:2px solid var(--line);border-radius:99px;box-shadow:3px 3px 0 var(--line);background:var(--bg);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}
+.cta a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}
+.end{font-size:19px;font-weight:700;line-height:1.6;margin:28px 0}
+.refs{font-size:13.5px;color:var(--muted);border-top:1.5px solid #e6e3dc;margin-top:48px;padding-top:14px}
+.refs ol{padding-left:20px;margin:6px 0}
+.refs a{color:var(--muted)}
+footer{font-size:13px;color:var(--muted);margin-top:24px}
+a{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="growth.html?view=full">← 지식 노드 현황</a>
+    <a href="https://adminmrobo.github.io/ahnboat_ontology_feed/layers/" target="_blank" rel="noopener">층별 온톨로지 보기 ↗</a>
+  </div>
+
+  <span class="kicker">KNOWLEDGE COORDINATES</span>
+  <h1>온톨로지로 본 지식 좌표</h1>
+  <p class="by">글 · 안상선 ((주)M-Robo 대표) · 2026년 12월 13일</p>
+
+  <p class="lede">같은 주제를 같은 시각으로만 AI에게 물으면 답은 어느 지점에 모여 더 깊어지지 않는다. 관점을 바꾸면 같은 층이 넓어지고, 주제를 옮기면 층이 바뀐다. 이 틀로 내 연구실의 온톨로지를 들여다봤다.</p>
+
+  <div class="three">
+    <b class="t">먼저 3줄</b>
+    <ol>
+      <li><b>관점</b>은 가로·세로 축이다. 같은 주제 안에서 바라보는 방향을 바꾼다.</li>
+      <li><b>주제</b>는 높이 축이다. 주제를 옮기면 층이 바뀌고, 답의 상한도 새로 생긴다.</li>
+      <li>AI는 관점은 바꿔 주지만 층은 저절로 바꾸지 않는다. <span class="em">통로를 고르는 일은 사람의 몫</span>이고, 온톨로지는 그 지도다.</li>
+    </ol>
+  </div>
+
+  <h2><span class="n">01</span>석궁 파는 NPC</h2>
+  <p>일론 머스크가 Tablet Magazine 인터뷰에서 많은 사람이 게임 속 NPC 같다고 말했다. 대화 트리가 제한되어 있어서, 석궁 가게 주인에게 무슨 말을 걸어도 돌아오는 답은 하나라는 것이다.</p>
+  <blockquote>“‘세상이 끝나고 있어요’라고 해도 ‘석궁 사실래요?’다.”<cite>일론 머스크, Tablet Magazine 인터뷰 (2026년 12월)</cite></blockquote>
+  <p>이 비유를 한의대생 커뮤니티에 올라온 글 「석궁 파는 NPC와 사고 공간의 차원」에서 처음 접했다. 그 글은 생각이 움직이는 공간의 <b>차원</b>으로 NPC와 비범한 사고를 구분했다. 차원은 자유롭게 움직일 수 있는 방향의 수다. 규칙 기반 NPC는 정해진 몇 곳만 건너뛰는 0차원의 점이고, 생각이 넓은 사람은 높은 차원의 공간을 누빈다.</p>
+  <p>여기까지는 동의한다. 그런데 그 글은 차원이 높은 이유를 '여러 분야를 넘나드는 융합적 소양'에서 찾았다. 나는 여기서 하나를 나눠야 의미가 있다고 본다.</p>
+
+  <h2><span class="n">02</span>도메인과 관점은 다르다</h2>
+  <p>분야를 넘나드는 것과 관점을 바꾸는 것은 같은 일이 아니다. <b>도메인(주제)</b>은 '어디를 보느냐'이고, <b>관점</b>은 '어느 방향으로 보느냐'다. 같은 도메인이라도 관점에 따라 전혀 다르게 보인다. 한의학과 현대의학은 같은 인체를 다룬다. 다른 것은 시각이다.</p>
+  <p>그래서 좌표를 이렇게 잡는다. 관점은 가로·세로(x·y)이고, 주제는 높이(z)다. 관점 하나로만 보면 선 위를 앞뒤로 오갈 뿐이다. 관점이 둘이면 면이 된다. 주제를 옮기면 그 면이 한 층 위로 올라간다.</p>
+  <figure>
+    <img src="assets/coords/fig1.webp" width="1600" height="1822" loading="lazy" alt="0차원 점(규칙 기반 NPC), 1차원 선(관점 하나), 2차원 면(관점 둘), 3차원 층(주제의 전환)을 네 상자로 나란히 그린 그림">
+    <figcaption><b>그림 1.</b> 좌표의 축. 관점은 같은 층 안의 가로·세로 방향이고, 주제의 전환은 층을 바꾸는 높이 방향이다.</figcaption>
+  </figure>
+
+  <h2><span class="n">03</span>같은 주제, 같은 시각이면 답은 수렴한다</h2>
+  <p>AI와 대화하며 연구를 하다 보면, 내가 감당하기 어려운 영역에서 어느새 조종간을 넘기고 AI가 권하는 대로 따라가게 된다. "ㅇㅇ 계속 가자"만 되풀이하는 것이다. 그러면 초반의 생기 있던 탐색은 사라지고, 지엽적인 세부만 파고드는 모습이 나타난다.</p>
+  <p>이유는 구조에 있다. 언어모델은 쌓인 맥락이 주어졌을 때 가장 그럴듯한 다음 말을 내놓는다. 맥락이 쌓일수록 '그럴듯한 다음'의 범위가 좁아진다. 같은 주제를 같은 시각으로만 물으면, 결과는 그 분야 안에서 <span class="em">마치 수렴하는 모양</span>이 된다. 즉 <b>상한</b>이 있다. 더 물어도 깊이는 거의 늘지 않는다.</p>
+  <figure>
+    <img src="assets/coords/fig2.webp" width="1600" height="1763" loading="lazy" alt="넓은 면에서 시작한 대화 궤적이 '계속 가자'를 거치며 좁은 쐐기 끝에서 맴도는 그림과, 대화 횟수에 따라 결과의 깊이가 상한선에 다가가며 평평해지는 그래프">
+    <figcaption><b>그림 2.</b> '계속 가자'만 되풀이하면 대화는 좁은 길로 빨려 들어가고, 결과의 깊이는 상한선에 붙어 평평해진다. 별은 갈 수 있었지만 가 보지 못한 곳이다.</figcaption>
+  </figure>
+
+  <h2><span class="n">04</span>관점은 면을 넓히고, 주제의 전환은 층을 바꾼다</h2>
+  <p>관점을 바꾸면 사정이 조금 나아진다. x·y축으로 놓고 보면, 같은 평면에서 아직 가 보지 않은 다른 면을 더 탐색할 수 있다. 상한도 올라간다. 하지만 그 층을 넘지는 못한다. 그리고 <b>시간이 지나도 '층'을 바꾸는 시도는 좀처럼 나타나지 않는다.</b> 맥락이 지금 주제를 붙잡고 있기 때문이다. AI는 같은 주제 안에서 관점은 바꿔 주지만, 주제를 스스로 옮기지는 않는다.</p>
+  <p>이때 필요한 것이 <b>주제의 전환</b>이다. 그러면 층이 달라진다. 다만 조건이 있다. 아무 주제로나 옮기면 다른 층의 바닥에서 다시 시작할 뿐이다. 첫 층에서 얻은 것을 들고 옮겨야 층이 '올라간다'. 그림 아래쪽 그래프의 주황 선이 이미 도달한 높이에서 이어지는 이유다.</p>
+  <figure>
+    <img src="assets/coords/fig3.webp" width="1600" height="1874" loading="lazy" alt="x·y축의 1층 위에서 같은 시각은 한 점에 수렴하고 관점을 바꾸면 같은 층을 넓게 돌며, 주황 화살표로 주제를 전환해 2층에 오르는 그림과, 세 경우의 결과 깊이를 비교한 그래프">
+    <figcaption><b>그림 3.</b> 같은 시각은 금방 상한에 닿고, 관점 바꾸기는 상한을 높이지만 같은 층에 머문다. 주제의 전환만이 상한 자체를 올린다.</figcaption>
+  </figure>
+
+  <h2><span class="n">05</span>온톨로지로 본 지식 좌표</h2>
+  <p>그렇다면 어느 주제로 옮겨야 하는가. 빠져나갈 방향은 무수히 많고, 의미 있는 방향은 드물다. 그래서 지도가 필요하다. 지식을 개념과 관계로 엮은 온톨로지가 바로 그 지도다. 개념은 층의 후보이고, 관계는 층을 옮기는 통로다.</p>
+  <p>이 틀로 내 연구실의 온톨로지, 곧 ahnboat.xyz 해설 페이지마다 붙여 온 지식 색인을 들여다봤다. 세 가지가 보였다.</p>
+  <div class="box">
+    <h3>들여다보니</h3>
+    <ul>
+      <li><b>분야와 개념이 같은 등급에 있었다.</b> '머신러닝'이나 '미시경제학' 같은 분야 이름이 '극한' 같은 개념과 나란히 하나의 개념 노드로 들어 있었다. 층이 지도 안에 실체로 없었던 셈이다.</li>
+      <li><b>관점이 아예 없었다.</b> 관계는 '부분이다', '먼저 알아야 한다' 같은 논리·학습 순서뿐이었다.</li>
+      <li><b>분야를 넘는 관계가 0개였다.</b> 층과 층 사이를 잇는 것은 여러 분야에 함께 든 공유 개념뿐이었다.</li>
+    </ul>
+  </div>
+  <p>그래서 원본은 그대로 두고 그 위에 <b>층</b>(분야·토픽 노드), <b>관점</b>(개념을 어떤 시각으로 설명했는지, 8종), <b>통로</b>(공유 개념은 확정, 이름이나 정의가 같은 분야 간 노드는 후보)를 덧붙였다. 관점과 후보는 규칙으로 자동으로 붙인 것이라 틀린 것도 섞여 있다.</p>
+  <div class="nums" id="nums">
+    <div class="num"><b data-n="relations">8,885</b><span>층 안 관계</span></div>
+    <div class="num red"><b data-n="crossRelations">0</b><span>층 사이 관계</span></div>
+    <div class="num org"><b data-n="junction">745</b><span>공유 개념 = 통로</span></div>
+    <div class="num vio"><b data-n="cand">3,780</b><span>통로 후보</span></div>
+  </div>
+  <p class="nums-note" id="numsNote">숫자는 2026-12-13 기준입니다.</p>
+  <figure>
+    <img src="assets/coords/fig4.webp" width="1600" height="1911" loading="lazy" alt="연구실 분야 10개를 층으로 쌓고 공유 개념을 주황 세로선으로 이은 그림, 층 안 관계·층 사이 관계·공유 개념·통로 후보 수, 그리고 관점 8종의 개념 수 막대그래프">
+    <figcaption><b>그림 4.</b> 연구실 개념을 분야(층)·관점·통로로 다시 놓은 모습(2026-12-13 기준). 관점은 절차·방법과 데이터·측정에 크게 쏠려 있고, 기전·인과와 역사·맥락은 드물다.</figcaption>
+  </figure>
+  <p>관점 분포가 가장 뼈아팠다. 나도 대부분의 개념을 '어떻게 하는가'와 '어떻게 재는가'로만 설명해 왔다. '왜 그렇게 되는가'와 '언제 어디서 나왔는가'는 드물었다. 남의 대화를 두고 같은 시각만 반복하면 상한에 갇힌다고 말하면서, 정작 내 지도도 같은 시각으로 쌓고 있었던 것이다.</p>
+  <div class="cta">
+    <a href="https://adminmrobo.github.io/ahnboat_ontology_feed/layers/" target="_blank" rel="noopener">층별 온톨로지 보기 →</a>
+    <a href="ontology.html">온톨로지 3D 지도 →</a>
+  </div>
+
+  <h2><span class="n">06</span>통로를 고르는 사람</h2>
+  <p>얼마 전 Anthropic의 수학자 레벤트 알푀게가 Claude와 함께 리만 가설의 증명을 찾았다고 발표했다. 외부 검증은 아직 진행 중이다. 그래도 하나는 분명해 보인다. 그가 "리만 가설 증명해 줘"와 "ㅇㅇ 계속 가자"만 만 번 되풀이했다면 이런 결과는 나오지 않았을 것이다. 적어도 지금의 AI로는 그렇다.</p>
+  <p>AI는 지금 주제 안에서 관점은 바꿔 준다. 하지만 주제를 옮겨 층을 바꾸는 일은 저절로 하지 않는다. 어느 층으로 옮길지, 무엇을 들고 갈지 고르는 것은 사람이다. 온톨로지는 그 선택을 돕는 지도다. 다만 지도에는 이미 아는 층만 있다. 아직 없는 층은 지도의 빈 곳에 있고, 그곳을 짚는 것도 사람의 몫이다.</p>
+  <p class="end">종말이 온다는데 석궁만 파는 NPC가 될 수는 없다. 같은 층을 맴도는 대신, 층을 바꾸는 질문을 던지자.</p>
+
+  <div class="refs">
+    출발점과 출처
+    <ol>
+      <li>「석궁 파는 NPC와 사고 공간의 차원」, 한의대생 커뮤니티 게시 글 (원글은 필자의 페이스북 글을 다듬은 것)</li>
+      <li>일론 머스크, Tablet Magazine 인터뷰 보도 (2026년 12월) — <a href="https://www.benchmark.pl/elon-musk-porownuje-ludzi-do-npc-ow-z-gier-7359383744776576v" target="_blank" rel="noopener">benchmark.pl</a></li>
+      <li>레벤트 알푀게의 리만 가설 증명 발표와 검증 상황 — <a href="https://www.scmp.com/news/world/united-states-canada/article/3375294/anthropic-researcher-says-claude-has-solved-maths-greatest-riddle" target="_blank" rel="noopener">SCMP</a>, <a href="https://korben.info/en/claude-really-solve-riemann-hypothesis.html" target="_blank" rel="noopener">Korben</a></li>
+      <li>층·관점·통로 데이터 — <a href="https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/_layers.jsonld" target="_blank" rel="noopener">ontology/_layers.jsonld</a>, <a href="https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/layers.json" target="_blank" rel="noopener">feeds/layers.json</a></li>
+    </ol>
+  </div>
+  <footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a> · 콘텐츠 라이선스 CC BY-NC 4.0</footer>
+</div>
+<script>
+(function(){
+  'use strict';
+  fetch('https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/layers.json',{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(d){
+      var s=d.stats||{};s.cand=(s.sameLabel||0)+(s.similarDef||0);
+      document.querySelectorAll('#nums [data-n]').forEach(function(b){var v=s[b.dataset.n];if(typeof v==='number')b.textContent=v.toLocaleString('ko-KR');});
+      if(d.updated)document.getElementById('numsNote').textContent='숫자는 온톨로지 피드에서 실시간으로 읽었습니다 (기준 '+String(d.updated).slice(0,10)+'). 그림 4는 2026-12-13 기준입니다.';
+    }).catch(function(){});
+})();
+</script>
+</body>
+</html>
