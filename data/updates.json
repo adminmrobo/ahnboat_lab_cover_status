@@ -8,6 +8,38 @@
  },
  "log": [
   {
+   "date": "2026-12-13",
+   "repo": "smart_product",
+   "kind": "update",
+   "title": "스마트 제조 연구실 · 3D로 보는 15주",
+   "link": "https://adminmrobo.github.io/smart_product/",
+   "size": 1910428
+  },
+  {
+   "date": "2026-12-13",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 261540
+  },
+  {
+   "date": "2026-12-13",
+   "repo": "probability_distribution_dictionary",
+   "kind": "update",
+   "title": "확률분포 딕셔너리와 분포표 연구실",
+   "link": "https://adminmrobo.github.io/probability_distribution_dictionary/",
+   "size": 138970
+  },
+  {
+   "date": "2026-12-13",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 4751
+  },
+  {
    "date": "2026-12-12",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
@@ -5882,12 +5914,12 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-12T05:44:58Z",
-   "size": 30129669
+   "pushed_at": "2026-12-13T05:45:34Z",
+   "size": 30134420
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-12T00:27:45Z",
-   "size": 10403460
+   "pushed_at": "2026-12-12T23:14:22Z",
+   "size": 10665000
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-12T10:09:07Z",
@@ -6398,8 +6430,8 @@
    "size": 7548443
   },
   "probability_distribution_dictionary": {
-   "pushed_at": "2026-12-03T16:57:58Z",
-   "size": 38359188
+   "pushed_at": "2026-12-13T02:46:14Z",
+   "size": 38498158
   },
   "python-accounting-analytics": {
    "pushed_at": "2026-12-03T16:57:58Z",
@@ -6430,8 +6462,8 @@
    "size": 7993380
   },
   "smart_product": {
-   "pushed_at": "2026-12-10T17:38:32Z",
-   "size": 20904776
+   "pushed_at": "2026-12-13T07:13:10Z",
+   "size": 22815204
   },
   "sphere_tag_lab": {
    "pushed_at": "2026-12-05T20:41:50Z",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 08:03 KST",
+ "updated": "2026-12-13 16:55 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,7 +7,7 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 151,
+  "ok": 154,
   "none": 53,
   "warn": 20,
   "low": 14
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-12T05:44:58Z",
+   "pushed_at": "2026-12-13T05:45:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-12T00:27:45Z",
+   "pushed_at": "2026-12-12T23:14:22Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-12T08:57:27Z",
+   "pushed_at": "2026-12-13T07:03:32Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -643,6 +643,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "deep_learning_class_lab": {
+   "src": "name:assets/img/og_cover.png",
+   "path": "assets/img/og_cover.png",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-13T07:23:07Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "deep_learning_model_design_lab_01": {
    "src": "manifest:assets/img/covers/cover_00.webp",
    "path": "assets/img/covers/cover_00.webp",
@@ -829,6 +839,16 @@
    "w": 1600,
    "h": 900,
    "pushed_at": "2026-12-12T13:01:45Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "drawing_lab_15": {
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-13T07:06:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1683,6 +1703,16 @@
    "declared_low": 0,
    "grade": "warn"
   },
+  "motion_ai_series_lab": {
+   "src": "name:ai_series_02/assets/img/og_6-1.png",
+   "path": "ai_series_02/assets/img/og_6-1.png",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-13T07:26:15Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "moving_factory_dashboard": {
    "src": "manifest:img/cover.jpg",
    "path": "img/cover.jpg",
@@ -2008,7 +2038,7 @@
    "path": "assets/cm_fn.png",
    "w": 600,
    "h": 372,
-   "pushed_at": "2026-12-03T16:57:58Z",
+   "pushed_at": "2026-12-13T02:46:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -2128,7 +2158,7 @@
    "path": "img/cover.webp",
    "w": 960,
    "h": 540,
-   "pushed_at": "2026-12-10T17:38:32Z",
+   "pushed_at": "2026-12-13T07:13:10Z",
    "declared": 1,
    "declared_low": 0,
    "grade": "warn"
