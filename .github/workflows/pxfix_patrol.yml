@@ -1,7 +1,8 @@
 name: 그림 보정 순찰 (px-fix)
 
 # 모든 콘텐츠 저장소에서 픽셀 깨짐 보정 코드가 빠진 페이지를 찾아 다시 넣는다.
-# 순찰 코드는 ahnboat_translations/tools/pxfix_patrol.py.
+# 순찰 코드는 ahnboat_translations/tools/pxfix_patrol.py (2026-12-13 이전).
+# 관리실 토큰의 저장소 범위가 "선택한 저장소"이면 그 뒤 새로 만든 저장소에는 못 올린다 → All repositories 권장.
 # 여기서 도는 이유: 콘텐츠 저장소에 올릴 토큰(관리실 토큰, data/admin_vault.enc)을
 # 여는 관리자 비밀번호(ADMIN_PASSWORD)가 이 저장소 Secrets에 있기 때문.
 on:
