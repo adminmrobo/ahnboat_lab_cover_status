@@ -50,6 +50,8 @@ figcaption b{color:var(--ink)}
 .num b{display:block;font-size:26px;line-height:1.15;font-family:var(--mono)}
 .num span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
 .num.red b{color:#c23b3b}.num.org b{color:var(--orange)}.num.vio b{color:#5b3fd6}
+.viz{border:2px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);background:#fff;overflow:hidden;margin:0 6px}.viz svg,.viz img{display:block;width:100%;height:auto;border:0!important;box-shadow:none!important;border-radius:0!important}
+.live figcaption .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2f9e5b;margin-right:4px;vertical-align:1px}
 .nums-note{font-size:12.5px;color:var(--muted);margin:-8px 0 16px}
 @media (max-width:620px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}body{font-size:16px}.lede{font-size:17.5px}}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
@@ -74,7 +76,7 @@ a{color:var(--blue)}
   <h1>온톨로지로 본 지식 좌표</h1>
   <p class="by">글 · 안상선 ((주)M-Robo 대표) · 2026년 12월 13일</p>
 
-  <p class="lede">AHNBOAT LAB에 쌓인 지식 노드가 7,500개를 넘었다. 숫자가 늘수록 질문이 바뀐다. 얼마나 쌓았느냐보다 어디로 넓혀 왔고 어디가 비어 있느냐가 궁금해진다. 그래서 지식에 좌표를 붙여 봤다.</p>
+  <p class="lede">AHNBOAT LAB에 쌓인 지식 노드가 <span data-live="conceptsRound">7,500</span>개를 넘었다. 숫자가 늘수록 질문이 바뀐다. 얼마나 쌓았느냐보다 어디로 넓혀 왔고 어디가 비어 있느냐가 궁금해진다. 그래서 지식에 좌표를 붙여 봤다.</p>
 
   <div class="three">
     <b class="t">먼저 3줄</b>
@@ -121,10 +123,10 @@ a{color:var(--blue)}
   <div class="box">
     <h3>이 틀로 들여다보니</h3>
     <ul>
-      <li><b>분야와 개념이 같은 등급에 있었다.</b> '머신러닝'이나 '미시경제학' 같은 분야 이름이 '극한' 같은 개념과 나란히 하나의 개념 노드로 들어 있었다. 이런 노드 344개를 층 노드와 같은 것으로 묶었다.</li>
+      <li><b>분야와 개념이 같은 등급에 있었다.</b> '머신러닝'이나 '미시경제학' 같은 분야 이름이 '극한' 같은 개념과 나란히 하나의 개념 노드로 들어 있었다. 이런 노드 <span data-live="rankHint">344</span>개를 층 노드와 같은 것으로 묶었다.</li>
       <li><b>관점 정보가 없었다.</b> 개념마다 어떤 시각으로 설명했는지 8종(수식·기전·측정·절차·생물·제도·역사·현장)으로 자동으로 붙였다.</li>
-      <li><b>한 층에 몰려 있었다.</b> 개념의 61%가 컴퓨터학 층에 있다.</li>
-      <li><b>층을 직접 잇는 관계는 드물었다.</b> 겹치는 층이 없는 두 개념을 바로 잇는 관계는 41개뿐이다. 층 사이 길은 대부분 여러 층에 함께 든 공유 개념을 거친다. 9개 층이 만드는 36쌍 가운데 31쌍이 이어져 있고, 철학–경제학, 철학–회계학, 철학–뇌과학, 회계학–미술, 회계학–뇌과학의 5쌍은 아직 길이 없다.</li>
+      <li><b>한 층에 몰려 있었다.</b> 개념의 <span data-live="topShare">61%</span>가 <span data-live="topFloor">컴퓨터학</span> 층에 있다.</li>
+      <li><b>층을 직접 잇는 관계는 드물었다.</b> 겹치는 층이 없는 두 개념을 바로 잇는 관계는 <span data-live="crossRelations">41</span>개뿐이다. 층 사이 길은 대부분 여러 층에 함께 든 공유 개념을 거친다. <span data-live="floors">9</span>개 층이 만드는 <span data-live="pairsTotal">36</span>쌍 가운데 <span data-live="pairsLinked">31</span>쌍이 이어져 있고, <span data-live="missingText">철학–경제학, 철학–회계학, 철학–뇌과학, 회계학–미술, 회계학–뇌과학의 5쌍은 아직 길이 없다.</span></li>
     </ul>
   </div>
   <div class="nums" id="nums">
@@ -134,9 +136,11 @@ a{color:var(--blue)}
     <div class="num vio"><b data-n="pairs">31/36</b><span>이어진 층 쌍</span></div>
   </div>
   <p class="nums-note" id="numsNote">숫자는 2026-12-13 기준입니다.</p>
-  <figure>
-    <img src="assets/coords/fig4.webp" width="1600" height="1911" loading="lazy" alt="학술표준분류 중분류 9개를 층으로 쌓고 공유 개념을 주황 세로선으로 이은 그림, 개념 사이 관계·층을 직접 잇는 관계·공유 개념·이어진 층 쌍의 수, 그리고 관점 8종의 개념 수 막대그래프">
-    <figcaption><b>그림 4.</b> 연구실 개념을 학술표준분류 중분류(층)·관점·통로로 다시 놓은 모습(2026-12-13 기준). 관점은 절차·방법과 데이터·측정에 크게 쏠려 있고, 기전·인과와 역사·맥락은 드물다.</figcaption>
+  <figure class="live" id="fig4">
+    <div class="viz" id="coordViz" role="img" aria-label="학술표준분류 중분류를 층으로 쌓고 공유 개념을 주황 세로선으로 이은 지식 좌표 대시보드">
+      <img src="assets/coords/fig4.webp" width="1600" height="1911" loading="lazy" alt="온톨로지로 본 지식 좌표(실시간 데이터를 읽지 못했을 때 보이는 정적 그림)">
+    </div>
+    <figcaption><b>그림 4.</b> 온톨로지로 본 지식 좌표 — <span id="fig4when">2026-12-13 기준 정적 그림</span>. 페이지를 열 때마다 온톨로지 피드를 읽어 새로 그린다. 해설 페이지의 지식 색인이 바뀌면 층·통로·수치·관점 막대가 함께 바뀐다.</figcaption>
   </figure>
   <p>관점 분포가 가장 뼈아팠다. 대부분의 개념을 '어떻게 하는가'와 '어떻게 재는가'로 설명해 왔고, '왜 그렇게 되는가'와 '언제 어디서 나왔는가'는 드물었다. 같은 시각만 되풀이하면 상한에 갇힌다고 말하면서, 정작 연구실 지도도 같은 시각으로 쌓여 있었던 셈이다.</p>
   <div class="cta">
@@ -145,7 +149,7 @@ a{color:var(--blue)}
   </div>
 
   <h2><span class="n">06</span>다음 통로</h2>
-  <p>지도가 생기니 할 일이 보인다. 아직 길이 없는 5쌍의 층 사이에 이어질 주제를 찾는다. 기전·인과와 역사·맥락의 시각으로 기존 개념을 다시 설명한다. 해설 페이지의 지식 색인에 관점을 직접 적어, 자동 태깅을 사람이 고친 값으로 바꿔 간다. 이름이나 정의가 비슷한 층 간 노드(통로 후보)는 하나씩 확인해 진짜 통로로 만든다.</p>
+  <p>지도가 생기니 할 일이 보인다. 아직 길이 없는 층 사이에 이어질 주제를 찾는다. 기전·인과와 역사·맥락의 시각으로 기존 개념을 다시 설명한다. 해설 페이지의 지식 색인에 관점을 직접 적어, 자동 태깅을 사람이 고친 값으로 바꿔 간다. 이름이나 정의가 비슷한 층 간 노드(통로 후보)는 하나씩 확인해 진짜 통로로 만든다.</p>
   <p>다만 지도에는 이미 아는 층만 있다. 아직 없는 층은 지도의 빈 곳에 있고, 그곳을 짚는 것은 결국 사람이다.</p>
   <p class="end">양을 세는 지식 노드 현황 옆에, 위치를 보는 지식 좌표를 둔다. 같은 층을 맴도는지, 층을 바꾸고 있는지를 함께 보기 위해서다.</p>
 
@@ -162,14 +166,106 @@ a{color:var(--blue)}
 <script>
 (function(){
   'use strict';
-  fetch('https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/layers.json',{cache:'no-store'})
-    .then(function(r){if(!r.ok)throw 0;return r.json();})
-    .then(function(d){
-      var s=d.stats||{};s.pairs=(s.pairsLinked!=null&&s.pairsTotal)?s.pairsLinked+'/'+s.pairsTotal:null;
-      document.querySelectorAll('#nums [data-n]').forEach(function(b){var v=s[b.dataset.n];if(typeof v==='number')b.textContent=v.toLocaleString('ko-KR');else if(typeof v==='string')b.textContent=v;});
-      if(d.updated)document.getElementById('numsNote').textContent='숫자는 온톨로지 피드에서 실시간으로 읽었습니다 (기준 '+String(d.updated).slice(0,10)+'). 그림 4는 2026-12-13 기준입니다.';
-    }).catch(function(){});
+  var URL='https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/layers.json';
+  var F="font-family=\"Noto Sans KR,IBM Plex Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif\"";
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function fmt(n){return Number(n).toLocaleString('ko-KR');}
+  function txt(x,y,t,size,w,fill,anchor){return '<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" '+F+' font-size="'+size+'" font-weight="'+(w||400)+'" fill="'+(fill||'#16212b')+'" text-anchor="'+(anchor||'middle')+'">'+esc(t)+'</text>';}
+  function hexA(h,a){var n=parseInt(h.slice(1),16);return 'rgba('+(n>>16&255)+','+(n>>8&255)+','+(n&255)+','+a+')';}
+  // 재현 가능한 의사난수(같은 데이터면 같은 그림)
+  function rng(seed){return function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};}
+
+  function stats(d){
+    var N=d.nodes,F=d.fields,s=d.stats,pairs={},i,j;
+    d.edges.forEach(function(e){N[e[0]][3].forEach(function(a){N[e[1]][3].forEach(function(b){if(a!==b)pairs[Math.min(a,b)+','+Math.max(a,b)]=1;});});});
+    var missing=[];
+    for(i=0;i<F.length;i++)for(j=i+1;j<F.length;j++)if(!pairs[i+','+j])missing.push(F[i].name+'–'+F[j].name);
+    var top=0,ti=0;d.floors.forEach(function(fl,k){if(fl.pts.length>top){top=fl.pts.length;ti=k;}});
+    return {concepts:s.concepts,relations:s.relations,crossRelations:s.crossRelations,junction:s.junction,
+      pairsLinked:s.pairsLinked,pairsTotal:s.pairsTotal,rankHint:s.rankHint,floors:F.length,
+      topShare:Math.round(100*top/s.concepts)+'%',topFloor:F[ti].name,missing:missing,
+      conceptsRound:fmt(Math.floor(s.concepts/100)*100)};
+  }
+
+  function draw(d,st){
+    var W=1080,H=1290,o=[],Fs=d.fields,n=Fs.length,P=d.persp;
+    o.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+' '+H+'">');
+    o.push('<rect width="'+W+'" height="'+H+'" fill="#fff"/>');
+    o.push(txt(540,62,'온톨로지로 본 지식 좌표',36,800));
+    o.push(txt(540,100,'연구실 개념 '+fmt(st.concepts)+'개를 학술표준분류 중분류(층) · 관점 · 통로로 다시 놓은 모습',19,400,'#55606a'));
+    var gap=Math.min(76,640/Math.max(1,n-1)),L=245,FW=330,SX=120,SY=56,base=170+gap*(n-1)+SY+10;
+    function XY(fi,u,v){return [L+u*FW+v*SX, base-fi*gap-v*SY];}
+    var R=rng(7),pos={};
+    d.floors.forEach(function(fl,fi){fl.pts.forEach(function(p){(pos[p[0]]=pos[p[0]]||{})[fi]=[p[1],p[2]];});});
+    // 층 면
+    for(var fi=0;fi<n;fi++){
+      var c=[XY(fi,0,0),XY(fi,1,0),XY(fi,1,1),XY(fi,0,1)],col=Fs[fi].color;
+      o.push('<polygon points="'+c.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1);}).join(' ')+'" fill="'+hexA(col,0.09)+'" stroke="'+col+'" stroke-width="1.4"/>');
+    }
+    // 통로: 여러 층에 함께 든 개념(아래층 위치에서 수직선), 최대 110개
+    var shared=[];Object.keys(pos).forEach(function(k){var fl=Object.keys(pos[k]).map(Number).sort(function(a,b){return a-b;});if(fl.length>1)shared.push([+k,fl]);});
+    var step=Math.max(1,Math.ceil(shared.length/110));
+    for(var si=0;si<shared.length;si+=step){
+      var nd=shared[si],fl=nd[1],q=pos[nd[0]][fl[0]],a=XY(fl[0],q[0],q[1]),b=XY(fl[fl.length-1],q[0],q[1]);
+      o.push('<line x1="'+a[0].toFixed(1)+'" y1="'+a[1].toFixed(1)+'" x2="'+b[0].toFixed(1)+'" y2="'+b[1].toFixed(1)+'" stroke="#f0a020" stroke-opacity="0.45" stroke-width="'+(0.8+fl.length*0.35).toFixed(1)+'" stroke-linecap="round"/>');
+    }
+    // 점: 층마다 실제 배치 좌표에서 표본
+    d.floors.forEach(function(flr,fi){
+      var pts=flr.pts,k=Math.max(6,Math.round(pts.length/40)),stp=Math.max(1,Math.floor(pts.length/k));
+      for(var t=0;t<pts.length;t+=stp){var p=pts[t],q=XY(fi,p[1],p[2]);o.push('<circle cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="2.3" fill="'+Fs[fi].color+'" opacity="0.8"/>');}
+      var a=XY(fi,0,0);
+      o.push(txt(a[0]-12,a[1]+5,(Fs[fi].code?Fs[fi].code+' ':'')+Fs[fi].name,15,700,Fs[fi].color,'end'));
+      o.push(txt(a[0]-12,a[1]+23,'개념 '+fmt(pts.length),12,400,'#55606a','end'));
+    });
+    var zx=L+FW+SX+26,zt=base-(n-1)*gap-SY-10;
+    o.push('<line x1="'+zx+'" y1="'+(base-20)+'" x2="'+zx+'" y2="'+(zt+8)+'" stroke="#f0a020" stroke-width="3"/><polygon points="'+zx+','+zt+' '+(zx-6)+','+(zt+12)+' '+(zx+6)+','+(zt+12)+'" fill="#f0a020"/>');
+    o.push(txt(zx+10,zt-6,'주제 (층)',14,700,'#a8620a','start'));
+    var ax=XY(0,0,0);
+    o.push('<line x1="'+(ax[0]+30)+'" y1="'+(base+40)+'" x2="'+(ax[0]+142)+'" y2="'+(base+40)+'" stroke="#1f7a73" stroke-width="2.4"/><polygon points="'+(ax[0]+150)+','+(base+40)+' '+(ax[0]+138)+','+(base+34)+' '+(ax[0]+138)+','+(base+46)+'" fill="#1f7a73"/>');
+    o.push(txt(ax[0]+160,base+46,'관점 (같은 층을 넓힘)',14,600,'#1f7a73','start'));
+    // KPI 카드
+    function card(y,big,lab,sub,col){
+      o.push('<rect x="790" y="'+y+'" width="215" height="92" rx="14" fill="#fff" stroke="#1f2224" stroke-width="2"/>');
+      o.push(txt(897,y+40,big,30,800,col));o.push(txt(897,y+64,lab,14,700));o.push(txt(897,y+82,sub,12,400,'#55606a'));
+    }
+    card(170,fmt(st.relations),'개념 사이 관계','해설마다 적은 관계','#16212b');
+    card(282,fmt(st.crossRelations),'층을 직접 잇는 관계','겹치는 층이 없는 두 개념 사이','#c23b3b');
+    card(394,fmt(st.junction),'공유 개념 = 통로','여러 층에 함께 든 개념','#a8620a');
+    card(506,st.pairsLinked+'/'+st.pairsTotal,'이어진 층 쌍','관계로 닿는 층의 짝','#5b3fd6');
+    // 관점 막대
+    var top=Math.max(base+70,930);
+    o.push('<line x1="70" y1="'+top+'" x2="1010" y2="'+top+'" stroke="#dde1e7" stroke-width="1.2"/>');
+    o.push(txt(540,top+44,'개념을 어떤 관점으로 설명했나 (자동 태깅)',22,800));
+    var mx=Math.max.apply(null,P.map(function(p){return p.n;}))||1,bx0=300,bw=560;
+    P.forEach(function(p,i){
+      var y=top+76+i*32,w=Math.max(4,bw*p.n/mx);
+      o.push(txt(bx0-14,y+5,p.ko,15,600,'#16212b','end'));
+      o.push('<rect x="'+bx0+'" y="'+(y-10)+'" width="'+bw+'" height="18" rx="9" fill="#f1f3f6"/>');
+      o.push('<rect x="'+bx0+'" y="'+(y-10)+'" width="'+w.toFixed(1)+'" height="18" rx="9" fill="'+p.color+'"/>');
+      o.push(txt(bx0+w+10,y+5,fmt(p.n),14,700,p.color,'start'));
+    });
+    var by=top+76+P.length*32+24;
+    o.push(txt(540,by,'개념의 '+st.topShare+'가 '+st.topFloor+' 층에 있다. 층을 직접 잇는 관계는 '+fmt(st.crossRelations)+'개, 이어진 층 쌍은 '+st.pairsLinked+'/'+st.pairsTotal+'.',17,700));
+    H=by+26;
+    o[0]='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+' '+H+'">';o[1]='<rect width="'+W+'" height="'+H+'" fill="#fff"/>';
+    o.push('</svg>');
+    return o.join('');
+  }
+
+  fetch(URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    var st=stats(d),when=String(d.updated||'').slice(0,10);
+    var v=document.getElementById('coordViz');if(v)v.innerHTML=draw(d,st);
+    var w=document.getElementById('fig4when');if(w)w.innerHTML='<span class="dot"></span>실시간 · 온톨로지 기준 '+esc(when);
+    var map={concepts:fmt(st.concepts),crossRelations:fmt(st.crossRelations),junction:fmt(st.junction),pairs:st.pairsLinked+'/'+st.pairsTotal};
+    document.querySelectorAll('#nums [data-n]').forEach(function(b){if(map[b.dataset.n]!=null)b.textContent=map[b.dataset.n];});
+    var live={conceptsRound:st.conceptsRound,rankHint:fmt(st.rankHint),topShare:st.topShare,topFloor:st.topFloor,crossRelations:fmt(st.crossRelations),
+      floors:st.floors,pairsTotal:st.pairsTotal,pairsLinked:st.pairsLinked,
+      missingText:st.missing.length?st.missing.join(', ')+'의 '+st.missing.length+'쌍은 아직 길이 없다.':'모든 층 쌍이 이어져 있다.'};
+    document.querySelectorAll('[data-live]').forEach(function(e){if(live[e.dataset.live]!=null)e.textContent=live[e.dataset.live];});
+    var nn=document.getElementById('numsNote');if(nn)nn.textContent='숫자와 그림 4는 온톨로지 피드에서 실시간으로 읽었습니다 (기준 '+when+').';
+  }).catch(function(){});
 })();
+
 </script>
 </body>
 </html>
