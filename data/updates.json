@@ -29,7 +29,7 @@
    "kind": "update",
    "title": "캐릭터 표정 라이브러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
-   "size": 31711574
+   "size": 34753638
   },
   {
    "date": "2026-12-14",
@@ -38,6 +38,22 @@
    "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
    "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
    "size": 9423301
+  },
+  {
+   "date": "2026-12-14",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 544374
+  },
+  {
+   "date": "2026-12-14",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 7751
   },
   {
    "date": "2026-12-13",
@@ -5974,12 +5990,12 @@
    "size": 30134420
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-13T08:10:06Z",
-   "size": 10908605
+   "pushed_at": "2026-12-13T18:11:37Z",
+   "size": 10916356
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-13T13:01:14Z",
-   "size": 48781378
+   "pushed_at": "2026-12-13T18:02:43Z",
+   "size": 49325752
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6206,8 +6222,8 @@
    "size": 26523425
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-12-13T17:30:06Z",
-   "size": 521336072
+   "pushed_at": "2026-12-13T17:53:19Z",
+   "size": 524378136
   },
   "generative-ai-prompt-strategy": {
    "pushed_at": "2026-12-10T17:40:14Z",

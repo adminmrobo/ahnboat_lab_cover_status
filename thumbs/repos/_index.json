@@ -34,11 +34,11 @@
  },
  "ahnboat_lab_explainer": {
   "src": null,
-  "pushed_at": "2026-12-13T17:30:09Z"
+  "pushed_at": "2026-12-13T17:53:28Z"
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-13T08:10:06Z"
+  "pushed_at": "2026-12-13T18:11:37Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-13T13:01:14Z",
+  "pushed_at": "2026-12-13T18:02:43Z",
   "made": "2026-12-14"
  },
  "ahnboat_server_room_guards": {
@@ -385,7 +385,7 @@
  },
  "drawing_lab_13": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-13T13:49:56Z",
+  "pushed_at": "2026-12-13T17:54:49Z",
   "made": "2026-12-14"
  },
  "drawing_lab_14": {
@@ -453,7 +453,7 @@
  },
  "fruitfly-lab-expressions": {
   "src": "name:images/scenes/optimization_first_step/fs_cover_01.webp",
-  "pushed_at": "2026-12-13T17:30:06Z",
+  "pushed_at": "2026-12-13T17:53:19Z",
   "made": "2026-12-14"
  },
  "functional_analysis_lab": {
@@ -812,8 +812,8 @@
  },
  "motion_ai_series_lab": {
   "src": "name:ai_series_02/assets/img/og_6-1.png",
-  "pushed_at": "2026-12-13T07:26:15Z",
-  "made": "2026-12-13"
+  "pushed_at": "2026-12-13T17:51:38Z",
+  "made": "2026-12-14"
  },
  "moving_factory_dashboard": {
   "src": "manifest:img/cover.jpg",
