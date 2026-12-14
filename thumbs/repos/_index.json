@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-13T05:45:34Z",
-  "made": "2026-12-13"
+  "pushed_at": "2026-12-14T05:45:18Z",
+  "made": "2026-12-14"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -34,7 +34,7 @@
  },
  "ahnboat_lab_explainer": {
   "src": null,
-  "pushed_at": "2026-12-13T17:53:28Z"
+  "pushed_at": "2026-12-14T05:05:48Z"
  },
  "ahnboat_lab_gallery": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-13T18:02:43Z",
+  "pushed_at": "2026-12-13T22:38:43Z",
   "made": "2026-12-14"
  },
  "ahnboat_server_room_guards": {
@@ -227,8 +227,8 @@
  },
  "covariant_chase_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-03T16:58:11Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-14T05:13:42Z",
+  "made": "2026-12-14"
  },
  "curved_space_lab": {
   "src": "name:img/cover_01.webp",
@@ -385,7 +385,7 @@
  },
  "drawing_lab_13": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-13T17:54:49Z",
+  "pushed_at": "2026-12-14T05:16:08Z",
   "made": "2026-12-14"
  },
  "drawing_lab_14": {
@@ -811,8 +811,8 @@
   "made": "2026-12-04"
  },
  "motion_ai_series_lab": {
-  "src": "name:ai_series_02/assets/img/og_6-1.png",
-  "pushed_at": "2026-12-13T17:51:38Z",
+  "src": "name:ai_series_02/assets/img/cover_series.webp",
+  "pushed_at": "2026-12-14T04:56:49Z",
   "made": "2026-12-14"
  },
  "moving_factory_dashboard": {

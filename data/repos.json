@@ -2215,7 +2215,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T05:45:34Z",
+  "pushed_at": "2026-12-14T05:45:18Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2326,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30134420
+  "size_bytes": 30137393
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2389,7 +2389,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_explainer",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_explainer/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T17:53:28Z",
+  "pushed_at": "2026-12-14T05:05:48Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2500,7 +2500,7 @@
    "pages_checked": 0
   },
   "has_pages": true,
-  "size_bytes": 38873570
+  "size_bytes": 38874499
  },
  {
   "repo": "ahnboat_lab_gallery",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T18:02:43Z",
+  "pushed_at": "2026-12-13T22:38:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -12671,7 +12671,7 @@
   "repo_url": "https://github.com/adminmrobo/covariant_chase_lab",
   "pages_url": "https://adminmrobo.github.io/covariant_chase_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:11Z",
+  "pushed_at": "2026-12-14T05:13:42Z",
   "has_manifest": true,
   "covers": [
    {
@@ -21490,7 +21490,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_13",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_13/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T17:54:49Z",
+  "pushed_at": "2026-12-14T05:16:08Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -21583,7 +21583,7 @@
    "pages_checked": 13
   },
   "has_pages": false,
-  "size_bytes": 47840587
+  "size_bytes": 48094399
  },
  {
   "repo": "drawing_lab_14",
@@ -40882,16 +40882,31 @@
   "repo_url": "https://github.com/adminmrobo/motion_ai_series_lab",
   "pages_url": "https://adminmrobo.github.io/motion_ai_series_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T17:51:38Z",
+  "pushed_at": "2026-12-14T04:56:49Z",
   "has_manifest": false,
   "covers": [
    {
-    "path": "ai_series_02/assets/img/og_6-1.png",
+    "path": "ai_series_02/assets/img/cover_series.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ai_series_02/assets/img/og_6-1.jpg",
     "role": "og",
     "estimated": true
    },
    {
-    "path": "ai_series_02/assets/img/og_6-2.png",
+    "path": "ai_series_02/assets/img/og_6-2.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ai_series_02/assets/img/og_6-3.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ai_series_02/assets/img/og_series.jpg",
     "role": "og",
     "estimated": true
    }
@@ -40905,9 +40920,9 @@
   "site_title": "생성형 AI 시리즈 연구실 | M-Robo",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 8,
-   "pages_total": 10,
-   "pages_checked": 10,
+   "pages_with_kg": 9,
+   "pages_total": 11,
+   "pages_checked": 11,
    "kg_links": [
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/5-1_cctv_litter.html#kg",
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/5-2_recognize_to_generate.html#kg",
@@ -40916,7 +40931,8 @@
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/5-5_prompt_to_dance.html#kg",
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/index.html#kg",
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-1_motion_library.html#kg",
-    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-2_pixel_characters.html#kg"
+    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-2_pixel_characters.html#kg",
+    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-3_inbetween.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/5-1_cctv_litter.html#export",
@@ -40926,7 +40942,8 @@
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/5-5_prompt_to_dance.html#export",
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/index.html#export",
     "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-1_motion_library.html#export",
-    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-2_pixel_characters.html#export"
+    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-2_pixel_characters.html#export",
+    "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-3_inbetween.html#export"
    ],
    "files": [],
    "by_lang": {
@@ -40951,7 +40968,7 @@
      "kg": 5
     },
     "zh": {
-     "checked": 5,
+     "checked": 4,
      "kg": 0
     }
    }
@@ -40968,7 +40985,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 10,
+    "ko": 11,
     "en": 6,
     "zh": 6,
     "ja": 6,
@@ -41018,7 +41035,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 10,
+    "ko": 11,
     "en": 6,
     "zh": 6,
     "ja": 6,
@@ -41035,13 +41052,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 3
+     "pages": 4
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 8
+     "pages": 9
     },
     {
      "name": "px-fix",
@@ -41049,18 +41066,18 @@
      "versions": [
       "1"
      ],
-     "pages": 9
+     "pages": 10
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 8,
-   "px_fix": 9,
-   "pages_checked": 10
+   "retrofit": 9,
+   "px_fix": 10,
+   "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 67017782
+  "size_bytes": 69454986
  },
  {
   "repo": "moving_factory_dashboard",
