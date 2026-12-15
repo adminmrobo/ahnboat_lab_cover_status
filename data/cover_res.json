@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 11:57 KST",
+ "updated": "2026-12-15 23:36 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 154,
+  "ok": 155,
   "none": 53,
   "warn": 21,
-  "low": 14
+  "low": 15
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-14T05:45:18Z",
+   "pushed_at": "2026-12-15T05:46:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-14T08:47:58Z",
+   "pushed_at": "2026-12-15T03:09:50Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-14T08:40:44Z",
+   "pushed_at": "2026-12-15T03:01:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -849,6 +849,26 @@
    "w": 1600,
    "h": 900,
    "pushed_at": "2026-12-13T07:06:07Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "drawing_lab_16": {
+   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
+   "path": "assets/refs/pixel_style_ref_prev_cover.png",
+   "w": 768,
+   "h": 432,
+   "pushed_at": "2026-12-15T14:11:11Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "low"
+  },
+  "drawing_lab_17": {
+   "src": "name:assets/og/og_01.jpg",
+   "path": "assets/og/og_01.jpg",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-15T13:35:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

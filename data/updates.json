@@ -9,11 +9,35 @@
  "log": [
   {
    "date": "2026-12-15",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 4381
+  },
+  {
+   "date": "2026-12-15",
    "repo": "fruitfly-lab-expressions",
    "kind": "update",
    "title": "캐릭터 표정 라이브러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
    "size": 666
+  },
+  {
+   "date": "2026-12-15",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 0
+  },
+  {
+   "date": "2026-12-15",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 0
   },
   {
    "date": "2026-12-14",
@@ -6010,15 +6034,15 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-14T05:45:18Z",
-   "size": 30137393
+   "pushed_at": "2026-12-15T05:46:12Z",
+   "size": 30141774
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-14T08:47:58Z",
+   "pushed_at": "2026-12-15T03:09:50Z",
    "size": 10916577
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-14T08:40:44Z",
+   "pushed_at": "2026-12-15T03:01:57Z",
    "size": 49325687
   },
   "ahnboat_server_room_guards": {

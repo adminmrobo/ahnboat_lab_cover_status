@@ -2215,7 +2215,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-14T05:45:18Z",
+  "pushed_at": "2026-12-15T05:46:12Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2326,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30137393
+  "size_bytes": 30141774
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-14T08:47:58Z",
+  "pushed_at": "2026-12-15T03:09:50Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-14T08:40:44Z",
+  "pushed_at": "2026-12-15T03:01:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -21768,6 +21768,234 @@
   },
   "has_pages": true,
   "size_bytes": 228196652
+ },
+ {
+  "repo": "drawing_lab_16",
+  "series_ko": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+  "title_ko": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_16/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-15T14:11:11Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/refs/pixel_style_ref_prev_cover.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_01.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_02.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_03.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_04.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_05.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_index.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_16.jpg",
+  "site_desc": "같은 공을 픽셀·셀 애니·실사에 가까운 애니로 그려 빛·윤곽·질감의 차이를 실험하고, 셀에서 디지털 채색과 생성 AI까지의 흐름, 사진으로 넘어가지 않는 실사풍 애니 프롬프트(화풍·배경·빛·질감 낱말과 사진 막기 줄)까지.",
+  "status": "ok",
+  "checked_at": "2026-12-15",
+  "site_title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 7,
+   "pages_total": 7,
+   "pages_checked": 7,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_16/01_history.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/02_light.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/06_gallery.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_16/01_history.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/02_light.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/06_gallery.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 7
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_16/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 7
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 7
+    }
+   ],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 7,
+   "pages_checked": 7
+  },
+  "has_pages": false,
+  "size_bytes": 6659129
+ },
+ {
+  "repo": "drawing_lab_17",
+  "series_ko": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+  "title_ko": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_17",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_17/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-15T13:35:25Z",
+  "has_manifest": true,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_17.jpg",
+  "site_desc": "기쁨·놀람·분노·슬픔·싫음·두려움 여섯 계열 26가지 기본 표정을 다섯 배우가 연기하고, 주판봇과 초파리가 감정을 지도하고, X1·X2·X3이 얼굴 위·얼굴 아래와 기호·몸과 각도를 돕습니다. 얼굴 밖 연기와 제미나이 감정 지시문 여섯 줄, 작법서 79쪽 컨버팅까지.",
+  "status": "ok",
+  "checked_at": "2026-12-15",
+  "site_title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 11,
+   "pages_total": 12,
+   "pages_checked": 12,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_17/01_joy.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/02_surprise.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/03_anger.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/04_sad.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/05_dislike.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/06_fear.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/07_body_angle.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/08_gemini_sheet.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/09_failure_lab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_17/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_17/01_joy.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/02_surprise.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/03_anger.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/04_sad.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/05_dislike.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/06_fear.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/07_body_angle.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/08_gemini_sheet.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/09_failure_lab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_17/practice/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 12
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_17/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 12
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 12
+    }
+   ],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 12,
+   "pages_checked": 12
+  },
+  "has_pages": false,
+  "size_bytes": 8972051
  },
  {
   "repo": "drawing_lab_fun",
