@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 12:03 KST",
+ "updated": "2026-12-16 18:13 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,7 +7,7 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 155,
+  "ok": 156,
   "none": 53,
   "warn": 21,
   "low": 15
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-15T05:46:12Z",
+   "pushed_at": "2026-12-16T05:45:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-15T14:48:48Z",
+   "pushed_at": "2026-12-16T03:15:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -858,7 +858,7 @@
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-12-16T00:40:08Z",
+   "pushed_at": "2026-12-16T08:39:01Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -868,7 +868,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-15T15:14:03Z",
+   "pushed_at": "2026-12-16T07:08:56Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -988,7 +988,17 @@
    "path": "images/scenes/optimization_first_step/fs_cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-14T17:26:01Z",
+   "pushed_at": "2026-12-16T08:18:47Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "fruitfly-lab-expressions-for-lacal-LLM": {
+   "src": "file:images/doctor/L0299.webp",
+   "path": "images/doctor/L0299.webp",
+   "w": 1200,
+   "h": 678,
+   "pushed_at": "2026-12-16T08:40:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2204,11 +2214,11 @@
    "grade": "ok"
   },
   "statistics_note": {
-   "src": "name:ch01/assets/og_ch01_1.png",
-   "path": "ch01/assets/og_ch01_1.png",
-   "w": 1200,
-   "h": 630,
-   "pushed_at": "2026-12-10T17:38:31Z",
+   "src": "name:ch01/assets/cover_1-1_sample_statistic.webp",
+   "path": "ch01/assets/cover_1-1_sample_statistic.webp",
+   "w": 1600,
+   "h": 500,
+   "pushed_at": "2026-12-16T08:42:06Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

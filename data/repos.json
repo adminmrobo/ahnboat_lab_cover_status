@@ -2215,7 +2215,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-15T05:46:12Z",
+  "pushed_at": "2026-12-16T05:45:24Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2326,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30141774
+  "size_bytes": 30146471
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-15T14:48:48Z",
+  "pushed_at": "2026-12-16T03:15:16Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 10918541
+  "size_bytes": 10925789
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -21776,7 +21776,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_16/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T00:40:08Z",
+  "pushed_at": "2026-12-16T08:39:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -21895,7 +21895,7 @@
    "pages_checked": 7
   },
   "has_pages": false,
-  "size_bytes": 15757384
+  "size_bytes": 21711910
  },
  {
   "repo": "drawing_lab_17",
@@ -21904,7 +21904,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_17",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_17/",
   "default_branch": "main",
-  "pushed_at": "2026-12-15T15:14:03Z",
+  "pushed_at": "2026-12-16T07:08:56Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -21995,7 +21995,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 32344240
+  "size_bytes": 32344907
  },
  {
   "repo": "drawing_lab_fun",
@@ -24666,7 +24666,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
   "default_branch": "main",
-  "pushed_at": "2026-12-14T17:26:01Z",
+  "pushed_at": "2026-12-16T08:18:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24709,9 +24709,9 @@
   "site_title": "초파리 연구실 · 캐릭터 표정 라이브러리",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 7,
-   "pages_total": 12,
-   "pages_checked": 12,
+   "pages_with_kg": 8,
+   "pages_total": 13,
+   "pages_checked": 13,
    "kg_links": [
     "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/factory.html#kg",
@@ -24719,7 +24719,8 @@
     "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#kg",
-    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#kg"
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#kg",
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html#export",
@@ -24728,7 +24729,8 @@
     "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#export",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html#export",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/scenes.html#export",
-    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#export"
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#export",
+    "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#export"
    ],
    "files": [],
    "by_lang": {
@@ -24745,8 +24747,8 @@
      "kg": 3
     },
     "uz": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     },
     "vi": {
      "checked": 2,
@@ -24770,13 +24772,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 12,
-    "en": 10,
-    "zh": 10,
-    "ja": 10,
-    "uz": 10,
-    "ru": 10,
-    "vi": 10
+    "ko": 13,
+    "en": 11,
+    "zh": 11,
+    "ja": 11,
+    "uz": 11,
+    "ru": 11,
+    "vi": 11
    },
    "partial": [
     "en",
@@ -24828,13 +24830,13 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 12,
-    "en": 10,
-    "zh": 10,
-    "ja": 10,
-    "uz": 10,
-    "ru": 10,
-    "vi": 10
+    "ko": 13,
+    "en": 11,
+    "zh": 11,
+    "ja": 11,
+    "uz": 11,
+    "ru": 11,
+    "vi": 11
    }
   },
   "skills": {
@@ -24843,7 +24845,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 7
+     "pages": 8
     },
     {
      "name": "px-fix",
@@ -24851,18 +24853,85 @@
      "versions": [
       "1"
      ],
-     "pages": 9
+     "pages": 10
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
-   "retrofit": 7,
-   "px_fix": 9,
-   "pages_checked": 12
+   "retrofit": 8,
+   "px_fix": 10,
+   "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 524378802
+  "size_bytes": 575033723
+ },
+ {
+  "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+  "series_ko": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+  "title_ko": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+  "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM",
+  "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-16T08:40:20Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/fruitfly-lab-expressions-for-lacal-LLM.jpg",
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-16",
+  "site_title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 117953803
  },
  {
   "repo": "functional_analysis_lab",
@@ -53598,11 +53667,191 @@
   "repo_url": "https://github.com/adminmrobo/statistics_note",
   "pages_url": "https://adminmrobo.github.io/statistics_note/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:38:31Z",
+  "pushed_at": "2026-12-16T08:42:06Z",
   "has_manifest": false,
   "covers": [
    {
+    "path": "ch01/assets/cover_1-1_sample_statistic.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/cover_1-2_data_distribution.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/cover_1-3_correlation_causation.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/cover_1-4_data_visualization.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/cover_ch01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/cover_2-1_probability_basics.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/cover_2-2_bayes_theorem.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/cover_2-3_random_variable_covariance.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/cover_ch02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch03/assets/cover_1-1_discrete_distributions.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch03/assets/cover_1-2_pmf_pdf.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch03/assets/cover_ch03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-10_mock_exam.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-1a_point_interval.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-1b_ci_practice.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-2_normal_distribution.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-3_t_chi_f.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-4_sampling_distribution.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-5_degrees_of_freedom.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-6_ci_code_review.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-7_beer_yeast_t.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-8_medical_data.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_2-9_ci_synthesis.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch04/assets/cover_ch04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-1_hypothesis_testing.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-2_cockroach_mean.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-3_test_exercises.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-4_two_sample_tests.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-5_anova.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_3-6_mock_exam.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch05/assets/cover_ch05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/og_ch01.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
     "path": "ch01/assets/og_ch01_1.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/og_ch01_2.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/og_ch01_3.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/og_ch01_4.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/og_ch02.png",
     "role": "og",
     "estimated": true
    },
@@ -53633,6 +53882,11 @@
    },
    {
     "path": "ch03/assets/og_1_2.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch03/assets/og_ch03.png",
     "role": "og",
     "estimated": true
    },
@@ -53692,6 +53946,11 @@
     "estimated": true
    },
    {
+    "path": "ch04/assets/og_ch04.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
     "path": "ch05/assets/og_3_1.png",
     "role": "og",
     "estimated": true
@@ -53722,7 +53981,37 @@
     "estimated": true
    },
    {
+    "path": "ch05/assets/og_ch05.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/thumb_ch01.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
     "path": "ch01/assets/thumb_ch01_1.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/thumb_ch01_2.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/thumb_ch01_3.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "ch01/assets/thumb_ch01_4.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
+    "path": "ch02/assets/thumb_ch02.png",
     "role": "thumb",
     "estimated": true
    },
@@ -53757,6 +54046,11 @@
     "estimated": true
    },
    {
+    "path": "ch03/assets/thumb_ch03.png",
+    "role": "thumb",
+    "estimated": true
+   },
+   {
     "path": "ch04/assets/thumb_2_10.png",
     "role": "thumb",
     "estimated": true
@@ -53775,71 +54069,6 @@
     "path": "ch04/assets/thumb_2_2.png",
     "role": "thumb",
     "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_3.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_4.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_5.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_6.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_7.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_8.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_9.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_1.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_2.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_3.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_4.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_5.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch05/assets/thumb_3_6.png",
-    "role": "thumb",
-    "estimated": true
    }
   ],
   "redraw_count": 0,
@@ -53851,11 +54080,14 @@
   "site_title": "우연의 과학통계학",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 28,
-   "pages_total": 29,
-   "pages_checked": 29,
+   "pages_with_kg": 31,
+   "pages_total": 32,
+   "pages_checked": 32,
    "kg_links": [
-    "https://adminmrobo.github.io/statistics_note/ch01/1-1_what_is_statistics.html#kg",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-1_sample_statistic.html#kg",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-2_data_distribution.html#kg",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-3_correlation_causation.html#kg",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-4_data_visualization.html#kg",
     "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#kg",
     "https://adminmrobo.github.io/statistics_note/ch02/2-2_bayes_theorem.html#kg",
     "https://adminmrobo.github.io/statistics_note/ch02/2-3_random_variable_covariance.html#kg",
@@ -53885,7 +54117,10 @@
     "https://adminmrobo.github.io/statistics_note/index.html#kg"
    ],
    "export_links": [
-    "https://adminmrobo.github.io/statistics_note/ch01/1-1_what_is_statistics.html#export",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-1_sample_statistic.html#export",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-2_data_distribution.html#export",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-3_correlation_causation.html#export",
+    "https://adminmrobo.github.io/statistics_note/ch01/1-4_data_visualization.html#export",
     "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#export",
     "https://adminmrobo.github.io/statistics_note/ch02/2-2_bayes_theorem.html#export",
     "https://adminmrobo.github.io/statistics_note/ch02/2-3_random_variable_covariance.html#export",
@@ -53959,7 +54194,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 29,
+    "ko": 32,
     "en": 29,
     "zh": 29,
     "ja": 29,
@@ -53967,8 +54202,15 @@
     "ru": 29,
     "vi": 29
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -54008,9 +54250,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 29,
+    "ko": 32,
     "en": 29,
     "zh": 29,
     "ja": 29,
@@ -54033,10 +54275,10 @@
    "explicit": false,
    "retrofit": 7,
    "px_fix": 0,
-   "pages_checked": 29
+   "pages_checked": 32
   },
   "has_pages": true,
-  "size_bytes": 78356071
+  "size_bytes": 81895532
  },
  {
   "repo": "statistics_note_ch04_02",
