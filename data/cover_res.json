@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 23:36 KST",
+ "updated": "2026-12-16 12:03 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-15T03:09:50Z",
+   "pushed_at": "2026-12-15T14:48:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -258,7 +258,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-12T11:52:51Z",
+   "pushed_at": "2026-12-15T16:03:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -858,17 +858,17 @@
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-12-15T14:11:11Z",
+   "pushed_at": "2026-12-16T00:40:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
   },
   "drawing_lab_17": {
-   "src": "name:assets/og/og_01.jpg",
-   "path": "assets/og/og_01.jpg",
-   "w": 1200,
-   "h": 630,
-   "pushed_at": "2026-12-15T13:35:25Z",
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-15T15:14:03Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1008,7 +1008,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-14T09:10:49Z",
+   "pushed_at": "2026-12-15T15:18:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"

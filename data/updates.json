@@ -17,19 +17,19 @@
   },
   {
    "date": "2026-12-15",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 1964
+  },
+  {
+   "date": "2026-12-15",
    "repo": "fruitfly-lab-expressions",
    "kind": "update",
    "title": "캐릭터 표정 라이브러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
    "size": 666
-  },
-  {
-   "date": "2026-12-15",
-   "repo": "ahnboat_lab_gallery",
-   "kind": "update",
-   "title": "Ahn-boat Lab 식구 갤러리",
-   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 0
   },
   {
    "date": "2026-12-15",
@@ -6038,8 +6038,8 @@
    "size": 30141774
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-15T03:09:50Z",
-   "size": 10916577
+   "pushed_at": "2026-12-15T14:48:48Z",
+   "size": 10918541
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-15T03:01:57Z",

@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-15T03:09:50Z"
+  "pushed_at": "2026-12-15T14:48:48Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -111,8 +111,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-12T11:52:51Z",
-  "made": "2026-12-13"
+  "pushed_at": "2026-12-15T16:03:09Z",
+  "made": "2026-12-16"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -400,13 +400,13 @@
  },
  "drawing_lab_16": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-15T14:11:11Z",
-  "made": "2026-12-15"
+  "pushed_at": "2026-12-16T00:40:08Z",
+  "made": "2026-12-16"
  },
  "drawing_lab_17": {
-  "src": "name:assets/og/og_01.jpg",
-  "pushed_at": "2026-12-15T13:35:25Z",
-  "made": "2026-12-15"
+  "src": "name:assets/img/cover_01.webp",
+  "pushed_at": "2026-12-15T15:14:03Z",
+  "made": "2026-12-16"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -473,7 +473,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-14T09:10:49Z"
+  "pushed_at": "2026-12-15T15:18:19Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
