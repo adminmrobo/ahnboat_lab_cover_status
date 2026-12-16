@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:13 KST",
+ "updated": "2026-12-17 03:02 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 156,
+  "ok": 158,
   "none": 53,
-  "warn": 21,
-  "low": 15
+  "warn": 22,
+  "low": 14
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -88,7 +88,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-14T17:25:59Z",
+   "pushed_at": "2026-12-16T15:40:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-16T03:15:16Z",
+   "pushed_at": "2026-12-16T16:04:52Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-15T03:01:57Z",
+   "pushed_at": "2026-12-16T09:23:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -258,7 +258,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-15T16:03:09Z",
+   "pushed_at": "2026-12-16T09:52:01Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -292,6 +292,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "ai_series_03": {
+   "src": "name:assets/img/cover_series.webp",
+   "path": "assets/img/cover_series.webp",
+   "w": 1100,
+   "h": 880,
+   "pushed_at": "2026-12-16T16:45:07Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "warn"
   },
   "ai_text_read_ability": {
    "src": "og:og_07.jpg",
@@ -854,14 +864,14 @@
    "grade": "ok"
   },
   "drawing_lab_16": {
-   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-   "path": "assets/refs/pixel_style_ref_prev_cover.png",
-   "w": 768,
-   "h": 432,
-   "pushed_at": "2026-12-16T08:39:01Z",
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-16T15:57:32Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "low"
+   "grade": "ok"
   },
   "drawing_lab_17": {
    "src": "name:assets/img/cover_01.webp",
@@ -889,6 +899,16 @@
    "w": 1600,
    "h": 900,
    "pushed_at": "2026-12-10T17:40:09Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "drawing_lab_local_qwen21": {
+   "src": "file:assets/img/qwen21_test/cmp_lab_two.webp",
+   "path": "assets/img/qwen21_test/cmp_lab_two.webp",
+   "w": 1200,
+   "h": 686,
+   "pushed_at": "2026-12-16T17:25:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -994,11 +1014,11 @@
    "grade": "ok"
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "src": "file:images/doctor/L0299.webp",
-   "path": "images/doctor/L0299.webp",
+   "src": "file:images/doctor/L0245.webp",
+   "path": "images/doctor/L0245.webp",
    "w": 1200,
    "h": 678,
-   "pushed_at": "2026-12-16T08:40:20Z",
+   "pushed_at": "2026-12-16T16:04:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1018,7 +1038,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-15T15:18:19Z",
+   "pushed_at": "2026-12-16T09:34:44Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -2214,11 +2234,11 @@
    "grade": "ok"
   },
   "statistics_note": {
-   "src": "name:ch01/assets/cover_1-1_sample_statistic.webp",
-   "path": "ch01/assets/cover_1-1_sample_statistic.webp",
+   "src": "name:assets/cover_series.webp",
+   "path": "assets/cover_series.webp",
    "w": 1600,
-   "h": 500,
-   "pushed_at": "2026-12-16T08:42:06Z",
+   "h": 900,
+   "pushed_at": "2026-12-16T12:34:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

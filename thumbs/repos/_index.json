@@ -34,11 +34,11 @@
  },
  "ahnboat_lab_explainer": {
   "src": null,
-  "pushed_at": "2026-12-14T17:25:59Z"
+  "pushed_at": "2026-12-16T15:40:00Z"
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-16T03:15:16Z"
+  "pushed_at": "2026-12-16T16:04:52Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,8 +50,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-15T03:01:57Z",
-  "made": "2026-12-15"
+  "pushed_at": "2026-12-16T09:23:57Z",
+  "made": "2026-12-17"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -111,8 +111,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-15T16:03:09Z",
-  "made": "2026-12-16"
+  "pushed_at": "2026-12-16T09:52:01Z",
+  "made": "2026-12-17"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -128,6 +128,11 @@
   "src": "name:specs/assets/covers/cover_1-1.webp",
   "pushed_at": "2026-12-10T17:35:39Z",
   "made": "2026-12-11"
+ },
+ "ai_series_03": {
+  "src": "name:assets/img/cover_series.webp",
+  "pushed_at": "2026-12-16T16:45:07Z",
+  "made": "2026-12-17"
  },
  "ai_text_read_ability": {
   "src": "og:og_07.jpg",
@@ -399,9 +404,9 @@
   "made": "2026-12-13"
  },
  "drawing_lab_16": {
-  "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-16T08:39:01Z",
-  "made": "2026-12-16"
+  "src": "name:assets/img/cover_01.webp",
+  "pushed_at": "2026-12-16T15:57:32Z",
+  "made": "2026-12-17"
  },
  "drawing_lab_17": {
   "src": "name:assets/img/cover_01.webp",
@@ -417,6 +422,11 @@
   "src": "name:assets/img/cover_01.webp",
   "pushed_at": "2026-12-10T17:40:09Z",
   "made": "2026-12-11"
+ },
+ "drawing_lab_local_qwen21": {
+  "src": "file:assets/img/qwen21_test/cmp_lab_two.webp",
+  "pushed_at": "2026-12-16T17:25:54Z",
+  "made": "2026-12-17"
  },
  "Dropout-neural-network-tutorial": {
   "src": null,
@@ -467,9 +477,9 @@
   "made": "2026-12-16"
  },
  "fruitfly-lab-expressions-for-lacal-LLM": {
-  "src": "file:images/doctor/L0299.webp",
-  "pushed_at": "2026-12-16T08:40:20Z",
-  "made": "2026-12-16"
+  "src": "file:images/doctor/L0245.webp",
+  "pushed_at": "2026-12-16T16:04:57Z",
+  "made": "2026-12-17"
  },
  "functional_analysis_lab": {
   "src": "file:img/source/src01.webp",
@@ -478,7 +488,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-15T15:18:19Z"
+  "pushed_at": "2026-12-16T09:34:44Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -1054,9 +1064,9 @@
   "made": "2026-12-06"
  },
  "statistics_note": {
-  "src": "name:ch01/assets/cover_1-1_sample_statistic.webp",
-  "pushed_at": "2026-12-16T08:42:06Z",
-  "made": "2026-12-16"
+  "src": "name:assets/cover_series.webp",
+  "pushed_at": "2026-12-16T12:34:10Z",
+  "made": "2026-12-17"
  },
  "statistics_note_ch04_02": {
   "src": null,
