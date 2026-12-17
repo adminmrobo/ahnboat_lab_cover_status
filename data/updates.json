@@ -9,11 +9,91 @@
  "log": [
   {
    "date": "2026-12-17",
+   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "kind": "new",
+   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+   "size": 145975428
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "motion_ai_series_lab",
+   "kind": "new",
+   "title": "생성형 AI 시리즈 연구실 | M-Robo",
+   "link": "https://adminmrobo.github.io/motion_ai_series_lab/",
+   "size": 69454986
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "drawing_lab_16",
+   "kind": "new",
+   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+   "link": "https://adminmrobo.github.io/drawing_lab_16/",
+   "size": 47251033
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "ax_for_product_lab",
+   "kind": "new",
+   "title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
+   "link": "https://adminmrobo.github.io/ax_for_product_lab/",
+   "size": 46818762
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "drawing_lab_local_qwen21",
+   "kind": "new",
+   "title": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
+   "link": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
+   "size": 36876028
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "drawing_lab_17",
+   "kind": "new",
+   "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+   "link": "https://adminmrobo.github.io/drawing_lab_17/",
+   "size": 32344907
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "ai_series_03",
+   "kind": "new",
+   "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+   "link": "https://adminmrobo.github.io/ai_series_03/",
+   "size": 12751136
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "functional_analysis_lab",
+   "kind": "new",
+   "title": "무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/functional_analysis_lab/",
+   "size": 4443823
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "kalman_mpc_lab",
+   "kind": "new",
+   "title": "주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로",
+   "link": "https://adminmrobo.github.io/kalman_mpc_lab/",
+   "size": 2298017
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "neural_net_from_scratch_lab",
+   "kind": "new",
+   "title": "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)",
+   "link": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
+   "size": 1766398
+  },
+  {
+   "date": "2026-12-17",
    "repo": "ahnboat_lab_gallery",
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 1096824
+   "size": 1100407
   },
   {
    "date": "2026-12-17",
@@ -21,7 +101,15 @@
    "kind": "update",
    "title": "우연의 과학통계학",
    "link": "https://adminmrobo.github.io/statistics_note/",
-   "size": 262901
+   "size": 278123
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 4290
   },
   {
    "date": "2026-12-17",
@@ -6009,18 +6097,6 @@
    "pushed_at": "2026-12-12T05:37:59Z",
    "size": 25865800
   },
-  "Gen_AI_Hannam_univ": {
-   "pushed_at": "2026-12-09T15:25:12Z",
-   "size": 28360204
-  },
-  "Gen_AI_strategy_ch05": {
-   "pushed_at": "2026-12-03T16:59:12Z",
-   "size": 9762227
-  },
-  "Gen_AI_strategy_ch06": {
-   "pushed_at": "2026-12-03T16:59:16Z",
-   "size": 6827747
-  },
   "LLM_evaluation": {
    "pushed_at": "2026-12-03T16:59:18Z",
    "size": 6123302
@@ -6098,15 +6174,15 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-16T05:45:24Z",
-   "size": 30146471
+   "pushed_at": "2026-12-17T05:45:10Z",
+   "size": 30150761
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-16T18:27:10Z",
-   "size": 12022613
+   "pushed_at": "2026-12-17T09:49:25Z",
+   "size": 12026196
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-16T18:08:07Z",
+   "pushed_at": "2026-12-17T00:42:28Z",
    "size": 49340112
   },
   "ahnboat_server_room_guards": {
@@ -6145,9 +6221,17 @@
    "pushed_at": "2026-12-10T17:35:39Z",
    "size": 163639640
   },
+  "ai_series_03": {
+   "pushed_at": "2026-12-17T12:06:39Z",
+   "size": 12751136
+  },
   "ai_text_read_ability": {
    "pushed_at": "2026-12-10T17:35:05Z",
    "size": 7872777
+  },
+  "ax_for_product_lab": {
+   "pushed_at": "2026-12-13T07:51:33Z",
+   "size": 46818762
   },
   "ax_for_ulsan_lab": {
    "pushed_at": "2026-12-10T17:39:31Z",
@@ -6309,6 +6393,14 @@
    "pushed_at": "2026-12-13T07:06:07Z",
    "size": 228196652
   },
+  "drawing_lab_16": {
+   "pushed_at": "2026-12-16T17:58:25Z",
+   "size": 47251033
+  },
+  "drawing_lab_17": {
+   "pushed_at": "2026-12-16T07:08:56Z",
+   "size": 32344907
+  },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-10T17:40:09Z",
    "size": 29116156
@@ -6316,6 +6408,10 @@
   "drawing_lab_fun_02": {
    "pushed_at": "2026-12-10T17:40:09Z",
    "size": 22238731
+  },
+  "drawing_lab_local_qwen21": {
+   "pushed_at": "2026-12-17T08:10:57Z",
+   "size": 36876028
   },
   "euclidean_space_lab": {
    "pushed_at": "2026-11-23T23:25:40Z",
@@ -6336,6 +6432,14 @@
   "fruitfly-lab-expressions": {
    "pushed_at": "2026-12-16T08:18:47Z",
    "size": 575033723
+  },
+  "fruitfly-lab-expressions-for-lacal-LLM": {
+   "pushed_at": "2026-12-16T16:04:57Z",
+   "size": 145975428
+  },
+  "functional_analysis_lab": {
+   "pushed_at": "2026-12-10T17:40:07Z",
+   "size": 4443823
   },
   "generative-ai-prompt-strategy": {
    "pushed_at": "2026-12-10T17:40:14Z",
@@ -6437,6 +6541,10 @@
    "pushed_at": "2026-11-30T06:33:59Z",
    "size": 11920305
   },
+  "kalman_mpc_lab": {
+   "pushed_at": "2026-12-17T01:33:14Z",
+   "size": 2298017
+  },
   "karpathy_method_korean": {
    "pushed_at": "2026-12-10T17:36:56Z",
    "size": 12894316
@@ -6509,6 +6617,10 @@
    "pushed_at": "2026-12-03T16:58:02Z",
    "size": 65927425
   },
+  "motion_ai_series_lab": {
+   "pushed_at": "2026-12-14T04:56:49Z",
+   "size": 69454986
+  },
   "moving_factory_dashboard": {
    "pushed_at": "2026-12-10T17:37:26Z",
    "size": 16307629
@@ -6564,6 +6676,10 @@
   "nabla_field_lab": {
    "pushed_at": "2026-12-03T16:58:00Z",
    "size": 4106570
+  },
+  "neural_net_from_scratch_lab": {
+   "pushed_at": "2026-12-10T16:58:03Z",
+   "size": 1766398
   },
   "neural_network_atlas": {
    "pushed_at": "2026-12-10T17:38:04Z",
@@ -6666,8 +6782,8 @@
    "size": 10966129
   },
   "statistics_note": {
-   "pushed_at": "2026-12-16T18:13:59Z",
-   "size": 136774964
+   "pushed_at": "2026-12-17T01:36:14Z",
+   "size": 136790186
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-12-10T17:38:34Z",

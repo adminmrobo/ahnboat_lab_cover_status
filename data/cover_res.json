@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:39 KST",
+ "updated": "2026-12-17 21:58 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 158,
-  "none": 54,
+  "ok": 159,
+  "none": 53,
   "warn": 22,
   "low": 14
  },
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-16T05:45:24Z",
+   "pushed_at": "2026-12-17T05:45:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-16T18:27:10Z",
+   "pushed_at": "2026-12-17T09:49:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-16T18:08:07Z",
+   "pushed_at": "2026-12-17T00:42:28Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -258,7 +258,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-16T09:52:01Z",
+   "pushed_at": "2026-12-17T02:27:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -298,7 +298,7 @@
    "path": "assets/img/cover_series.webp",
    "w": 1100,
    "h": 880,
-   "pushed_at": "2026-12-16T18:10:22Z",
+   "pushed_at": "2026-12-17T12:06:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -904,11 +904,11 @@
    "grade": "ok"
   },
   "drawing_lab_local_qwen21": {
-   "src": "file:assets/img/qwen21_test/cmp_lab_two.webp",
-   "path": "assets/img/qwen21_test/cmp_lab_two.webp",
+   "src": "name:assets/og/cover_01.jpg",
+   "path": "assets/og/cover_01.jpg",
    "w": 1200,
-   "h": 686,
-   "pushed_at": "2026-12-16T17:25:54Z",
+   "h": 630,
+   "pushed_at": "2026-12-17T08:10:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1038,7 +1038,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-16T09:34:44Z",
+   "pushed_at": "2026-12-17T01:49:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1424,14 +1424,14 @@
    "grade": "warn"
   },
   "kalman_mpc_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-16T17:57:28Z",
+   "src": "manifest:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-17T01:33:14Z",
    "declared": 2,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "karpathy_method_korean": {
    "src": "manifest:img/cover.webp",
@@ -2248,7 +2248,7 @@
    "path": "assets/cover_series.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-16T18:13:59Z",
+   "pushed_at": "2026-12-17T01:36:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

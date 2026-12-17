@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-16T05:45:24Z",
-  "made": "2026-12-16"
+  "pushed_at": "2026-12-17T05:45:10Z",
+  "made": "2026-12-17"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-16T18:27:10Z"
+  "pushed_at": "2026-12-17T09:49:25Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-16T18:08:07Z",
+  "pushed_at": "2026-12-17T00:42:28Z",
   "made": "2026-12-17"
  },
  "ahnboat_server_room_guards": {
@@ -111,7 +111,7 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-16T09:52:01Z",
+  "pushed_at": "2026-12-17T02:27:37Z",
   "made": "2026-12-17"
  },
  "AI_Model_Review": {
@@ -131,7 +131,7 @@
  },
  "ai_series_03": {
   "src": "name:assets/img/cover_series.webp",
-  "pushed_at": "2026-12-16T18:10:22Z",
+  "pushed_at": "2026-12-17T12:06:39Z",
   "made": "2026-12-17"
  },
  "ai_text_read_ability": {
@@ -424,8 +424,8 @@
   "made": "2026-12-11"
  },
  "drawing_lab_local_qwen21": {
-  "src": "file:assets/img/qwen21_test/cmp_lab_two.webp",
-  "pushed_at": "2026-12-16T17:25:54Z",
+  "src": "name:assets/og/cover_01.jpg",
+  "pushed_at": "2026-12-17T08:10:57Z",
   "made": "2026-12-17"
  },
  "Dropout-neural-network-tutorial": {
@@ -488,7 +488,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-16T09:34:44Z"
+  "pushed_at": "2026-12-17T01:49:18Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -674,8 +674,9 @@
   "made": "2026-11-30"
  },
  "kalman_mpc_lab": {
-  "src": null,
-  "pushed_at": "2026-12-16T17:57:28Z"
+  "src": "manifest:assets/img/cover_01.webp",
+  "pushed_at": "2026-12-17T01:33:14Z",
+  "made": "2026-12-17"
  },
  "karpathy_method_korean": {
   "src": "manifest:img/cover.webp",
@@ -1069,7 +1070,7 @@
  },
  "statistics_note": {
   "src": "name:assets/cover_series.webp",
-  "pushed_at": "2026-12-16T18:13:59Z",
+  "pushed_at": "2026-12-17T01:36:14Z",
   "made": "2026-12-17"
  },
  "statistics_note_ch04_02": {

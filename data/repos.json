@@ -2215,7 +2215,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T05:45:24Z",
+  "pushed_at": "2026-12-17T05:45:10Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2326,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30146471
+  "size_bytes": 30150761
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T18:27:10Z",
+  "pushed_at": "2026-12-17T09:49:25Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12022613
+  "size_bytes": 12026196
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T18:08:07Z",
+  "pushed_at": "2026-12-17T00:42:28Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6268,7 +6268,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T09:52:01Z",
+  "pushed_at": "2026-12-17T02:27:37Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6341,7 +6341,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6554757
+  "size_bytes": 6564324
  },
  {
   "repo": "AI_Model_Review",
@@ -7075,11 +7075,16 @@
   "repo_url": "https://github.com/adminmrobo/ai_series_03",
   "pages_url": "https://adminmrobo.github.io/ai_series_03/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T18:10:22Z",
+  "pushed_at": "2026-12-17T12:06:39Z",
   "has_manifest": false,
   "covers": [
    {
     "path": "assets/img/cover_series.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "data/run_2026-12-17_1510/contact/cs_cover.webp",
     "role": "cover",
     "estimated": true
    },
@@ -7090,6 +7095,31 @@
    },
    {
     "path": "assets/img/og_7-2.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_7-3.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_7-4.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_7-5.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_7-6.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_7-7.jpg",
     "role": "og",
     "estimated": true
    },
@@ -7108,17 +7138,27 @@
   "site_title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 3,
-   "pages_total": 4,
-   "pages_checked": 4,
+   "pages_with_kg": 8,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [
     "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#kg",
     "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#kg",
+    "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#kg",
+    "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#kg",
+    "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#kg",
+    "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#kg",
+    "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#kg",
     "https://adminmrobo.github.io/ai_series_03/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#export",
     "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#export",
+    "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#export",
+    "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#export",
+    "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#export",
+    "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#export",
+    "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#export",
     "https://adminmrobo.github.io/ai_series_03/index.html#export"
    ],
    "files": [],
@@ -7130,7 +7170,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 4
+    "ko": 10
    },
    "partial": [],
    "complete": true,
@@ -7149,7 +7189,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 4
+    "ko": 10
    }
   },
   "skills": {
@@ -7160,24 +7200,24 @@
      "versions": [
       "1.6"
      ],
-     "pages": 3
+     "pages": 9
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 3
+     "pages": 8
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 3,
+   "retrofit": 8,
    "px_fix": 0,
-   "pages_checked": 4
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 2897913
+  "size_bytes": 12751136
  },
  {
   "repo": "ai_text_read_ability",
@@ -22454,58 +22494,144 @@
  },
  {
   "repo": "drawing_lab_local_qwen21",
-  "series_ko": "drawing_lab_local_qwen21",
-  "title_ko": null,
+  "series_ko": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
+  "title_ko": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
   "repo_url": "https://github.com/adminmrobo/drawing_lab_local_qwen21",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T17:25:54Z",
+  "pushed_at": "2026-12-17T08:10:57Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/og/cover_01.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_02.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_03.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_04.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_index.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/drawing_lab_local_qwen21.jpg",
-  "site_desc": null,
-  "status": "unknown",
+  "site_desc": "2511과 2.1을 같은 조건으로 124쌍 비교하고 로컬 그림의 한계 10가지를 정리한 해설",
+  "status": "ok",
   "checked_at": "2026-12-17",
-  "site_title": null,
+  "site_title": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
   "ontology": {
-   "status": "none",
-   "pages_with_kg": 0,
-   "pages_total": 0,
-   "pages_checked": 0,
-   "kg_links": [],
-   "export_links": [],
+   "status": "full",
+   "pages_with_kg": 6,
+   "pages_total": 6,
+   "pages_checked": 6,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/01_local.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/02_compare.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/03_limits.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/04_choose.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/practice/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/01_local.html#export",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/02_compare.html#export",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/03_limits.html#export",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/04_choose.html#export",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_local_qwen21/practice/index.html#export"
+   ],
    "files": [],
    "by_lang": {}
   },
   "i18n": {
-   "langs": [],
-   "count": 0,
-   "pages": {},
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 6
+   },
    "partial": [],
    "complete": true,
    "readme_langs": [],
-   "links": {},
-   "first_path": {}
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
   },
   "languages": {
-   "codes": [],
-   "count": 0,
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
    "complete": true,
-   "pages_by_lang": {}
+   "pages_by_lang": {
+    "ko": 6
+   }
   },
   "skills": {
-   "items": [],
-   "main": "",
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 6
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
+   "explicit": true,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 0
+   "pages_checked": 6
   },
-  "has_pages": false,
-  "size_bytes": 13834980
+  "has_pages": true,
+  "size_bytes": 36876028
  },
  {
   "repo": "Dropout-neural-network-tutorial",
@@ -25517,7 +25643,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T09:34:44Z",
+  "pushed_at": "2026-12-17T01:49:18Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -25575,7 +25701,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 64433115
+  "size_bytes": 64484591
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -33254,7 +33380,7 @@
   "repo_url": "https://github.com/adminmrobo/kalman_mpc_lab",
   "pages_url": "https://adminmrobo.github.io/kalman_mpc_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T17:57:28Z",
+  "pushed_at": "2026-12-17T01:33:14Z",
   "has_manifest": true,
   "covers": [
    {
@@ -33277,7 +33403,7 @@
      "x3"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/og_01.webp",
@@ -33295,7 +33421,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/sc_01.webp",
@@ -33312,7 +33438,7 @@
      "fly"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/sc_02.webp",
@@ -33329,7 +33455,7 @@
      "fly"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/sc_03.webp",
@@ -33346,21 +33472,21 @@
      "moa"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    }
   ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/kalman_mpc_lab.jpg",
   "site_desc": "흔들리는 레이더로 초파리를 쫓는 연구실 팀 프로젝트: 칼만 팀은 칼만 필터로 '지금 어디?', MPC 팀은 모델 예측 제어로 '다음은 어디로?'. 애니메이션 시뮬레이터 6개와 대시보드로 직접 돌려 봅니다.",
   "status": "ok",
   "checked_at": "2026-12-17",
   "site_title": "주판봇의 초파리 추적 대작전 ③",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 1,
-   "pages_total": 1,
-   "pages_checked": 1,
+   "pages_total": 2,
+   "pages_checked": 2,
    "kg_links": [
     "https://adminmrobo.github.io/kalman_mpc_lab/index.html#kg"
    ],
@@ -33385,7 +33511,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 1
+    "ko": 2
    },
    "partial": [],
    "complete": true,
@@ -33404,7 +33530,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 2
    }
   },
   "skills": {
@@ -33415,13 +33541,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "px-fix",
@@ -33429,18 +33555,18 @@
      "versions": [
       "1"
      ],
-     "pages": 1
+     "pages": 2
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 1,
-   "px_fix": 1,
-   "pages_checked": 1
+   "retrofit": 2,
+   "px_fix": 2,
+   "pages_checked": 2
   },
-  "has_pages": false,
-  "size_bytes": 1032233
+  "has_pages": true,
+  "size_bytes": 2298017
  },
  {
   "repo": "karpathy_method_korean",
@@ -54062,7 +54188,7 @@
   "repo_url": "https://github.com/adminmrobo/statistics_note",
   "pages_url": "https://adminmrobo.github.io/statistics_note/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T18:13:59Z",
+  "pushed_at": "2026-12-17T01:36:14Z",
   "has_manifest": false,
   "covers": [
    {
@@ -54673,7 +54799,7 @@
    "pages_checked": 32
   },
   "has_pages": true,
-  "size_bytes": 136774964
+  "size_bytes": 136790186
  },
  {
   "repo": "statistics_note_ch04_02",

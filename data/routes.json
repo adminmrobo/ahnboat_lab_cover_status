@@ -66,7 +66,8 @@
   "특허권": "patent",
   "게이미피케이션": "gamification",
   "빅데이터 및 공공데이터 분석": "big-and-public-data-analysis",
-  "교육사업": "education-business"
+  "교육사업": "education-business",
+  "이미지 생성": "image-generation"
  },
  "sub": {
   "머신러닝 모델 도감": "ml-model-atlas",
@@ -193,6 +194,7 @@
   "1관 F · 옷": "hall1-f-clothes",
   "1관 G · 연출": "hall1-g-direction",
   "1관 H · 디자인": "hall1-h-design",
-  "1관 I · 변형·화풍": "hall1-i-variation-style"
+  "1관 I · 변형·화풍": "hall1-i-variation-style",
+  "로컬_LLM": "local-llm"
  }
 }
