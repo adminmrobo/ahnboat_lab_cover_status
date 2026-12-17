@@ -885,11 +885,15 @@
   {
    "cat": "AI 감각·생성",
    "name": "이미지 생성",
-   "id": "",
-   "desc": "",
-   "keywords": [],
-   "image": "thumbs/repos/ai_series_03.jpg",
-   "auto": true
+   "id": "C03-M6",
+   "desc": "그림 한 장이 내 컴퓨터 GPU 안에서 만들어지는 과정을 실제로 잰 숫자로 따라가고, 로컬 그림 모델 2511과 2.1을 같은 조건으로 비교합니다.",
+   "keywords": [
+    "로컬 그림 생성",
+    "GPU",
+    "Qwen-Image",
+    "모델 비교"
+   ],
+   "image": "thumbs/repos/ai_series_03.jpg"
   },
   {
    "cat": "인공지능 응용",
