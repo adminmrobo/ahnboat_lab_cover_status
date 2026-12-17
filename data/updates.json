@@ -13,7 +13,23 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 783183
+   "size": 1096824
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "statistics_note",
+   "kind": "update",
+   "title": "우연의 과학통계학",
+   "link": "https://adminmrobo.github.io/statistics_note/",
+   "size": 262901
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 0
   },
   {
    "date": "2026-12-16",
@@ -6086,11 +6102,11 @@
    "size": 30146471
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-16T16:04:52Z",
-   "size": 11708972
+   "pushed_at": "2026-12-16T18:27:10Z",
+   "size": 12022613
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-16T09:23:57Z",
+   "pushed_at": "2026-12-16T18:08:07Z",
    "size": 49340112
   },
   "ahnboat_server_room_guards": {
@@ -6650,8 +6666,8 @@
    "size": 10966129
   },
   "statistics_note": {
-   "pushed_at": "2026-12-16T12:34:10Z",
-   "size": 136512063
+   "pushed_at": "2026-12-16T18:13:59Z",
+   "size": 136774964
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-12-10T17:38:34Z",
