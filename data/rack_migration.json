@@ -612,6 +612,14 @@
    "open": true
   },
   {
+   "pattern": "^motion_ai_series_lab$",
+   "cat": "AI 감각·생성",
+   "mid": "보고 알아보기",
+   "sub": "모션 AI",
+   "force": true,
+   "open": true
+  },
+  {
    "pattern": "^ai_crime_lab$",
    "cat": "인공지능 응용",
    "mid": "이상탐지·보안",
