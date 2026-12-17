@@ -492,6 +492,53 @@
   "ahn_boat_reviewer_lab": [
    "llm",
    "ai"
+  ],
+  "ax_for_product_lab": [
+   "biz",
+   "ai"
+  ],
+  "ax_for_ulsan_lab": [
+   "biz",
+   "ai"
+  ],
+  "neural_net_from_scratch_lab": [
+   "dl",
+   "ml"
+  ],
+  "deep_learning_class_lab": [
+   "dl",
+   "ml"
+  ],
+  "ai_series_03": [
+   "genai",
+   "art"
+  ],
+  "drawing_lab_local_qwen21": [
+   "art",
+   "genai"
+  ],
+  "drawing_lab_14": [
+   "art"
+  ],
+  "drawing_lab_15": [
+   "art"
+  ],
+  "drawing_lab_16": [
+   "art"
+  ],
+  "drawing_lab_17": [
+   "art"
+  ],
+  "kalman_mpc_lab": [
+   "math",
+   "ml"
+  ],
+  "functional_analysis_lab": [
+   "math"
+  ],
+  "fruitfly-lab-expressions-for-lacal-LLM": [
+   "art",
+   "genai"
   ]
  },
  "redirect": {
