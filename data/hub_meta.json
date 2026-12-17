@@ -1536,8 +1536,112 @@
   {
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
+   "name": "1관 A · 기초",
+   "desc": "구조 → 빛 → 주름 순서로 캐릭터를 잡는 기본 원리. 1관의 출발점입니다.",
+   "keywords": [
+    "구조 먼저",
+    "픽셀에서 실사까지"
+   ],
+   "image": "thumbs/repos/adminmrobo-structure_first_drawing_lab.jpg"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 B · 몸",
+   "desc": "작화선생의 인체 비율부터 손·발·팔다리·포즈까지, 몸을 부품으로 나눠 그립니다.",
+   "keywords": [
+    "인체 비율",
+    "손과 발",
+    "포즈"
+   ],
+   "image": "thumbs/repos/drawing_lab_14.jpg"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 C · 얼굴",
+   "desc": "기준선에서 시작해 얼굴형, 눈·코·입·귀 같은 세부, 얼굴 기본기까지 익힙니다.",
+   "keywords": [
+    "기준선",
+    "눈과 세부",
+    "아타리"
+   ],
+   "image": "thumbs/cats/subs/character-details.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 D · 머리",
+   "desc": "가르마·볼륨·묶음에서 시작해 헤어스타일을 배역에 맞춰 고르는 법까지 익힙니다.",
+   "keywords": [
+    "가르마와 볼륨",
+    "헤어 캐스팅"
+   ],
+   "image": "thumbs/cats/subs/character-hairstyles.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 E · 표정",
+   "desc": "분위기, 표정 부품, 감정 세기, 장면 표정, 감정 지도까지 — 같은 얼굴에 감정을 싣는 순서입니다.",
+   "keywords": [
+    "표정 부품",
+    "감정 세기",
+    "감정 지도"
+   ],
+   "image": "thumbs/cats/subs/character-expressions.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 F · 옷",
+   "desc": "핏·소재·움직임에 따라 달라지는 옷 주름과 그림자를 실험하고 직접 넣어 봅니다.",
+   "keywords": [
+    "옷 주름",
+    "핏과 소재"
+   ],
+   "image": "thumbs/cats/subs/character-outfits.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 G · 연출",
+   "desc": "콘티로 장면을 나누고, 카메라 앵글로 같은 인물의 인상을 바꿉니다.",
+   "keywords": [
+    "콘티",
+    "카메라 앵글"
+   ],
+   "image": "thumbs/cats/subs/storyboarding.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 H · 디자인",
+   "desc": "주문서에서 2면도까지, 캐릭터 디자인의 여섯 단계를 한 번에 따라갑니다.",
+   "keywords": [
+    "주문서",
+    "실루엣",
+    "2면도"
+   ],
+   "image": "thumbs/cats/subs/character-design.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "name": "1관 I · 변형·화풍",
+   "desc": "같은 캐릭터를 웃기게, 여러 화풍으로, 실사에 가까운 애니로 바꿔 그립니다.",
+   "keywords": [
+    "유머",
+    "베리에이션",
+    "실사풍 애니"
+   ],
+   "image": "thumbs/cats/subs/character-variations.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
    "name": "2관 · AI로 그리는 캐릭터",
-   "desc": "박사·작화 선생님과 AI 원리로 배웁니다 — 비지도·지도·강화학습과 에이전트로 캐릭터를 가르고(분류편) 그려 냅니다(생성편).",
+   "desc": "박사·작화 선생님과 AI 원리로 배웁니다 — 목차(2-0), 비지도학습(2-1), 분류편(2-2), 생성편(2-3) 순서로 캐릭터를 가르고 그려 냅니다.",
    "keywords": [
     "캐릭터 × 인공지능",
     "분류편",

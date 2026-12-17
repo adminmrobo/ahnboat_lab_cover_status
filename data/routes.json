@@ -184,6 +184,15 @@
   "머신러닝 및 딥러닝": "ml-and-dl",
   "핀테크 및 데이터 분석": "fintech-and-data-analysis",
   "방송 및 미디어기술": "broadcasting-and-media-technology",
-  "인공지능": "ai"
+  "인공지능": "ai",
+  "1관 A · 기초": "hall1-a-basics",
+  "1관 B · 몸": "hall1-b-body",
+  "1관 C · 얼굴": "hall1-c-face",
+  "1관 D · 머리": "hall1-d-hair",
+  "1관 E · 표정": "hall1-e-expression",
+  "1관 F · 옷": "hall1-f-clothes",
+  "1관 G · 연출": "hall1-g-direction",
+  "1관 H · 디자인": "hall1-h-design",
+  "1관 I · 변형·화풍": "hall1-i-variation-style"
  }
 }
