@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T14:31:15Z",
+  "pushed_at": "2026-12-17T17:52:44Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12053037
+  "size_bytes": 12109723
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T17:17:37Z",
+  "pushed_at": "2026-12-17T18:10:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2749,6 +2749,16 @@
    },
    {
     "path": "assets/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "character/cover.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "character/cover.webp",
     "role": "cover",
     "estimated": true
    },
@@ -2877,7 +2887,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 51445843
+  "size_bytes": 52443597
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -27032,26 +27042,32 @@
  },
  {
   "repo": "gradient_descent_zero_lab",
-  "series_ko": "gradient_descent_zero_lab",
-  "title_ko": null,
+  "series_ko": "제로부터 시작하는 경사하강법",
+  "title_ko": "제로부터 시작하는 경사하강법",
   "repo_url": "https://github.com/adminmrobo/gradient_descent_zero_lab",
   "pages_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T17:40:05Z",
+  "pushed_at": "2026-12-17T18:04:20Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "images/og.png",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/gradient_descent_zero_lab.jpg",
-  "site_desc": null,
-  "status": "unknown",
+  "site_desc": "물고기 무게 예측 과제 하나로 calibration부터 경사하강법·학습률·배치·에포크까지 처음부터 배웁니다.",
+  "status": "ok",
   "checked_at": "2026-12-18",
-  "site_title": "과제 1. 알고리즘 — 경사하강법 실습 보고서 · 안상선 (20111686)",
+  "site_title": "제로부터 시작하는 경사하강법",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 1,
-   "pages_checked": 1,
+   "pages_total": 16,
+   "pages_checked": 16,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -27063,16 +27079,16 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 1
+    "ko": 16
    },
    "partial": [],
    "complete": true,
    "readme_langs": [],
    "links": {
-    "ko": "https://adminmrobo.github.io/gradient_descent_zero_lab/assets/source/original_report.html"
+    "ko": "https://adminmrobo.github.io/gradient_descent_zero_lab/index.html"
    },
    "first_path": {
-    "ko": "assets/source/original_report.html"
+    "ko": "index.html"
    }
   },
   "languages": {
@@ -27082,20 +27098,29 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 16
    }
   },
   "skills": {
-   "items": [],
-   "main": "",
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 4
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
+   "explicit": true,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 1
+   "pages_checked": 16
   },
-  "has_pages": false,
-  "size_bytes": 318672
+  "has_pages": true,
+  "size_bytes": 1124445
  },
  {
   "repo": "graph_theory_lab",
@@ -30718,7 +30743,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T14:37:11Z",
+  "pushed_at": "2026-12-17T17:59:57Z",
   "has_manifest": true,
   "covers": [
    {
@@ -31339,7 +31364,7 @@
    "pages_checked": 28
   },
   "has_pages": true,
-  "size_bytes": 131278557
+  "size_bytes": 132022952
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",

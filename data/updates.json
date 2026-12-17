@@ -33,6 +33,22 @@
   },
   {
    "date": "2026-12-18",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 1099713
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "inference_engineering_study",
+   "kind": "update",
+   "title": "목차 · 인퍼런스 스터디 북",
+   "link": "https://adminmrobo.github.io/inference_engineering_study/",
+   "size": 744395
+  },
+  {
+   "date": "2026-12-18",
    "repo": "drawing_lab_16",
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
@@ -41,11 +57,11 @@
   },
   {
    "date": "2026-12-18",
-   "repo": "ahnboat_ontology_feed",
+   "repo": "ahnboat_lab_gallery",
    "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 101959
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 56686
   },
   {
    "date": "2026-12-17",
@@ -6218,12 +6234,12 @@
    "size": 30150761
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-17T14:31:15Z",
-   "size": 12053037
+   "pushed_at": "2026-12-17T17:52:44Z",
+   "size": 12109723
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T17:17:37Z",
-   "size": 51445843
+   "pushed_at": "2026-12-17T18:10:47Z",
+   "size": 52443597
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6554,8 +6570,8 @@
    "size": 26050915
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-13T14:37:11Z",
-   "size": 131278557
+   "pushed_at": "2026-12-17T17:59:57Z",
+   "size": 132022952
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
    "pushed_at": "2026-12-13T13:33:40Z",

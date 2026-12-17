@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-17T14:31:15Z"
+  "pushed_at": "2026-12-17T17:52:44Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-17T17:17:37Z",
+  "pushed_at": "2026-12-17T18:10:47Z",
   "made": "2026-12-18"
  },
  "ahnboat_server_room_guards": {
@@ -525,7 +525,7 @@
  },
  "gradient_descent_zero_lab": {
   "src": "og:images/og.png",
-  "pushed_at": "2026-12-17T17:40:05Z",
+  "pushed_at": "2026-12-17T18:04:20Z",
   "made": "2026-12-18"
  },
  "graph_theory_lab": {
@@ -612,8 +612,8 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-12-13T14:37:11Z",
-  "made": "2026-12-14"
+  "pushed_at": "2026-12-17T17:59:57Z",
+  "made": "2026-12-18"
  },
  "inference_engineering_study_week_01_article_01": {
   "src": "redraw:R037:images/sc_lb_hero.png",
