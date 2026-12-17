@@ -8,6 +8,46 @@
  },
  "log": [
   {
+   "date": "2026-12-18",
+   "repo": "ml_project_lab",
+   "kind": "new",
+   "title": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
+   "link": "https://adminmrobo.github.io/ml_project_lab/",
+   "size": 32021278
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "ai_series_03",
+   "kind": "update",
+   "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+   "link": "https://adminmrobo.github.io/ai_series_03/",
+   "size": 4736625
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "kind": "update",
+   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+   "size": 1707834
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "drawing_lab_16",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+   "link": "https://adminmrobo.github.io/drawing_lab_16/",
+   "size": 630209
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 101959
+  },
+  {
    "date": "2026-12-17",
    "repo": "fruitfly-lab-expressions-for-lacal-LLM",
    "kind": "new",
@@ -6178,12 +6218,12 @@
    "size": 30150761
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-17T13:43:00Z",
+   "pushed_at": "2026-12-17T14:31:15Z",
    "size": 12053037
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T14:08:43Z",
-   "size": 51343884
+   "pushed_at": "2026-12-17T17:17:37Z",
+   "size": 51445843
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6222,8 +6262,8 @@
    "size": 163639640
   },
   "ai_series_03": {
-   "pushed_at": "2026-12-17T12:06:39Z",
-   "size": 12751136
+   "pushed_at": "2026-12-17T17:35:26Z",
+   "size": 17487761
   },
   "ai_text_read_ability": {
    "pushed_at": "2026-12-10T17:35:05Z",
@@ -6394,8 +6434,8 @@
    "size": 228196652
   },
   "drawing_lab_16": {
-   "pushed_at": "2026-12-17T13:49:43Z",
-   "size": 47358106
+   "pushed_at": "2026-12-17T16:26:29Z",
+   "size": 47988315
   },
   "drawing_lab_17": {
    "pushed_at": "2026-12-16T07:08:56Z",
@@ -6434,8 +6474,8 @@
    "size": 575033723
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "pushed_at": "2026-12-16T16:04:57Z",
-   "size": 145975428
+   "pushed_at": "2026-12-17T17:35:21Z",
+   "size": 147683262
   },
   "functional_analysis_lab": {
    "pushed_at": "2026-12-10T17:40:07Z",
@@ -6612,6 +6652,10 @@
   "minkowski_space_lab": {
    "pushed_at": "2026-12-10T17:37:27Z",
    "size": 18032558
+  },
+  "ml_project_lab": {
+   "pushed_at": "2026-12-14T08:51:59Z",
+   "size": 32021278
   },
   "motion_ai_series_01": {
    "pushed_at": "2026-12-03T16:58:02Z",

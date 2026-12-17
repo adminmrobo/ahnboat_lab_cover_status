@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 161,
+"count": 173,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -831,7 +831,7 @@
 "lab:topic/rag"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ax_for_product_lab/ch15_n8n1.html"
 ]
@@ -916,6 +916,18 @@
 ],
 "auto": true,
 "confidence": "low",
+"pages": [
+"smart_product/index.html"
+]
+},
+{
+"node": "lab:concept/sm-w10-03",
+"ko": "맞힌 수보다, 어디를 헷갈려 하는가 — 혼동행렬",
+"topics": [
+"lab:topic/confusion-matrix"
+],
+"auto": true,
+"confidence": "mid",
 "pages": [
 "smart_product/index.html"
 ]
@@ -1039,6 +1051,127 @@
 ]
 },
 {
+"node": "lab:concept/경사하강법",
+"ko": "경사하강법",
+"topics": [
+"lab:topic/gradient-descent"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f01_ai_model_overview.html"
+]
+},
+{
+"node": "lab:concept/교차검증",
+"ko": "교차검증",
+"topics": [
+"lab:topic/cross-validation"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f04_features_cross_validation.html"
+]
+},
+{
+"node": "lab:concept/배포",
+"ko": "배포",
+"topics": [
+"lab:topic/deployment"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f08_anomaly_case_assignment_help.html"
+]
+},
+{
+"node": "lab:concept/보상",
+"ko": "보상",
+"topics": [
+"lab:topic/compensation",
+"lab:topic/reward"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f11_reinforcement_learning.html"
+]
+},
+{
+"node": "lab:concept/분포-이동",
+"ko": "분포 이동",
+"topics": [
+"lab:topic/distribution-shift"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f08_anomaly_case_assignment_help.html"
+]
+},
+{
+"node": "lab:concept/이상탐지",
+"ko": "이상탐지",
+"topics": [
+"lab:topic/anomaly-detection"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f09_phishing_site_detection.html"
+]
+},
+{
+"node": "lab:concept/지도학습",
+"ko": "지도학습",
+"topics": [
+"lab:topic/supervised-learning"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f02_supervised_classification_regression.html"
+]
+},
+{
+"node": "lab:concept/탐험과-활용",
+"ko": "탐험과 활용",
+"topics": [
+"lab:topic/exploration"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f11_reinforcement_learning.html"
+]
+},
+{
+"node": "lab:concept/텐서",
+"ko": "텐서",
+"topics": [
+"lab:topic/tensors-algebra"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f01_ai_model_overview.html"
+]
+},
+{
+"node": "lab:concept/혼동행렬",
+"ko": "혼동행렬",
+"topics": [
+"lab:topic/confusion-matrix"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ml_project_lab/f03_model_evaluation.html"
+]
+},
+{
 "node": "lab:method/activation-function",
 "ko": "활성화 함수",
 "topics": [
@@ -1048,6 +1181,18 @@
 "confidence": "mid",
 "pages": [
 "one_day_deep_learning/index.html"
+]
+},
+{
+"node": "lab:method/bayes",
+"ko": "베이즈 정리(장면을 사전 확률로)",
+"topics": [
+"lab:topic/bayes-theorem"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"ai_series_03/7-8_pose_exam.html"
 ]
 },
 {
@@ -1373,7 +1518,7 @@
 "lab:topic/anomaly-detection"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ax_for_product_lab/ch28_anomaly.html"
 ]
@@ -1536,7 +1681,7 @@
 "lab:topic/deployment"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ax_for_product_lab/ch32_final_project.html"
 ]
@@ -1733,7 +1878,7 @@
 "lab:topic/payback-period"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ax_for_ulsan_lab/ch14_planning1.html"
 ]

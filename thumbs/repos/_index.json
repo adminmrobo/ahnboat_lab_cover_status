@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-17T13:43:00Z"
+  "pushed_at": "2026-12-17T14:31:15Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,8 +50,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-17T14:08:43Z",
-  "made": "2026-12-17"
+  "pushed_at": "2026-12-17T17:17:37Z",
+  "made": "2026-12-18"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -131,8 +131,8 @@
  },
  "ai_series_03": {
   "src": "name:assets/img/cover_series.webp",
-  "pushed_at": "2026-12-17T12:06:39Z",
-  "made": "2026-12-17"
+  "pushed_at": "2026-12-17T17:35:26Z",
+  "made": "2026-12-18"
  },
  "ai_text_read_ability": {
   "src": "og:og_07.jpg",
@@ -405,8 +405,8 @@
  },
  "drawing_lab_16": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-17T13:49:43Z",
-  "made": "2026-12-17"
+  "pushed_at": "2026-12-17T16:26:29Z",
+  "made": "2026-12-18"
  },
  "drawing_lab_17": {
   "src": "name:assets/img/cover_01.webp",
@@ -478,8 +478,12 @@
  },
  "fruitfly-lab-expressions-for-lacal-LLM": {
   "src": "file:images/doctor/L0245.webp",
-  "pushed_at": "2026-12-16T16:04:57Z",
-  "made": "2026-12-17"
+  "pushed_at": "2026-12-17T17:35:21Z",
+  "made": "2026-12-18"
+ },
+ "fruitfly-lab-pose-female-member": {
+  "src": null,
+  "pushed_at": "2026-12-17T16:01:43Z"
  },
  "functional_analysis_lab": {
   "src": "file:img/source/src01.webp",
@@ -518,6 +522,11 @@
   "src": "redraw:R025:assets/covers/cover-index.webp",
   "pushed_at": "2026-12-03T16:58:08Z",
   "made": "2026-12-04"
+ },
+ "gradient_descent_zero_lab": {
+  "src": "og:images/og.png",
+  "pushed_at": "2026-12-17T17:40:05Z",
+  "made": "2026-12-18"
  },
  "graph_theory_lab": {
   "src": "og:img/og/og_index.webp",

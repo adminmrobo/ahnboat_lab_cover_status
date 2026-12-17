@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "categories": [
   {
    "name": "머신러닝",
@@ -1209,6 +1209,22 @@
     "vi"
    ],
    "thumb": "thumbs/repos/Regression_model_lab_01.jpg"
+  },
+  {
+   "title": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
+   "summary": "국민대학교 소프트웨어융합대학원 「기계학습프로젝트」(2026-2) 강의를 15층 AI 소프트웨어 연구소로 옮긴 해설 사이트. 연구소 식구들이 층마다 토의·토론·시험·개발을 하며 지도학습부터 강화학습까지 따라갑니다.",
+   "cat": "머신러닝",
+   "mid": "머신러닝 모델",
+   "sub": "머신러닝  모델",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ml_project_lab",
+   "site_url": "https://adminmrobo.github.io/ml_project_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/ml_project_lab.jpg",
+   "lecture": "Y"
   },
   {
    "title": "하루의 실험실 EP.07 : X1 · X2 · X3가 열어 준 3차원 — 지도학습 다섯 장면",
