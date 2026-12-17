@@ -49,11 +49,32 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
 .clk{display:inline-flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:0;padding:6px 14px 5px;border:2px solid var(--line);border-radius:12px 12px 0 0;background:var(--ink);color:#fbfaf7;font-family:var(--mono);font-size:clamp(.74rem,1.1vw,.86rem);line-height:1.2;box-shadow:3px -3px 0 #e0a92e;white-space:nowrap}
 .clk .cz{font-size:.74em;font-weight:600;letter-spacing:.14em;color:#f2c744;opacity:.9}
 .clk time{font-weight:700;letter-spacing:.03em;color:#fbfaf7}
-.clk .mbtn{font:inherit;font-size:.72rem;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);background:#f2c744;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
-.clk .mbtn[hidden],.clk .mtt[hidden],.clk .sz[hidden]{display:none}
+.clk .sz[hidden]{display:none}
 .clk .sz{font-size:.74em;color:#c9c6bd;border-left:1px solid #4a4f52;padding-left:8px;letter-spacing:.04em}
-.clk .mbtn:hover{background:#fbfaf7;color:var(--ink)}
-.clk .mtt{max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.78em;color:#c9c6bd}
+/* 시계 옆 OST 플레이어 탭 — 같은 짙은 탭 모양. 설정은 data/music.json(관리실 '음악' 탭) */
+.ost{position:relative;display:inline-flex;align-items:center;gap:6px;margin:0 28px 0 auto;padding:5px 10px 7px 10px;border:2px solid var(--line);border-radius:12px 12px 0 0;background:var(--ink);color:#fbfaf7;font-family:var(--mono);font-size:clamp(.74rem,1.1vw,.86rem);line-height:1.2;box-shadow:3px -3px 0 #e0a92e;white-space:nowrap;min-width:0;overflow:hidden}
+.ost[hidden]{display:none}
+.ost .k{font-size:.74em;font-weight:700;letter-spacing:.14em;color:#f2c744;opacity:.9}
+.ost .eq{display:inline-flex;align-items:flex-end;gap:2px;height:12px;width:18px}
+.ost .eq i{display:block;width:3px;height:3px;background:#f2c744}
+.ost.on .eq i{animation:ostq .9s steps(4) infinite}
+.ost.on .eq i:nth-child(2){animation-delay:-.3s}.ost.on .eq i:nth-child(3){animation-delay:-.6s}.ost.on .eq i:nth-child(4){animation-delay:-.45s}
+@keyframes ostq{0%{height:3px}25%{height:12px}50%{height:6px}75%{height:9px}100%{height:3px}}
+.ost button{flex:none;font:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;width:22px;height:22px;border:1.5px solid #fbfaf7;border-radius:5px;background:transparent;color:#fbfaf7}
+.ost button svg{width:10px;height:10px;shape-rendering:crispEdges;fill:currentColor}
+.ost button:hover,.ost button:focus-visible{background:#fbfaf7;color:var(--ink);outline:none}
+.ost button.pl{width:26px;height:24px;background:#f2c744;border-color:#f2c744;color:var(--ink);box-shadow:2px 2px 0 #e0a92e}
+.ost button.pl:hover{background:#fbfaf7;border-color:#fbfaf7}
+.ost .tt{position:relative;display:block;width:12em;overflow:hidden;font-size:.82em;color:#c9c6bd;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.ost .tt span{display:inline-block;padding-right:2.5em}
+.ost.on .tt.run span{animation:ostm var(--d,12s) linear infinite}
+@keyframes ostm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ost.on .tt{color:#fbfaf7}
+.ost .n{font-size:.72em;color:#8f938f;letter-spacing:.04em}
+.ost .bar{position:absolute;left:0;right:0;bottom:0;height:7px;cursor:pointer}
+.ost .bar::before{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#3a3f42}
+.ost .bar i{position:absolute;left:0;bottom:0;height:3px;width:0;background:#f2c744}
+@media (prefers-reduced-motion:reduce){.ost.on .eq i,.ost.on .tt.run span{animation:none}.ost.on .eq i{height:8px}}
 
 .langs{display:flex;flex-wrap:wrap;gap:8px 8px;margin-top:16px}
 .langs .lg{font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;border:1.5px solid var(--line);border-radius:99px;padding:3px 11px;background:#fff;color:var(--ink);box-shadow:2px 2px 0 var(--line)}
@@ -139,10 +160,14 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
   .tabs{margin-left:14px;gap:6px;flex-wrap:nowrap}
   .brand{padding:7px 11px 6px;font-size:.9rem}
   .clk{padding:6px 9px 5px;gap:6px;font-size:.72rem;min-width:0}
+  .ost{padding:5px 8px 7px;gap:5px;font-size:.72rem;margin-right:14px}
+  .ost .tt{width:8em}
 }
 /* 아주 좁은 화면: 서울 시각 보조 표시와 시간대 약어는 접어서 한 줄 유지 */
 @media (max-width:480px){
-  .clk .sz,.clk #clkZ,.clk .mtt{display:none!important}
+  .clk .sz,.clk #clkZ{display:none!important}
+  .ost .tt,.ost .n,.ost .k,.ost #oMute,.ost #oPrev,.ost #oNext{display:none!important}
+  .ost{margin-right:10px;padding:5px 7px 7px}
   .brand{font-size:.84rem;letter-spacing:.02em}
   .tabs{margin-left:10px}
 }
@@ -192,7 +217,8 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
 <div class="wrap">
   <div class="tabs">
     <p class="brand">Reon Ahn's page</p>
-    <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span><button type="button" class="mbtn" id="mBtn" hidden aria-label="음악 재생">▶</button><span class="mtt" id="mTt" hidden></span></div>
+    <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span></div>
+    <div class="ost" id="ost" hidden role="group" aria-label="배경 음악"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="k">OST</span><button type="button" id="oPrev" aria-label="이전 곡"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 0h2v8H0zM6 0h2v8H6V7H5V6H4V5H3V3h1V2h1V1h1z"/></svg></button><button type="button" class="pl" id="oPlay" aria-label="음악 재생"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0h2v1h1v1h1v1h1v2H5v1H4v1H3v1H1z"/></svg></button><button type="button" id="oNext" aria-label="다음 곡"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M6 0h2v8H6zM0 0h2v1h1v1h1v1h1v2H4v1H3v1H2v1H0z"/></svg></button><span class="tt" id="oTt"><span></span></span><span class="n" id="oN"></span><button type="button" id="oMute" aria-label="소리 끄기"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM6 2h1v4H6z"/></svg></button><span class="bar" id="oBar" title="재생 위치"><i></i></span></div>
   </div>
   <section class="hero" aria-labelledby="ttl">
     <div class="htext">
@@ -390,20 +416,36 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
     else S.hidden=true;
     t.dateTime=d.toISOString();}
   clock();setTimeout(function(){clock();setInterval(clock,60000);},60000-Date.now()%60000+50);
-  /* 음악 — 방문자가 ▶를 눌러야 재생(브라우저 자동 재생 제한). 곡이 끝나면 다음 곡. */
-  (function(){var btn=document.getElementById('mBtn'),tt=document.getElementById('mTt'),M=null,au=null,i=0,order=[];
+  /* OST 플레이어 — 방문자가 ▶를 눌러야 재생(브라우저 자동 재생 제한). 곡이 끝나면 다음 곡. 소리 크기·끄기는 방문자 브라우저에 기억 */
+  (function(){var $=function(i){return document.getElementById(i);},box=$('ost'),bP=$('oPlay'),bPrev=$('oPrev'),bNext=$('oNext'),bM=$('oMute'),tt=$('oTt'),nn=$('oN'),bar=$('oBar'),fill=bar.firstChild,M=null,au=null,i=0,order=[];
+    var IC={play:'<path d="M1 0h2v1h1v1h1v1h1v2H5v1H4v1H3v1H1z"/>',pause:'<path d="M1 0h2v8H1zM5 0h2v8H5z"/>',vol:'<path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM6 2h1v4H6z"/>',mute:'<path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM5 2h1v1h1V2h1v1H7v2h1v1H7V5H6v1H5V5h1V3H5z"/>'};
+    var TX={ko:['음악 재생','음악 멈춤','이전 곡','다음 곡','소리 끄기','소리 켜기','배경 음악','재생 위치'],en:['Play music','Pause music','Previous track','Next track','Mute','Unmute','Background music','Seek']};
+    function L(){return TX[(window.AhnI18n&&AhnI18n.lang)]||TX.en;}
+    function svg(d){return '<svg viewBox="0 0 8 8" aria-hidden="true">'+d+'</svg>';}
+    function mem(k,v){try{if(v===undefined)return localStorage.getItem('ahnboat-ost-'+k);localStorage.setItem('ahnboat-ost-'+k,v);}catch(e){return null;}}
     function cur(){return M.tracks[order[i]];}
-    function load(){var t=cur();au.src=t.url;tt.textContent='♪ '+(t.title||'OST');tt.title=(t.title||'')+(t.credit?' — '+t.credit:'');}
-    function ui(on){btn.textContent=on?'❚❚':'▶';btn.setAttribute('aria-label',on?'음악 멈춤':'음악 재생');tt.hidden=!on;post();}
+    function marquee(){var s=tt.firstChild,w=tt.clientWidth;tt.classList.remove('run');s.textContent=s.textContent.split('\u2003\u2003')[0];if(s.scrollWidth>w){var t=s.textContent;s.textContent=t+'\u2003\u2003'+t;tt.classList.add('run');tt.style.setProperty('--d',Math.max(8,t.length*.35)+'s');}}
+    function load(){var t=cur();au.src=t.url;tt.firstChild.textContent=t.title||'OST';tt.title=(t.title||'')+(t.credit?' — '+t.credit:'');nn.textContent=(i+1)+'/'+order.length;fill.style.width='0';marquee();}
+    function labels(){var x=L(),on=!au.paused;bP.innerHTML=svg(on?IC.pause:IC.play);bP.setAttribute('aria-label',on?x[1]:x[0]);bPrev.setAttribute('aria-label',x[2]);bNext.setAttribute('aria-label',x[3]);bM.innerHTML=svg(au.muted?IC.mute:IC.vol);bM.setAttribute('aria-label',au.muted?x[5]:x[4]);box.setAttribute('aria-label',x[6]);bar.title=x[7];}
+    function ui(){box.classList.toggle('on',!au.paused);labels();marquee();}
+    function go(d){var was=!au.paused;i=(i+d+order.length)%order.length;load();if(was)au.play().catch(ui);else ui();}
     fetch('data/music.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(m){
       if(!m||!m.enabled)return;m.tracks=(m.tracks||[]).filter(function(t){return t&&t.url&&t.on!==false;});if(!m.tracks.length)return;M=m;
       order=M.tracks.map(function(_,k){return k;});
       if(M.order==='shuffle')for(var k=order.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),x=order[k];order[k]=order[j];order[j]=x;}
-      au=new Audio();au.preload='none';au.volume=Math.max(0,Math.min(1,Number(M.volume)||0.5));
-      au.addEventListener('ended',function(){if(M.order==='one'){au.currentTime=0;au.play();return;}i=(i+1)%order.length;load();au.play().catch(function(){ui(false);});});
-      au.addEventListener('pause',function(){ui(false);});au.addEventListener('play',function(){ui(true);});
-      load();btn.hidden=false;post();
-      btn.addEventListener('click',function(){if(au.paused)au.play().catch(function(){ui(false);});else au.pause();});
+      if(order.length<2){bPrev.hidden=true;bNext.hidden=true;nn.hidden=true;}
+      au=new Audio();au.preload='none';var v=parseFloat(mem('vol'));au.volume=Math.max(0,Math.min(1,isNaN(v)?(Number(M.volume)||0.5):v));au.muted=mem('mute')==='1';
+      au.addEventListener('ended',function(){if(M.order==='one'){au.currentTime=0;au.play();return;}go(1);au.play().catch(ui);});
+      au.addEventListener('pause',ui);au.addEventListener('play',ui);
+      au.addEventListener('timeupdate',function(){if(au.duration)fill.style.width=(au.currentTime/au.duration*100)+'%';});
+      bP.addEventListener('click',function(){if(au.paused)au.play().catch(ui);else au.pause();});
+      bPrev.addEventListener('click',function(){if(au.currentTime>3){au.currentTime=0;return;}go(-1);});
+      bNext.addEventListener('click',function(){go(1);});
+      bM.addEventListener('click',function(){au.muted=!au.muted;mem('mute',au.muted?'1':'0');labels();});
+      bar.addEventListener('click',function(e){if(!au.duration)return;var r=bar.getBoundingClientRect();au.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*au.duration;});
+      box.hidden=false;load();labels();post();
+      if(window.AhnI18n&&AhnI18n.onChange)AhnI18n.onChange(labels);
+      window.addEventListener('resize',marquee);
     }).catch(function(){});})();
   AhnI18n.onChange(function(){statics();notices();stats();clock();picks();});
   AhnI18n.ready.then(function(){statics();AhnI18n.announce();});
