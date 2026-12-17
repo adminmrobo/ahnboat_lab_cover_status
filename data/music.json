@@ -3,5 +3,18 @@
  "enabled": false,
  "volume": 0.5,
  "order": "list",
- "tracks": []
+ "tracks": [
+  {
+   "title": "Rainy Night Study Session_01",
+   "url": "music/Rainy_Night_Study_Session_01-20261217.mp3",
+   "credit": "",
+   "on": true
+  },
+  {
+   "title": "Rainy Night Study Session_02",
+   "url": "music/Rainy_Night_Study_Session_02-20261217.mp3",
+   "credit": "",
+   "on": true
+  }
+ ]
 }
