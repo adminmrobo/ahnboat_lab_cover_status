@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T13:20:34Z",
+  "pushed_at": "2026-12-17T13:43:00Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12052657
+  "size_bytes": 12053037
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T13:11:36Z",
+  "pushed_at": "2026-12-17T14:08:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2877,7 +2877,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 51343849
+  "size_bytes": 51343884
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -21927,7 +21927,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_16/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T17:58:25Z",
+  "pushed_at": "2026-12-17T13:49:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -22005,9 +22005,9 @@
   "site_title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가 · 그림 293장은 내 컴퓨터(로컬 Qwen-Image-2.1)로",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 9,
-   "pages_total": 10,
-   "pages_checked": 10,
+   "pages_with_kg": 10,
+   "pages_total": 11,
+   "pages_checked": 11,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_16/01_history.html#kg",
     "https://adminmrobo.github.io/drawing_lab_16/02_light.html#kg",
@@ -22017,6 +22017,7 @@
     "https://adminmrobo.github.io/drawing_lab_16/06_gallery.html#kg",
     "https://adminmrobo.github.io/drawing_lab_16/07_gallery2.html#kg",
     "https://adminmrobo.github.io/drawing_lab_16/09_local.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#kg",
     "https://adminmrobo.github.io/drawing_lab_16/index.html#kg"
    ],
    "export_links": [
@@ -22028,6 +22029,7 @@
     "https://adminmrobo.github.io/drawing_lab_16/06_gallery.html#export",
     "https://adminmrobo.github.io/drawing_lab_16/07_gallery2.html#export",
     "https://adminmrobo.github.io/drawing_lab_16/09_local.html#export",
+    "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#export",
     "https://adminmrobo.github.io/drawing_lab_16/index.html#export"
    ],
    "files": [],
@@ -22039,7 +22041,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 10
+    "ko": 11
    },
    "partial": [],
    "complete": true,
@@ -22058,7 +22060,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 10
+    "ko": 11
    }
   },
   "skills": {
@@ -22069,18 +22071,18 @@
      "versions": [
       "1"
      ],
-     "pages": 10
+     "pages": 11
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 10,
-   "pages_checked": 10
+   "px_fix": 11,
+   "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 47251033
+  "size_bytes": 47358106
  },
  {
   "repo": "drawing_lab_17",
