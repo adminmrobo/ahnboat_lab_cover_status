@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 03:38 KST",
+ "updated": "2026-12-18 07:33 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-17T17:52:44Z",
+   "pushed_at": "2026-12-17T18:57:41Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-17T18:10:47Z",
+   "pushed_at": "2026-12-17T21:29:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -148,7 +148,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-13T08:08:21Z",
+   "pushed_at": "2026-12-17T18:42:03Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1298,7 +1298,7 @@
    "path": "cover_factory.jpg",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-17T17:59:57Z",
+   "pushed_at": "2026-12-17T18:13:53Z",
    "declared": 19,
    "declared_low": 0,
    "grade": "ok"

@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T17:52:44Z",
+  "pushed_at": "2026-12-17T18:57:41Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12109723
+  "size_bytes": 12578955
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T18:10:47Z",
+  "pushed_at": "2026-12-17T21:29:58Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2876,18 +2876,18 @@
      "versions": [
       "1"
      ],
-     "pages": 5
+     "pages": 7
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 5,
+   "px_fix": 7,
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 52443597
+  "size_bytes": 52445811
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3016,7 +3016,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T08:08:21Z",
+  "pushed_at": "2026-12-17T18:42:03Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3199,7 +3199,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 583582350
+  "size_bytes": 631507105
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -30743,7 +30743,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T17:59:57Z",
+  "pushed_at": "2026-12-17T18:13:53Z",
   "has_manifest": true,
   "covers": [
    {

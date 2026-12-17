@@ -37,7 +37,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 1099713
+   "size": 1101927
   },
   {
    "date": "2026-12-18",
@@ -61,7 +61,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 56686
+   "size": 525918
   },
   {
    "date": "2026-12-17",
@@ -6234,12 +6234,12 @@
    "size": 30150761
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-17T17:52:44Z",
-   "size": 12109723
+   "pushed_at": "2026-12-17T18:57:41Z",
+   "size": 12578955
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T18:10:47Z",
-   "size": 52443597
+   "pushed_at": "2026-12-17T21:29:58Z",
+   "size": 52445811
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6570,7 +6570,7 @@
    "size": 26050915
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-17T17:59:57Z",
+   "pushed_at": "2026-12-17T18:13:53Z",
    "size": 132022952
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
