@@ -21,7 +21,7 @@
    "kind": "new",
    "title": "생성형 AI 시리즈 연구실 | M-Robo",
    "link": "https://adminmrobo.github.io/motion_ai_series_lab/",
-   "size": 69454986
+   "size": 69731260
   },
   {
    "date": "2026-12-17",
@@ -93,7 +93,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 1100407
+   "size": 1126868
   },
   {
    "date": "2026-12-17",
@@ -105,19 +105,19 @@
   },
   {
    "date": "2026-12-17",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 21451
+  },
+  {
+   "date": "2026-12-17",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
    "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
    "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
    "size": 4290
-  },
-  {
-   "date": "2026-12-17",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 0
   },
   {
    "date": "2026-12-16",
@@ -6178,12 +6178,12 @@
    "size": 30150761
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-17T09:49:25Z",
-   "size": 12026196
+   "pushed_at": "2026-12-17T13:20:34Z",
+   "size": 12052657
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T00:42:28Z",
-   "size": 51365300
+   "pushed_at": "2026-12-17T13:11:36Z",
+   "size": 51343849
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6618,8 +6618,8 @@
    "size": 65927425
   },
   "motion_ai_series_lab": {
-   "pushed_at": "2026-12-14T04:56:49Z",
-   "size": 69454986
+   "pushed_at": "2026-12-17T13:32:52Z",
+   "size": 69731260
   },
   "moving_factory_dashboard": {
    "pushed_at": "2026-12-10T17:37:26Z",

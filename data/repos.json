@@ -2509,7 +2509,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T09:49:25Z",
+  "pushed_at": "2026-12-17T13:20:34Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2620,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12026196
+  "size_bytes": 12052657
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2739,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-17T00:42:28Z",
+  "pushed_at": "2026-12-17T13:11:36Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2877,7 +2877,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 51365300
+  "size_bytes": 51343849
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -41700,12 +41700,27 @@
   "repo_url": "https://github.com/adminmrobo/motion_ai_series_lab",
   "pages_url": "https://adminmrobo.github.io/motion_ai_series_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-14T04:56:49Z",
+  "pushed_at": "2026-12-17T13:32:52Z",
   "has_manifest": false,
   "covers": [
    {
+    "path": "assets/img/cover_s01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_s03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
     "path": "ai_series_02/assets/img/cover_series.webp",
     "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_lab.jpg",
+    "role": "og",
     "estimated": true
    },
    {
@@ -41732,7 +41747,7 @@
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/motion_ai_series_lab.jpg",
-  "site_desc": null,
+  "site_desc": "AI가 동작을 알아보고, 캐릭터를 움직이고, GPU 안에서 그림 한 장을 만들어 내기까지. 연구실 식구들과 긴급 미션을 풀며 따라가는 생성형 AI 해설 시리즈 모음.",
   "status": "ok",
   "checked_at": "2026-12-17",
   "site_title": "생성형 AI 시리즈 연구실 | M-Robo",
@@ -41895,7 +41910,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 69454986
+  "size_bytes": 69731260
  },
  {
   "repo": "moving_factory_dashboard",

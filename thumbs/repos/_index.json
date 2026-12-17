@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-17T09:49:25Z"
+  "pushed_at": "2026-12-17T13:20:34Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-17T00:42:28Z",
+  "pushed_at": "2026-12-17T13:11:36Z",
   "made": "2026-12-17"
  },
  "ahnboat_server_room_guards": {
@@ -841,9 +841,9 @@
   "made": "2026-12-04"
  },
  "motion_ai_series_lab": {
-  "src": "name:ai_series_02/assets/img/cover_series.webp",
-  "pushed_at": "2026-12-14T04:56:49Z",
-  "made": "2026-12-14"
+  "src": "name:assets/img/cover_s01.webp",
+  "pushed_at": "2026-12-17T13:32:52Z",
+  "made": "2026-12-17"
  },
  "moving_factory_dashboard": {
   "src": "manifest:img/cover.jpg",
