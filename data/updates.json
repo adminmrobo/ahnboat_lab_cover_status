@@ -8,6 +8,38 @@
  },
  "log": [
   {
+   "date": "2026-12-19",
+   "repo": "who_am_i",
+   "kind": "update",
+   "title": "초파리 연구원과 주판봇이 소개하는 안상선",
+   "link": "https://adminmrobo.github.io/who_am_i/",
+   "size": 1207351
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "covariant_chase_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "size": 385920
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "deep_learning_class_lab",
+   "kind": "update",
+   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
+   "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
+   "size": 9836
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "ai_series_03",
+   "kind": "update",
+   "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+   "link": "https://adminmrobo.github.io/ai_series_03/",
+   "size": 0
+  },
+  {
    "date": "2026-12-18",
    "repo": "ax_for_ulsan_lab",
    "kind": "update",
@@ -205,7 +237,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2174770
+   "size": 2174781
   },
   {
    "date": "2026-12-18",
@@ -229,7 +261,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 603205
+   "size": 645644
   },
   {
    "date": "2026-12-18",
@@ -6426,12 +6458,12 @@
    "size": 30153931
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-18T10:21:08Z",
-   "size": 12656242
+   "pushed_at": "2026-12-18T14:08:25Z",
+   "size": 12698681
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-18T12:33:41Z",
-   "size": 53518654
+   "pushed_at": "2026-12-18T13:56:52Z",
+   "size": 53518643
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6470,7 +6502,7 @@
    "size": 163639640
   },
   "ai_series_03": {
-   "pushed_at": "2026-12-18T01:38:33Z",
+   "pushed_at": "2026-12-18T17:51:55Z",
    "size": 23095716
   },
   "ai_text_read_ability": {
@@ -6538,8 +6570,8 @@
    "size": 48711381
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-12-14T05:13:42Z",
-   "size": 16045216
+   "pushed_at": "2026-12-18T16:35:31Z",
+   "size": 16431136
   },
   "curved_space_lab": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -6570,8 +6602,8 @@
    "size": 30657390
   },
   "deep_learning_class_lab": {
-   "pushed_at": "2026-12-18T09:18:11Z",
-   "size": 61217417
+   "pushed_at": "2026-12-18T17:20:13Z",
+   "size": 61227253
   },
   "deep_learning_model_design_lab_01": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -7098,8 +7130,8 @@
    "size": 35969379
   },
   "who_am_i": {
-   "pushed_at": "2026-12-10T17:38:32Z",
-   "size": 5884021
+   "pushed_at": "2026-12-18T17:43:26Z",
+   "size": 7091372
   }
  }
 }

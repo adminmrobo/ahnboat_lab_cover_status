@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-18T10:21:08Z"
+  "pushed_at": "2026-12-18T14:08:25Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,8 +50,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-18T12:33:41Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T13:56:52Z",
+  "made": "2026-12-19"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-18T09:04:18Z"
+  "pushed_at": "2026-12-18T21:23:23Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -131,8 +131,8 @@
  },
  "ai_series_03": {
   "src": "name:assets/img/cover_series.webp",
-  "pushed_at": "2026-12-18T01:38:33Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T17:51:55Z",
+  "made": "2026-12-19"
  },
  "ai_text_read_ability": {
   "src": "og:og_07.jpg",
@@ -141,8 +141,8 @@
  },
  "air_flow_lab": {
   "src": "og:assets/cover_00.webp",
-  "pushed_at": "2026-12-18T12:25:14Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T17:37:52Z",
+  "made": "2026-12-19"
  },
  "Anomaly_detection_tatics": {
   "src": "manifest:img/og.jpg",
@@ -237,13 +237,28 @@
  },
  "covariant_chase_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-14T05:13:42Z",
-  "made": "2026-12-14"
+  "pushed_at": "2026-12-18T16:35:31Z",
+  "made": "2026-12-19"
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
-  "pushed_at": "2026-12-18T12:25:13Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T16:47:59Z",
+  "made": "2026-12-19"
+ },
+ "creature_math_02_slime": {
+  "src": "name:img/og_cover.jpg",
+  "pushed_at": "2026-12-18T17:39:38Z",
+  "made": "2026-12-19"
+ },
+ "creature_math_03_amoeba": {
+  "src": "name:img/og_cover.jpg",
+  "pushed_at": "2026-12-18T18:11:51Z",
+  "made": "2026-12-19"
+ },
+ "creature_math_04_virus": {
+  "src": "name:img/og_cover.jpg",
+  "pushed_at": "2026-12-18T18:05:48Z",
+  "made": "2026-12-19"
  },
  "curved_space_lab": {
   "src": "name:img/cover_01.webp",
@@ -310,8 +325,8 @@
  },
  "deep_learning_class_lab": {
   "src": "name:assets/img/cover.webp",
-  "pushed_at": "2026-12-18T09:18:11Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T17:20:13Z",
+  "made": "2026-12-19"
  },
  "deep_learning_model_design_lab_01": {
   "src": "manifest:assets/img/covers/cover_00.webp",
@@ -468,7 +483,7 @@
  },
  "first_principles_lab": {
   "src": null,
-  "pushed_at": "2026-12-18T12:24:39Z"
+  "pushed_at": "2026-12-18T16:07:29Z"
  },
  "Fish_Market_Data_Machine_Learning": {
   "src": "redraw:R116:en/index.html#img",
@@ -549,8 +564,8 @@
  },
  "greek_letters_lab": {
   "src": "name:assets/img/cover_index.webp",
-  "pushed_at": "2026-12-18T12:40:07Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-18T16:28:26Z",
+  "made": "2026-12-19"
  },
  "green_route": {
   "src": null,
@@ -1194,6 +1209,10 @@
   "pushed_at": "2026-12-03T16:57:55Z",
   "made": "2026-12-04"
  },
+ "voice_x_ai": {
+  "src": null,
+  "pushed_at": "2026-12-18T17:46:52Z"
+ },
  "what_is_p_value_lab": {
   "src": "manifest:assets/img/cover_pv.webp",
   "pushed_at": "2026-12-18T01:50:55Z",
@@ -1206,8 +1225,8 @@
  },
  "who_am_i": {
   "src": "embedded:who_am_i.en.html#hero",
-  "pushed_at": "2026-12-10T17:38:32Z",
-  "made": "2026-12-11"
+  "pushed_at": "2026-12-18T17:43:26Z",
+  "made": "2026-12-19"
  },
  "who_am_i_package": {
   "src": "name:img/sc_night.webp",
