@@ -1562,5 +1562,101 @@
   "uz": "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/index.uz.html",
   "ru": "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/index.ru.html",
   "vi": "https://adminmrobo.github.io/motion_ai_series_lab/ai_series_01/index.vi.html"
+ },
+ "ai_series_03": {
+  "en": "https://adminmrobo.github.io/ai_series_03/index.en.html",
+  "zh": "https://adminmrobo.github.io/ai_series_03/index.zh.html",
+  "ja": "https://adminmrobo.github.io/ai_series_03/index.ja.html",
+  "uz": "https://adminmrobo.github.io/ai_series_03/index.uz.html",
+  "ru": "https://adminmrobo.github.io/ai_series_03/index.ru.html",
+  "vi": "https://adminmrobo.github.io/ai_series_03/index.vi.html"
+ },
+ "ax_for_product_lab": {
+  "en": "https://adminmrobo.github.io/ax_for_product_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/ax_for_product_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/ax_for_product_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/ax_for_product_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/ax_for_product_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/ax_for_product_lab/index.vi.html"
+ },
+ "ax_for_ulsan_lab": {
+  "en": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/ax_for_ulsan_lab/index.vi.html"
+ },
+ "deep_learning_class_lab": {
+  "en": "https://adminmrobo.github.io/deep_learning_class_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/deep_learning_class_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/deep_learning_class_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/deep_learning_class_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/deep_learning_class_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/deep_learning_class_lab/index.vi.html"
+ },
+ "drawing_lab_14": {
+  "en": "https://adminmrobo.github.io/drawing_lab_14/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_14/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_14/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_14/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_14/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_14/index.vi.html"
+ },
+ "drawing_lab_15": {
+  "en": "https://adminmrobo.github.io/drawing_lab_15/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_15/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_15/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_15/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_15/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_15/index.vi.html"
+ },
+ "drawing_lab_16": {
+  "en": "https://adminmrobo.github.io/drawing_lab_16/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_16/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_16/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_16/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_16/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_16/index.vi.html"
+ },
+ "drawing_lab_17": {
+  "en": "https://adminmrobo.github.io/drawing_lab_17/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_17/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_17/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_17/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_17/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_17/index.vi.html"
+ },
+ "drawing_lab_local_qwen21": {
+  "en": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_local_qwen21/index.vi.html"
+ },
+ "functional_analysis_lab": {
+  "en": "https://adminmrobo.github.io/functional_analysis_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/functional_analysis_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/functional_analysis_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/functional_analysis_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/functional_analysis_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/functional_analysis_lab/index.vi.html"
+ },
+ "kalman_mpc_lab": {
+  "en": "https://adminmrobo.github.io/kalman_mpc_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/kalman_mpc_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/kalman_mpc_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/kalman_mpc_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/kalman_mpc_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/kalman_mpc_lab/index.vi.html"
+ },
+ "neural_net_from_scratch_lab": {
+  "en": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.en.html",
+  "zh": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.zh.html",
+  "ja": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.ja.html",
+  "uz": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.uz.html",
+  "ru": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.ru.html",
+  "vi": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.vi.html"
  }
 }

@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 173,
+"count": 168,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -108,18 +108,6 @@
 ]
 },
 {
-"node": "lab:concept/banach-space",
-"ko": "바나흐 공간 (완비 노름 공간)",
-"topics": [
-"lab:topic/banach-space"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"functional_analysis_lab/01_norm_banach.html"
-]
-},
-{
 "node": "lab:concept/benchmark",
 "ko": "벤치마크",
 "topics": [
@@ -183,20 +171,6 @@
 ]
 },
 {
-"node": "lab:concept/capacity",
-"ko": "모델 용량",
-"topics": [
-"lab:topic/capacity"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"Over_fitting_lab/part1_sia.html",
-"timeseries-trilogy/3_3_baseline_first.html",
-"timeseries-trilogy/3_4_capacity_and_search.html"
-]
-},
-{
 "node": "lab:concept/ci",
 "ko": "95% 신뢰구간",
 "topics": [
@@ -218,8 +192,8 @@
 "confidence": "low",
 "pages": [
 "AI_for_cement_produce/cement_quality.html",
-"character_x_ai/index.html",
-"character_x_ai_classify/index.html"
+"ax_for_product_lab/index.html",
+"ax_for_ulsan_lab/index.html"
 ]
 },
 {
@@ -245,7 +219,7 @@
 "pages": [
 "character_x_ai_classify/index.html",
 "character_x_ai_generate/index.html",
-"insurtech__case_classification_model_01/1_claim_question.html"
+"deep_learning_class_lab/w14_gpt_chatgpt.html"
 ]
 },
 {
@@ -394,18 +368,6 @@
 "confidence": "mid",
 "pages": [
 "generative-ai-prompt-strategy/01_how_genai_works.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-03-prompt-techniques/5",
-"ko": "사고 사슬(CoT)",
-"topics": [
-"lab:topic/chain-of-thought"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/03_prompt_techniques.html"
 ]
 },
 {
@@ -638,18 +600,6 @@
 "confidence": "low",
 "pages": [
 "math_basic_for_ai_dictionary/08_statistics.html"
-]
-},
-{
-"node": "lab:concept/m11-integral",
-"ko": "적분",
-"topics": [
-"lab:topic/riemann-integral"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"math_basic_for_ai_dictionary/11_calculus.html"
 ]
 },
 {
@@ -977,9 +927,9 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"what_is_tensor/01_what_is_tensor.html",
-"what_is_tensor/02_tensor_map.html",
-"what_is_tensor/03_tensor_ops.html"
+"deep_learning_class_lab/index.html",
+"deep_learning_class_lab/w03_tensor_framework.html",
+"deep_learning_class_lab/w12_pytorch_text_seq2seq.html"
 ]
 },
 {
@@ -1019,7 +969,7 @@
 "pages": [
 "ai_rendering/1-3_faces_on_a_map.html",
 "bayesian-statistics-for-data-scientists/01_what_is_statistics.html",
-"fish_market_learning_epoch_etc/05_many_shooters.html"
+"deep_learning_class_lab/w04_gradient_descent.html"
 ]
 },
 {
@@ -1045,9 +995,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"DL_model_hiring_committee/6-0_job_posting.html",
-"DL_model_hiring_committee/index.html",
-"neural_net_from_scratch_lab/index.html"
+"deep_learning_class_lab/w09_cnn_family_transfer.html",
+"deep_learning_class_lab/w10_autoencoder_gan.html",
+"DL_model_hiring_committee/6-0_job_posting.html"
 ]
 },
 {
@@ -1382,6 +1332,7 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
+"ax_for_ulsan_lab/index.html",
 "rulebase_to_agent/1-9_reasoning_model.html"
 ]
 },
@@ -1732,20 +1683,6 @@
 "confidence": "mid",
 "pages": [
 "python_machine_learning_lab/w05_one_function_rule_knn_tree.html"
-]
-},
-{
-"node": "lab:term/hallucination",
-"ko": "할루시네이션",
-"topics": [
-"lab:topic/hallucination"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/01-3_business_cases.html",
-"ax_for_product_lab/ch08_harness3_hallucination.html",
-"ax_for_ulsan_lab/ch03_prompt_basic.html"
 ]
 },
 {
