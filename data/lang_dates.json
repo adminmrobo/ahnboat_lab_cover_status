@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 13:30 KST",
+ "updated": "2026-12-18 22:49 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -68,7 +68,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-17T05:45:10Z",
+   "pushed_at": "2026-12-18T05:45:00Z",
    "langs": {
     "ko": "2026-12-06",
     "en": "2026-12-06",
@@ -91,15 +91,15 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-18T00:02:02Z",
+   "pushed_at": "2026-12-18T10:21:08Z",
    "langs": {
-    "ko": "2026-12-17",
-    "en": "2026-12-17",
-    "zh": "2026-12-17",
-    "ja": "2026-12-17",
-    "uz": "2026-12-17",
-    "ru": "2026-12-17",
-    "vi": "2026-12-17"
+    "ko": "2026-12-18",
+    "en": "2026-12-18",
+    "zh": "2026-12-18",
+    "ja": "2026-12-18",
+    "uz": "2026-12-18",
+    "ru": "2026-12-18",
+    "vi": "2026-12-18"
    },
    "onto": null
   },
@@ -114,7 +114,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T22:35:45Z",
+   "pushed_at": "2026-12-18T12:33:41Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -134,7 +134,7 @@
    "onto": null
   },
   "ahnboat_translations": {
-   "pushed_at": "2026-12-18T04:06:58Z",
+   "pushed_at": "2026-12-18T09:04:18Z",
    "langs": {},
    "onto": null
   },
@@ -317,6 +317,13 @@
     "vi": "2026-11-07"
    },
    "onto": "2026-11-29"
+  },
+  "air_flow_lab": {
+   "pushed_at": "2026-12-18T12:25:14Z",
+   "langs": {
+    "ko": "2026-12-18"
+   },
+   "onto": null
   },
   "Anomaly_detection_tatics": {
    "pushed_at": "2026-12-03T16:58:57Z",
@@ -575,6 +582,13 @@
    },
    "onto": "2026-11-29"
   },
+  "creature_math_01_jellyfish": {
+   "pushed_at": "2026-12-18T12:25:13Z",
+   "langs": {
+    "ko": "2026-12-18"
+   },
+   "onto": "2026-12-18"
+  },
   "curved_space_lab": {
    "pushed_at": "2026-12-10T17:39:25Z",
    "langs": {
@@ -725,7 +739,7 @@
    "onto": "2026-11-29"
   },
   "deep_learning_class_lab": {
-   "pushed_at": "2026-12-18T01:48:30Z",
+   "pushed_at": "2026-12-18T09:18:11Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -1114,6 +1128,13 @@
    },
    "onto": "2026-11-24"
   },
+  "first_principles_lab": {
+   "pushed_at": "2026-12-18T12:24:39Z",
+   "langs": {
+    "ko": "2026-12-18"
+   },
+   "onto": null
+  },
   "Fish_Market_Data_Machine_Learning": {
    "pushed_at": "2026-12-12T05:37:59Z",
    "langs": {
@@ -1167,7 +1188,7 @@
    "onto": "2026-11-30"
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "pushed_at": "2026-12-17T17:35:21Z",
+   "pushed_at": "2026-12-18T09:43:33Z",
    "langs": {
     "ko": "2026-12-18"
    },
@@ -1271,7 +1292,7 @@
    "onto": "2026-11-24"
   },
   "gradient_descent_zero_lab": {
-   "pushed_at": "2026-12-18T04:00:59Z",
+   "pushed_at": "2026-12-18T09:22:51Z",
    "langs": {
     "ko": "2026-12-18"
    },
@@ -1289,6 +1310,13 @@
     "vi": "2026-12-18"
    },
    "onto": "2026-11-29"
+  },
+  "greek_letters_lab": {
+   "pushed_at": "2026-12-18T12:40:07Z",
+   "langs": {
+    "ko": "2026-12-18"
+   },
+   "onto": "2026-12-18"
   },
   "green_route": {
    "pushed_at": "2025-12-07T14:22:07Z",
@@ -1493,7 +1521,7 @@
    "onto": "2026-11-21"
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-18T01:48:36Z",
+   "pushed_at": "2026-12-18T12:17:31Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -1908,11 +1936,11 @@
    "onto": "2026-11-29"
   },
   "markov_player": {
-   "pushed_at": "2026-12-10T17:37:28Z",
+   "pushed_at": "2026-12-18T12:24:25Z",
    "langs": {
-    "ko": "2026-11-07"
+    "ko": "2026-12-18"
    },
-   "onto": "2026-12-04"
+   "onto": "2026-12-18"
   },
   "math_basic_for_ai_dictionary": {
    "pushed_at": "2026-12-10T17:37:28Z",
@@ -2553,7 +2581,7 @@
    "onto": "2026-11-27"
   },
   "Regression_model_lab_01": {
-   "pushed_at": "2026-12-10T17:34:37Z",
+   "pushed_at": "2026-12-18T09:02:26Z",
    "langs": {
     "ko": "2026-11-30",
     "en": "2026-11-30",

@@ -25,8 +25,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-17T05:45:10Z",
-  "made": "2026-12-17"
+  "pushed_at": "2026-12-18T05:45:00Z",
+  "made": "2026-12-18"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -38,7 +38,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-18T00:02:02Z"
+  "pushed_at": "2026-12-18T10:21:08Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -50,7 +50,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-17T22:35:45Z",
+  "pushed_at": "2026-12-18T12:33:41Z",
   "made": "2026-12-18"
  },
  "ahnboat_server_room_guards": {
@@ -59,7 +59,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-18T04:06:58Z"
+  "pushed_at": "2026-12-18T09:04:18Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -138,6 +138,11 @@
   "src": "og:og_07.jpg",
   "pushed_at": "2026-12-10T17:35:05Z",
   "made": "2026-12-11"
+ },
+ "air_flow_lab": {
+  "src": "og:assets/cover_00.webp",
+  "pushed_at": "2026-12-18T12:25:14Z",
+  "made": "2026-12-18"
  },
  "Anomaly_detection_tatics": {
   "src": "manifest:img/og.jpg",
@@ -235,6 +240,11 @@
   "pushed_at": "2026-12-14T05:13:42Z",
   "made": "2026-12-14"
  },
+ "creature_math_01_jellyfish": {
+  "src": "name:img/cover_jellyfish.webp",
+  "pushed_at": "2026-12-18T12:25:13Z",
+  "made": "2026-12-18"
+ },
  "curved_space_lab": {
   "src": "name:img/cover_01.webp",
   "pushed_at": "2026-12-10T17:39:25Z",
@@ -299,8 +309,8 @@
   "made": "2026-12-11"
  },
  "deep_learning_class_lab": {
-  "src": "name:assets/img/og_cover.png",
-  "pushed_at": "2026-12-18T01:48:30Z",
+  "src": "name:assets/img/cover.webp",
+  "pushed_at": "2026-12-18T09:18:11Z",
   "made": "2026-12-18"
  },
  "deep_learning_model_design_lab_01": {
@@ -456,6 +466,10 @@
   "pushed_at": "2026-12-04T07:58:24Z",
   "made": "2026-12-04"
  },
+ "first_principles_lab": {
+  "src": null,
+  "pushed_at": "2026-12-18T12:24:39Z"
+ },
  "Fish_Market_Data_Machine_Learning": {
   "src": "redraw:R116:en/index.html#img",
   "pushed_at": "2026-12-12T05:37:59Z",
@@ -478,7 +492,7 @@
  },
  "fruitfly-lab-expressions-for-lacal-LLM": {
   "src": "file:images/doctor/L0245.webp",
-  "pushed_at": "2026-12-17T17:35:21Z",
+  "pushed_at": "2026-12-18T09:43:33Z",
   "made": "2026-12-18"
  },
  "fruitfly-lab-pose-female-member": {
@@ -525,12 +539,17 @@
  },
  "gradient_descent_zero_lab": {
   "src": "og:images/og.jpg",
-  "pushed_at": "2026-12-18T04:00:59Z",
+  "pushed_at": "2026-12-18T09:22:51Z",
   "made": "2026-12-18"
  },
  "graph_theory_lab": {
   "src": "og:img/og/og_index.webp",
   "pushed_at": "2026-12-18T01:50:03Z",
+  "made": "2026-12-18"
+ },
+ "greek_letters_lab": {
+  "src": "name:assets/img/cover_index.webp",
+  "pushed_at": "2026-12-18T12:40:07Z",
   "made": "2026-12-18"
  },
  "green_route": {
@@ -612,7 +631,7 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-12-18T01:48:36Z",
+  "pushed_at": "2026-12-18T12:17:31Z",
   "made": "2026-12-18"
  },
  "inference_engineering_study_week_01_article_01": {
@@ -778,8 +797,8 @@
  },
  "markov_player": {
   "src": "name:assets/og_mk.jpg",
-  "pushed_at": "2026-12-10T17:37:28Z",
-  "made": "2026-12-11"
+  "pushed_at": "2026-12-18T12:24:25Z",
+  "made": "2026-12-18"
  },
  "math_basic_for_ai_dictionary": {
   "src": "name:img/cover_ch01.webp",
@@ -1035,8 +1054,8 @@
  },
  "Regression_model_lab_01": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-12-10T17:34:37Z",
-  "made": "2026-12-11"
+  "pushed_at": "2026-12-18T09:02:26Z",
+  "made": "2026-12-18"
  },
  "Regression_ridge_lasso": {
   "src": "manifest:cover_index.webp",

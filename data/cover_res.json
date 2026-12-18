@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 13:29 KST",
+ "updated": "2026-12-18 22:49 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 160,
-  "none": 54,
+  "ok": 163,
+  "none": 55,
   "warn": 22,
   "low": 14
  },
@@ -68,7 +68,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-17T05:45:10Z",
+   "pushed_at": "2026-12-18T05:45:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-18T00:02:02Z",
+   "pushed_at": "2026-12-18T10:21:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -128,7 +128,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-17T22:35:45Z",
+   "pushed_at": "2026-12-18T12:33:41Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -148,7 +148,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-18T04:06:58Z",
+   "pushed_at": "2026-12-18T09:04:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -309,6 +309,16 @@
    "w": 1200,
    "h": 630,
    "pushed_at": "2026-12-10T17:35:05Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "air_flow_lab": {
+   "src": "og:assets/cover_00.webp",
+   "path": "assets/cover_00.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-18T12:25:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -523,6 +533,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "creature_math_01_jellyfish": {
+   "src": "name:img/cover_jellyfish.webp",
+   "path": "img/cover_jellyfish.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-18T12:25:13Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "curved_space_lab": {
    "src": "name:img/cover_01.webp",
    "path": "img/cover_01.webp",
@@ -654,11 +674,11 @@
    "grade": "ok"
   },
   "deep_learning_class_lab": {
-   "src": "name:assets/img/og_cover.png",
-   "path": "assets/img/og_cover.png",
-   "w": 1200,
-   "h": 630,
-   "pushed_at": "2026-12-18T01:48:30Z",
+   "src": "name:assets/img/cover.webp",
+   "path": "assets/img/cover.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-18T09:18:11Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -973,6 +993,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "first_principles_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-18T12:24:39Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "Fish_Market_Data_Machine_Learning": {
    "src": "redraw:R116:en/index.html#img",
    "path": "en/index.html",
@@ -1018,7 +1048,7 @@
    "path": "images/doctor/L0245.webp",
    "w": 1200,
    "h": 678,
-   "pushed_at": "2026-12-17T17:35:21Z",
+   "pushed_at": "2026-12-18T09:43:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1118,7 +1148,7 @@
    "path": "images/og.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-18T04:00:59Z",
+   "pushed_at": "2026-12-18T09:22:51Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1129,6 +1159,16 @@
    "w": 1200,
    "h": 630,
    "pushed_at": "2026-12-18T01:50:03Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "greek_letters_lab": {
+   "src": "name:assets/img/cover_index.webp",
+   "path": "assets/img/cover_index.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-18T12:40:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1298,7 +1338,7 @@
    "path": "cover_factory.jpg",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-18T01:48:36Z",
+   "pushed_at": "2026-12-18T12:17:31Z",
    "declared": 19,
    "declared_low": 0,
    "grade": "ok"
@@ -1648,7 +1688,7 @@
    "path": "assets/og_mk.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-10T17:37:28Z",
+   "pushed_at": "2026-12-18T12:24:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2178,7 +2218,7 @@
    "path": "assets/img/cover_index.png",
    "w": 800,
    "h": 450,
-   "pushed_at": "2026-12-10T17:34:37Z",
+   "pushed_at": "2026-12-18T09:02:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"

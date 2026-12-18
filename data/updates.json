@@ -29,7 +29,7 @@
    "kind": "update",
    "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
    "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
-   "size": 51142680
+   "size": 51794116
   },
   {
    "date": "2026-12-18",
@@ -145,6 +145,14 @@
   },
   {
    "date": "2026-12-18",
+   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "kind": "update",
+   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+   "size": 8020291
+  },
+  {
+   "date": "2026-12-18",
    "repo": "drawing_lab_15",
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트",
@@ -193,11 +201,11 @@
   },
   {
    "date": "2026-12-18",
-   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "repo": "ahnboat_ontology_feed",
    "kind": "update",
-   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
-   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
-   "size": 1707834
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 2174770
   },
   {
    "date": "2026-12-18",
@@ -209,19 +217,11 @@
   },
   {
    "date": "2026-12-18",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 1101927
-  },
-  {
-   "date": "2026-12-18",
    "repo": "inference_engineering_study",
    "kind": "update",
    "title": "목차 · 인퍼런스 스터디 북",
    "link": "https://adminmrobo.github.io/inference_engineering_study/",
-   "size": 818227
+   "size": 836033
   },
   {
    "date": "2026-12-18",
@@ -229,7 +229,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 525918
+   "size": 603205
   },
   {
    "date": "2026-12-18",
@@ -238,6 +238,22 @@
    "title": "우연의 과학통계학",
    "link": "https://adminmrobo.github.io/statistics_note/",
    "size": 254610
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3170
+  },
+  {
+   "date": "2026-12-18",
+   "repo": "Regression_model_lab_01",
+   "kind": "update",
+   "title": "회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회",
+   "link": "https://adminmrobo.github.io/Regression_model_lab_01/",
+   "size": 0
   },
   {
    "date": "2026-12-17",
@@ -6366,7 +6382,7 @@
    "size": 18794486
   },
   "Regression_model_lab_01": {
-   "pushed_at": "2026-12-10T17:34:37Z",
+   "pushed_at": "2026-12-18T09:02:26Z",
    "size": 15314114
   },
   "Regression_ridge_lasso": {
@@ -6406,16 +6422,16 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-17T05:45:10Z",
-   "size": 30150761
+   "pushed_at": "2026-12-18T05:45:00Z",
+   "size": 30153931
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-18T00:02:02Z",
-   "size": 12578955
+   "pushed_at": "2026-12-18T10:21:08Z",
+   "size": 12656242
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-17T22:35:45Z",
-   "size": 52445811
+   "pushed_at": "2026-12-18T12:33:41Z",
+   "size": 53518654
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6554,8 +6570,8 @@
    "size": 30657390
   },
   "deep_learning_class_lab": {
-   "pushed_at": "2026-12-18T01:48:30Z",
-   "size": 60565981
+   "pushed_at": "2026-12-18T09:18:11Z",
+   "size": 61217417
   },
   "deep_learning_model_design_lab_01": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -6666,8 +6682,8 @@
    "size": 575033723
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "pushed_at": "2026-12-17T17:35:21Z",
-   "size": 147683262
+   "pushed_at": "2026-12-18T09:43:33Z",
+   "size": 153995719
   },
   "functional_analysis_lab": {
    "pushed_at": "2026-12-18T01:49:22Z",
@@ -6746,8 +6762,8 @@
    "size": 26050915
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-18T01:48:36Z",
-   "size": 132096784
+   "pushed_at": "2026-12-18T12:17:31Z",
+   "size": 132114590
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
    "pushed_at": "2026-12-13T13:33:40Z",
