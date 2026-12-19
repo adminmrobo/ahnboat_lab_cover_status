@@ -349,10 +349,16 @@ def main():
     # 옮긴 저장소·새로 넣을 저장소 (data/moved.json, hub.csv를 고치지 않아도 유지)
     mv = load_json(os.path.join(DATA, "moved.json"), {})
     for it in items:
-        m = (mv.get("moved") or {}).get(it["repo"])
+        # 외부 실적('외부:이름')은 이름이 잠긴 표에만 있으므로 제목으로도 찾는다
+        m = (mv.get("moved") or {}).get(it["repo"]) or (mv.get("moved") or {}).get(it["title"])
         if m:
-            it.update({k: v for k, v in m.items() if k in ("site_url", "repo_url", "title", "langs", "summary")})
+            it.update({k: v for k, v in m.items() if k in ("site_url", "repo_url", "title", "langs", "summary", "link", "thumb")})
             it["exists"] = "Y"
+        # 외부 실적이 내 해설 사이트(adminmrobo.github.io/<저장소>/)로 이어지면 그 저장소 대표 그림을 썸네일로
+        if it["kind"] == "ext" and not it["thumb"] and it["site_url"]:
+            mm = re.match(r"https?://%s\.github\.io/([^/?#]+)" % OWNER, it["site_url"])
+            if mm and (by.get(mm.group(1)) or {}).get("thumb"):
+                it["thumb"] = by[mm.group(1)]["thumb"]
         a = (mv.get("add") or {}).get(it["repo"])
         if a and it["cat"] == "미분류":
             it.update({k: v for k, v in a.items() if k in ("title", "summary", "cat", "mid", "sub", "order")})
