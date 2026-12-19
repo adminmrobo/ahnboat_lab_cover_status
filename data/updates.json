@@ -9,6 +9,54 @@
  "log": [
   {
    "date": "2026-12-19",
+   "repo": "deep_learning_class_lab",
+   "kind": "update",
+   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
+   "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
+   "size": 22111700
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "covariant_chase_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "size": 2889669
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "fruitfly-lab-expressions",
+   "kind": "update",
+   "title": "캐릭터 표정 라이브러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
+   "size": 2821810
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "graph_theory_lab",
+   "kind": "update",
+   "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/graph_theory_lab/",
+   "size": 2419402
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "topology_ai_lab",
+   "kind": "update",
+   "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/topology_ai_lab/",
+   "size": 2395951
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 2387004
+  },
+  {
+   "date": "2026-12-19",
    "repo": "who_am_i",
    "kind": "update",
    "title": "초파리 연구원과 주판봇이 소개하는 안상선",
@@ -17,19 +65,59 @@
   },
   {
    "date": "2026-12-19",
-   "repo": "covariant_chase_lab",
+   "repo": "inference_engineering_study",
    "kind": "update",
-   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
-   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
-   "size": 385920
+   "title": "목차 · 인퍼런스 스터디 북",
+   "link": "https://adminmrobo.github.io/inference_engineering_study/",
+   "size": 433491
   },
   {
    "date": "2026-12-19",
-   "repo": "deep_learning_class_lab",
+   "repo": "ahnboat_ontology_feed",
    "kind": "update",
-   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
-   "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
-   "size": 9836
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 433465
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "kalman_mpc_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로",
+   "link": "https://adminmrobo.github.io/kalman_mpc_lab/",
+   "size": 321412
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "neural_net_from_scratch_lab",
+   "kind": "update",
+   "title": "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)",
+   "link": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
+   "size": 138555
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 95211
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3296
+  },
+  {
+   "date": "2026-12-19",
+   "repo": "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
+   "kind": "update",
+   "title": "2장 후반 발표 · 병목을 찾아라",
+   "link": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
+   "size": 411
   },
   {
    "date": "2026-12-19",
@@ -6438,8 +6526,8 @@
    "size": 21113309
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-10T17:39:26Z",
-   "size": 21856222
+   "pushed_at": "2026-12-19T01:14:53Z",
+   "size": 24243226
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6454,16 +6542,16 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-18T05:45:00Z",
-   "size": 30153931
+   "pushed_at": "2026-12-19T05:45:32Z",
+   "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-18T14:08:25Z",
-   "size": 12698681
+   "pushed_at": "2026-12-19T09:55:56Z",
+   "size": 12793892
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-18T13:56:52Z",
-   "size": 53518643
+   "pushed_at": "2026-12-19T01:54:16Z",
+   "size": 53952108
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6570,8 +6658,8 @@
    "size": 48711381
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-12-18T16:35:31Z",
-   "size": 16431136
+   "pushed_at": "2026-12-19T01:14:45Z",
+   "size": 18934885
   },
   "curved_space_lab": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -6602,8 +6690,8 @@
    "size": 30657390
   },
   "deep_learning_class_lab": {
-   "pushed_at": "2026-12-18T17:20:13Z",
-   "size": 61227253
+   "pushed_at": "2026-12-19T06:16:48Z",
+   "size": 83329117
   },
   "deep_learning_model_design_lab_01": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -6710,8 +6798,8 @@
    "size": 26523425
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-12-16T08:18:47Z",
-   "size": 575033723
+   "pushed_at": "2026-12-19T05:11:52Z",
+   "size": 577855533
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
    "pushed_at": "2026-12-18T09:43:33Z",
@@ -6730,8 +6818,8 @@
    "size": 82228715
   },
   "graph_theory_lab": {
-   "pushed_at": "2026-12-18T01:50:03Z",
-   "size": 29118548
+   "pushed_at": "2026-12-19T01:14:51Z",
+   "size": 31537950
   },
   "haru_3d_classic_learning_model_01_lab": {
    "pushed_at": "2026-12-10T17:36:56Z",
@@ -6794,12 +6882,12 @@
    "size": 26050915
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-18T12:17:31Z",
-   "size": 132114590
+   "pushed_at": "2026-12-19T11:01:12Z",
+   "size": 132548081
   },
   "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
-   "pushed_at": "2026-12-13T13:33:40Z",
-   "size": 24616802
+   "pushed_at": "2026-12-19T01:52:54Z",
+   "size": 24617213
   },
   "inference_korea_study_page": {
    "pushed_at": "2026-12-04T07:30:50Z",
@@ -6822,8 +6910,8 @@
    "size": 11920305
   },
   "kalman_mpc_lab": {
-   "pushed_at": "2026-12-18T01:50:08Z",
-   "size": 8486617
+   "pushed_at": "2026-12-19T00:22:19Z",
+   "size": 8808029
   },
   "karpathy_method_korean": {
    "pushed_at": "2026-12-10T17:36:56Z",
@@ -6962,8 +7050,8 @@
    "size": 4106570
   },
   "neural_net_from_scratch_lab": {
-   "pushed_at": "2026-12-18T01:50:28Z",
-   "size": 8254528
+   "pushed_at": "2026-12-19T08:44:04Z",
+   "size": 8393083
   },
   "neural_network_atlas": {
    "pushed_at": "2026-12-10T17:38:04Z",
@@ -7098,8 +7186,8 @@
    "size": 93406342
   },
   "topology_ai_lab": {
-   "pushed_at": "2026-12-10T17:38:31Z",
-   "size": 23422150
+   "pushed_at": "2026-12-19T01:14:48Z",
+   "size": 25818101
   },
   "unsupervised_fish_lab": {
    "pushed_at": "2026-12-03T16:57:55Z",

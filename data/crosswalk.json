@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 168,
+"count": 169,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -316,9 +316,10 @@
 "lab:topic/euler-characteristic"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
-"discrete_topology_lab/27_mesh_holes.html"
+"discrete_topology_lab/27_mesh_holes.html",
+"topology_ai_lab/appendix_gauss_bonnet.html"
 ]
 },
 {
@@ -930,6 +931,18 @@
 "deep_learning_class_lab/index.html",
 "deep_learning_class_lab/w03_tensor_framework.html",
 "deep_learning_class_lab/w12_pytorch_text_seq2seq.html"
+]
+},
+{
+"node": "lab:concept/topological-invariant",
+"ko": "위상 불변량",
+"topics": [
+"lab:topic/topological-invariants"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"topology_ai_lab/appendix_gauss_bonnet.html"
 ]
 },
 {

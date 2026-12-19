@@ -552,7 +552,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:39:26Z",
+  "pushed_at": "2026-12-19T01:14:53Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1499,9 +1499,9 @@
   "site_title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 8,
-   "pages_total": 10,
-   "pages_checked": 10,
+   "pages_with_kg": 9,
+   "pages_total": 11,
+   "pages_checked": 11,
    "kg_links": [
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#kg",
@@ -1509,6 +1509,7 @@
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/06_failure_lab.html#kg",
+    "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/index.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/practice/index.html#kg"
    ],
@@ -1519,6 +1520,7 @@
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#export",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#export",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/06_failure_lab.html#export",
+    "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#export",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/index.html#export",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/practice/index.html#export"
    ],
@@ -1545,8 +1547,8 @@
      "kg": 5
     },
     "zh": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     }
    }
   },
@@ -1562,13 +1564,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 10,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "ko": 11,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    },
    "partial": [
     "en",
@@ -1620,35 +1622,49 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 10,
-    "en": 9,
-    "zh": 9,
-    "ja": 9,
-    "uz": 9,
-    "ru": 9,
-    "vi": 9
+    "ko": 11,
+    "en": 10,
+    "zh": 10,
+    "ja": 10,
+    "uz": 10,
+    "ru": 10,
+    "vi": 10
    }
   },
   "skills": {
    "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
     {
      "name": "px-fix",
      "version": "1",
      "versions": [
       "1"
      ],
-     "pages": 10
+     "pages": 11
     }
    ],
-   "main": "",
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 0,
-   "px_fix": 10,
-   "pages_checked": 10
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 11,
+   "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 21856222
+  "size_bytes": 24243226
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2215,7 +2231,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T05:45:00Z",
+  "pushed_at": "2026-12-19T05:45:32Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2326,7 +2342,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30153931
+  "size_bytes": 30157227
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2389,7 +2405,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_explainer",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_explainer/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T15:40:00Z",
+  "pushed_at": "2026-12-19T05:11:54Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2500,7 +2516,7 @@
    "pages_checked": 0
   },
   "has_pages": true,
-  "size_bytes": 38934080
+  "size_bytes": 38965063
  },
  {
   "repo": "ahnboat_lab_gallery",
@@ -2509,7 +2525,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T14:08:25Z",
+  "pushed_at": "2026-12-19T09:55:56Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2620,7 +2636,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12698681
+  "size_bytes": 12793892
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2739,7 +2755,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T13:56:52Z",
+  "pushed_at": "2026-12-19T01:54:16Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2798,8 +2814,8 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 7,
-   "pages_checked": 7,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [],
    "export_links": [],
    "files": [
@@ -2856,7 +2872,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 7
+    "ko": 9
    },
    "partial": [],
    "complete": true,
@@ -2875,7 +2891,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 9
    }
   },
   "skills": {
@@ -2894,10 +2910,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 7,
-   "pages_checked": 7
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 53518643
+  "size_bytes": 53952108
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3026,7 +3042,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T21:23:23Z",
+  "pushed_at": "2026-12-19T06:18:43Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3209,7 +3225,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 631651961
+  "size_bytes": 632599656
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -7515,7 +7531,7 @@
   "repo_url": "https://github.com/adminmrobo/air_flow_lab",
   "pages_url": "https://adminmrobo.github.io/air_flow_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T17:37:52Z",
+  "pushed_at": "2026-12-19T00:49:03Z",
   "has_manifest": false,
   "covers": [
    {
@@ -7599,8 +7615,8 @@
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 7,
-   "pages_checked": 7,
+   "pages_total": 9,
+   "pages_checked": 9,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -7612,7 +7628,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 7
+    "ko": 9
    },
    "partial": [],
    "complete": true,
@@ -7631,7 +7647,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 9
    }
   },
   "skills": {
@@ -7642,7 +7658,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 7
+     "pages": 9
     },
     {
      "name": "px-fix",
@@ -7650,18 +7666,18 @@
      "versions": [
       "1"
      ],
-     "pages": 7
+     "pages": 9
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
    "retrofit": 0,
-   "px_fix": 7,
-   "pages_checked": 7
+   "px_fix": 9,
+   "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 20408031
+  "size_bytes": 20480699
  },
  {
   "repo": "Anomaly_detection_tatics",
@@ -13241,7 +13257,7 @@
   "repo_url": "https://github.com/adminmrobo/covariant_chase_lab",
   "pages_url": "https://adminmrobo.github.io/covariant_chase_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T16:35:31Z",
+  "pushed_at": "2026-12-19T01:14:45Z",
   "has_manifest": true,
   "covers": [
    {
@@ -13665,12 +13681,13 @@
   "site_title": "주판봇의 초파리 추적 대작전",
   "ontology": {
    "status": "full",
-   "pages_with_kg": 5,
-   "pages_total": 5,
-   "pages_checked": 5,
+   "pages_with_kg": 6,
+   "pages_total": 6,
+   "pages_checked": 6,
    "kg_links": [
     "https://adminmrobo.github.io/covariant_chase_lab/index.html#kg",
     "https://adminmrobo.github.io/covariant_chase_lab/part2/index.html#kg",
+    "https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.html#kg",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/index.html#kg",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/inverse_square.html#kg",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.html#kg"
@@ -13678,11 +13695,16 @@
    "export_links": [
     "https://adminmrobo.github.io/covariant_chase_lab/index.html#export",
     "https://adminmrobo.github.io/covariant_chase_lab/part2/index.html#export",
+    "https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.html#export",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/index.html#export",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/inverse_square.html#export",
     "https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.html#export"
    ],
    "files": [
+    {
+     "path": "data/gauss_bonnet/kg.json",
+     "url": "https://github.com/adminmrobo/covariant_chase_lab/blob/main/data/gauss_bonnet/kg.json"
+    },
     {
      "path": "data/inverse_square/kg.json",
      "url": "https://github.com/adminmrobo/covariant_chase_lab/blob/main/data/inverse_square/kg.json"
@@ -13702,28 +13724,28 @@
    ],
    "by_lang": {
     "en": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     },
     "ja": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     },
     "uz": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     },
     "vi": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     },
     "zh": {
-     "checked": 4,
-     "kg": 4
+     "checked": 5,
+     "kg": 5
     }
    }
   },
@@ -13739,13 +13761,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 5,
-    "en": 4,
-    "zh": 4,
-    "ja": 4,
-    "uz": 4,
-    "ru": 4,
-    "vi": 4
+    "ko": 6,
+    "en": 5,
+    "zh": 5,
+    "ja": 5,
+    "uz": 5,
+    "ru": 5,
+    "vi": 5
    },
    "partial": [
     "en",
@@ -13797,13 +13819,13 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 5,
-    "en": 4,
-    "zh": 4,
-    "ja": 4,
-    "uz": 4,
-    "ru": 4,
-    "vi": 4
+    "ko": 6,
+    "en": 5,
+    "zh": 5,
+    "ja": 5,
+    "uz": 5,
+    "ru": 5,
+    "vi": 5
    }
   },
   "skills": {
@@ -13814,13 +13836,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 5
+     "pages": 6
     },
     {
      "name": "px-fix",
@@ -13828,18 +13850,18 @@
      "versions": [
       "1"
      ],
-     "pages": 5
+     "pages": 6
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 5,
-   "px_fix": 5,
-   "pages_checked": 5
+   "retrofit": 6,
+   "px_fix": 6,
+   "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 16431136
+  "size_bytes": 18934885
  },
  {
   "repo": "creature_math_01_jellyfish",
@@ -13848,7 +13870,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
   "pages_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T16:47:59Z",
+  "pushed_at": "2026-12-19T00:52:44Z",
   "has_manifest": false,
   "covers": [
    {
@@ -13871,9 +13893,9 @@
   "site_title": "해파리 수학 연구실 · creature_math_01_jellyfish",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 8,
-   "pages_total": 20,
-   "pages_checked": 20,
+   "pages_with_kg": 9,
+   "pages_total": 22,
+   "pages_checked": 22,
    "kg_links": [
     "https://adminmrobo.github.io/creature_math_01_jellyfish/ch01.html#kg",
     "https://adminmrobo.github.io/creature_math_01_jellyfish/ch02.html#kg",
@@ -13882,10 +13904,109 @@
     "https://adminmrobo.github.io/creature_math_01_jellyfish/ch05.html#kg",
     "https://adminmrobo.github.io/creature_math_01_jellyfish/ch06.html#kg",
     "https://adminmrobo.github.io/creature_math_01_jellyfish/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_01_jellyfish/ch08.html#kg",
     "https://adminmrobo.github.io/creature_math_01_jellyfish/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/creature_math_01_jellyfish/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 22
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_01_jellyfish/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 22
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 10
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 22
+  },
+  "has_pages": true,
+  "size_bytes": 43218616
+ },
+ {
+  "repo": "creature_math_02_slime",
+  "series_ko": "슬라임 수학 연구실 · creature_math_02_slime",
+  "title_ko": "슬라임 수학 연구실 · creature_math_02_slime",
+  "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
+  "pages_url": "https://adminmrobo.github.io/creature_math_02_slime/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-19T06:26:04Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_slime.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_02_slime.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 슬라임 — 튀고 출렁이고 합쳐지는 움직임 속 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-19",
+  "site_title": "슬라임 수학 연구실 · creature_math_02_slime",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_02_slime/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_02_slime/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_02_slime/index.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -13902,7 +14023,7 @@
    "complete": true,
    "readme_langs": [],
    "links": {
-    "ko": "https://adminmrobo.github.io/creature_math_01_jellyfish/index.html"
+    "ko": "https://adminmrobo.github.io/creature_math_02_slime/index.html"
    },
    "first_path": {
     "ko": "index.html"
@@ -13937,100 +14058,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 42304785
- },
- {
-  "repo": "creature_math_02_slime",
-  "series_ko": "슬라임 수학 연구실 · creature_math_02_slime",
-  "title_ko": "슬라임 수학 연구실 · creature_math_02_slime",
-  "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
-  "pages_url": "https://adminmrobo.github.io/creature_math_02_slime/",
-  "default_branch": "main",
-  "pushed_at": "2026-12-18T17:39:38Z",
-  "has_manifest": false,
-  "covers": [
-   {
-    "path": "img/og_cover.jpg",
-    "role": "og",
-    "estimated": true
-   }
-  ],
-  "redraw_count": 0,
-  "redraw_ids": [],
-  "thumb": "thumbs/repos/creature_math_02_slime.jpg",
-  "site_desc": "숫자와 한글 자모로 만든 슬라임 — 튀고 출렁이고 합쳐지는 움직임 속 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
-  "status": "ok",
-  "checked_at": "2026-12-19",
-  "site_title": "슬라임 수학 연구실 · creature_math_02_slime",
-  "ontology": {
-   "status": "partial",
-   "pages_with_kg": 8,
-   "pages_total": 17,
-   "pages_checked": 17,
-   "kg_links": [
-    "https://adminmrobo.github.io/creature_math_02_slime/ch01.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch02.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch03.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch04.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch05.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch06.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/ch07.html#kg",
-    "https://adminmrobo.github.io/creature_math_02_slime/index.html#kg"
-   ],
-   "export_links": [
-    "https://adminmrobo.github.io/creature_math_02_slime/index.html#export"
-   ],
-   "files": [],
-   "by_lang": {}
-  },
-  "i18n": {
-   "langs": [
-    "ko"
-   ],
-   "count": 1,
-   "pages": {
-    "ko": 17
-   },
-   "partial": [],
-   "complete": true,
-   "readme_langs": [],
-   "links": {
-    "ko": "https://adminmrobo.github.io/creature_math_02_slime/index.html"
-   },
-   "first_path": {
-    "ko": "index.html"
-   }
-  },
-  "languages": {
-   "codes": [
-    "ko"
-   ],
-   "count": 1,
-   "complete": true,
-   "pages_by_lang": {
-    "ko": 17
-   }
-  },
-  "skills": {
-   "items": [
-    {
-     "name": "ai-lab-explainer-plain",
-     "version": "1.6",
-     "versions": [
-      "1.6"
-     ],
-     "pages": 9
-    }
-   ],
-   "main": "ai-lab-explainer-plain 1.6",
-   "estimate": "",
-   "explicit": true,
-   "retrofit": 0,
-   "px_fix": 0,
-   "pages_checked": 17
-  },
-  "has_pages": false,
-  "size_bytes": 1692879
+  "size_bytes": 17460728
  },
  {
   "repo": "creature_math_03_amoeba",
@@ -14039,9 +14067,14 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_03_amoeba",
   "pages_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T18:11:51Z",
+  "pushed_at": "2026-12-19T06:25:53Z",
   "has_manifest": false,
   "covers": [
+   {
+    "path": "img/cover_amoeba.webp",
+    "role": "cover",
+    "estimated": true
+   },
    {
     "path": "img/og_cover.jpg",
     "role": "og",
@@ -14122,8 +14155,8 @@
    "px_fix": 0,
    "pages_checked": 20
   },
-  "has_pages": false,
-  "size_bytes": 39892898
+  "has_pages": true,
+  "size_bytes": 42489612
  },
  {
   "repo": "creature_math_04_virus",
@@ -14132,9 +14165,14 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_04_virus",
   "pages_url": "https://adminmrobo.github.io/creature_math_04_virus/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T18:05:48Z",
+  "pushed_at": "2026-12-19T06:25:55Z",
   "has_manifest": false,
   "covers": [
+   {
+    "path": "img/cover_virus.webp",
+    "role": "cover",
+    "estimated": true
+   },
    {
     "path": "img/og_cover.jpg",
     "role": "og",
@@ -14215,8 +14253,8 @@
    "px_fix": 0,
    "pages_checked": 20
   },
-  "has_pages": false,
-  "size_bytes": 48186021
+  "has_pages": true,
+  "size_bytes": 50180276
  },
  {
   "repo": "curved_space_lab",
@@ -18475,7 +18513,7 @@
   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
   "pages_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T17:20:13Z",
+  "pushed_at": "2026-12-19T06:16:48Z",
   "has_manifest": false,
   "covers": [
    {
@@ -18674,7 +18712,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 61227253
+  "size_bytes": 83329117
  },
  {
   "repo": "deep_learning_model_design_lab_01",
@@ -23924,6 +23962,73 @@
   "size_bytes": 38250540
  },
  {
+  "repo": "drawing_lab_prompt_design_00",
+  "series_ko": "drawing_lab_prompt_design_00",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-19T06:13:36Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_prompt_design_00.jpg",
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-19",
+  "site_title": "그림 한 장 구조 분해 — src_001",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/docs/demo/src_001.html"
+   },
+   "first_path": {
+    "ko": "docs/demo/src_001.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 51167079
+ },
+ {
   "repo": "Dropout-neural-network-tutorial",
   "series_ko": "하루의 실험실 : 뉴런의 드롭아웃",
   "title_ko": "하루의 실험실 : 뉴런의 드롭아웃",
@@ -25475,7 +25580,7 @@
   "repo_url": "https://github.com/adminmrobo/first_principles_lab",
   "pages_url": "https://adminmrobo.github.io/first_principles_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T16:07:29Z",
+  "pushed_at": "2026-12-19T01:04:14Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -25533,7 +25638,7 @@
    "pages_checked": 18
   },
   "has_pages": true,
-  "size_bytes": 1776700
+  "size_bytes": 5792370
  },
  {
   "repo": "Fish_Market_Data_Machine_Learning",
@@ -26349,7 +26454,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
   "default_branch": "main",
-  "pushed_at": "2026-12-16T08:18:47Z",
+  "pushed_at": "2026-12-19T05:11:52Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26547,7 +26652,74 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 575033723
+  "size_bytes": 577855533
+ },
+ {
+  "repo": "fruitfly-lab-expressions-for-image-prompt",
+  "series_ko": "그림 한 장 구조 분해 — 이미지 프롬프트 연습장",
+  "title_ko": "그림 한 장 구조 분해 — 이미지 프롬프트 연습장",
+  "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-image-prompt",
+  "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-19T05:30:48Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-19",
+  "site_title": "그림 한 장 구조 분해 — 이미지 프롬프트 연습장",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 2,
+   "pages_checked": 2,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 2
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 2
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 2
+  },
+  "has_pages": false,
+  "size_bytes": 45954
  },
  {
   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
@@ -27144,7 +27316,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T00:00:14Z",
+  "pushed_at": "2026-12-19T00:50:51Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -27202,7 +27374,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 64762868
+  "size_bytes": 64762867
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -28578,7 +28750,7 @@
   "repo_url": "https://github.com/adminmrobo/graph_theory_lab",
   "pages_url": "https://adminmrobo.github.io/graph_theory_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T01:50:03Z",
+  "pushed_at": "2026-12-19T01:14:51Z",
   "has_manifest": false,
   "covers": [
    {
@@ -28701,9 +28873,9 @@
   "site_title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
   "ontology": {
    "status": "full",
-   "pages_with_kg": 12,
-   "pages_total": 12,
-   "pages_checked": 12,
+   "pages_with_kg": 13,
+   "pages_total": 13,
+   "pages_checked": 13,
    "kg_links": [
     "https://adminmrobo.github.io/graph_theory_lab/01_graph_fundamentals.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/02_representations.html#kg",
@@ -28714,6 +28886,7 @@
     "https://adminmrobo.github.io/graph_theory_lab/07_matching_flow.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/09_spectral_graph_theory.html#kg",
+    "https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/exercise/index.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/index.html#kg",
     "https://adminmrobo.github.io/graph_theory_lab/practice/index.html#kg"
@@ -28728,6 +28901,7 @@
     "https://adminmrobo.github.io/graph_theory_lab/07_matching_flow.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/09_spectral_graph_theory.html#export",
+    "https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/exercise/index.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/index.html#export",
     "https://adminmrobo.github.io/graph_theory_lab/practice/index.html#export"
@@ -28772,13 +28946,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 12,
-    "en": 12,
-    "zh": 12,
-    "ja": 12,
-    "uz": 12,
-    "ru": 12,
-    "vi": 12
+    "ko": 13,
+    "en": 13,
+    "zh": 13,
+    "ja": 13,
+    "uz": 13,
+    "ru": 13,
+    "vi": 13
    },
    "partial": [],
    "complete": true,
@@ -28823,22 +28997,30 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 12,
-    "en": 12,
-    "zh": 12,
-    "ja": 12,
-    "uz": 12,
-    "ru": 12,
-    "vi": 12
+    "ko": 13,
+    "en": 13,
+    "zh": 13,
+    "ja": 13,
+    "uz": 13,
+    "ru": 13,
+    "vi": 13
    }
   },
   "skills": {
    "items": [
     {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 3
+     "pages": 4
     },
     {
      "name": "px-fix",
@@ -28846,18 +29028,18 @@
      "versions": [
       "1"
      ],
-     "pages": 12
+     "pages": 13
     }
    ],
-   "main": "",
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 3,
-   "px_fix": 12,
-   "pages_checked": 12
+   "explicit": true,
+   "retrofit": 4,
+   "px_fix": 13,
+   "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 29118548
+  "size_bytes": 31537950
  },
  {
   "repo": "greek_letters_lab",
@@ -32349,7 +32531,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T12:17:31Z",
+  "pushed_at": "2026-12-19T11:01:12Z",
   "has_manifest": true,
   "covers": [
    {
@@ -32970,7 +33152,7 @@
    "pages_checked": 28
   },
   "has_pages": true,
-  "size_bytes": 132114590
+  "size_bytes": 132548081
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -33760,7 +33942,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T13:33:40Z",
+  "pushed_at": "2026-12-19T01:52:54Z",
   "has_manifest": false,
   "covers": [
    {
@@ -33926,7 +34108,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 24616802
+  "size_bytes": 24617213
  },
  {
   "repo": "inference_engineering_study_week_03_article_01",
@@ -35154,7 +35336,7 @@
   "repo_url": "https://github.com/adminmrobo/kalman_mpc_lab",
   "pages_url": "https://adminmrobo.github.io/kalman_mpc_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T01:50:08Z",
+  "pushed_at": "2026-12-19T00:22:19Z",
   "has_manifest": true,
   "covers": [
    {
@@ -35411,7 +35593,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 8486617
+  "size_bytes": 8808029
  },
  {
   "repo": "karpathy_method_korean",
@@ -39731,7 +39913,7 @@
   "repo_url": "https://github.com/adminmrobo/markov_player",
   "pages_url": "https://adminmrobo.github.io/markov_player/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T12:24:25Z",
+  "pushed_at": "2026-12-19T01:57:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -39829,7 +40011,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 1200174
+  "size_bytes": 1616752
  },
  {
   "repo": "math_basic_for_ai_dictionary",
@@ -43758,6 +43940,203 @@
   "size_bytes": 69731260
  },
  {
+  "repo": "movie_x_ai",
+  "series_ko": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
+  "title_ko": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
+  "repo_url": "https://github.com/adminmrobo/movie_x_ai",
+  "pages_url": "https://adminmrobo.github.io/movie_x_ai/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-19T07:41:28Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/cover_ep00.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_series.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep00.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep01.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep02.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep03.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep04.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep05.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep06.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep07.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_ep08.jpg",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/cover_series.jpg",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/movie_x_ai.jpg",
+  "site_desc": "영상을 알아보는 원리를 규칙 기반과 딥러닝으로 설명하고, 그 화살표를 뒤집어 영상 생성까지 따라가는 9회차 시리즈. 최종 목표는 하루·시아·모아가 움직이는 영상.",
+  "status": "ok",
+  "checked_at": "2026-12-19",
+  "site_title": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 9,
+   "pages_total": 10,
+   "pages_checked": 10,
+   "kg_links": [
+    "https://adminmrobo.github.io/movie_x_ai/episodes/00_math_stats/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/01_video_is_numbers/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/02_rule_based_seeing/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/03_learning_to_see/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/04_video_transformer/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/05_noise_inbetween/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/06_rule_based_motion/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/07_neural_motion/index.html#kg",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/08_diffusion_video/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/movie_x_ai/episodes/00_math_stats/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/01_video_is_numbers/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/02_rule_based_seeing/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/03_learning_to_see/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/04_video_transformer/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/05_noise_inbetween/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/06_rule_based_motion/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/07_neural_motion/index.html#export",
+    "https://adminmrobo.github.io/movie_x_ai/episodes/08_diffusion_video/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 10
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/movie_x_ai/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 10
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 10
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 10
+  },
+  "has_pages": true,
+  "size_bytes": 14861609
+ },
+ {
   "repo": "moving_factory_dashboard",
   "series_ko": "보면서 배우는 파이썬 · matplotlib 애니메이션 (공장 사례편)",
   "title_ko": "움직이는 공장 대시보드 — matplotlib 애니메이션 실습",
@@ -46638,7 +47017,7 @@
   "repo_url": "https://github.com/adminmrobo/neural_net_from_scratch_lab",
   "pages_url": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T01:50:28Z",
+  "pushed_at": "2026-12-19T08:44:04Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -46790,7 +47169,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 8254528
+  "size_bytes": 8393083
  },
  {
   "repo": "neural_network_atlas",
@@ -60807,7 +61186,7 @@
   "repo_url": "https://github.com/adminmrobo/topology_ai_lab",
   "pages_url": "https://adminmrobo.github.io/topology_ai_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:38:31Z",
+  "pushed_at": "2026-12-19T01:14:48Z",
   "has_manifest": true,
   "covers": [
    {
@@ -61772,9 +62151,9 @@
   "site_title": "위상수학 교실 · 중학생도 따라오는 위상수학 15장 + 실전 연습장",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 16,
-   "pages_total": 17,
-   "pages_checked": 17,
+   "pages_with_kg": 17,
+   "pages_total": 18,
+   "pages_checked": 18,
    "kg_links": [
     "https://adminmrobo.github.io/topology_ai_lab/01_open_sets.html#kg",
     "https://adminmrobo.github.io/topology_ai_lab/02_discrete_indiscrete.html#kg",
@@ -61791,6 +62170,7 @@
     "https://adminmrobo.github.io/topology_ai_lab/13_ultrafilters_stone_cech.html#kg",
     "https://adminmrobo.github.io/topology_ai_lab/14_extremal_profinite.html#kg",
     "https://adminmrobo.github.io/topology_ai_lab/15_final_review.html#kg",
+    "https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.html#kg",
     "https://adminmrobo.github.io/topology_ai_lab/index.html#kg"
    ],
    "export_links": [
@@ -61809,6 +62189,7 @@
     "https://adminmrobo.github.io/topology_ai_lab/13_ultrafilters_stone_cech.html#export",
     "https://adminmrobo.github.io/topology_ai_lab/14_extremal_profinite.html#export",
     "https://adminmrobo.github.io/topology_ai_lab/15_final_review.html#export",
+    "https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.html#export",
     "https://adminmrobo.github.io/topology_ai_lab/index.html#export"
    ],
    "files": [],
@@ -61851,13 +62232,13 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 17,
-    "en": 17,
-    "zh": 17,
-    "ja": 17,
-    "uz": 17,
-    "ru": 17,
-    "vi": 17
+    "ko": 18,
+    "en": 18,
+    "zh": 18,
+    "ja": 18,
+    "uz": 18,
+    "ru": 18,
+    "vi": 18
    },
    "partial": [],
    "complete": true,
@@ -61902,22 +62283,30 @@
    "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 17,
-    "en": 17,
-    "zh": 17,
-    "ja": 17,
-    "uz": 17,
-    "ru": 17,
-    "vi": 17
+    "ko": 18,
+    "en": 18,
+    "zh": 18,
+    "ja": 18,
+    "uz": 18,
+    "ru": 18,
+    "vi": 18
    }
   },
   "skills": {
    "items": [
     {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "px-fix",
@@ -61925,18 +62314,18 @@
      "versions": [
       "1"
      ],
-     "pages": 17
+     "pages": 18
     }
    ],
-   "main": "",
+   "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
-   "explicit": false,
-   "retrofit": 1,
-   "px_fix": 17,
-   "pages_checked": 17
+   "explicit": true,
+   "retrofit": 2,
+   "px_fix": 18,
+   "pages_checked": 18
   },
   "has_pages": true,
-  "size_bytes": 23422150
+  "size_bytes": 25818101
  },
  {
   "repo": "unsupervised_fish_lab",
@@ -64025,22 +64414,73 @@
   "title_ko": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
   "repo_url": "https://github.com/adminmrobo/voice_x_ai",
   "pages_url": "https://adminmrobo.github.io/voice_x_ai/",
-  "default_branch": "claude/project-thread-wacvb8",
-  "pushed_at": "2026-12-18T17:46:52Z",
+  "default_branch": "main",
+  "pushed_at": "2026-12-19T06:29:02Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/img/cover_ep00.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_ep08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_series.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/voice_x_ai.jpg",
   "site_desc": "소리를 알아듣는 과정을 거꾸로 돌리면 소리를 만들 수 있다. 규칙 기반에서 딥러닝까지, 음성 인식과 생성을 따라가며 하루·시아·모아의 목소리를 처음부터 만드는 9회차 시리즈.",
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-19",
   "site_title": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 3,
-   "pages_checked": 3,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -64052,7 +64492,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 3
+    "ko": 10
    },
    "partial": [],
    "complete": true,
@@ -64071,7 +64511,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 3
+    "ko": 10
    }
   },
   "skills": {
@@ -64082,7 +64522,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 3
+     "pages": 10
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
@@ -64090,10 +64530,10 @@
    "explicit": true,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 3
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 1672031
+  "size_bytes": 34490855
  },
  {
   "repo": "what_is_p_value_lab",
