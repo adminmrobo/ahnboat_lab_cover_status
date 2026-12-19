@@ -2525,7 +2525,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T13:35:41Z",
+  "pushed_at": "2026-12-19T15:26:27Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2636,7 +2636,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12800393
+  "size_bytes": 12804300
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2913,7 +2913,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54039060
+  "size_bytes": 54488231
  },
  {
   "repo": "ahnboat_server_room_guards",

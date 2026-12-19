@@ -104,6 +104,14 @@
    "size": 1616752
   },
   {
+   "date": "2026-12-20",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 3907
+  },
+  {
    "date": "2026-12-19",
    "repo": "deep_learning_class_lab",
    "kind": "update",
@@ -6642,12 +6650,12 @@
    "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-19T13:35:41Z",
-   "size": 12800393
+   "pushed_at": "2026-12-19T15:26:27Z",
+   "size": 12804300
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-19T13:26:11Z",
-   "size": 54039060
+   "size": 54488231
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
