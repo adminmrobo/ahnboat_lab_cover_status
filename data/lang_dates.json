@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:16 KST",
+ "updated": "2026-12-20 00:39 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -91,7 +91,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-19T09:55:56Z",
+   "pushed_at": "2026-12-19T13:35:41Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -114,7 +114,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-19T01:54:16Z",
+   "pushed_at": "2026-12-19T13:26:11Z",
    "langs": {
     "ko": "2026-12-11"
    },

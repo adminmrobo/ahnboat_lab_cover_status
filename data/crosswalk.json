@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 169,
+"count": 170,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -1570,9 +1570,10 @@
 "lab:topic/correlation"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
-"ax_for_product_lab/ch26_eda.html"
+"ax_for_product_lab/ch26_eda.html",
+"greek_letters_lab/part05.html"
 ]
 },
 {
@@ -1885,6 +1886,18 @@
 ]
 },
 {
+"node": "lab:term/production-function",
+"ko": "생산함수",
+"topics": [
+"lab:topic/production-function"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"greek_letters_lab/part07.html"
+]
+},
+{
 "node": "lab:term/q-learning",
 "ko": "Q러닝",
 "topics": [
@@ -2056,7 +2069,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html"
+"ai-nlp-data-analysis/06-2_vector_visualization.html",
+"greek_letters_lab/part07.html"
 ]
 },
 {
