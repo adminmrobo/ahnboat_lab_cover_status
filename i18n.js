@@ -34,8 +34,13 @@
     if(parts[0])parent.appendChild(document.createTextNode(parts[0]));var b=document.createElement('b');b.textContent=String(n);parent.appendChild(b);
     if(parts[1])parent.appendChild(document.createTextNode(parts[1]));}
   /* 콘텐츠의 이 언어판 주소(없으면 원래 주소와 false) */
-  function link(repoUrl,siteUrl){
+  function link(repoUrl,siteUrl,langs){
     if(lang==='ko'||!LINKS||!repoUrl)return [siteUrl,lang==='ko'];
+    /* 한 저장소 안의 여러 편(repo_url 이 …/tree/main/폴더): 저장소 하나의 대표 주소 말고, 그 편 주소에서 언어판을 만든다 */
+    if(/\/tree\/[^\/]+\//.test(repoUrl)&&siteUrl){
+      if(langs&&langs.indexOf(lang)<0)return [siteUrl,false];
+      var v=/\/$/.test(siteUrl)?siteUrl+'index.'+lang+'.html':/\.html$/.test(siteUrl)?siteUrl.replace(/\.html$/,'.'+lang+'.html'):null;
+      return v&&langs?[v,true]:[siteUrl,false];}
     var m=(repoUrl.match(/github\.com\/[^\/]+\/([^\/?#]+)/)||[])[1];var u=m&&LINKS[m]&&LINKS[m][lang];
     return u?[u,true]:[siteUrl,false];}
   function emit(){subs.forEach(function(f){try{f(lang);}catch(e){}});}

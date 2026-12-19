@@ -3405,6 +3405,36 @@
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide.jpg"
   },
   {
+   "title": "6장 발표 · 다품종 라인 쉬운 슬라이드",
+   "summary": "이 자료로 6장 입출력 유형(그림 읽기 · 임베딩 · 음성 인식 · 음성 합성 · 그림 · 영상 생성)이 어디서 막히고 무엇으로 재는지 움직이는 계기판으로 따라갈 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "부록 · 발표 자료",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_textbook_ch06",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/slides.html",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/week_08_textbook_ch06_slides.jpg"
+  },
+  {
+   "title": "7장 논문 발표 · AgentDojo 쉬운 슬라이드",
+   "summary": "이 자료로 도구를 쓰는 AI가 남이 쓴 글 속 숨은 명령에 속는지, 세 점수와 방어 넷을 계기판으로 따라갈 수 있습니다.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 엔지니어링 스터디",
+   "sub": "부록 · 발표 자료",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_article_01/slide",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/slide/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/week_09_article_01_slide.jpg"
+  },
+  {
    "title": "노후 가계부와 AI 예측 모형",
    "summary": "2년 주기로 조사되는 국민노후보장패널(KReIS)의 공백 연도를 직전 패널 데이터와 알고리즘 앙상블로 메워, 취약 노인가구의 소비·부채를 예측하는 해설 대시보드.",
    "cat": "경제·수학·최적화",

@@ -415,6 +415,34 @@
    "site_url": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
    "repo_url": "https://github.com/adminmrobo/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
    "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide.jpg"
+  },
+  {
+   "repo": "inference_engineering_study",
+   "path": "week_08_textbook_ch06/slides.html",
+   "kind": "slide",
+   "chap": "6장",
+   "title": "6장 발표 · 다품종 라인 쉬운 슬라이드",
+   "summary": "이 자료로 6장 입출력 유형(그림 읽기 · 임베딩 · 음성 인식 · 음성 합성 · 그림 · 영상 생성)이 어디서 막히고 무엇으로 재는지 움직이는 계기판으로 따라갈 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/slides.html",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_08_textbook_ch06",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/week_08_textbook_ch06_slides.jpg"
+  },
+  {
+   "repo": "inference_engineering_study",
+   "path": "week_09_article_01/slide/",
+   "kind": "slide",
+   "chap": "7장",
+   "title": "7장 논문 발표 · AgentDojo 쉬운 슬라이드",
+   "summary": "이 자료로 도구를 쓰는 AI가 남이 쓴 글 속 숨은 명령에 속는지, 세 점수와 방어 넷을 계기판으로 따라갈 수 있습니다.",
+   "langs": [
+    "ko"
+   ],
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/slide/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study/tree/main/week_09_article_01/slide",
+   "thumb": "https://adminmrobo.github.io/inference_engineering_study/cards/week_09_article_01_slide.jpg"
   }
  ]
 }

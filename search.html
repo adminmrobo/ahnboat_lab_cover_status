@@ -170,7 +170,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 1px}
   }
   function card(r,q){
     var i=r.x.i,c=el('article','card');
-    var LK=i.repo_url?AhnI18n.link(i.repo_url,i.site_url):[i.site_url,true],url=LK[0];
+    var LK=i.repo_url?AhnI18n.link(i.repo_url,i.site_url,i.langs):[i.site_url,true],url=LK[0];
     var img=i.thumb||MIDIMG[i.cat+'|'+i.mid]||CATIMG[i.cat]||'thumbs/soon/soon_haru.webp';
     var ta=el(url?'a':'div');if(url){ta.href=url;ta.target='_blank';ta.rel='noopener';ta.tabIndex=-1;}
     var im=el('img','th');im.src=img;im.alt='';im.loading='lazy';ta.appendChild(im);c.appendChild(ta);
