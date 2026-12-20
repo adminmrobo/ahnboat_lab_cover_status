@@ -2612,7 +2612,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:59:49Z",
+  "pushed_at": "2026-12-20T04:46:32Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2723,7 +2723,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12815578
+  "size_bytes": 12824902
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2842,7 +2842,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T04:38:57Z",
+  "pushed_at": "2026-12-20T04:45:14Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3000,7 +3000,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54496851
+  "size_bytes": 54497943
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3321,7 +3321,7 @@
   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
   "pages_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T04:21:36Z",
+  "pushed_at": "2026-12-20T04:40:48Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3360,6 +3360,11 @@
     "estimated": true
    },
    {
+    "path": "07_aihub_bone_guard/assets/cover/cover_01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
     "path": "assets/og/og_hub.jpg",
     "role": "og",
     "estimated": true
@@ -3393,27 +3398,33 @@
     "path": "06_kogas_bigdata_ai/assets/og/og_01.jpg",
     "role": "og",
     "estimated": true
+   },
+   {
+    "path": "07_aihub_bone_guard/assets/og/og_01.jpg",
+    "role": "og",
+    "estimated": true
    }
   ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/ahns_rewards_lab.jpg",
-  "site_desc": "해커톤·공모전·경진대회에서 상을 받은 (주)M-Robo의 작품을 박사·조수 하루·초파리 연구원·주판봇과 움직이는 실험으로 다시 풀어 본 해설 모음. 2016 경기도 빅데이터부터 2021 한국가스공사 특별상까지.",
+  "site_desc": "해커톤·공모전·경진대회에서 상을 받은 (주)M-Robo의 작품을 박사·조수 하루·초파리 연구원·주판봇과 움직이는 실험으로 다시 풀어 본 해설 모음. 2016 경기도 빅데이터부터 2023 AI허브 안심존 우수상까지.",
   "status": "ok",
   "checked_at": "2026-12-20",
   "site_title": "수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 6,
-   "pages_total": 7,
-   "pages_checked": 7,
+   "pages_with_kg": 7,
+   "pages_total": 8,
+   "pages_checked": 8,
    "kg_links": [
     "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#kg",
     "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#kg",
     "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#kg",
     "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#kg",
     "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#kg",
-    "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#kg"
+    "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#kg",
+    "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#export",
@@ -3421,7 +3432,8 @@
     "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#export",
     "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#export",
     "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#export",
-    "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#export"
+    "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#export",
+    "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -3432,7 +3444,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 7
+    "ko": 8
    },
    "partial": [],
    "complete": true,
@@ -3451,7 +3463,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 7
+    "ko": 8
    }
   },
   "skills": {
@@ -3462,13 +3474,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 7
+     "pages": 8
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 6
+     "pages": 7
     },
     {
      "name": "px-fix",
@@ -3476,18 +3488,18 @@
      "versions": [
       "1"
      ],
-     "pages": 7
+     "pages": 8
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 6,
-   "px_fix": 7,
-   "pages_checked": 7
+   "retrofit": 7,
+   "px_fix": 8,
+   "pages_checked": 8
   },
   "has_pages": false,
-  "size_bytes": 3006776
+  "size_bytes": 3447050
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -45911,6 +45923,165 @@
   "size_bytes": 6975253
  },
  {
+  "repo": "mrobo_legacy_04_startup",
+  "series_ko": "M-Robo 레거시 04 · startup2017",
+  "title_ko": "M-Robo 레거시 04 · 2017 창업선도대학",
+  "repo_url": "https://github.com/adminmrobo/mrobo_legacy_04_startup",
+  "pages_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T04:56:26Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "startup2017/assets/img/cover_00.webp",
+    "role": "cover",
+    "id": "cover_00",
+    "size": [
+     1600,
+     900
+    ],
+    "status": "placeholder"
+   },
+   {
+    "path": "startup2017/assets/img/cover_01.webp",
+    "role": "cover",
+    "id": "cover_01",
+    "size": [
+     1600,
+     900
+    ],
+    "status": "placeholder"
+   },
+   {
+    "path": "startup2017/assets/img/cover_02.webp",
+    "role": "cover",
+    "id": "cover_02",
+    "size": [
+     1600,
+     900
+    ],
+    "status": "placeholder"
+   },
+   {
+    "path": "startup2017/assets/img/scene_01_investor.webp",
+    "role": "scene",
+    "id": "scene_01_investor",
+    "size": [
+     1200,
+     800
+    ],
+    "status": "todo"
+   },
+   {
+    "path": "startup2017/assets/img/scene_01_wrongword.webp",
+    "role": "scene",
+    "id": "scene_01_wrongword",
+    "size": [
+     1200,
+     800
+    ],
+    "status": "todo"
+   },
+   {
+    "path": "startup2017/assets/img/scene_02_servers.webp",
+    "role": "scene",
+    "id": "scene_02_servers",
+    "size": [
+     1200,
+     800
+    ],
+    "status": "todo"
+   },
+   {
+    "path": "startup2017/assets/img/scene_02_roadshow.webp",
+    "role": "scene",
+    "id": "scene_02_roadshow",
+    "size": [
+     1200,
+     800
+    ],
+    "status": "todo"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/mrobo_legacy_04_startup.jpg",
+  "site_desc": null,
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "startup2017 — 2017년 창업선도대학 두 편",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 2,
+   "pages_total": 3,
+   "pages_checked": 3,
+   "kg_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/index.html#kg",
+    "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/index.html#export",
+    "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 3
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/index.html"
+   },
+   "first_path": {
+    "ko": "startup2017/index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 3
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 3
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 2,
+   "px_fix": 0,
+   "pages_checked": 3
+  },
+  "has_pages": false,
+  "size_bytes": 3105029
+ },
+ {
   "repo": "my_article_00_Korean_stockmarket_volatility_study",
   "series_ko": "박사논문 해설 (우리나라 주식시장 변동성)",
   "title_ko": "우리나라 주식시장의 변동성 분해 분석 — 연구실 해설",
@@ -52669,7 +52840,7 @@
   "repo_url": "https://github.com/adminmrobo/probability_distribution_dictionary",
   "pages_url": "https://adminmrobo.github.io/probability_distribution_dictionary/",
   "default_branch": "main",
-  "pushed_at": "2026-12-13T02:46:14Z",
+  "pushed_at": "2026-12-20T04:41:09Z",
   "has_manifest": false,
   "covers": [
    {

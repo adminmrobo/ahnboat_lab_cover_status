@@ -43,7 +43,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-20T03:59:49Z"
+  "pushed_at": "2026-12-20T04:46:32Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -55,7 +55,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-20T04:38:57Z",
+  "pushed_at": "2026-12-20T04:45:14Z",
   "made": "2026-12-20"
  },
  "ahnboat_server_room_guards": {
@@ -68,7 +68,7 @@
  },
  "ahns_rewards_lab": {
   "src": "name:assets/og/hub_cover.webp",
-  "pushed_at": "2026-12-20T04:21:36Z",
+  "pushed_at": "2026-12-20T04:40:48Z",
   "made": "2026-12-20"
  },
  "ai-nlp-data-analysis": {
@@ -956,6 +956,11 @@
   "pushed_at": "2026-12-05T20:41:46Z",
   "made": "2026-12-06"
  },
+ "mrobo_legacy_04_startup": {
+  "src": "manifest:startup2017/assets/img/cover_00.webp",
+  "pushed_at": "2026-12-20T04:56:26Z",
+  "made": "2026-12-20"
+ },
  "my_article_00_Korean_stockmarket_volatility_study": {
   "src": "redraw:R076:img/cover.jpg",
   "pushed_at": "2026-12-10T17:37:27Z",
@@ -1097,9 +1102,9 @@
   "made": "2026-12-11"
  },
  "probability_distribution_dictionary": {
-  "src": "file:assets/cm_fn.png",
-  "pushed_at": "2026-12-13T02:46:14Z",
-  "made": "2026-12-13"
+  "src": "name:thumbs/cover.png",
+  "pushed_at": "2026-12-20T04:41:09Z",
+  "made": "2026-12-20"
  },
  "python-accounting-analytics": {
   "src": "name:assets/og/cover_00.jpg",

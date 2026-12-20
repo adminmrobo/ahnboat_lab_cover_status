@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 13:52 KST",
+ "updated": "2026-12-20 14:10 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 177,
+  "ok": 178,
   "none": 57,
-  "warn": 22,
-  "low": 14
+  "warn": 23,
+  "low": 13
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -108,7 +108,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-20T03:59:49Z",
+   "pushed_at": "2026-12-20T04:46:32Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-20T04:38:57Z",
+   "pushed_at": "2026-12-20T04:45:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": "assets/og/hub_cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T04:21:36Z",
+   "pushed_at": "2026-12-20T04:40:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2013,6 +2013,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "mrobo_legacy_04_startup": {
+   "src": "manifest:startup2017/assets/img/cover_00.webp",
+   "path": "startup2017/assets/img/cover_00.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T04:56:26Z",
+   "declared": 3,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "my_article_00_Korean_stockmarket_volatility_study": {
    "src": "redraw:R076:img/cover.jpg",
    "path": "img/cover.jpg",
@@ -2304,14 +2314,14 @@
    "grade": "ok"
   },
   "probability_distribution_dictionary": {
-   "src": "file:assets/cm_fn.png",
-   "path": "assets/cm_fn.png",
-   "w": 600,
-   "h": 372,
-   "pushed_at": "2026-12-13T02:46:14Z",
+   "src": "name:thumbs/cover.png",
+   "path": "thumbs/cover.png",
+   "w": 960,
+   "h": 540,
+   "pushed_at": "2026-12-20T04:41:09Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "low"
+   "grade": "warn"
   },
   "python-accounting-analytics": {
    "src": "name:assets/og/cover_00.jpg",

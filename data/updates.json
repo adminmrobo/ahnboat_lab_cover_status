@@ -133,7 +133,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 21173
+   "size": 30497
   },
   {
    "date": "2026-12-20",
@@ -141,7 +141,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 8620
+   "size": 9712
   },
   {
    "date": "2026-12-20",
@@ -149,6 +149,14 @@
    "kind": "update",
    "title": "같은 ∇, 다른 현장",
    "link": "https://adminmrobo.github.io/nabla_field_lab/",
+   "size": 0
+  },
+  {
+   "date": "2026-12-20",
+   "repo": "probability_distribution_dictionary",
+   "kind": "update",
+   "title": "확률분포 딕셔너리와 분포표 연구실",
+   "link": "https://adminmrobo.github.io/probability_distribution_dictionary/",
    "size": 0
   },
   {
@@ -6690,12 +6698,12 @@
    "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-20T03:59:49Z",
-   "size": 12815578
+   "pushed_at": "2026-12-20T04:46:32Z",
+   "size": 12824902
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T04:38:57Z",
-   "size": 54496851
+   "pushed_at": "2026-12-20T04:45:14Z",
+   "size": 54497943
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7302,7 +7310,7 @@
    "size": 7548443
   },
   "probability_distribution_dictionary": {
-   "pushed_at": "2026-12-13T02:46:14Z",
+   "pushed_at": "2026-12-20T04:41:09Z",
    "size": 38661182
   },
   "python-accounting-analytics": {
