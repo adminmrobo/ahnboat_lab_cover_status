@@ -259,8 +259,10 @@
   },
   "foot": "포트폴리오 목록은 data/portfolio.csv에서 고칩니다.",
   "fill_to": 6,
-  "soon_label": "COMING SOON",
-  "soon_desc": "새 포트폴리오가 곧 이 자리에 올라옵니다.",
+  "soon_label": "AWARDS",
+  "soon_ph": "AWARDS",
+  "soon_title": "수상 작품 소개",
+  "soon_desc": "수상한 결과물을 한 편씩 소개합니다. 첫 수상작이 곧 이 자리에 올라옵니다.",
   "soon_images": [
    {
     "src": "thumbs/soon/soon_doctor.webp",

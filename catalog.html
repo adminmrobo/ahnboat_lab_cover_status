@@ -333,11 +333,11 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
   }
   function soonTile(c,z){
     var t=el('div','tile big soon');t.setAttribute('aria-label',T('준비 중인 갈래'));t.style.setProperty('--c',c.color);
-    var f=el('span','pic');var ph=el('span','ph','COMING SOON');var S2=VC.soon_images||[];var si=S2.length?S2[(z||0)%S2.length]:null;
+    var f=el('span','pic');var ph=el('span','ph',VC.soon_ph||'COMING SOON');var S2=VC.soon_images||[];var si=S2.length?S2[(z||0)%S2.length]:null;
     if(si){var im=el('img');im.alt='';im.loading='lazy';im.src=si.src||si;if(si.pos)im.style.objectPosition=si.pos;im.addEventListener('load',function(){ph.remove();post();});im.addEventListener('error',function(){im.remove();});f.appendChild(im);}
     f.appendChild(ph);t.appendChild(f);
     var b=el('span','tbody');b.appendChild(el('span','rack',VC.soon_label||VC.mid_label||''));
-    b.appendChild(el('h3','',T('준비 중')));b.appendChild(el('p','',T(VC.soon_desc||'새 갈래가 곧 열립니다.')));
+    b.appendChild(el('h3','',T(VC.soon_title||'준비 중')));b.appendChild(el('p','',T(VC.soon_desc||'새 갈래가 곧 열립니다.')));
     t.appendChild(b);return t;
   }
   /* 콘텐츠 클릭 집계 (GoatCounter 이벤트, 방문 수와 별도) */
