@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:10 KST",
+ "updated": "2026-12-20 14:37 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -93,12 +93,12 @@
    "onto": null
   },
   "ahnboat_lab_explainer": {
-   "pushed_at": "2026-12-19T05:11:54Z",
+   "pushed_at": "2026-12-20T05:03:43Z",
    "langs": {},
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-20T04:46:32Z",
+   "pushed_at": "2026-12-20T05:05:25Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -121,7 +121,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T04:45:14Z",
+   "pushed_at": "2026-12-20T04:56:50Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -146,7 +146,7 @@
    "onto": null
   },
   "ahns_rewards_lab": {
-   "pushed_at": "2026-12-20T04:40:48Z",
+   "pushed_at": "2026-12-20T05:00:25Z",
    "langs": {
     "ko": "2026-12-20"
    },
@@ -2249,7 +2249,7 @@
    "onto": "2026-12-06"
   },
   "mrobo_legacy_04_startup": {
-   "pushed_at": "2026-12-20T04:56:26Z",
+   "pushed_at": "2026-12-20T04:56:47Z",
    "langs": {
     "ko": "2026-12-20"
    },

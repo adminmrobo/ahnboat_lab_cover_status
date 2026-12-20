@@ -133,7 +133,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 30497
+   "size": 34404
   },
   {
    "date": "2026-12-20",
@@ -141,7 +141,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 9712
+   "size": 9906
   },
   {
    "date": "2026-12-20",
@@ -6698,12 +6698,12 @@
    "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-20T04:46:32Z",
-   "size": 12824902
+   "pushed_at": "2026-12-20T05:05:25Z",
+   "size": 12828809
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T04:45:14Z",
-   "size": 54497943
+   "pushed_at": "2026-12-20T04:56:50Z",
+   "size": 54498137
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
