@@ -2100,14 +2100,25 @@
   "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
   "pages_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:43:50Z",
+  "pushed_at": "2026-12-20T04:27:44Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "images/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "images/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/aging_ai_labor_research.jpg",
   "site_desc": "사람이 줄 때 기계와 AI로 얼마나 메울 수 있을까. 생산함수라는 도구 하나로 고령화·AI·이민의 노동수요 효과를 처음부터 따져 봅니다.",
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-20",
   "site_title": "일할 사람이 줄어든다",
   "ontology": {
@@ -2167,7 +2178,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 4154670
+  "size_bytes": 5252013
  },
  {
   "repo": "ahn_boat_lab_town",
@@ -2831,7 +2842,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:50:44Z",
+  "pushed_at": "2026-12-20T04:38:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -2989,7 +3000,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54491091
+  "size_bytes": 54496851
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -14121,7 +14132,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
   "pages_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T02:53:53Z",
+  "pushed_at": "2026-12-20T04:37:40Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14211,7 +14222,7 @@
    "pages_checked": 22
   },
   "has_pages": true,
-  "size_bytes": 43268361
+  "size_bytes": 43462408
  },
  {
   "repo": "creature_math_02_slime",
@@ -32723,7 +32734,7 @@
   "repo_url": "https://github.com/adminmrobo/industrial-accident-prediction",
   "pages_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T02:46:09Z",
+  "pushed_at": "2026-12-20T04:38:03Z",
   "has_manifest": true,
   "covers": [
    {
@@ -33296,7 +33307,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 27688812
+  "size_bytes": 27690901
  },
  {
   "repo": "inference_engineering_study",
@@ -47638,7 +47649,7 @@
   "repo_url": "https://github.com/adminmrobo/nabla_field_lab",
   "pages_url": "https://adminmrobo.github.io/nabla_field_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:00Z",
+  "pushed_at": "2026-12-20T04:27:39Z",
   "has_manifest": false,
   "covers": [
    {
@@ -50445,7 +50456,7 @@
   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
   "pages_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T02:47:17Z",
+  "pushed_at": "2026-12-20T04:26:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -52660,12 +52671,23 @@
   "default_branch": "main",
   "pushed_at": "2026-12-13T02:46:14Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "thumbs/cover.png",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "thumbs/cover.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/probability_distribution_dictionary.jpg",
   "site_desc": "확률분포 21종의 관계를 3D 지도로 보는 딕셔너리와, 분포표 읽는 법·단측과 양측검정·신뢰구간·검정력을 다루는 연구실 해설.",
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-20",
   "site_title": "확률분포 딕셔너리와 분포표 연구실",
   "ontology": {
@@ -52820,7 +52842,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 38498158
+  "size_bytes": 38661182
  },
  {
   "repo": "python-accounting-analytics",

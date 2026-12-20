@@ -20,7 +20,7 @@
  },
  "aging_ai_labor_research": {
   "src": "og:images/og.jpg",
-  "pushed_at": "2026-12-20T03:43:50Z",
+  "pushed_at": "2026-12-20T04:27:44Z",
   "made": "2026-12-20"
  },
  "ahn_boat_lab_town": {
@@ -55,7 +55,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-20T03:50:44Z",
+  "pushed_at": "2026-12-20T04:38:57Z",
   "made": "2026-12-20"
  },
  "ahnboat_server_room_guards": {
@@ -252,7 +252,7 @@
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
-  "pushed_at": "2026-12-20T02:53:53Z",
+  "pushed_at": "2026-12-20T04:37:40Z",
   "made": "2026-12-20"
  },
  "creature_math_02_slime": {
@@ -685,7 +685,7 @@
  },
  "industrial-accident-prediction": {
   "src": "manifest:img/cover_00.webp",
-  "pushed_at": "2026-12-20T02:46:09Z",
+  "pushed_at": "2026-12-20T04:38:03Z",
   "made": "2026-12-20"
  },
  "inference_engineering_study": {
@@ -1006,8 +1006,8 @@
  },
  "nabla_field_lab": {
   "src": "og:assets/og/index.webp",
-  "pushed_at": "2026-12-03T16:58:00Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-20T04:27:39Z",
+  "made": "2026-12-20"
  },
  "neural_net_from_scratch_lab": {
   "src": "name:images/cover.webp",
@@ -1058,8 +1058,8 @@
   "pushed_at": "2026-12-03T16:57:58Z"
  },
  "ontology_second_barin_os": {
-  "src": "name:assets/og-index.png",
-  "pushed_at": "2026-12-20T02:47:17Z",
+  "src": "name:assets/img/cover_index.webp",
+  "pushed_at": "2026-12-20T04:26:47Z",
   "made": "2026-12-20"
  },
  "ontology_trend_report": {

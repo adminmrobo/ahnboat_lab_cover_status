@@ -21,7 +21,7 @@
    "kind": "new",
    "title": "해파리 수학 연구실 · creature_math_01_jellyfish",
    "link": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
-   "size": 43268361
+   "size": 43462408
   },
   {
    "date": "2026-12-20",
@@ -109,7 +109,7 @@
    "kind": "update",
    "title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
    "link": "https://adminmrobo.github.io/industrial-accident-prediction/",
-   "size": 566045
+   "size": 568134
   },
   {
    "date": "2026-12-20",
@@ -141,7 +141,15 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2860
+   "size": 8620
+  },
+  {
+   "date": "2026-12-20",
+   "repo": "nabla_field_lab",
+   "kind": "update",
+   "title": "같은 ∇, 다른 현장",
+   "link": "https://adminmrobo.github.io/nabla_field_lab/",
+   "size": 0
   },
   {
    "date": "2026-12-19",
@@ -6686,8 +6694,8 @@
    "size": 12815578
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T03:50:44Z",
-   "size": 54491091
+   "pushed_at": "2026-12-20T04:38:57Z",
+   "size": 54496851
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -6802,8 +6810,8 @@
    "size": 18934885
   },
   "creature_math_01_jellyfish": {
-   "pushed_at": "2026-12-20T02:53:53Z",
-   "size": 43268361
+   "pushed_at": "2026-12-20T04:37:40Z",
+   "size": 43462408
   },
   "creature_math_02_slime": {
    "pushed_at": "2026-12-20T02:54:20Z",
@@ -7050,8 +7058,8 @@
    "size": 10632659
   },
   "industrial-accident-prediction": {
-   "pushed_at": "2026-12-20T02:46:09Z",
-   "size": 27688812
+   "pushed_at": "2026-12-20T04:38:03Z",
+   "size": 27690901
   },
   "inference_engineering_study": {
    "pushed_at": "2026-12-19T11:01:12Z",
@@ -7226,7 +7234,7 @@
    "size": 23482821
   },
   "nabla_field_lab": {
-   "pushed_at": "2026-12-03T16:58:00Z",
+   "pushed_at": "2026-12-20T04:27:39Z",
    "size": 4286767
   },
   "neural_net_from_scratch_lab": {
@@ -7295,7 +7303,7 @@
   },
   "probability_distribution_dictionary": {
    "pushed_at": "2026-12-13T02:46:14Z",
-   "size": 38498158
+   "size": 38661182
   },
   "python-accounting-analytics": {
    "pushed_at": "2026-12-03T16:57:58Z",
