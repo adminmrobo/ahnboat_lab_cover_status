@@ -66,6 +66,20 @@
     "연구 노트"
    ],
    "image": "thumbs/cats/C04-M2.webp"
+  },
+  {
+   "name": "수상 작품",
+   "label": "AWARDS",
+   "color": "#c2410c",
+   "desc": "수상한 결과물을 한 편씩 연구실 식구들과 다시 실험합니다. 해커톤·공모전·경진대회 수상작 6편.",
+   "keywords": [
+    "해커톤",
+    "공모전",
+    "경진대회",
+    "로봇저널리즘",
+    "빅데이터"
+   ],
+   "image": "thumbs/cats/awards.webp"
   }
  ],
  "mids": [
@@ -100,6 +114,16 @@
     "특허 연구실"
    ],
    "image": "thumbs/portfolio/patent_hub.webp"
+  },
+  {
+   "cat": "수상 작품",
+   "name": "수상작 연구실",
+   "desc": "(주)M-Robo가 2016~2021년에 상을 받은 작품을 수상 순서대로 소개합니다. 새 수상작은 다음 번호로 이어집니다.",
+   "keywords": [
+    "수상작",
+    "연구실 해설"
+   ],
+   "image": "thumbs/portfolio/awards_hub.webp"
   }
  ],
  "subs": [
@@ -1111,6 +1135,173 @@
    "thumb": "thumbs/cats/C04-M2.webp",
    "button": "블로그 열기",
    "note": "",
+   "links": []
+  },
+  {
+   "title": "수상작 연구실 — 수상한 결과물을 연구실 식구들과 다시 실험하다",
+   "summary": "해커톤·공모전·경진대회에서 상을 받은 (주)M-Robo의 작품 6편을 박사·조수 하루·초파리 연구원·주판봇과 움직이는 실험으로 다시 풀어 본 해설 모음",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#수상",
+    "#해커톤",
+    "#공모전",
+    "#경진대회",
+    "#로봇저널리즘"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_hub.webp",
+   "button": "콘텐츠 열기",
+   "note": "2016–2021 · 수상작 6편",
+   "links": [
+    {
+     "label": "01 경기도 빅데이터",
+     "url": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/"
+    },
+    {
+     "label": "03 핀테크 금융API",
+     "url": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/"
+    },
+    {
+     "label": "06 한국가스공사",
+     "url": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/ahns_rewards_lab"
+    }
+   ]
+  },
+  {
+   "title": "01 · 믿을 수 있고, 쉽고, 빠르고, 무료로",
+   "summary": "두 가지 투자 정보 사이의 빈자리, 수집·정제·분석 데이터 엔진, 산업 점유율·집중도(HHI)를 알려 주는 Market-Bot",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#경기도",
+    "#빅데이터",
+    "#MarketBot",
+    "#HHI"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_01.webp",
+   "button": "콘텐츠 열기",
+   "note": "2016.10 경기도 빅데이터 스타트업 비즈니스 부문 수상 · 경기도",
+   "links": []
+  },
+  {
+   "title": "02 · 보안은 '공부'가 아니라 '점수'로",
+   "summary": "사용자 쪽 접점, 신용평가 질문지처럼 매기는 보안 점수, 점수로 받는 전기료·보험료 감면 — Grid-Bot",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#해커톤",
+    "#스마트그리드",
+    "#보안점수"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_02.webp",
+   "button": "콘텐츠 열기",
+   "note": "2016.11 스마트그리드 해커톤 장려상 · 한국정보화진흥원 원장상",
+   "links": []
+  },
+  {
+   "title": "03 · 개미에게 필요한 건 종목이 아니라 원칙",
+   "summary": "나눠 담기의 효과, 공시를 기사로 바꾸는 로봇 기자와 실적 놀람, 매출·이익·현금 세 가지 투자 원칙 — Money-Robo",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#해커톤",
+    "#핀테크",
+    "#로봇저널리즘"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_03.webp",
+   "button": "콘텐츠 열기",
+   "note": "2016.11 핀테크 금융API 해커톤 장려상 · 한국인터넷진흥원 원장상",
+   "links": []
+  },
+  {
+   "title": "04 · 밤값이 뛰면 농가 휴대폰이 먼저 운다",
+   "summary": "첫 화면 가격 차트, 이동평균으로 정하는 급등·급락 SNS 알림, 검색어로 읽는 시장 흐름 — Tree-Bot",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#공모전",
+    "#임산물",
+    "#가격알림"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_04.webp",
+   "button": "콘텐츠 열기",
+   "note": "2016.11 생생임산물 가격정보 활용 아이디어 공모전 · 한국임업진흥원 원장상",
+   "links": []
+  },
+  {
+   "title": "05 · 그 특허, 정말 등록됐나요?",
+   "summary": "특허 소식의 기댓값, 발표 문장과 특허 원문을 맞추는 Fact-Check, 특허 발표 뒤 주가 반응, 사과 관측 SNS 봇·챗봇 MVP",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#공모전",
+    "#지식재산",
+    "#FactCheck"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_05.webp",
+   "button": "콘텐츠 열기",
+   "note": "2018.07 공공성 기반 지식재산 서비스 공모전 우수상 · 서울시립대 총장상",
+   "links": []
+  },
+  {
+   "title": "06 · 차가운 LNG, 새는 김을 언제 다시 얼릴까",
+   "summary": "LNG 가격 시나리오, 비용 함수의 꼭짓점으로 찾는 재액화량, 성수기·비수기를 고려한 운전 계획",
+   "cat": "수상 작품",
+   "mid": "수상작 연구실",
+   "sub": "",
+   "labels": [
+    "#경진대회",
+    "#LNG",
+    "#최적화"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/",
+   "link": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/awards_06.webp",
+   "button": "콘텐츠 열기",
+   "note": "2021.11 제3회 빅데이터·인공지능 스타트업 특별상 · 한국가스공사",
    "links": []
   }
  ]

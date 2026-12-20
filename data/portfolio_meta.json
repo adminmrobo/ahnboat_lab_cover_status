@@ -66,6 +66,20 @@
     "연구 노트"
    ],
    "image": "thumbs/cats/C04-M2.webp"
+  },
+  {
+   "name": "수상 작품",
+   "label": "AWARDS",
+   "color": "#c2410c",
+   "desc": "수상한 결과물을 한 편씩 연구실 식구들과 다시 실험합니다. 해커톤·공모전·경진대회 수상작 6편.",
+   "keywords": [
+    "해커톤",
+    "공모전",
+    "경진대회",
+    "로봇저널리즘",
+    "빅데이터"
+   ],
+   "image": "thumbs/cats/awards.webp"
   }
  ],
  "mids": [
@@ -100,6 +114,16 @@
     "특허 연구실"
    ],
    "image": "thumbs/portfolio/patent_hub.webp"
+  },
+  {
+   "cat": "수상 작품",
+   "name": "수상작 연구실",
+   "desc": "(주)M-Robo가 2016~2021년에 상을 받은 작품을 수상 순서대로 소개합니다. 새 수상작은 다음 번호로 이어집니다.",
+   "keywords": [
+    "수상작",
+    "연구실 해설"
+   ],
+   "image": "thumbs/portfolio/awards_hub.webp"
   }
  ],
  "subs": [
