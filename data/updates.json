@@ -113,6 +113,14 @@
   },
   {
    "date": "2026-12-20",
+   "repo": "kalman_mpc_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로",
+   "link": "https://adminmrobo.github.io/kalman_mpc_lab/",
+   "size": 71804
+  },
+  {
+   "date": "2026-12-20",
    "repo": "who_am_i",
    "kind": "update",
    "title": "초파리 연구원과 주판봇이 소개하는 안상선",
@@ -125,7 +133,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 6901
+   "size": 21173
   },
   {
    "date": "2026-12-20",
@@ -133,7 +141,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2214
+   "size": 2860
   },
   {
    "date": "2026-12-19",
@@ -6674,12 +6682,12 @@
    "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-20T01:13:48Z",
-   "size": 12801306
+   "pushed_at": "2026-12-20T03:59:49Z",
+   "size": 12815578
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-19T20:30:52Z",
-   "size": 54490445
+   "pushed_at": "2026-12-20T03:50:44Z",
+   "size": 54491091
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7043,7 +7051,7 @@
   },
   "industrial-accident-prediction": {
    "pushed_at": "2026-12-20T02:46:09Z",
-   "size": 26616960
+   "size": 27688812
   },
   "inference_engineering_study": {
    "pushed_at": "2026-12-19T11:01:12Z",
@@ -7074,8 +7082,8 @@
    "size": 11920305
   },
   "kalman_mpc_lab": {
-   "pushed_at": "2026-12-19T00:22:19Z",
-   "size": 8808029
+   "pushed_at": "2026-12-20T04:17:36Z",
+   "size": 8879833
   },
   "karpathy_method_korean": {
    "pushed_at": "2026-12-10T17:36:56Z",
@@ -7219,7 +7227,7 @@
   },
   "nabla_field_lab": {
    "pushed_at": "2026-12-03T16:58:00Z",
-   "size": 4106570
+   "size": 4286767
   },
   "neural_net_from_scratch_lab": {
    "pushed_at": "2026-12-19T08:44:04Z",

@@ -19,8 +19,9 @@
   "made": "2026-12-04"
  },
  "aging_ai_labor_research": {
-  "src": null,
-  "pushed_at": "2026-12-20T02:48:59Z"
+  "src": "og:images/og.jpg",
+  "pushed_at": "2026-12-20T03:43:50Z",
+  "made": "2026-12-20"
  },
  "ahn_boat_lab_town": {
   "src": "redraw:R019:assets/cut1_panic.webp",
@@ -42,7 +43,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-20T01:13:48Z"
+  "pushed_at": "2026-12-20T03:59:49Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -54,7 +55,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-19T20:30:52Z",
+  "pushed_at": "2026-12-20T03:50:44Z",
   "made": "2026-12-20"
  },
  "ahnboat_server_room_guards": {
@@ -66,8 +67,9 @@
   "pushed_at": "2026-12-19T20:30:56Z"
  },
  "ahns_rewards_lab": {
-  "src": null,
-  "pushed_at": "2026-12-20T03:11:20Z"
+  "src": "name:assets/og/hub_cover.webp",
+  "pushed_at": "2026-12-20T04:21:36Z",
+  "made": "2026-12-20"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -270,27 +272,27 @@
  },
  "creature_math_05_firefly": {
   "src": "name:img/cover_firefly.webp",
-  "pushed_at": "2026-12-20T02:54:07Z",
+  "pushed_at": "2026-12-20T03:15:52Z",
   "made": "2026-12-20"
  },
  "creature_math_06_ant": {
   "src": "name:img/cover_ant.webp",
-  "pushed_at": "2026-12-20T02:54:40Z",
+  "pushed_at": "2026-12-20T03:16:00Z",
   "made": "2026-12-20"
  },
  "creature_math_07_starling": {
   "src": "name:img/cover_starling.webp",
-  "pushed_at": "2026-12-20T02:55:20Z",
+  "pushed_at": "2026-12-20T03:16:16Z",
   "made": "2026-12-20"
  },
  "creature_math_08_snake": {
   "src": "name:img/cover_snake.webp",
-  "pushed_at": "2026-12-20T02:55:06Z",
+  "pushed_at": "2026-12-20T03:15:27Z",
   "made": "2026-12-20"
  },
  "creature_math_09_octopus": {
   "src": "name:img/cover_octopus.webp",
-  "pushed_at": "2026-12-20T02:54:54Z",
+  "pushed_at": "2026-12-20T03:16:33Z",
   "made": "2026-12-20"
  },
  "curved_space_lab": {
@@ -760,8 +762,8 @@
  },
  "kalman_mpc_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-19T00:22:19Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-20T04:17:36Z",
+  "made": "2026-12-20"
  },
  "karpathy_method_korean": {
   "src": "manifest:img/cover.webp",
@@ -1245,6 +1247,10 @@
  "valuation_without_revenue": {
   "src": null,
   "pushed_at": "2026-12-10T17:38:37Z"
+ },
+ "variational-ai": {
+  "src": null,
+  "pushed_at": "2026-12-20T03:59:49Z"
  },
  "vector_analysis_lab": {
   "src": "og:assets/og/index.webp",

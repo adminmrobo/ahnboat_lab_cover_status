@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 12:45 KST",
+ "updated": "2026-12-20 13:36 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 174,
-  "none": 58,
+  "ok": 176,
+  "none": 57,
   "warn": 23,
   "low": 14
  },
@@ -54,14 +54,14 @@
    "grade": "ok"
   },
   "aging_ai_labor_research": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-20T02:48:59Z",
+   "src": "og:images/og.jpg",
+   "path": "images/og.jpg",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-20T03:43:50Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "ahn_boat_lab_town": {
    "src": "redraw:R019:assets/cut1_panic.webp",
@@ -108,7 +108,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-20T01:13:48Z",
+   "pushed_at": "2026-12-20T03:59:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-19T20:30:52Z",
+   "pushed_at": "2026-12-20T03:50:44Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -164,14 +164,14 @@
    "grade": "none"
   },
   "ahns_rewards_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-20T03:11:20Z",
+   "src": "name:assets/og/hub_cover.webp",
+   "path": "assets/og/hub_cover.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T04:21:36Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "ai-nlp-data-analysis": {
    "src": "name:assets/og/cover_00.jpg",
@@ -598,7 +598,7 @@
    "path": "img/cover_firefly.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T02:54:07Z",
+   "pushed_at": "2026-12-20T03:15:52Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -608,7 +608,7 @@
    "path": "img/cover_ant.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T02:54:40Z",
+   "pushed_at": "2026-12-20T03:16:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -618,7 +618,7 @@
    "path": "img/cover_starling.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T02:55:20Z",
+   "pushed_at": "2026-12-20T03:16:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -628,7 +628,7 @@
    "path": "img/cover_snake.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T02:55:06Z",
+   "pushed_at": "2026-12-20T03:15:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -638,7 +638,7 @@
    "path": "img/cover_octopus.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T02:54:54Z",
+   "pushed_at": "2026-12-20T03:16:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1449,7 +1449,7 @@
    "w": 1600,
    "h": 900,
    "pushed_at": "2026-12-20T02:46:09Z",
-   "declared": 14,
+   "declared": 15,
    "declared_low": 0,
    "grade": "ok"
   },
@@ -1608,7 +1608,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T00:22:19Z",
+   "pushed_at": "2026-12-20T04:17:36Z",
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
@@ -2619,6 +2619,16 @@
    "w": 0,
    "h": 0,
    "pushed_at": "2026-12-10T17:38:37Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
+  "variational-ai": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-20T03:59:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
