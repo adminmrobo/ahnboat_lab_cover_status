@@ -52,6 +52,7 @@
     "뉴스 빅데이터",
     "AX 강사",
     "방송·미디어",
+    "창업선도대학",
     "공공 프로젝트"
    ],
    "image": "thumbs/cats/C09.webp"
@@ -182,6 +183,22 @@
     "로봇저널리즘"
    ],
    "image": "thumbs/portfolio/kca2020_media.webp"
+  },
+  {
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "name": "2017년 창업선도대학",
+   "desc": "2017년 창업선도대학 육성사업(창업아이템 사업화)으로 개인투자자용 투자비서 Money-Robo를 만들고 9개월 동안 운영했습니다. 투자 원칙 검사부터 한·영·중 자동 기사까지 다시 구현한 서비스와, 운영·테스트·동남아 판로 기록을 페이지 안에서 직접 돌려 볼 수 있습니다.",
+   "keywords": [
+    "창업아이템 사업화",
+    "Money-Robo",
+    "투자비서",
+    "로봇저널리즘",
+    "알파 테스트",
+    "동남아 판로",
+    "B2B 피봇팅"
+   ],
+   "image": "thumbs/portfolio/startup2017_hub.webp"
   },
   {
    "cat": "공공 사업",
@@ -1067,6 +1084,136 @@
     {
      "label": "www.m-robo.com",
      "url": "https://www.m-robo.com/"
+    }
+   ]
+  },
+  {
+   "title": "2017년 창업선도대학 — Money-Robo 투자비서",
+   "summary": "창업 2년 차에 창업선도대학 육성사업(창업아이템 사업화)으로 만든 개인투자자용 투자비서. 서비스를 다시 켜 보는 01편과, 9개월 동안 운영·테스트·판로를 두드린 02편, 두 편의 문서와 실제로 돌아가는 실험",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "2017년 창업선도대학",
+   "labels": [
+    "#2017년창업선도대학",
+    "#창업아이템사업화",
+    "#MoneyRobo",
+    "#투자비서",
+    "#로봇저널리즘",
+    "#2017"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/startup2017_hub.webp",
+   "button": "콘텐츠 열기",
+   "note": "창업선도대학 · 2017",
+   "links": [
+    {
+     "label": "01 Money-Robo",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/"
+    },
+    {
+     "label": "02 9개월 기록",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/"
+    },
+    {
+     "label": "M-Robo",
+     "url": "https://www.m-robo.com/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/adminmrobo/mrobo_legacy_04_startup"
+    }
+   ]
+  },
+  {
+   "title": "01 · 투자 원칙으로 거르고, 로봇이 써 준다 — Money-Robo",
+   "summary": "성장성·수익성·유동성 세 조건으로 회사를 거르고, 공시에서 흑자전환 같은 사건을 찾아 점수를 매긴 뒤, 독자에 맞춰 한·영·중 기사로 써서 메일로 보내는 과정. 페이지 안에서 실제로 동작",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "2017년 창업선도대학",
+   "labels": [
+    "#투자원칙",
+    "#이벤트추출",
+    "#흑자전환",
+    "#퍼센트포인트",
+    "#다국어기사"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/startup2017_01_moneyrobo.webp",
+   "button": "콘텐츠 열기",
+   "note": "창업선도대학 2017 · 서비스",
+   "links": [
+    {
+     "label": "원칙 검사",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/#s1"
+    },
+    {
+     "label": "사건 찾기",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/#s2"
+    },
+    {
+     "label": "선별 점수",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/#s3"
+    },
+    {
+     "label": "한·영·중 기사",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/#s4"
+    },
+    {
+     "label": "AI 판단",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/#ai-check"
+    }
+   ]
+  },
+  {
+   "title": "02 · 만들고, 돌리고, 바다 건너 팔아 본 9개월",
+   "summary": "목표 달성도 100·100·70%. 5,000여 건 자동 기사, 로컬·클라우드 두 곳 운영, 기자 테스트와 설문, 동남아 판로와 B2B 피봇팅을 계산기와 흉내 실험으로 따라감",
+   "cat": "공공 사업",
+   "mid": "수행 사업",
+   "sub": "2017년 창업선도대학",
+   "labels": [
+    "#알파테스트",
+    "#이중화",
+    "#오차범위",
+    "#B2B",
+    "#피봇팅",
+    "#동남아판로"
+   ],
+   "kind": "portfolio",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/",
+   "langs": [],
+   "thumb": "thumbs/portfolio/startup2017_02_record.webp",
+   "button": "콘텐츠 열기",
+   "note": "창업선도대학 2017 · 사업 기록",
+   "links": [
+    {
+     "label": "목표와 실적",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/#goals"
+    },
+    {
+     "label": "두 곳 운영",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/#s2"
+    },
+    {
+     "label": "설문 오차",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/#s3"
+    },
+    {
+     "label": "사업 모델",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/#s4"
+    },
+    {
+     "label": "그 뒤",
+     "url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/02_service_record/#after"
     }
    ]
   },
