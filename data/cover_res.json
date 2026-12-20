@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 06:45 KST",
+ "updated": "2026-12-20 12:45 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,9 +7,9 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 169,
-  "none": 56,
-  "warn": 22,
+  "ok": 174,
+  "none": 58,
+  "warn": 23,
   "low": 14
  },
  "repos": {
@@ -52,6 +52,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "aging_ai_labor_research": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-20T02:48:59Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "ahn_boat_lab_town": {
    "src": "redraw:R019:assets/cut1_panic.webp",
@@ -98,7 +108,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-19T15:59:23Z",
+   "pushed_at": "2026-12-20T01:13:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -149,6 +159,16 @@
    "w": 0,
    "h": 0,
    "pushed_at": "2026-12-19T20:30:56Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
+  "ahns_rewards_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-20T03:11:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -538,7 +558,7 @@
    "path": "img/cover_jellyfish.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T00:52:44Z",
+   "pushed_at": "2026-12-20T02:53:53Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -548,7 +568,7 @@
    "path": "img/cover_slime.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T06:26:04Z",
+   "pushed_at": "2026-12-20T02:54:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -558,7 +578,7 @@
    "path": "img/cover_amoeba.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T06:25:53Z",
+   "pushed_at": "2026-12-20T02:54:21Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -568,7 +588,57 @@
    "path": "img/cover_virus.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T06:25:55Z",
+   "pushed_at": "2026-12-19T22:31:23Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "creature_math_05_firefly": {
+   "src": "name:img/cover_firefly.webp",
+   "path": "img/cover_firefly.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T02:54:07Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "creature_math_06_ant": {
+   "src": "name:img/cover_ant.webp",
+   "path": "img/cover_ant.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T02:54:40Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "creature_math_07_starling": {
+   "src": "name:img/cover_starling.webp",
+   "path": "img/cover_starling.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T02:55:20Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "creature_math_08_snake": {
+   "src": "name:img/cover_snake.webp",
+   "path": "img/cover_snake.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T02:55:06Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "creature_math_09_octopus": {
+   "src": "name:img/cover_octopus.webp",
+   "path": "img/cover_octopus.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T02:54:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1128,7 +1198,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-19T00:50:51Z",
+   "pushed_at": "2026-12-19T23:24:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1378,7 +1448,7 @@
    "path": "img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-03T16:58:05Z",
+   "pushed_at": "2026-12-20T02:46:09Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
@@ -2153,6 +2223,16 @@
    "declared_low": 0,
    "grade": "none"
   },
+  "ontology_second_barin_os": {
+   "src": "name:assets/og-index.png",
+   "path": "assets/og-index.png",
+   "w": 960,
+   "h": 540,
+   "pushed_at": "2026-12-20T02:47:17Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "warn"
+  },
   "ontology_trend_report": {
    "src": null,
    "path": null,
@@ -2608,7 +2688,7 @@
    "path": "who_am_i.en.html",
    "w": 1100,
    "h": 733,
-   "pushed_at": "2026-12-18T17:43:26Z",
+   "pushed_at": "2026-12-20T02:56:25Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"

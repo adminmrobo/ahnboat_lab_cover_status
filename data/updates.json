@@ -13,7 +13,7 @@
    "kind": "new",
    "title": "바이러스 수학 연구실 · creature_math_04_virus",
    "link": "https://adminmrobo.github.io/creature_math_04_virus/",
-   "size": 50180276
+   "size": 50217851
   },
   {
    "date": "2026-12-20",
@@ -21,7 +21,7 @@
    "kind": "new",
    "title": "해파리 수학 연구실 · creature_math_01_jellyfish",
    "link": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
-   "size": 43218616
+   "size": 43268361
   },
   {
    "date": "2026-12-20",
@@ -29,7 +29,7 @@
    "kind": "new",
    "title": "아메바 수학 연구실 · creature_math_03_amoeba",
    "link": "https://adminmrobo.github.io/creature_math_03_amoeba/",
-   "size": 42489612
+   "size": 42527743
   },
   {
    "date": "2026-12-20",
@@ -61,7 +61,7 @@
    "kind": "new",
    "title": "슬라임 수학 연구실 · creature_math_02_slime",
    "link": "https://adminmrobo.github.io/creature_math_02_slime/",
-   "size": 17460728
+   "size": 17492780
   },
   {
    "date": "2026-12-20",
@@ -102,6 +102,22 @@
    "title": "플레이어의 다음 수 · 연구실",
    "link": "https://adminmrobo.github.io/markov_player/",
    "size": 1616752
+  },
+  {
+   "date": "2026-12-20",
+   "repo": "industrial-accident-prediction",
+   "kind": "update",
+   "title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
+   "link": "https://adminmrobo.github.io/industrial-accident-prediction/",
+   "size": 566045
+  },
+  {
+   "date": "2026-12-20",
+   "repo": "who_am_i",
+   "kind": "update",
+   "title": "초파리 연구원과 주판봇이 소개하는 안상선",
+   "link": "https://adminmrobo.github.io/who_am_i/",
+   "size": 45679
   },
   {
    "date": "2026-12-20",
@@ -6658,7 +6674,7 @@
    "size": 30157227
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-19T15:59:23Z",
+   "pushed_at": "2026-12-20T01:13:48Z",
    "size": 12801306
   },
   "ahnboat_ontology_feed": {
@@ -6778,20 +6794,20 @@
    "size": 18934885
   },
   "creature_math_01_jellyfish": {
-   "pushed_at": "2026-12-19T00:52:44Z",
-   "size": 43218616
+   "pushed_at": "2026-12-20T02:53:53Z",
+   "size": 43268361
   },
   "creature_math_02_slime": {
-   "pushed_at": "2026-12-19T06:26:04Z",
-   "size": 17460728
+   "pushed_at": "2026-12-20T02:54:20Z",
+   "size": 17492780
   },
   "creature_math_03_amoeba": {
-   "pushed_at": "2026-12-19T06:25:53Z",
-   "size": 42489612
+   "pushed_at": "2026-12-20T02:54:21Z",
+   "size": 42527743
   },
   "creature_math_04_virus": {
-   "pushed_at": "2026-12-19T06:25:55Z",
-   "size": 50180276
+   "pushed_at": "2026-12-19T22:31:23Z",
+   "size": 50217851
   },
   "curved_space_lab": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -7026,8 +7042,8 @@
    "size": 10632659
   },
   "industrial-accident-prediction": {
-   "pushed_at": "2026-12-03T16:58:05Z",
-   "size": 26050915
+   "pushed_at": "2026-12-20T02:46:09Z",
+   "size": 26616960
   },
   "inference_engineering_study": {
    "pushed_at": "2026-12-19T11:01:12Z",
@@ -7378,8 +7394,8 @@
    "size": 35969379
   },
   "who_am_i": {
-   "pushed_at": "2026-12-18T17:43:26Z",
-   "size": 7091372
+   "pushed_at": "2026-12-20T02:56:25Z",
+   "size": 7137051
   }
  }
 }

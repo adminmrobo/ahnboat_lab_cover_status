@@ -18,6 +18,10 @@
   "pushed_at": "2026-12-03T16:58:14Z",
   "made": "2026-12-04"
  },
+ "aging_ai_labor_research": {
+  "src": null,
+  "pushed_at": "2026-12-20T02:48:59Z"
+ },
  "ahn_boat_lab_town": {
   "src": "redraw:R019:assets/cut1_panic.webp",
   "pushed_at": "2026-12-10T17:39:25Z",
@@ -38,7 +42,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-19T15:59:23Z"
+  "pushed_at": "2026-12-20T01:13:48Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -60,6 +64,10 @@
  "ahnboat_translations": {
   "src": null,
   "pushed_at": "2026-12-19T20:30:56Z"
+ },
+ "ahns_rewards_lab": {
+  "src": null,
+  "pushed_at": "2026-12-20T03:11:20Z"
  },
  "ai-nlp-data-analysis": {
   "src": "name:assets/og/cover_00.jpg",
@@ -242,23 +250,48 @@
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
-  "pushed_at": "2026-12-19T00:52:44Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-20T02:53:53Z",
+  "made": "2026-12-20"
  },
  "creature_math_02_slime": {
   "src": "name:img/cover_slime.webp",
-  "pushed_at": "2026-12-19T06:26:04Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-20T02:54:20Z",
+  "made": "2026-12-20"
  },
  "creature_math_03_amoeba": {
   "src": "name:img/cover_amoeba.webp",
-  "pushed_at": "2026-12-19T06:25:53Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-20T02:54:21Z",
+  "made": "2026-12-20"
  },
  "creature_math_04_virus": {
   "src": "name:img/cover_virus.webp",
-  "pushed_at": "2026-12-19T06:25:55Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-19T22:31:23Z",
+  "made": "2026-12-20"
+ },
+ "creature_math_05_firefly": {
+  "src": "name:img/cover_firefly.webp",
+  "pushed_at": "2026-12-20T02:54:07Z",
+  "made": "2026-12-20"
+ },
+ "creature_math_06_ant": {
+  "src": "name:img/cover_ant.webp",
+  "pushed_at": "2026-12-20T02:54:40Z",
+  "made": "2026-12-20"
+ },
+ "creature_math_07_starling": {
+  "src": "name:img/cover_starling.webp",
+  "pushed_at": "2026-12-20T02:55:20Z",
+  "made": "2026-12-20"
+ },
+ "creature_math_08_snake": {
+  "src": "name:img/cover_snake.webp",
+  "pushed_at": "2026-12-20T02:55:06Z",
+  "made": "2026-12-20"
+ },
+ "creature_math_09_octopus": {
+  "src": "name:img/cover_octopus.webp",
+  "pushed_at": "2026-12-20T02:54:54Z",
+  "made": "2026-12-20"
  },
  "curved_space_lab": {
   "src": "name:img/cover_01.webp",
@@ -530,7 +563,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-19T00:50:51Z"
+  "pushed_at": "2026-12-19T23:24:16Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -650,8 +683,8 @@
  },
  "industrial-accident-prediction": {
   "src": "manifest:img/cover_00.webp",
-  "pushed_at": "2026-12-03T16:58:05Z",
-  "made": "2026-12-04"
+  "pushed_at": "2026-12-20T02:46:09Z",
+  "made": "2026-12-20"
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
@@ -1022,6 +1055,11 @@
   "src": null,
   "pushed_at": "2026-12-03T16:57:58Z"
  },
+ "ontology_second_barin_os": {
+  "src": "name:assets/og-index.png",
+  "pushed_at": "2026-12-20T02:47:17Z",
+  "made": "2026-12-20"
+ },
  "ontology_trend_report": {
   "src": null,
   "pushed_at": "2026-12-03T16:57:58Z"
@@ -1240,8 +1278,8 @@
  },
  "who_am_i": {
   "src": "embedded:who_am_i.en.html#hero",
-  "pushed_at": "2026-12-18T17:43:26Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-20T02:56:25Z",
+  "made": "2026-12-20"
  },
  "who_am_i_package": {
   "src": "name:img/sc_night.webp",

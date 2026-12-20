@@ -2094,6 +2094,82 @@
   "size_bytes": 7092400
  },
  {
+  "repo": "aging_ai_labor_research",
+  "series_ko": "일할 사람이 줄어든다",
+  "title_ko": "일할 사람이 줄어든다",
+  "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
+  "pages_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:48:59Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": "사람이 줄 때 기계와 AI로 얼마나 메울 수 있을까. 생산함수라는 도구 하나로 고령화·AI·이민의 노동수요 효과를 처음부터 따져 봅니다.",
+  "status": "unknown",
+  "checked_at": "2026-12-20",
+  "site_title": "일할 사람이 줄어든다",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 3,
+   "pages_checked": 3,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 3
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/aging_ai_labor_research/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 3
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 3
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 3
+  },
+  "has_pages": true,
+  "size_bytes": 508327
+ },
+ {
   "repo": "ahn_boat_lab_town",
   "series_ko": "안보트 연구실 타운",
   "title_ko": "AHNBOAT Lab",
@@ -2525,7 +2601,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T15:59:23Z",
+  "pushed_at": "2026-12-20T01:13:48Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3226,6 +3302,60 @@
   },
   "has_pages": false,
   "size_bytes": 632617930
+ },
+ {
+  "repo": "ahns_rewards_lab",
+  "series_ko": "ahns_rewards_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
+  "pages_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T03:11:20Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-20",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -13870,7 +14000,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
   "pages_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T00:52:44Z",
+  "pushed_at": "2026-12-20T02:53:53Z",
   "has_manifest": false,
   "covers": [
    {
@@ -13960,7 +14090,7 @@
    "pages_checked": 22
   },
   "has_pages": true,
-  "size_bytes": 43218616
+  "size_bytes": 43268361
  },
  {
   "repo": "creature_math_02_slime",
@@ -13969,7 +14099,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
   "pages_url": "https://adminmrobo.github.io/creature_math_02_slime/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T06:26:04Z",
+  "pushed_at": "2026-12-20T02:54:20Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14058,7 +14188,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 17460728
+  "size_bytes": 17492780
  },
  {
   "repo": "creature_math_03_amoeba",
@@ -14067,7 +14197,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_03_amoeba",
   "pages_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T06:25:53Z",
+  "pushed_at": "2026-12-20T02:54:21Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14156,7 +14286,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 42489612
+  "size_bytes": 42527743
  },
  {
   "repo": "creature_math_04_virus",
@@ -14165,7 +14295,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_04_virus",
   "pages_url": "https://adminmrobo.github.io/creature_math_04_virus/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T06:25:55Z",
+  "pushed_at": "2026-12-19T22:31:23Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14254,7 +14384,497 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 50180276
+  "size_bytes": 50217851
+ },
+ {
+  "repo": "creature_math_05_firefly",
+  "series_ko": "반딧불이 수학 연구실 · creature_math_05_firefly",
+  "title_ko": "반딧불이 수학 연구실 · creature_math_05_firefly",
+  "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
+  "pages_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:54:07Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_firefly.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_05_firefly.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 반딧불이 — 위상, 빛 곡선, 결합, 오일러 방법, 질서 지표, 쿠라모토 문턱, 지수 감쇠를 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "반딧불이 수학 연구실 · creature_math_05_firefly",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_05_firefly/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_05_firefly/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 20
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_05_firefly/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 20
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 9
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 20
+  },
+  "has_pages": true,
+  "size_bytes": 15728920
+ },
+ {
+  "repo": "creature_math_06_ant",
+  "series_ko": "개미 수학 연구실 · creature_math_06_ant",
+  "title_ko": "개미 수학 연구실 · creature_math_06_ant",
+  "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
+  "pages_url": "https://adminmrobo.github.io/creature_math_06_ant/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:54:40Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_ant.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_06_ant.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 개미 무리 — 무작위 걷기, 페로몬 증발, 확률 선택, 되먹임, 최단 경로에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "개미 수학 연구실 · creature_math_06_ant",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_06_ant/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_06_ant/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_06_ant/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 20
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_06_ant/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 20
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 9
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 20
+  },
+  "has_pages": true,
+  "size_bytes": 32304646
+ },
+ {
+  "repo": "creature_math_07_starling",
+  "series_ko": "찌르레기 수학 연구실 · creature_math_07_starling",
+  "title_ko": "찌르레기 수학 연구실 · creature_math_07_starling",
+  "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
+  "pages_url": "https://adminmrobo.github.io/creature_math_07_starling/",
+  "default_branch": "claude/project-thread-fxpc7w",
+  "pushed_at": "2026-12-20T02:55:20Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_starling.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_07_starling.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 찌르레기 떼 — 이웃 찾기, 떨어지기·맞추기·모이기, 질서 지표, 일곱 이웃에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "찌르레기 수학 연구실 · creature_math_07_starling",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_07_starling/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_07_starling/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_07_starling/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 20
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_07_starling/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 20
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 9
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 20
+  },
+  "has_pages": true,
+  "size_bytes": 18386543
+ },
+ {
+  "repo": "creature_math_08_snake",
+  "series_ko": "뱀 수학 연구실 · creature_math_08_snake",
+  "title_ko": "뱀 수학 연구실 · creature_math_08_snake",
+  "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
+  "pages_url": "https://adminmrobo.github.io/creature_math_08_snake/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:55:06Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_snake.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_08_snake.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 뱀 — S자로 흔들기, 마찰로 나아가기, 곡률로 방향 틀기에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "뱀 수학 연구실 · creature_math_08_snake",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_08_snake/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_08_snake/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_08_snake/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 20
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_08_snake/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 20
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 9
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 20
+  },
+  "has_pages": true,
+  "size_bytes": 12191797
+ },
+ {
+  "repo": "creature_math_09_octopus",
+  "series_ko": "문어 수학 연구실 · creature_math_09_octopus",
+  "title_ko": "문어 수학 연구실 · creature_math_09_octopus",
+  "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
+  "pages_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:54:54Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/cover_octopus.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/og_cover.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/creature_math_09_octopus.jpg",
+  "site_desc": "숫자와 한글 자모로 만든 문어 — 팔 휘기, 뻗기, 여덟 팔의 분산 제어에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "문어 수학 연구실 · creature_math_09_octopus",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 20,
+   "pages_checked": 20,
+   "kg_links": [
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch01.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch02.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch03.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch04.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch05.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch06.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/ch07.html#kg",
+    "https://adminmrobo.github.io/creature_math_09_octopus/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/creature_math_09_octopus/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 20
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/creature_math_09_octopus/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 20
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 9
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 20
+  },
+  "has_pages": true,
+  "size_bytes": 15706440
  },
  {
   "repo": "curved_space_lab",
@@ -27325,7 +27945,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T00:50:51Z",
+  "pushed_at": "2026-12-19T23:24:16Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -27383,7 +28003,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 64762867
+  "size_bytes": 65028372
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -31982,7 +32602,7 @@
   "repo_url": "https://github.com/adminmrobo/industrial-accident-prediction",
   "pages_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:05Z",
+  "pushed_at": "2026-12-20T02:46:09Z",
   "has_manifest": true,
   "covers": [
    {
@@ -32351,10 +32971,10 @@
   "checked_at": "2026-12-20",
   "site_title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 7,
-   "pages_total": 7,
-   "pages_checked": 7,
+   "pages_total": 8,
+   "pages_checked": 8,
    "kg_links": [
     "https://adminmrobo.github.io/industrial-accident-prediction/ch1_why.html#kg",
     "https://adminmrobo.github.io/industrial-accident-prediction/ch2_data.html#kg",
@@ -32417,8 +33037,8 @@
      "kg": 6
     },
     "ru": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "uz": {
      "checked": 5,
@@ -32446,7 +33066,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 7,
+    "ko": 8,
     "en": 7,
     "zh": 7,
     "ja": 7,
@@ -32454,8 +33074,15 @@
     "ru": 7,
     "vi": 7
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -32495,9 +33122,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 7,
+    "ko": 8,
     "en": 7,
     "zh": 7,
     "ja": 7,
@@ -32528,10 +33155,10 @@
    "explicit": false,
    "retrofit": 7,
    "px_fix": 7,
-   "pages_checked": 7
+   "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 26050915
+  "size_bytes": 26616960
  },
  {
   "repo": "inference_engineering_study",
@@ -49666,6 +50293,130 @@
   "size_bytes": 4674140
  },
  {
+  "repo": "ontology_second_barin_os",
+  "series_ko": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+  "title_ko": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+  "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
+  "pages_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T02:47:17Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/og-index.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og-layers3d.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og-post.png",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/ontology_second_barin_os.jpg",
+  "site_desc": "AI 에이전트 학습 자료 130쪽을 3D 지식 그래프 한 장에 올린 공개 저장소 Second Brain OS를 뜯어본다. 점 11종·선 8종·초점 보기·문서에서 지도 자동 생성, 그리고 ahnboat 온톨로지에 주는 이점.",
+  "status": "ok",
+  "checked_at": "2026-12-20",
+  "site_title": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 2,
+   "pages_total": 3,
+   "pages_checked": 3,
+   "kg_links": [
+    "https://adminmrobo.github.io/ontology_second_barin_os/index.html#kg",
+    "https://adminmrobo.github.io/ontology_second_barin_os/post.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/ontology_second_barin_os/index.html#export",
+    "https://adminmrobo.github.io/ontology_second_barin_os/post.html#export"
+   ],
+   "files": [
+    {
+     "path": "kg/index/kg.json",
+     "url": "https://github.com/adminmrobo/ontology_second_barin_os/blob/main/kg/index/kg.json"
+    },
+    {
+     "path": "kg/post/kg.json",
+     "url": "https://github.com/adminmrobo/ontology_second_barin_os/blob/main/kg/post/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 3
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [
+    "ko",
+    "en"
+   ],
+   "links": {
+    "ko": "https://adminmrobo.github.io/ontology_second_barin_os/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 3
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 3
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 2
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 2,
+   "px_fix": 2,
+   "pages_checked": 3
+  },
+  "has_pages": true,
+  "size_bytes": 2806208
+ },
+ {
   "repo": "ontology_trend_report",
   "series_ko": "연구실 리포트(동향)",
   "title_ko": "왜 지금 온톨로지인가 — 연구실 리포트(동향) · 2026년 11월 13일 기준",
@@ -65006,7 +65757,7 @@
   "repo_url": "https://github.com/adminmrobo/who_am_i",
   "pages_url": "https://adminmrobo.github.io/who_am_i/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T17:43:26Z",
+  "pushed_at": "2026-12-20T02:56:25Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -65100,7 +65851,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 7091372
+  "size_bytes": 7137051
  },
  {
   "repo": "who_am_i_package",

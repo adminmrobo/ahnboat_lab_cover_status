@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 06:45 KST",
+ "updated": "2026-12-20 12:45 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -54,6 +54,13 @@
    },
    "onto": "2026-11-21"
   },
+  "aging_ai_labor_research": {
+   "pushed_at": "2026-12-20T02:48:59Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": null
+  },
   "ahn_boat_lab_town": {
    "pushed_at": "2026-12-10T17:39:25Z",
    "langs": {
@@ -91,7 +98,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-19T15:59:23Z",
+   "pushed_at": "2026-12-20T01:13:48Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -135,6 +142,11 @@
   },
   "ahnboat_translations": {
    "pushed_at": "2026-12-19T20:30:56Z",
+   "langs": {},
+   "onto": null
+  },
+  "ahns_rewards_lab": {
+   "pushed_at": "2026-12-20T03:11:20Z",
    "langs": {},
    "onto": null
   },
@@ -583,32 +595,67 @@
    "onto": "2026-11-29"
   },
   "creature_math_01_jellyfish": {
-   "pushed_at": "2026-12-19T00:52:44Z",
+   "pushed_at": "2026-12-20T02:53:53Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
-   "onto": "2026-12-19"
+   "onto": "2026-12-20"
   },
   "creature_math_02_slime": {
-   "pushed_at": "2026-12-19T06:26:04Z",
+   "pushed_at": "2026-12-20T02:54:20Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
    "onto": "2026-12-19"
   },
   "creature_math_03_amoeba": {
-   "pushed_at": "2026-12-19T06:25:53Z",
+   "pushed_at": "2026-12-20T02:54:21Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
+  },
+  "creature_math_04_virus": {
+   "pushed_at": "2026-12-19T22:31:23Z",
+   "langs": {
+    "ko": "2026-12-20"
    },
    "onto": "2026-12-19"
   },
-  "creature_math_04_virus": {
-   "pushed_at": "2026-12-19T06:25:55Z",
+  "creature_math_05_firefly": {
+   "pushed_at": "2026-12-20T02:54:07Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
-   "onto": "2026-12-19"
+   "onto": "2026-12-20"
+  },
+  "creature_math_06_ant": {
+   "pushed_at": "2026-12-20T02:54:40Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
+  },
+  "creature_math_07_starling": {
+   "pushed_at": "2026-12-20T02:55:20Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
+  },
+  "creature_math_08_snake": {
+   "pushed_at": "2026-12-20T02:55:06Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
+  },
+  "creature_math_09_octopus": {
+   "pushed_at": "2026-12-20T02:54:54Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
   },
   "curved_space_lab": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -1250,7 +1297,7 @@
    "onto": "2026-12-18"
   },
   "g2b-bid-strategy": {
-   "pushed_at": "2026-12-19T00:50:51Z",
+   "pushed_at": "2026-12-19T23:24:16Z",
    "langs": {
     "ko": "2026-11-19"
    },
@@ -1543,9 +1590,9 @@
    "onto": "2026-11-30"
   },
   "industrial-accident-prediction": {
-   "pushed_at": "2026-12-03T16:58:05Z",
+   "pushed_at": "2026-12-20T02:46:09Z",
    "langs": {
-    "ko": "2026-11-30",
+    "ko": "2026-12-20",
     "en": "2026-11-30",
     "zh": "2026-11-30",
     "ja": "2026-11-30",
@@ -2466,6 +2513,13 @@
    },
    "onto": "2026-11-19"
   },
+  "ontology_second_barin_os": {
+   "pushed_at": "2026-12-20T02:47:17Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": "2026-12-20"
+  },
   "ontology_trend_report": {
    "pushed_at": "2026-12-03T16:57:58Z",
    "langs": {
@@ -3008,15 +3062,15 @@
    "onto": "2026-11-29"
   },
   "who_am_i": {
-   "pushed_at": "2026-12-18T17:43:26Z",
+   "pushed_at": "2026-12-20T02:56:25Z",
    "langs": {
-    "ko": "2026-12-19",
-    "en": "2026-12-19",
-    "zh": "2026-12-19",
-    "ja": "2026-12-19",
-    "uz": "2026-12-19",
-    "ru": "2026-12-19",
-    "vi": "2026-12-19"
+    "ko": "2026-12-20",
+    "en": "2026-12-20",
+    "zh": "2026-12-20",
+    "ja": "2026-12-20",
+    "uz": "2026-12-20",
+    "ru": "2026-12-20",
+    "vi": "2026-12-20"
    },
    "onto": null
   },
