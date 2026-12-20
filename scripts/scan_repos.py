@@ -98,7 +98,9 @@ def guess_covers(paths):
 
 def covers_from_manifest(man):
     out = []
-    for it in man.get("items", []):
+    for it in man.get("items") or []:
+        if not isinstance(it, dict):
+            continue
         emb = it.get("embedded_in")
         if isinstance(emb, list):
             emb = emb[0] if emb else None
@@ -570,6 +572,13 @@ def scan_api(token):
                 manifest = json.loads(text)
             except ValueError:
                 print("  ! %s: cover_manifest.json 형식 오류" % name, file=sys.stderr)
+            # 목록([...])으로만 적힌 cover_manifest.json도 받는다 → {"items": [...]}
+            if isinstance(manifest, list):
+                print("  ! %s: cover_manifest.json이 목록 형태 — items로 읽음" % name, file=sys.stderr)
+                manifest = {"items": [it for it in manifest if isinstance(it, dict)]}
+            elif manifest is not None and not isinstance(manifest, dict):
+                print("  ! %s: cover_manifest.json 형식 오류(객체 아님)" % name, file=sys.stderr)
+                manifest = None
         tree, _ = api.req("/repos/%s/%s/git/trees/%s?recursive=1" % (OWNER, name, branch))
         all_paths = [t["path"] for t in (tree or {}).get("tree", []) if t.get("type") == "blob"]
         head, _ = api.req("/repos/%s/%s/contents/index.html?ref=%s" % (OWNER, name, branch), raw=True, limit=65536)
