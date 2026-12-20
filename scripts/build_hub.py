@@ -274,6 +274,22 @@ def main():
             r[LECT_COL] = "Y"
             if r["저장소"] not in migrated:
                 migrated.append(r["저장소"])
+    # 한 번 넣는 행 (rack_migration.json → add_rows): 관리표에 같은 '저장소' 이름이 없을 때만 덧붙인다.
+    # 외부 실적(논문 발표 PDF 등)을 관리자 키 없이 넣을 때 쓴다. 들어간 뒤에는 관리실에서 고치면 된다.
+    # 관리실에서 그 행을 지우려면 add_rows에서도 빼야 다시 생기지 않는다.
+    for ar in _mg.get("add_rows") or []:
+        if ar.get("저장소") and ar["저장소"] not in {r.get("저장소") for r in rows}:
+            rows.append({k: str(v) for k, v in ar.items() if not k.startswith("_")})
+            migrated.append(ar["저장소"])
+    # Articles에서 빼기 (rack_migration.json → article_off): key(저장소 또는 제목)가 맞고 '주인장_저자_여부'가 Y이면서
+    # 'Articles_갈래'가 빈 행(= 기타 논문·발표에 모이던 행)만 'N'으로 바꾼다. 랙(대분류) 자리는 그대로.
+    # 나중에 관리실에서 갈래를 적고 다시 체크하면 그 행은 건드리지 않는다.
+    offs = set(_mg.get("article_off") or [])
+    for r in rows:
+        if (r.get("저장소") in offs or r.get("제목") in offs) and yes(r.get(OWNER_COL)) and not (r.get(ART_COL) or "").strip():
+            r[OWNER_COL] = "N"
+            if r["저장소"] not in migrated:
+                migrated.append(r["저장소"])
     if migrated:
         print("랙 개편으로 옮긴 행 %d개" % len(migrated))
     en_rows, _, en_missing = sync_english(rows)

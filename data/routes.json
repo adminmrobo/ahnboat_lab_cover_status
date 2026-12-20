@@ -68,7 +68,8 @@
   "빅데이터 및 공공데이터 분석": "big-and-public-data-analysis",
   "교육사업": "education-business",
   "이미지 생성": "image-generation",
-  "추론 및 문제해결": "reasoning-and-problem-solving"
+  "추론 및 문제해결": "reasoning-and-problem-solving",
+  "기타 논문·발표": "other-papers-presentations"
  },
  "sub": {
   "머신러닝 모델 도감": "ml-model-atlas",

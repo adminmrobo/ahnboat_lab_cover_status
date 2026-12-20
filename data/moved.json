@@ -94,6 +94,9 @@
   "산업재해 패널 데이터를 활용한 머신러닝 모델": {
    "site_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
    "link": "제10회 산재보험패널 학술대회 · https://adminmrobo.github.io/industrial-accident-prediction/"
+  },
+  "금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제": {
+   "thumb": "thumbs/articles/2022-04-11_vasp_aml.webp"
   }
  },
  "add": {

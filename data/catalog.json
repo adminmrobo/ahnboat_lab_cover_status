@@ -485,13 +485,13 @@
    "cat": "논문 해설",
    "name": "기타 논문·발표",
    "id": "ART-ETC",
-   "desc": "주인장이 직접 쓴 논문·발표·강연 가운데 아직 갈래를 정하지 않은 것입니다.",
+   "desc": "주인장이 직접 한 발표 가운데 논문 갈래에 넣지 않은 것입니다. 발표 자료(PDF) 원문으로 이어집니다.",
    "keywords": [
-    "논문",
     "발표",
-    "강연"
+    "가상자산",
+    "자금세탁방지(AML)"
    ],
-   "image": ""
+   "image": "thumbs/cats/ART-ETC.webp"
   },
   {
    "cat": "논문 해설",
@@ -4470,6 +4470,20 @@
    "article": "금융·자산 논문"
   },
   {
+   "title": "금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제",
+   "summary": "금융회사가 가상자산사업자(VASP)의 자금세탁 위험을 평가하는 근거(특정금융정보법·국가 위험평가·FATF 상호평가·은행연합회 평가방안)를 정리하고, 계량지표 산정과 내부통제 평가의 개선 과제를 제안한 발표(2022.04.11, 전경련)",
+   "cat": "금융·핀테크·블록체인",
+   "mid": "금융 연구",
+   "sub": "가상자산",
+   "kind": "ext",
+   "repo_url": "",
+   "site_url": "https://adminmrobo.github.io/ahnboat_lab_cover_status/assets/articles/2022-04-11_vasp_aml_risk_assessment.pdf",
+   "link": "전경련 발표(2022.04.11) · https://adminmrobo.github.io/ahnboat_lab_cover_status/assets/articles/2022-04-11_vasp_aml_risk_assessment.pdf",
+   "langs": [],
+   "thumb": "thumbs/articles/2022-04-11_vasp_aml.webp",
+   "article": "기타 논문·발표"
+  },
+  {
    "title": "우리나라 주식시장의 변동성 분해 분석 (박사논문)",
    "summary": "우리나라 주식시장의 변동성 분해 분석 : 산업별·기간별 변동성 분해 분석과 수익률 효과 분석 — 안상선(2012) 박사학위논문을 스무 쪽의 인터랙티브 해설로 풀어 쓴 시리즈의 표지.",
    "cat": "금융·핀테크·블록체인",
@@ -5909,8 +5923,7 @@
     "ru",
     "vi"
    ],
-   "thumb": "thumbs/cats/C09.webp",
-   "article": "기타 논문·발표"
+   "thumb": "thumbs/cats/C09.webp"
   },
   {
    "title": "M-Robo 레거시 02 · KCA",
@@ -5931,8 +5944,7 @@
     "ru",
     "vi"
    ],
-   "thumb": "thumbs/repos/mrobo_legacy_02_kca.jpg",
-   "article": "기타 논문·발표"
+   "thumb": "thumbs/repos/mrobo_legacy_02_kca.jpg"
   },
   {
    "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
@@ -5953,8 +5965,7 @@
     "ru",
     "vi"
    ],
-   "thumb": "thumbs/repos/mrobo_legacy_03_bigkinds.jpg",
-   "article": "기타 논문·발표"
+   "thumb": "thumbs/repos/mrobo_legacy_03_bigkinds.jpg"
   },
   {
    "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
@@ -5975,8 +5986,7 @@
     "ru",
     "vi"
    ],
-   "thumb": "thumbs/repos/heat_wave_lab.jpg",
-   "article": "기타 논문·발표"
+   "thumb": "thumbs/repos/heat_wave_lab.jpg"
   },
   {
    "title": "핀테크 API 개발지원사업 (총괄 PM)",
