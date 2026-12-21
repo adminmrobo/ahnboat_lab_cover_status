@@ -113,8 +113,13 @@ def pick(repo, repo_dir, redraw):
     """(이미지, 출처 설명)을 돌려준다. 못 찾으면 (None, None)."""
     # 1. manifest
     man = load(os.path.join(repo_dir, "cover_manifest.json"), None)
+    if isinstance(man, list):  # 목록([...])으로만 적힌 cover_manifest.json도 받는다
+        man = {"items": man}
+    elif not isinstance(man, dict):
+        man = None
     if man:
-        items = sorted([i for i in man.get("items", []) if i.get("role") in ("cover", "og", "hero")],
+        items = sorted([i for i in (man.get("items") or [])
+                        if isinstance(i, dict) and i.get("role") in ("cover", "og", "hero")],
                        key=lambda i: ROLE_ORDER[i["role"]])
         for it in items:
             b, src = from_item(repo_dir, it)
