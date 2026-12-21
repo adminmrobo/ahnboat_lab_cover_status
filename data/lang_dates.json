@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:33 KST",
+ "updated": "2026-12-22 01:33 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -75,7 +75,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-20T05:44:41Z",
+   "pushed_at": "2026-12-21T05:45:17Z",
    "langs": {
     "ko": "2026-12-06",
     "en": "2026-12-06",
@@ -98,7 +98,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-21T00:16:20Z",
+   "pushed_at": "2026-12-21T13:41:14Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -121,7 +121,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T05:14:22Z",
+   "pushed_at": "2026-12-21T00:39:26Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -1141,7 +1141,7 @@
    "onto": "2026-12-18"
   },
   "drawing_lab_prompt_design_00": {
-   "pushed_at": "2026-12-20T11:11:27Z",
+   "pushed_at": "2026-12-21T00:47:49Z",
    "langs": {
     "ko": "2026-12-20"
    },
