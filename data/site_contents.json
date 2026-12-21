@@ -1,9 +1,11 @@
 {
- "fetched_at": "2026-12-21 08:38 KST",
+ "fetched_at": "2026-12-21 14:42 KST",
  "site": "https://ahnboat.xyz",
- "errors": [],
+ "errors": [
+  "워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests"
+ ],
  "wordpress": {
-  "source": "rest",
+  "source": "sitemap",
   "posts": [
    {
     "id": 3290,
@@ -400,49 +402,301 @@
     "parent": 0
    }
   ],
-  "pages": [
+  "pages": [],
+  "sitemap": [
    {
-    "id": 3442,
-    "title": "곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌)",
-    "link": "https://ahnboat.xyz/pleae_wait/",
-    "date": "2026-10-04",
-    "modified": "2026-10-19",
-    "excerpt": "",
-    "categories": [],
-    "parent": 0
+    "link": "https://ahnboat.xyz/",
+    "modified": ""
    },
    {
-    "id": 3398,
-    "title": "Hello! Everyone!",
-    "link": "https://ahnboat.xyz/my_profile/",
-    "date": "2026-10-03",
-    "modified": "2026-12-20",
-    "excerpt": "바로 가기 · Quick Links 저자 소개 · Who am I경력·강의·특허·논문·수상 이력을 한 화면에 (6개 언어)이력 보기 → ahnboat.xyz 연구실연구실 식구들과 함께하는 AI·데이터 해설 콘텐츠연구실 가기 → GitHub · adminmrobo해설 시리즈와 강의 자료 저장소 모음저장소 보기 → 00. Basic Info. Name : Ah",
-    "categories": [],
-    "parent": 0
+    "link": "https://ahnboat.xyz/2019/02/15/token-economy-%ea%b3%a0%eb%9e%98-%ec%a0%95%eb%a7%90-%eb%82%98%ec%81%9c%ea%b0%80/",
+    "modified": "2022-01-17"
    },
    {
-    "id": 895,
-    "title": "Article & Study",
-    "link": "https://ahnboat.xyz/articlestudy/",
-    "date": "2022-01-16",
-    "modified": "2026-10-04",
-    "excerpt": "인공지능기술, 경제학, 블록체인, 암호화폐 NFT 등 주요 관심사에 대해서 쓴 글입니다. 글 목록",
-    "categories": [],
-    "parent": 0
+    "link": "https://ahnboat.xyz/2023/06/17/cov19_crypro_report_01/",
+    "modified": "2023-06-18"
    },
    {
-    "id": 884,
-    "title": "Global Business Story",
+    "link": "https://ahnboat.xyz/2019/05/30/start-up-%ed%95%b4%ec%99%b8-%ec%b0%b8%ea%b4%80%ea%b8%b0-taipei-innovex2019/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2019/06/02/start-up-%ed%95%b4%ec%99%b8-%ec%b0%b8%ea%b4%80%ea%b8%b0-taipei-innovex2019-2%ec%9d%bc%ec%b0%a8/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2019/06/03/start-up-%ed%95%b4%ec%99%b8-%ec%b0%b8%ea%b4%80%ea%b8%b0-taipei-innovex2019-3%ec%9d%bc%ec%b0%a8%eb%a7%88%ec%a7%80%eb%a7%89%eb%82%a0/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/portfolio/2019%eb%85%84-%ed%95%b4%ec%99%b8-%ec%a0%84%ec%8b%9c-%ec%82%ac%ec%97%85-2-taipei-computex2019/",
+    "modified": "2019-06-05"
+   },
+   {
+    "link": "https://ahnboat.xyz/2019/06/16/%eb%8c%80%eb%a7%8c_computex2019_%eb%b2%88%ec%99%b8%ed%8e%b8-%eb%8c%80%eb%a7%8c%ec%9d%98-%eb%85%b8%eb%9f%89%ec%a7%84-1/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2020/01/13/%ec%9a%b0%ec%a6%88%eb%b2%a0%ed%82%a4%ec%8a%a4%ed%83%84_starttech-it-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4-%ec%b0%b8%ea%b4%80%ed%9b%84%ea%b8%b01/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2020/01/13/%ec%9a%b0%ec%a6%88%eb%b2%a0%ed%82%a4%ec%8a%a4%ed%83%84-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ed%88%ac%ec%96%b41-%ec%b0%bd%ec%97%85-%eb%a9%98%ed%86%a0%eb%a7%81-%ec%b0%b8%ea%b4%80%ed%9b%84/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2020/01/20/%ec%9a%b0%ec%a6%88%eb%b2%a0%ed%82%a4%ec%8a%a4%ed%83%84-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ed%88%ac%ec%96%b43-%ec%9a%b0%ec%a6%88%eb%b2%a0%ed%82%a4%ec%8a%a4%ed%83%84%ec%97%90%ec%84%9c/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2020/01/27/%ec%b9%b4%ec%9e%90%ed%9d%90%ec%8a%a4%ed%83%84%ec%97%90%ec%84%9c-%ed%95%80%ed%85%8c%ed%81%ac%eb%a5%bc-%ed%95%9c%eb%8b%a4%eb%a9%b4-1-%ea%b0%84%ed%8e%b8%ea%b2%b0%ec%a0%9c%eb%8a%94-%ec%9d%b4%eb%af%b8/",
+    "modified": "2022-01-17"
+   },
+   {
     "link": "https://ahnboat.xyz/global_business/",
-    "date": "2022-01-16",
-    "modified": "2026-10-04",
-    "excerpt": "해외 출장을 다니면서 각 나라의 문화나 현지인들의 라이프 스타일 등을 기록으로 남긴 것입니다. 해외 현지 비즈니스를 준비하시는 분께 미력하나마다 도움이 되길 바라면서 정리했습니다. 2023년 1월 현재는 대만, 태국, 우즈베키스탄, 카자흐스탄이 업데이트됐습니다. 글 목록",
-    "categories": [],
-    "parent": 0
+    "modified": "2026-10-03"
+   },
+   {
+    "link": "https://ahnboat.xyz/articlestudy/",
+    "modified": "2026-10-03"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/01/18/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-1-%eb%b0%b0%eb%8b%ac%ec%95%b1-%eb%88%84%ea%b0%80-%ec%9b%83%ea%b3%a0-%ec%9e%88%ec%9d%84%ea%b9%8c/",
+    "modified": "2023-02-04"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/01/19/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ec%9d%8c%ec%8b%9d-%eb%b0%b0%eb%8b%ac-%ed%94%8c%eb%9e%ab%ed%8f%bc-2-%ed%91%b8%eb%93%9c%ed%8c%90%eb%8b%a4%ec%9d%98/",
+    "modified": "2022-01-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/01/23/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ec%9d%8c%ec%8b%9d-%eb%b0%b0%eb%8b%ac-%ed%94%8c%eb%9e%ab%ed%8f%bc-3-%ed%83%9c%ea%b5%ad-%ec%9d%b4%ec%9a%a9%ec%9e%90/",
+    "modified": "2022-01-30"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/01/30/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ec%9d%8c%ec%8b%9d-%eb%b0%b0%eb%8b%ac-%ed%94%8c%eb%9e%ab%ed%8f%bc-3-%ed%83%9c%ea%b5%ad-%ec%9d%b4%ec%9a%a9%ec%9e%90-2/",
+    "modified": "2022-01-30"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/02/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ec%9d%8c%ec%8b%9d-%eb%b0%b0%eb%8b%ac-%ed%94%8c%eb%9e%ab%ed%8f%bc-3-%ed%83%9c%ea%b5%ad-%ec%9d%b4%ec%9a%a9%ec%9e%90-3/",
+    "modified": "2022-02-01"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/02/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ec%9d%8c%ec%8b%9d-%eb%b0%b0%eb%8b%ac-%ed%94%8c%eb%9e%ab%ed%8f%bc-3-%ed%83%9c%ea%b5%ad-%ec%9d%b4%ec%9a%a9%ec%9e%90-4/",
+    "modified": "2022-02-02"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/05/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ed%95%9c%eb%a5%98-%ec%a0%9c%ed%92%88-%ec%a7%84%ec%a7%9c-%ec%9e%98-%ed%8c%94%eb%a6%ac%ea%b3%a0-%ec%9e%88%ec%9d%84/",
+    "modified": "2022-02-05"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/10/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ed%95%9c%eb%a5%98-%ec%a0%9c%ed%92%88-%ec%a7%84%ec%a7%9c-%ec%9e%98-%ed%8c%94%eb%a6%ac%ea%b3%a0-%ec%9e%88%ec%9d%84-2/",
+    "modified": "2022-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/12/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ed%83%9c%ea%b5%ad%ec%9d%98-%ec%95%94%ed%98%b8%ed%99%94%ed%8f%90-%ed%94%8c%eb%9e%ab%ed%8f%bcbitkub/",
+    "modified": "2022-02-12"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/15/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%ea%b0%84%ed%8e%b8-%ea%b2%b0%ec%a0%9c/",
+    "modified": "2022-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/2022/02/19/%ec%bd%94%eb%a1%9c%eb%82%9819-%ec%9d%b4%ed%9b%84%ec%9d%98-%ed%83%9c%ea%b5%ad-%eb%9c%bb%eb%b0%96%ec%9d%98-bm-%ec%9d%bc%eb%b3%b8%ec%9d%98-%ec%95%84%ec%9d%b4%eb%8f%8c-%ec%b9%b4%ed%8e%98/",
+    "modified": "2022-02-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/01/30/uzbekistan_2023_01/",
+    "modified": "2023-01-30"
+   },
+   {
+    "link": "https://ahnboat.xyz/2024/01/29/2023_japan_osaka_tour_01/",
+    "modified": "2024-02-02"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/01/31/uzbekistan_bus/",
+    "modified": "2023-02-03"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/02/03/startup_uz01/",
+    "modified": "2023-02-04"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/02/04/uzbekistan_food_tech/",
+    "modified": "2023-02-04"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/02/22/uz_market01/",
+    "modified": "2023-02-21"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/02/16/meet_vc/",
+    "modified": "2023-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/2023/07/17/crypto_insight_report_2023_07_16/",
+    "modified": "2023-07-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/2024/02/10/2023_japan_osaka_tour_02/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/2024/02/15/2023_japan_osaka_tour_03/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/2024/03/02/2023_japan_osaka_tour_04/",
+    "modified": "2024-03-01"
+   },
+   {
+    "link": "https://ahnboat.xyz/my_profile/",
+    "modified": "2026-12-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/pleae_wait/",
+    "modified": "2026-10-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220118_003528555/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220118_003528555-1/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220118_004640590/",
+    "modified": "2022-01-17"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220119_234049496/",
+    "modified": "2022-01-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220119_234115323/",
+    "modified": "2022-01-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220119_234049496-1/",
+    "modified": "2022-01-19"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220123_151359130/",
+    "modified": "2022-01-23"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220123_151347435/",
+    "modified": "2022-01-23"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220123_151359130-1/",
+    "modified": "2022-01-23"
+   },
+   {
+    "link": "https://ahnboat.xyz/video1856728357/",
+    "modified": "2022-01-23"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220201_232612034/",
+    "modified": "2022-02-01"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220201_232612034-1/",
+    "modified": "2022-02-01"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220210_162711223/",
+    "modified": "2022-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220210_162711223-1/",
+    "modified": "2022-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20220215_030240176/",
+    "modified": "2022-02-14"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20230204_151619630/",
+    "modified": "2023-02-04"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20230204_160058396/",
+    "modified": "2023-02-04"
+   },
+   {
+    "link": "https://ahnboat.xyz/00_01_eb94a5eb9faceb8b9dec9d84-eca780ec9b90ed9598eb8a94-eab8b0ec88a0/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/02_01_ec9db8eab3b5eca780eb8aa5ec9d98eab5aceca1b0/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/03_01_eab8b0eab384ed9599ec8ab5_eab8b0ec88a0eab3bc-eab5aceca1b0/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/04_01_ed8c8cec9db4ec8dacec9d84ed86b5ed95b4ebb0b0ec9ab0eb8a94_eab8b0eab384ed9599ec8ab5_eab590eab3bcec849c/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/05_01_ai_ec8898ed9599ec958ceab3a0eba6aceca698/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/ec9db8eab3b5eca780eb8aa5ec9d84-ec9c84ed959c-ec8898ed9599/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/chat_gpt_ec9d98-eba8b8eba6ac-eca491ec9599ec9790-online-video-cutter-com_/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/temp_1707555906331-1603174419/",
+    "modified": "2024-02-10"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_104421311/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_104421311-1/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_103638758/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_101107883/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_100726439/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_103700376/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_004229290/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_002134001/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_114643866/",
+    "modified": "2024-02-15"
+   },
+   {
+    "link": "https://ahnboat.xyz/kakaotalk_20240215_004229290-2/",
+    "modified": "2024-02-15"
    }
-  ],
-  "sitemap": []
+  ]
  },
  "catalog": [
   {
@@ -1904,6 +2158,32 @@
    "summary": "같은 순서의 AI 원리로 캐릭터를 직접 그려 냅니다 — 실사풍, 3D 프린터 피규어, 게임 캐릭터 에셋 특별편까지."
   },
   {
+   "title": "구조로 이해하는 이미지 생성",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "그림 한 장을 일곱 갈래로 나눠 적고(분석 카드), 그 값으로 프롬프트를 조립해 연구실 식구로 다시 그립니다. 배역과 참고 그림의 역할을 정하고, 결과를 같은 일곱 갈래로 채점합니다."
+  },
+  {
+   "title": "그림 한 장 구조 분해 — 이미지 프롬프트 연습장",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "site_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/",
+   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-image-prompt",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": ""
+  },
+  {
    "title": "4만 3천 편 중 만점 3편 · 연구실 모의 심사회 (ICLR 2027)",
    "cat": "LLM·추론 엔지니어링",
    "mid": "AI 연구 동향",
@@ -2206,6 +2486,19 @@
     "vi"
    ],
    "summary": "재귀적 자기개선(RSI)의 기원과 정의, 무엇을 고치고 무엇으로 확인하는지, 모델 붕괴와 안전 논쟁까지 문헌 10편으로 정리한 연구실 해설. 움직이는 대시보드와 4컷 만화로 읽는다."
+  },
+  {
+   "title": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 및 문제해결",
+   "sub": "온톨로지 활용",
+   "site_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
+   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "AI 에이전트 학습 자료 130쪽을 3D 지식 그래프 한 장에 올린 공개 저장소 Second Brain OS를 뜯어본다. 점 11종·선 8종·초점 보기·문서에서 지도 자동 생성, 그리고 ahnboat 온톨로지에 주는 이점."
   },
   {
    "title": "제1원리 사고로 문제 풀기 — 애니메이션 모음",
@@ -2706,6 +2999,19 @@
    "summary": "강성층이 더 많이 답하는 여론조사로 유권자 전체를 추정하는 법. 정답을 아는 가상 세계에서 원시 평균·사후층화·지난 투표 가중·부분 풀링·여러 조사 합치기를 직접 돌려 봅니다."
   },
   {
+   "title": "일할 사람이 줄어든다",
+   "cat": "경제·수학·최적화",
+   "mid": "경제 연구",
+   "sub": "경제·사회",
+   "site_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
+   "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "사람이 줄 때 기계와 AI로 얼마나 메울 수 있을까. 생산함수라는 도구 하나로 고령화·AI·이민의 노동수요 효과를 처음부터 따져 봅니다."
+  },
+  {
    "title": "페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도",
    "cat": "경제·수학·최적화",
    "mid": "경제학",
@@ -3126,6 +3432,71 @@
    "summary": "정이십면체 껍질, 황금각 스파이크, 무작위 걸음, 지수·로지스틱 증식, 반응-확산 — 가상의 바이러스 봇으로 직접 바꿔 보며 확인하는 연구실 콘텐츠"
   },
   {
+   "title": "반딧불이 수학 연구실 · creature_math_05_firefly",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "site_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "숫자와 한글 자모로 만든 반딧불이 — 위상, 빛 곡선, 결합, 오일러 방법, 질서 지표, 쿠라모토 문턱, 지수 감쇠를 직접 바꿔 보며 확인하는 연구실 콘텐츠"
+  },
+  {
+   "title": "개미 수학 연구실 · creature_math_06_ant",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "site_url": "https://adminmrobo.github.io/creature_math_06_ant/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "숫자와 한글 자모로 만든 개미 무리 — 무작위 걷기, 페로몬 증발, 확률 선택, 되먹임, 최단 경로에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠"
+  },
+  {
+   "title": "찌르레기 수학 연구실 · creature_math_07_starling",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "site_url": "https://adminmrobo.github.io/creature_math_07_starling/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "숫자와 한글 자모로 만든 찌르레기 떼 — 이웃 찾기, 떨어지기·맞추기·모이기, 질서 지표, 일곱 이웃에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠"
+  },
+  {
+   "title": "뱀 수학 연구실 · creature_math_08_snake",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "site_url": "https://adminmrobo.github.io/creature_math_08_snake/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "숫자와 한글 자모로 만든 뱀 — S자로 흔들기, 마찰로 나아가기, 곡률로 방향 틀기에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠"
+  },
+  {
+   "title": "문어 수학 연구실 · creature_math_09_octopus",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "site_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "숫자와 한글 자모로 만든 문어 — 팔 휘기, 뻗기, 여덟 팔의 분산 제어에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠"
+  },
+  {
    "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
    "cat": "경제·수학·최적화",
    "mid": "수학",
@@ -3390,6 +3761,19 @@
     "vi"
    ],
    "summary": "연구실 식구들이 테마파크 \"하이퍼 파라미터\"의 안전 점검을 맡았습니다. 안쪽을 다 재는 팀과 테두리만 도는 팀의 숫자가 늘 같은 이유 — 스토크스 정리를 13개 놀이기구와 하루 따라 하기 3차원 실습으로 배웁니다."
+  },
+  {
+   "title": "오일러–라그랑주 방정식",
+   "cat": "경제·수학·최적화",
+   "mid": "최적화 모델",
+   "sub": "라그랑지안·해밀토니안",
+   "site_url": "https://adminmrobo.github.io/variational-ai/",
+   "repo_url": "https://github.com/adminmrobo/variational-ai",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": ""
   },
   {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
@@ -4705,6 +5089,19 @@
    "summary": "업종별 3D 공장과 동적 대시보드. 시멘트 공장 World(가마 37분 지연·병목 신호판·결정 기록)와 28일 타임머신(생산일 강도 예측 → 28일 압축 시험). AI가 제안하고 사람이 승인하는 흐름을 3D로 본다."
   },
   {
+   "title": "수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다",
+   "cat": "공공·사회 프로젝트",
+   "mid": "공모전 및 대회 수상",
+   "sub": "기획 및 개발",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
+   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": "해커톤·공모전·경진대회에서 상을 받은 (주)M-Robo의 작품을 박사·조수 하루·초파리 연구원·주판봇과 움직이는 실험으로 다시 풀어 본 해설 모음. 2016 경기도 빅데이터부터 2023 AI허브 안심존 우수상까지."
+  },
+  {
    "title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
    "cat": "공공·사회 프로젝트",
    "mid": "교육사업",
@@ -4861,6 +5258,19 @@
    "link": "제 10-2486672 호",
    "langs": [],
    "summary": "태양광 데이터로 폭염 피해를 예측하는 시스템"
+  },
+  {
+   "title": "M-Robo 레거시 04 · 2017 창업선도대학",
+   "cat": "공공·사회 프로젝트",
+   "mid": "정부지원 사업",
+   "sub": "창업지원 과제",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_04_startup",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "summary": ""
   },
   {
    "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",

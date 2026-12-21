@@ -2,10 +2,14 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-21 08:38 KST**
-- 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 262 · 포트폴리오 40 · 일정 18
+- 갱신: **2026-12-21 14:42 KST**
+- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
+- GitHub 해설 콘텐츠 274 · 포트폴리오 40 · 일정 18
 - 기계용 원본: `data/site_contents.json`
+
+> ⚠ 이번에 읽지 못한 곳
+
+> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -46,12 +50,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-| 제목 | 주소 | 고친 날 |
-|---|---|---|
-| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
-| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
-| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-12-20 |
-| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
+(없음 또는 읽지 못함)
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
@@ -109,7 +108,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
-### AI 감각·생성 (34)
+### AI 감각·생성 (36)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -147,8 +146,10 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 구조 먼저 그리기 연구실 07 · 비지도학습 편 — 이름표 없이 그리는 캐릭터 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_07/ | ko en zh ja uz ru vi |
 | 분류편 · 가르는 눈 — 캐릭터 × 인공지능 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai_classify/ | ko en zh ja uz ru vi |
 | 생성편 · 그리는 손 — 캐릭터 × 인공지능 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/character_x_ai_generate/ | ko en zh ja uz ru vi |
+| 구조로 이해하는 이미지 생성 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/drawing_lab_prompt_design_00/ | ko |
+| 그림 한 장 구조 분해 — 이미지 프롬프트 연습장 | 캐릭터 디자인 / 2관 · AI로 그리는 캐릭터 | https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/ | ko |
 
-### LLM·추론 엔지니어링 (42)
+### LLM·추론 엔지니어링 (43)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -168,6 +169,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 자연어 분석 연구실 | LLM 이해 / 자연어 분석 | https://adminmrobo.github.io/ai-nlp-data-analysis/ | ko en zh ja uz ru vi |
 | 하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE) | LLM 이해 / 자연어 분석 | https://adminmrobo.github.io/Tokenization-BPE-tutorial/ | ko en zh ja uz ru vi |
 | 스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설 | LLM 이해 / 재귀적 자기개선 | https://adminmrobo.github.io/Recursive-Self-Improvement/ | ko en zh ja uz ru vi |
+| 두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실 | 추론 및 문제해결 / 온톨로지 활용 | https://adminmrobo.github.io/ontology_second_barin_os/ | ko |
 | 제1원리 사고로 문제 풀기 — 애니메이션 모음 | 추론 및 문제해결 / 추론 및 문제해결 로직 | https://adminmrobo.github.io/first_principles_lab/ | ko |
 | 목차 · 인퍼런스 스터디 북 | 추론 엔지니어링 스터디 / 스터디 북 · 보드 | https://adminmrobo.github.io/inference_engineering_study/ | ko en zh ja ru uz vi |
 | 스터디 보드 · Inference Korea | 추론 엔지니어링 스터디 / 스터디 북 · 보드 | https://adminmrobo.github.io/inference_korea_study_page/ | ko en zh |
@@ -195,7 +197,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 6장 발표 · 다품종 라인 쉬운 슬라이드 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/slides.html | ko |
 | 7장 논문 발표 · AgentDojo 쉬운 슬라이드 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/slide/ | ko |
 
-### 경제·수학·최적화 (44)
+### 경제·수학·최적화 (51)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -203,6 +205,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 산업재해 패널 데이터를 활용한 머신러닝 모델 | 경제 연구 / 경제·사회 | https://adminmrobo.github.io/industrial-accident-prediction/ |  |
 | 조건부 노동수요와 생성형 AI | 경제 연구 / 경제·사회 | https://adminmrobo.github.io/my_article_06_AI_effect_to_labor_demand/ | ko en zh ja uz ru vi |
 | 여론조사 보정 연구실 | 경제 연구 / 경제·사회 | https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/ | ko en zh ja uz ru vi |
+| 일할 사람이 줄어든다 | 경제 연구 / 경제·사회 | https://adminmrobo.github.io/aging_ai_labor_research/ | ko |
 | 페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도 | 경제학 / 경제·사회 | https://adminmrobo.github.io/pacing_problem_lab/ | ko en zh ja uz ru vi |
 | 경제학의 이해 | 경제학 / 경제학 원론 | https://adminmrobo.github.io/basic_economic_lab/ | ko en zh ja uz ru vi |
 | 비용 이론 연구실 | 경제학 / 경제학 원론 | https://adminmrobo.github.io/cost_theory_economic_view_lab/ | ko en zh ja uz ru vi |
@@ -227,6 +230,11 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 슬라임 수학 연구실 · creature_math_02_slime | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_02_slime/ | ko |
 | 아메바 수학 연구실 · creature_math_03_amoeba | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_03_amoeba/ | ko |
 | 바이러스 수학 연구실 · creature_math_04_virus | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_04_virus/ | ko |
+| 반딧불이 수학 연구실 · creature_math_05_firefly | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_05_firefly/ | ko |
+| 개미 수학 연구실 · creature_math_06_ant | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_06_ant/ | ko |
+| 찌르레기 수학 연구실 · creature_math_07_starling | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_07_starling/ | ko |
+| 뱀 수학 연구실 · creature_math_08_snake | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_08_snake/ | ko |
+| 문어 수학 연구실 · creature_math_09_octopus | 수학 / 수학 응용 | https://adminmrobo.github.io/creature_math_09_octopus/ | ko |
 | 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션 | 수학 / 위상수학 | https://adminmrobo.github.io/topology_ai_lab/ | ko en zh ja uz ru vi |
 | 이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션 | 수학 / 위상수학 | https://adminmrobo.github.io/discrete_topology_lab/ | ko en zh ja uz ru vi |
 | 수리 도감 — 인공지능을 위한 수리적 기초 \| 연구소 식구가 돌아가며 안내하는 열다섯 장 | 수학 / 인공지능 수학 | https://adminmrobo.github.io/math_basic_for_ai_dictionary/ | ko en zh ja uz ru vi |
@@ -241,6 +249,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리 | 좌표 공간(space) / 공간 | https://adminmrobo.github.io/curved_space_lab/ | ko en zh ja uz ru vi |
 | 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/sphere_tag_lab/ | ko en zh ja uz ru vi |
 | 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 | 좌표 공간(space) / 좌표 공간(space) | https://adminmrobo.github.io/stokes_theorem_lab/ | ko en zh ja uz ru vi |
+| 오일러–라그랑주 방정식 | 최적화 모델 / 라그랑지안·해밀토니안 | https://adminmrobo.github.io/variational-ai/ | ko |
 | 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화 | 최적화 방법 / 수학 응용 | https://adminmrobo.github.io/optimization_3d_map/ | ko en zh ja uz ru vi |
 | 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습 | 최적화 방법 / 실습 및 해설 | https://adminmrobo.github.io/optimization_test_lab/ | ko en zh ja uz ru vi |
 
@@ -336,10 +345,11 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 시멘트 공정 AI · 설명가능 AI와 원가 최적화 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/ai_for_cement_produce_08/ |  |
 | 스마트 팩토리 World · 시멘트 제조업 | 제조 / 시멘트 공정 AI | https://adminmrobo.github.io/smart_factory_world/ | ko en zh ja uz ru vi |
 
-### 공공·사회 프로젝트 (11)
+### 공공·사회 프로젝트 (13)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
+| 수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다 | 공모전 및 대회 수상 / 기획 및 개발 | https://adminmrobo.github.io/ahns_rewards_lab/ | ko |
 | 제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설 | 교육사업 / AI 제조업 및 스마트팩토리 | https://adminmrobo.github.io/ax_for_product_lab/ | ko en zh ja uz ru vi |
 | 현장형 AX 전문강사 양성과정 — 제조현장 AX | 교육사업 / 인공지능 | 한국IT여성기업인협회 · 정보통신산업진흥원 |  |
 | 울산 AX 연구소 — 공통과정 · 경영지원 · 제조업 | 교육사업 / 인공지능 | https://adminmrobo.github.io/ax_for_ulsan_lab/ | ko en zh ja uz ru vi |
@@ -350,6 +360,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 핀테크 API 개발지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 2017·2019·2021년 수행 |  |
 | 뉴스 빅데이터 스타트업 지원사업 (총괄 PM) | 외부_콘텐츠 / 공공 사업 | 한국언론진흥재단 |  |
 | 태양광 데이터를 이용한 폭염피해 예측 시스템 (특허) | 외부_콘텐츠 / 특허 | 제 10-2486672 호 |  |
+| M-Robo 레거시 04 · 2017 창업선도대학 | 정부지원 사업 / 창업지원 과제 | https://adminmrobo.github.io/mrobo_legacy_04_startup/ | ko |
 | 특허 연구실 — 주판봇과 초파리의 특허 만담 | 특허권 / 머신러닝 및 딥러닝 | https://adminmrobo.github.io/patent_lab/ | ko en zh ja uz ru vi |
 
 ### 연구실 운영 (10)
