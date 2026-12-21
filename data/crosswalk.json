@@ -286,13 +286,14 @@
 },
 {
 "node": "lab:concept/diversification",
-"ko": "분산투자",
+"ko": "분산 투자",
 "topics": [
 "lab:topic/diversification"
 ],
 "auto": true,
 "confidence": "low",
 "pages": [
+"ahns_rewards_lab/index.html",
 "micro_economics/20_asset_markets.html",
 "my_article_00_Korean_stockmarket_volatility_study/2-6_independence-correlation.html"
 ]
@@ -698,7 +699,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
-"ai_rendering/2-1_why_photos_are_flat.html"
+"ai_rendering/2-1_why_photos_are_flat.html",
+"ontology_second_barin_os/post.html"
 ]
 },
 {
@@ -994,9 +996,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"ahns_rewards_lab/index.html",
 "AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html",
-"Fish_Market_Data_Machine_Learning/2_improve_performance.html",
-"how_to_make_ai_model_factory_version/classifier.html"
+"Fish_Market_Data_Machine_Learning/2_improve_performance.html"
 ]
 },
 {

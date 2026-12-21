@@ -69,7 +69,9 @@
   "교육사업": "education-business",
   "이미지 생성": "image-generation",
   "추론 및 문제해결": "reasoning-and-problem-solving",
-  "기타 논문·발표": "other-papers-presentations"
+  "기타 논문·발표": "other-papers-presentations",
+  "공모전 및 대회 수상": "awards-and-honors",
+  "정부지원 사업": "government-support"
  },
  "sub": {
   "머신러닝 모델 도감": "ml-model-atlas",
@@ -201,6 +203,9 @@
   "베이지안 및 마르코브 행렬": "bayesian-and-markov-matrices",
   "추론 및 문제해결 로직": "reasoning-and-problem-solving-logic",
   "음성 인식 및 생성": "speech-recognition-and-synthesis",
-  "영상 인식 및 생성": "video-recognition-and-generation"
+  "영상 인식 및 생성": "video-recognition-and-generation",
+  "기획 및 개발": "planning-and-development",
+  "라그랑지안·해밀토니안": "lagrangian-hamiltonian",
+  "창업지원 과제": "startup-support-program"
  }
 }

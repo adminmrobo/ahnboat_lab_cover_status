@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:37 KST",
+ "updated": "2026-12-21 09:33 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -75,7 +75,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-19T05:45:32Z",
+   "pushed_at": "2026-12-20T05:44:41Z",
    "langs": {
     "ko": "2026-12-06",
     "en": "2026-12-06",
@@ -98,7 +98,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-20T05:05:25Z",
+   "pushed_at": "2026-12-21T00:16:20Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -121,7 +121,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-20T04:56:50Z",
+   "pushed_at": "2026-12-20T05:14:22Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -141,12 +141,12 @@
    "onto": null
   },
   "ahnboat_translations": {
-   "pushed_at": "2026-12-19T20:30:56Z",
+   "pushed_at": "2026-12-20T20:43:48Z",
    "langs": {},
    "onto": null
   },
   "ahns_rewards_lab": {
-   "pushed_at": "2026-12-20T05:00:25Z",
+   "pushed_at": "2026-12-20T05:42:39Z",
    "langs": {
     "ko": "2026-12-20"
    },
@@ -371,7 +371,7 @@
    "onto": "2026-11-29"
   },
   "ax_for_product_lab": {
-   "pushed_at": "2026-12-18T01:30:55Z",
+   "pushed_at": "2026-12-20T18:32:57Z",
    "langs": {
     "ko": "2026-12-18",
     "en": "2026-12-18",
@@ -1141,11 +1141,11 @@
    "onto": "2026-12-18"
   },
   "drawing_lab_prompt_design_00": {
-   "pushed_at": "2026-12-19T06:13:36Z",
+   "pushed_at": "2026-12-20T11:11:27Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
-   "onto": null
+   "onto": "2026-12-20"
   },
   "Dropout-neural-network-tutorial": {
    "pushed_at": "2026-12-18T01:29:00Z",
@@ -1161,7 +1161,7 @@
    "onto": "2026-11-29"
   },
   "drug-crime-social-cost": {
-   "pushed_at": "2026-12-11T05:43:46Z",
+   "pushed_at": "2026-12-20T12:46:12Z",
    "langs": {
     "ko": "2026-12-08"
    },
@@ -1206,9 +1206,9 @@
    "onto": "2026-11-24"
   },
   "first_principles_lab": {
-   "pushed_at": "2026-12-19T20:30:54Z",
+   "pushed_at": "2026-12-20T06:43:44Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
    "onto": null
   },
@@ -1265,9 +1265,9 @@
    "onto": "2026-11-30"
   },
   "fruitfly-lab-expressions-for-image-prompt": {
-   "pushed_at": "2026-12-19T05:30:48Z",
+   "pushed_at": "2026-12-20T10:01:49Z",
    "langs": {
-    "ko": "2026-12-19"
+    "ko": "2026-12-20"
    },
    "onto": null
   },
@@ -1299,7 +1299,7 @@
    "onto": "2026-12-18"
   },
   "g2b-bid-strategy": {
-   "pushed_at": "2026-12-19T23:24:16Z",
+   "pushed_at": "2026-12-20T23:50:35Z",
    "langs": {
     "ko": "2026-11-19"
    },
@@ -1605,15 +1605,15 @@
    "onto": "2026-11-21"
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-19T11:01:12Z",
+   "pushed_at": "2026-12-20T11:37:31Z",
    "langs": {
-    "ko": "2026-12-18",
-    "en": "2026-12-18",
-    "zh": "2026-12-18",
-    "ja": "2026-12-18",
-    "uz": "2026-12-18",
-    "ru": "2026-12-18",
-    "vi": "2026-12-18"
+    "ko": "2026-12-20",
+    "en": "2026-12-20",
+    "zh": "2026-12-20",
+    "ja": "2026-12-20",
+    "uz": "2026-12-20",
+    "ru": "2026-12-20",
+    "vi": "2026-12-20"
    },
    "onto": "2026-11-30"
   },
@@ -2249,7 +2249,7 @@
    "onto": "2026-12-06"
   },
   "mrobo_legacy_04_startup": {
-   "pushed_at": "2026-12-20T04:56:47Z",
+   "pushed_at": "2026-12-20T05:40:10Z",
    "langs": {
     "ko": "2026-12-20"
    },
@@ -3004,6 +3004,13 @@
     "ko": "2026-12-20"
    },
    "onto": "2026-12-20"
+  },
+  "vasp_aml_risk_lab": {
+   "pushed_at": "2026-12-20T06:44:00Z",
+   "langs": {
+    "ko": "2026-12-20"
+   },
+   "onto": null
   },
   "vector_analysis_lab": {
    "pushed_at": "2026-12-03T16:57:56Z",

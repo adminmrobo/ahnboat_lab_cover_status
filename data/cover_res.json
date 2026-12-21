@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:37 KST",
+ "updated": "2026-12-21 09:33 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,9 +7,9 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 178,
-  "none": 57,
-  "warn": 23,
+  "ok": 179,
+  "none": 56,
+  "warn": 24,
   "low": 13
  },
  "repos": {
@@ -78,7 +78,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T05:45:32Z",
+   "pushed_at": "2026-12-20T05:44:41Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -108,7 +108,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-20T05:05:25Z",
+   "pushed_at": "2026-12-21T00:16:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-20T04:56:50Z",
+   "pushed_at": "2026-12-20T05:14:22Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -158,17 +158,17 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-19T20:30:56Z",
+   "pushed_at": "2026-12-20T20:43:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
   },
   "ahns_rewards_lab": {
-   "src": "name:assets/og/hub_cover.webp",
-   "path": "assets/og/hub_cover.webp",
+   "src": "name:assets/cover/cover_hub.webp",
+   "path": "assets/cover/cover_hub.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T05:00:25Z",
+   "pushed_at": "2026-12-20T05:42:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -378,7 +378,7 @@
    "path": "assets/img/cover/cover_01.webp",
    "w": 1280,
    "h": 720,
-   "pushed_at": "2026-12-18T01:30:55Z",
+   "pushed_at": "2026-12-20T18:32:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1034,11 +1034,11 @@
    "grade": "ok"
   },
   "drawing_lab_prompt_design_00": {
-   "src": "file:docs/ref_table.jpg",
-   "path": "docs/ref_table.jpg",
-   "w": 1760,
-   "h": 936,
-   "pushed_at": "2026-12-19T06:13:36Z",
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T11:11:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1058,7 +1058,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-12-11T05:43:46Z",
+   "pushed_at": "2026-12-20T12:46:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1104,14 +1104,14 @@
    "grade": "ok"
   },
   "first_principles_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-19T20:30:54Z",
+   "src": "name:assets/cover.webp",
+   "path": "assets/cover.webp",
+   "w": 960,
+   "h": 960,
+   "pushed_at": "2026-12-20T06:43:44Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "warn"
   },
   "Fish_Market_Data_Machine_Learning": {
    "src": "redraw:R116:en/index.html#img",
@@ -1158,7 +1158,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-19T05:30:48Z",
+   "pushed_at": "2026-12-20T10:01:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1198,7 +1198,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-19T23:24:16Z",
+   "pushed_at": "2026-12-20T23:50:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1458,7 +1458,7 @@
    "path": "cover_factory.jpg",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-19T11:01:12Z",
+   "pushed_at": "2026-12-20T11:37:31Z",
    "declared": 19,
    "declared_low": 0,
    "grade": "ok"
@@ -2018,7 +2018,7 @@
    "path": "startup2017/assets/img/cover_00.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-20T04:56:47Z",
+   "pushed_at": "2026-12-20T05:40:10Z",
    "declared": 3,
    "declared_low": 0,
    "grade": "ok"
@@ -2642,6 +2642,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
+  },
+  "vasp_aml_risk_lab": {
+   "src": "name:assets/cover.webp",
+   "path": "assets/cover.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-20T06:44:00Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
   },
   "vector_analysis_lab": {
    "src": "og:assets/og/index.webp",

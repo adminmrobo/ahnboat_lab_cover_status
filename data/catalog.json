@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "categories": [
   {
    "name": "머신러닝",
@@ -391,6 +391,19 @@
     "패널 데이터"
    ],
    "image": "thumbs/cats/C05-M2.webp"
+  },
+  {
+   "cat": "경제·수학·최적화",
+   "name": "최적화 모델",
+   "id": "C05-O1",
+   "desc": "미분을 몰라도 MR = MC에서 라그랑지안·해밀토니안, 경사하강까지 최적화 모델을 공장 이야기와 3D 지도로 따라갑니다.",
+   "keywords": [
+    "MR = MC",
+    "라그랑지안",
+    "해밀토니안",
+    "경사하강"
+   ],
+   "image": "thumbs/cats/C05-O1.webp"
   },
   {
    "cat": "경제·수학·최적화",
@@ -901,7 +914,7 @@
    "id": "",
    "desc": "",
    "keywords": [],
-   "image": "thumbs/cats/C04.webp",
+   "image": "thumbs/repos/ontology_second_barin_os.jpg",
    "auto": true
   },
   {
@@ -911,6 +924,15 @@
    "desc": "",
    "keywords": [],
    "image": "thumbs/repos/technomagia_chronicles.jpg",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
+   "name": "공모전 및 대회 수상",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/ahns_rewards_lab.jpg",
    "auto": true
   },
   {
@@ -938,6 +960,15 @@
    "desc": "",
    "keywords": [],
    "image": "thumbs/repos/mrobo_legacy_02_kca.jpg",
+   "auto": true
+  },
+  {
+   "cat": "공공·사회 프로젝트",
+   "name": "정부지원 사업",
+   "id": "",
+   "desc": "",
+   "keywords": [],
+   "image": "thumbs/repos/mrobo_legacy_04_startup.jpg",
    "auto": true
   },
   {
@@ -2686,6 +2717,36 @@
    ]
   },
   {
+   "title": "구조로 이해하는 이미지 생성",
+   "summary": "그림 한 장을 일곱 갈래로 나눠 적고(분석 카드), 그 값으로 프롬프트를 조립해 연구실 식구로 다시 그립니다. 배역과 참고 그림의 역할을 정하고, 결과를 같은 일곱 갈래로 채점합니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_prompt_design_00.jpg"
+  },
+  {
+   "title": "그림 한 장 구조 분해 — 이미지 프롬프트 연습장",
+   "summary": "",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "2관 · AI로 그리는 캐릭터",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-image-prompt",
+   "site_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/cats/C03-M5.webp"
+  },
+  {
    "title": "4만 3천 편 중 만점 3편 · 연구실 모의 심사회 (ICLR 2027)",
    "summary": "ICLR 2027에서 심사위원 전원이 만점을 줬다고 알려진 논문 세 편(Context Language Models, Zero-Shot Control, Latent Taxonomies)을 연구실 식구들이 장난감 실험으로 다시 심사하는 비전공자용 해설.",
    "cat": "LLM·추론 엔지니어링",
@@ -3022,6 +3083,21 @@
    "thumb": "thumbs/repos/Recursive-Self-Improvement.jpg"
   },
   {
+   "title": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+   "summary": "AI 에이전트 학습 자료 130쪽을 3D 지식 그래프 한 장에 올린 공개 저장소 Second Brain OS를 뜯어본다. 점 11종·선 8종·초점 보기·문서에서 지도 자동 생성, 그리고 ahnboat 온톨로지에 주는 이점.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "추론 및 문제해결",
+   "sub": "온톨로지 활용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
+   "site_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/ontology_second_barin_os.jpg"
+  },
+  {
    "title": "제1원리 사고로 문제 풀기 — 애니메이션 모음",
    "summary": "",
    "cat": "LLM·추론 엔지니어링",
@@ -3034,7 +3110,7 @@
    "langs": [
     "ko"
    ],
-   "thumb": "thumbs/cats/C04.webp"
+   "thumb": "thumbs/repos/first_principles_lab.jpg"
   },
   {
    "title": "목차 · 인퍼런스 스터디 북",
@@ -3584,6 +3660,21 @@
    "article": "경제·사회 논문"
   },
   {
+   "title": "일할 사람이 줄어든다",
+   "summary": "사람이 줄 때 기계와 AI로 얼마나 메울 수 있을까. 생산함수라는 도구 하나로 고령화·AI·이민의 노동수요 효과를 처음부터 따져 봅니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "경제 연구",
+   "sub": "경제·사회",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
+   "site_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/aging_ai_labor_research.jpg"
+  },
+  {
    "title": "페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도",
    "summary": "가상 나라의 뉴스를 읽던 인턴 시아·모아와 조수 하루의 만화 대화로 시작해, 박사·초파리 연구원·주판봇·X1~X3가 차례로 해설하는 연구실 해설. 솔로우 모형, 기술 흡수 속도, 정책 시차(틈 = 사회 변화 속도 ÷ 정책 속도), 해밀토니안으로 기술·사회·정책 세 속도의 차이를 계산하고, 3D 속도 공간에서 가상의 세 나라 가람·나래·다솜의 30년을 비교합니다.",
    "cat": "경제·수학·최적화",
@@ -4054,6 +4145,81 @@
    "thumb": "thumbs/repos/creature_math_04_virus.jpg"
   },
   {
+   "title": "반딧불이 수학 연구실 · creature_math_05_firefly",
+   "summary": "숫자와 한글 자모로 만든 반딧불이 — 위상, 빛 곡선, 결합, 오일러 방법, 질서 지표, 쿠라모토 문턱, 지수 감쇠를 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
+   "site_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/creature_math_05_firefly.jpg"
+  },
+  {
+   "title": "개미 수학 연구실 · creature_math_06_ant",
+   "summary": "숫자와 한글 자모로 만든 개미 무리 — 무작위 걷기, 페로몬 증발, 확률 선택, 되먹임, 최단 경로에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
+   "site_url": "https://adminmrobo.github.io/creature_math_06_ant/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/creature_math_06_ant.jpg"
+  },
+  {
+   "title": "찌르레기 수학 연구실 · creature_math_07_starling",
+   "summary": "숫자와 한글 자모로 만든 찌르레기 떼 — 이웃 찾기, 떨어지기·맞추기·모이기, 질서 지표, 일곱 이웃에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
+   "site_url": "https://adminmrobo.github.io/creature_math_07_starling/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/creature_math_07_starling.jpg"
+  },
+  {
+   "title": "뱀 수학 연구실 · creature_math_08_snake",
+   "summary": "숫자와 한글 자모로 만든 뱀 — S자로 흔들기, 마찰로 나아가기, 곡률로 방향 틀기에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
+   "site_url": "https://adminmrobo.github.io/creature_math_08_snake/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/creature_math_08_snake.jpg"
+  },
+  {
+   "title": "문어 수학 연구실 · creature_math_09_octopus",
+   "summary": "숫자와 한글 자모로 만든 문어 — 팔 휘기, 뻗기, 여덟 팔의 분산 제어에 들어 있는 수학을 직접 바꿔 보며 확인하는 연구실 콘텐츠",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 응용",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
+   "site_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/creature_math_09_octopus.jpg"
+  },
+  {
    "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
    "summary": "중학생도 따라오는 위상수학 15장 + 실전 연습장. 박사 선생님과 두 조교, 수강생 6명이 함께하는 연구실 해설 시리즈.",
    "cat": "경제·수학·최적화",
@@ -4346,6 +4512,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/stokes_theorem_lab.jpg"
+  },
+  {
+   "title": "오일러–라그랑주 방정식",
+   "summary": "",
+   "cat": "경제·수학·최적화",
+   "mid": "최적화 모델",
+   "sub": "라그랑지안·해밀토니안",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/variational-ai",
+   "site_url": "https://adminmrobo.github.io/variational-ai/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/cats/C05-O1.webp"
   },
   {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
@@ -5847,6 +6028,21 @@
    "lecture": "Y"
   },
   {
+   "title": "수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다",
+   "summary": "해커톤·공모전·경진대회에서 상을 받은 (주)M-Robo의 작품을 박사·조수 하루·초파리 연구원·주판봇과 움직이는 실험으로 다시 풀어 본 해설 모음. 2016 경기도 빅데이터부터 2023 AI허브 안심존 우수상까지.",
+   "cat": "공공·사회 프로젝트",
+   "mid": "공모전 및 대회 수상",
+   "sub": "기획 및 개발",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/ahns_rewards_lab.jpg"
+  },
+  {
    "title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
    "summary": "AI 활용 제조현장 AX 실무 전문강사 양성과정(온라인)을 처음 접하는 분을 위한 해설 연구실. 35챕터 지도, 3D 공장 캠퍼스, 챕터별 실험·퀴즈·팀 대항전, 실전 연습장.",
    "cat": "공공·사회 프로젝트",
@@ -6026,6 +6222,21 @@
    "link": "제 10-2486672 호",
    "langs": [],
    "thumb": ""
+  },
+  {
+   "title": "M-Robo 레거시 04 · 2017 창업선도대학",
+   "summary": "",
+   "cat": "공공·사회 프로젝트",
+   "mid": "정부지원 사업",
+   "sub": "창업지원 과제",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_04_startup",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/mrobo_legacy_04_startup.jpg"
   },
   {
    "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
