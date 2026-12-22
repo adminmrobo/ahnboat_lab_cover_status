@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 01:33 KST",
+ "updated": "2026-12-22 10:10 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -121,7 +121,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-21T00:39:26Z",
+   "pushed_at": "2026-12-21T16:39:47Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -141,7 +141,7 @@
    "onto": null
   },
   "ahnboat_translations": {
-   "pushed_at": "2026-12-20T20:43:48Z",
+   "pushed_at": "2026-12-21T23:48:59Z",
    "langs": {},
    "onto": null
   },
@@ -597,65 +597,65 @@
    "onto": "2026-11-29"
   },
   "creature_math_01_jellyfish": {
-   "pushed_at": "2026-12-20T04:37:40Z",
+   "pushed_at": "2026-12-21T17:59:20Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_02_slime": {
-   "pushed_at": "2026-12-20T02:54:20Z",
+   "pushed_at": "2026-12-21T17:59:22Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-19"
   },
   "creature_math_03_amoeba": {
-   "pushed_at": "2026-12-20T02:54:21Z",
+   "pushed_at": "2026-12-21T17:59:24Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_04_virus": {
-   "pushed_at": "2026-12-19T22:31:23Z",
+   "pushed_at": "2026-12-21T17:59:26Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-19"
   },
   "creature_math_05_firefly": {
-   "pushed_at": "2026-12-20T03:15:52Z",
+   "pushed_at": "2026-12-21T17:59:28Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_06_ant": {
-   "pushed_at": "2026-12-20T03:16:00Z",
+   "pushed_at": "2026-12-21T17:59:30Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_07_starling": {
-   "pushed_at": "2026-12-20T03:16:16Z",
+   "pushed_at": "2026-12-21T17:59:33Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_08_snake": {
-   "pushed_at": "2026-12-20T03:15:27Z",
+   "pushed_at": "2026-12-21T17:59:35Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
   "creature_math_09_octopus": {
-   "pushed_at": "2026-12-20T03:16:33Z",
+   "pushed_at": "2026-12-21T17:59:37Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-20"
   },
@@ -807,6 +807,13 @@
     "vi": "2026-12-04"
    },
    "onto": "2026-11-29"
+  },
+  "deep_learning_100min_lab": {
+   "pushed_at": "2026-12-21T19:07:52Z",
+   "langs": {
+    "ko": "2026-12-22"
+   },
+   "onto": "2026-12-22"
   },
   "deep_learning_class_lab": {
    "pushed_at": "2026-12-19T06:16:48Z",
@@ -1278,6 +1285,13 @@
    },
    "onto": null
   },
+  "fruitfly-lab-gpt-image-gallery": {
+   "pushed_at": "2026-12-22T00:30:03Z",
+   "langs": {
+    "ko": "2026-12-22"
+   },
+   "onto": null
+  },
   "fruitfly-lab-pose-female-member": {
    "pushed_at": "2026-12-17T16:01:43Z",
    "langs": {
@@ -1376,9 +1390,9 @@
    "onto": "2026-11-24"
   },
   "gradient_descent_zero_lab": {
-   "pushed_at": "2026-12-18T09:22:51Z",
+   "pushed_at": "2026-12-21T19:11:51Z",
    "langs": {
-    "ko": "2026-12-18"
+    "ko": "2026-12-22"
    },
    "onto": "2026-12-18"
   },
@@ -1605,7 +1619,7 @@
    "onto": "2026-11-21"
   },
   "inference_engineering_study": {
-   "pushed_at": "2026-12-20T11:37:31Z",
+   "pushed_at": "2026-12-21T23:48:54Z",
    "langs": {
     "ko": "2026-12-20",
     "en": "2026-12-20",
@@ -1813,6 +1827,13 @@
    "pushed_at": "2023-07-28T07:40:49Z",
    "langs": {},
    "onto": null
+  },
+  "kmeans_clustering_lab": {
+   "pushed_at": "2026-12-21T17:09:36Z",
+   "langs": {
+    "ko": "2026-12-22"
+   },
+   "onto": "2026-12-22"
   },
   "knn_svc_svm_lab": {
    "pushed_at": "2026-12-10T17:36:57Z",
@@ -2763,6 +2784,11 @@
    },
    "onto": "2026-11-29"
   },
+  "semi_supervised_fish_lab": {
+   "pushed_at": "2026-12-21T18:35:15Z",
+   "langs": {},
+   "onto": null
+  },
   "smart_factory_world": {
    "pushed_at": "2026-12-10T17:38:30Z",
    "langs": {
@@ -3006,9 +3032,9 @@
    "onto": "2026-12-20"
   },
   "vasp_aml_risk_lab": {
-   "pushed_at": "2026-12-20T06:44:00Z",
+   "pushed_at": "2026-12-21T23:48:56Z",
    "langs": {
-    "ko": "2026-12-20"
+    "ko": "2026-12-22"
    },
    "onto": null
   },

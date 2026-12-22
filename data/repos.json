@@ -2842,7 +2842,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-21T00:39:26Z",
+  "pushed_at": "2026-12-21T16:39:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3129,7 +3129,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T20:43:48Z",
+  "pushed_at": "2026-12-21T23:48:59Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3312,7 +3312,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 632637165
+  "size_bytes": 632675761
  },
  {
   "repo": "ahns_rewards_lab",
@@ -14219,7 +14219,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
   "pages_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T04:37:40Z",
+  "pushed_at": "2026-12-21T17:59:20Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14309,7 +14309,7 @@
    "pages_checked": 22
   },
   "has_pages": true,
-  "size_bytes": 43462408
+  "size_bytes": 43516504
  },
  {
   "repo": "creature_math_02_slime",
@@ -14318,7 +14318,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
   "pages_url": "https://adminmrobo.github.io/creature_math_02_slime/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T02:54:20Z",
+  "pushed_at": "2026-12-21T17:59:22Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14407,7 +14407,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 17492780
+  "size_bytes": 17556101
  },
  {
   "repo": "creature_math_03_amoeba",
@@ -14416,7 +14416,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_03_amoeba",
   "pages_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T02:54:21Z",
+  "pushed_at": "2026-12-21T17:59:24Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14505,7 +14505,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 42527743
+  "size_bytes": 42596901
  },
  {
   "repo": "creature_math_04_virus",
@@ -14514,7 +14514,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_04_virus",
   "pages_url": "https://adminmrobo.github.io/creature_math_04_virus/",
   "default_branch": "main",
-  "pushed_at": "2026-12-19T22:31:23Z",
+  "pushed_at": "2026-12-21T17:59:26Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14603,7 +14603,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 50217851
+  "size_bytes": 50301329
  },
  {
   "repo": "creature_math_05_firefly",
@@ -14612,7 +14612,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
   "pages_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:15:52Z",
+  "pushed_at": "2026-12-21T17:59:28Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14701,7 +14701,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 15728920
+  "size_bytes": 15800868
  },
  {
   "repo": "creature_math_06_ant",
@@ -14710,7 +14710,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
   "pages_url": "https://adminmrobo.github.io/creature_math_06_ant/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:16:00Z",
+  "pushed_at": "2026-12-21T17:59:30Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14799,7 +14799,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 32304646
+  "size_bytes": 32374540
  },
  {
   "repo": "creature_math_07_starling",
@@ -14808,7 +14808,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
   "pages_url": "https://adminmrobo.github.io/creature_math_07_starling/",
   "default_branch": "claude/project-thread-fxpc7w",
-  "pushed_at": "2026-12-20T03:16:16Z",
+  "pushed_at": "2026-12-21T17:59:33Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14897,7 +14897,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 18386543
+  "size_bytes": 18454200
  },
  {
   "repo": "creature_math_08_snake",
@@ -14906,7 +14906,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
   "pages_url": "https://adminmrobo.github.io/creature_math_08_snake/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:15:27Z",
+  "pushed_at": "2026-12-21T17:59:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14995,7 +14995,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 12191797
+  "size_bytes": 12273917
  },
  {
   "repo": "creature_math_09_octopus",
@@ -15004,7 +15004,7 @@
   "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
   "pages_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T03:16:33Z",
+  "pushed_at": "2026-12-21T17:59:37Z",
   "has_manifest": false,
   "covers": [
    {
@@ -15093,7 +15093,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 15706440
+  "size_bytes": 15789060
  },
  {
   "repo": "curved_space_lab",
@@ -19344,6 +19344,111 @@
   },
   "has_pages": true,
   "size_bytes": 30657390
+ },
+ {
+  "repo": "deep_learning_100min_lab",
+  "series_ko": "도해로 보는 딥러닝 100분",
+  "title_ko": "도해로 보는 딥러닝 100분",
+  "repo_url": "https://github.com/adminmrobo/deep_learning_100min_lab",
+  "pages_url": "https://adminmrobo.github.io/deep_learning_100min_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-21T19:07:52Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/hero/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/deep_learning_100min_lab.jpg",
+  "site_desc": "딥러닝을 처음 접하는 분을 위한 연구실 해설. 손으로 따라 하는 작은 숫자 예제와 움직이는 도해로, 신경망이 배우는 원리부터 트랜스포머·확산 모델까지 100분에 정리합니다. 1부 학습 원리, 2부 이미지 모델, 3부 순서 데이터, 4부 생성 모델, 마무리 쪽지시험.",
+  "status": "ok",
+  "checked_at": "2026-12-22",
+  "site_title": "도해로 보는 딥러닝 100분",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 1,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [
+    "https://adminmrobo.github.io/deep_learning_100min_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/deep_learning_100min_lab/index.html#export"
+   ],
+   "files": [
+    {
+     "path": "kg/kg.json",
+     "url": "https://github.com/adminmrobo/deep_learning_100min_lab/blob/main/kg/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/deep_learning_100min_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 1,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 844187
  },
  {
   "repo": "deep_learning_class_lab",
@@ -25439,7 +25544,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 49784413
+  "size_bytes": 49783077
  },
  {
   "repo": "economics_lab",
@@ -28003,6 +28108,73 @@
   "size_bytes": 153995719
  },
  {
+  "repo": "fruitfly-lab-gpt-image-gallery",
+  "series_ko": "초파리 연구실 GPT 이미지 갤러리",
+  "title_ko": "초파리 연구실 GPT 이미지 갤러리",
+  "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
+  "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-22T00:30:03Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/fruitfly-lab-gpt-image-gallery.jpg",
+  "site_desc": "GPT로 만든 화풍 이미지와 완성본 372장을 화풍 묶음별로 보여 줍니다.",
+  "status": "unknown",
+  "checked_at": "2026-12-22",
+  "site_title": "초파리 연구실 GPT 이미지 갤러리",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": true,
+  "size_bytes": 58660003
+ },
+ {
   "repo": "fruitfly-lab-pose-female-member",
   "series_ko": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
   "title_ko": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
@@ -29848,7 +30020,7 @@
   "repo_url": "https://github.com/adminmrobo/gradient_descent_zero_lab",
   "pages_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T09:22:51Z",
+  "pushed_at": "2026-12-21T19:11:51Z",
   "has_manifest": false,
   "covers": [
    {
@@ -29872,8 +30044,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 2,
-   "pages_total": 28,
-   "pages_checked": 28,
+   "pages_total": 30,
+   "pages_checked": 30,
    "kg_links": [
     "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#kg",
     "https://adminmrobo.github.io/gradient_descent_zero_lab/textbook.html#kg"
@@ -29908,7 +30080,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 28
+    "ko": 30
    },
    "partial": [],
    "complete": true,
@@ -29927,7 +30099,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 28
+    "ko": 30
    }
   },
   "skills": {
@@ -29938,7 +30110,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "ai-lab-retrofit",
@@ -29952,10 +30124,10 @@
    "explicit": true,
    "retrofit": 2,
    "px_fix": 0,
-   "pages_checked": 28
+   "pages_checked": 30
   },
   "has_pages": true,
-  "size_bytes": 5700515
+  "size_bytes": 5743014
  },
  {
   "repo": "graph_theory_lab",
@@ -33769,7 +33941,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T11:37:31Z",
+  "pushed_at": "2026-12-21T23:48:54Z",
   "has_manifest": true,
   "covers": [
    {
@@ -34379,18 +34551,18 @@
      "versions": [
       "1"
      ],
-     "pages": 28
+     "pages": 29
     }
    ],
    "main": "ai-lab-explainer 1.14",
    "estimate": "",
    "explicit": true,
    "retrofit": 1,
-   "px_fix": 28,
+   "px_fix": 29,
    "pages_checked": 30
   },
   "has_pages": true,
-  "size_bytes": 134395190
+  "size_bytes": 134396297
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -37154,6 +37326,124 @@
    "pages_checked": 0
   },
   "has_pages": false
+ },
+ {
+  "repo": "kmeans_clustering_lab",
+  "series_ko": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
+  "title_ko": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
+  "repo_url": "https://github.com/adminmrobo/kmeans_clustering_lab",
+  "pages_url": "https://adminmrobo.github.io/kmeans_clustering_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-21T17:09:36Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/og_01.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_02.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_index.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_practice.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/kmeans_clustering_lab.jpg",
+  "site_desc": "K-평균 군집의 원리(1부), K 고르기와 결과 판정(2부), 실전 연습장까지. 물고기 158마리 데이터로 주판봇 USER팀과 초파리와 features팀이 겨루고 박사가 판정하는, 직접 돌려 보며 배우는 비전공자용 K-평균 해설 시리즈.",
+  "status": "ok",
+  "checked_at": "2026-12-22",
+  "site_title": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 2,
+   "pages_total": 4,
+   "pages_checked": 4,
+   "kg_links": [
+    "https://adminmrobo.github.io/kmeans_clustering_lab/01_kmeans.html#kg",
+    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/kmeans_clustering_lab/01_kmeans.html#export",
+    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#export"
+   ],
+   "files": [
+    {
+     "path": "_build/kg/01_kmeans/kg.json",
+     "url": "https://github.com/adminmrobo/kmeans_clustering_lab/blob/main/_build/kg/01_kmeans/kg.json"
+    },
+    {
+     "path": "_build/kg/02_choose_k/kg.json",
+     "url": "https://github.com/adminmrobo/kmeans_clustering_lab/blob/main/_build/kg/02_choose_k/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 4
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/kmeans_clustering_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 4
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 4
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 2
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 2,
+   "px_fix": 0,
+   "pages_checked": 4
+  },
+  "has_pages": false,
+  "size_bytes": 1765625
  },
  {
   "repo": "knn_svc_svm_lab",
@@ -56929,6 +57219,60 @@
   "size_bytes": 67734015
  },
  {
+  "repo": "semi_supervised_fish_lab",
+  "series_ko": "semi_supervised_fish_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/semi_supervised_fish_lab",
+  "pages_url": "https://adminmrobo.github.io/semi_supervised_fish_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-21T18:35:15Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-22",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
+ },
+ {
   "repo": "smart_factory_world",
   "series_ko": "스마트 팩토리 World",
   "title_ko": "스마트 팩토리 World",
@@ -64694,7 +65038,7 @@
   "repo_url": "https://github.com/adminmrobo/vasp_aml_risk_lab",
   "pages_url": "https://adminmrobo.github.io/vasp_aml_risk_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-20T06:44:00Z",
+  "pushed_at": "2026-12-21T23:48:56Z",
   "has_manifest": false,
   "covers": [
    {
@@ -64754,16 +65098,25 @@
    }
   },
   "skills": {
-   "items": [],
+   "items": [
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 0,
+   "px_fix": 1,
    "pages_checked": 1
   },
   "has_pages": false,
-  "size_bytes": 5239668
+  "size_bytes": 5240775
  },
  {
   "repo": "vector_analysis_lab",

@@ -55,7 +55,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-21T00:39:26Z",
+  "pushed_at": "2026-12-21T16:39:47Z",
   "made": "2026-12-22"
  },
  "ahnboat_server_room_guards": {
@@ -64,7 +64,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-20T20:43:48Z"
+  "pushed_at": "2026-12-21T23:48:59Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -252,48 +252,48 @@
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
-  "pushed_at": "2026-12-20T04:37:40Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:20Z",
+  "made": "2026-12-22"
  },
  "creature_math_02_slime": {
   "src": "name:img/cover_slime.webp",
-  "pushed_at": "2026-12-20T02:54:20Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:22Z",
+  "made": "2026-12-22"
  },
  "creature_math_03_amoeba": {
   "src": "name:img/cover_amoeba.webp",
-  "pushed_at": "2026-12-20T02:54:21Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:24Z",
+  "made": "2026-12-22"
  },
  "creature_math_04_virus": {
   "src": "name:img/cover_virus.webp",
-  "pushed_at": "2026-12-19T22:31:23Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:26Z",
+  "made": "2026-12-22"
  },
  "creature_math_05_firefly": {
   "src": "name:img/cover_firefly.webp",
-  "pushed_at": "2026-12-20T03:15:52Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:28Z",
+  "made": "2026-12-22"
  },
  "creature_math_06_ant": {
   "src": "name:img/cover_ant.webp",
-  "pushed_at": "2026-12-20T03:16:00Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:30Z",
+  "made": "2026-12-22"
  },
  "creature_math_07_starling": {
   "src": "name:img/cover_starling.webp",
-  "pushed_at": "2026-12-20T03:16:16Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:33Z",
+  "made": "2026-12-22"
  },
  "creature_math_08_snake": {
   "src": "name:img/cover_snake.webp",
-  "pushed_at": "2026-12-20T03:15:27Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:35Z",
+  "made": "2026-12-22"
  },
  "creature_math_09_octopus": {
   "src": "name:img/cover_octopus.webp",
-  "pushed_at": "2026-12-20T03:16:33Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-21T17:59:37Z",
+  "made": "2026-12-22"
  },
  "curved_space_lab": {
   "src": "name:img/cover_01.webp",
@@ -357,6 +357,11 @@
   "src": "redraw:R022:en/index.html#hero-img",
   "pushed_at": "2026-12-10T17:36:27Z",
   "made": "2026-12-11"
+ },
+ "deep_learning_100min_lab": {
+  "src": "og:assets/hero/og.jpg",
+  "pushed_at": "2026-12-21T19:07:52Z",
+  "made": "2026-12-22"
  },
  "deep_learning_class_lab": {
   "src": "name:assets/img/cover.webp",
@@ -555,6 +560,11 @@
   "pushed_at": "2026-12-18T09:43:33Z",
   "made": "2026-12-18"
  },
+ "fruitfly-lab-gpt-image-gallery": {
+  "src": "file:img/full/src_543_haru.webp",
+  "pushed_at": "2026-12-22T00:30:03Z",
+  "made": "2026-12-22"
+ },
  "fruitfly-lab-pose-female-member": {
   "src": null,
   "pushed_at": "2026-12-17T16:01:43Z"
@@ -599,8 +609,8 @@
  },
  "gradient_descent_zero_lab": {
   "src": "og:images/og.jpg",
-  "pushed_at": "2026-12-18T09:22:51Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-21T19:11:51Z",
+  "made": "2026-12-22"
  },
  "graph_theory_lab": {
   "src": "og:img/og/og_index.webp",
@@ -691,8 +701,8 @@
  },
  "inference_engineering_study": {
   "src": "manifest:cover_factory.jpg",
-  "pushed_at": "2026-12-20T11:37:31Z",
-  "made": "2026-12-21"
+  "pushed_at": "2026-12-21T23:48:54Z",
+  "made": "2026-12-22"
  },
  "inference_engineering_study_week_01_article_01": {
   "src": "redraw:R037:images/sc_lb_hero.png",
@@ -774,6 +784,11 @@
  "kma_2023_01": {
   "src": null,
   "pushed_at": "2023-07-28T07:40:49Z"
+ },
+ "kmeans_clustering_lab": {
+  "src": "name:assets/img/og_01.jpg",
+  "pushed_at": "2026-12-21T17:09:36Z",
+  "made": "2026-12-22"
  },
  "knn_svc_svm_lab": {
   "src": "name:assets/img/cover_index.png",
@@ -1156,6 +1171,10 @@
   "pushed_at": "2026-11-29T08:15:18Z",
   "made": "2026-11-29"
  },
+ "semi_supervised_fish_lab": {
+  "src": null,
+  "pushed_at": "2026-12-21T18:35:15Z"
+ },
  "smart_factory_world": {
   "src": "manifest:cement/img/cement_cover.webp",
   "pushed_at": "2026-12-10T17:38:30Z",
@@ -1260,8 +1279,8 @@
  },
  "vasp_aml_risk_lab": {
   "src": "name:assets/cover.webp",
-  "pushed_at": "2026-12-20T06:44:00Z",
-  "made": "2026-12-21"
+  "pushed_at": "2026-12-21T23:48:56Z",
+  "made": "2026-12-22"
  },
  "vector_analysis_lab": {
   "src": "og:assets/og/index.webp",
