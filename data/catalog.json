@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "categories": [
   {
    "name": "머신러닝",
@@ -4526,7 +4526,7 @@
    "langs": [
     "ko"
    ],
-   "thumb": "thumbs/cats/C05-O1.webp"
+   "thumb": "thumbs/repos/variational-ai.jpg"
   },
   {
    "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",

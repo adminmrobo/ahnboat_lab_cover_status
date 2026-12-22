@@ -9,6 +9,38 @@
  "log": [
   {
    "date": "2026-12-22",
+   "repo": "variational-ai",
+   "kind": "update",
+   "title": "오일러–라그랑주 방정식",
+   "link": "https://adminmrobo.github.io/variational-ai/",
+   "size": 1422800
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "sphere_tag_lab",
+   "kind": "update",
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "link": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "size": 394524
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 168006
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "covariant_chase_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "size": 130049
+  },
+  {
+   "date": "2026-12-22",
    "repo": "creature_math_04_virus",
    "kind": "update",
    "title": "바이러스 수학 연구실 · creature_math_04_virus",
@@ -81,11 +113,27 @@
   },
   {
    "date": "2026-12-22",
+   "repo": "aging_ai_labor_research",
+   "kind": "update",
+   "title": "일할 사람이 줄어든다",
+   "link": "https://adminmrobo.github.io/aging_ai_labor_research/",
+   "size": 46709
+  },
+  {
+   "date": "2026-12-22",
    "repo": "gradient_descent_zero_lab",
    "kind": "update",
    "title": "제로부터 시작하는 경사하강법",
    "link": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
    "size": 42499
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 5061
   },
   {
    "date": "2026-12-22",
@@ -6930,23 +6978,23 @@
    "size": 7092400
   },
   "aging_ai_labor_research": {
-   "pushed_at": "2026-12-20T04:27:44Z",
-   "size": 5252013
+   "pushed_at": "2026-12-22T01:04:38Z",
+   "size": 5298722
   },
   "ahn_boat_lab_town": {
    "pushed_at": "2026-12-10T17:39:25Z",
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-21T05:45:17Z",
-   "size": 30164283
+   "pushed_at": "2026-12-22T05:46:02Z",
+   "size": 30169344
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-21T13:41:14Z",
-   "size": 13032616
+   "pushed_at": "2026-12-22T10:08:14Z",
+   "size": 13200622
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-21T16:39:47Z",
+   "pushed_at": "2026-12-22T01:13:16Z",
    "size": 54850755
   },
   "ahnboat_server_room_guards": {
@@ -7062,8 +7110,8 @@
    "size": 48711381
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-12-19T01:14:45Z",
-   "size": 18934885
+   "pushed_at": "2026-12-22T08:03:15Z",
+   "size": 19064934
   },
   "creature_math_01_jellyfish": {
    "pushed_at": "2026-12-21T17:59:20Z",
@@ -7630,8 +7678,8 @@
    "size": 22815204
   },
   "sphere_tag_lab": {
-   "pushed_at": "2026-12-05T20:41:50Z",
-   "size": 10966129
+   "pushed_at": "2026-12-22T03:11:54Z",
+   "size": 11360653
   },
   "statistics_note": {
    "pushed_at": "2026-12-18T01:27:35Z",
@@ -7678,8 +7726,8 @@
    "size": 13195262
   },
   "variational-ai": {
-   "pushed_at": "2026-12-20T03:59:49Z",
-   "size": 350315
+   "pushed_at": "2026-12-22T02:57:16Z",
+   "size": 1773115
   },
   "vector_analysis_lab": {
    "pushed_at": "2026-12-03T16:57:56Z",

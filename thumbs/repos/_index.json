@@ -20,8 +20,8 @@
  },
  "aging_ai_labor_research": {
   "src": "og:images/og.jpg",
-  "pushed_at": "2026-12-20T04:27:44Z",
-  "made": "2026-12-20"
+  "pushed_at": "2026-12-22T01:04:38Z",
+  "made": "2026-12-23"
  },
  "ahn_boat_lab_town": {
   "src": "redraw:R019:assets/cut1_panic.webp",
@@ -30,8 +30,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-21T05:45:17Z",
-  "made": "2026-12-22"
+  "pushed_at": "2026-12-22T05:46:02Z",
+  "made": "2026-12-23"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -43,7 +43,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-21T13:41:14Z"
+  "pushed_at": "2026-12-22T10:08:14Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -55,8 +55,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-21T16:39:47Z",
-  "made": "2026-12-22"
+  "pushed_at": "2026-12-22T01:13:16Z",
+  "made": "2026-12-23"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -121,8 +121,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-18T01:30:34Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-22T03:21:20Z",
+  "made": "2026-12-23"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -247,8 +247,8 @@
  },
  "covariant_chase_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-19T01:14:45Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-22T08:03:15Z",
+  "made": "2026-12-23"
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
@@ -504,8 +504,8 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-20T12:46:12Z",
-  "made": "2026-12-21"
+  "pushed_at": "2026-12-22T00:52:14Z",
+  "made": "2026-12-23"
  },
  "economics_lab": {
   "src": null,
@@ -562,8 +562,8 @@
  },
  "fruitfly-lab-gpt-image-gallery": {
   "src": "file:img/full/src_543_haru.webp",
-  "pushed_at": "2026-12-22T00:30:03Z",
-  "made": "2026-12-22"
+  "pushed_at": "2026-12-22T03:24:20Z",
+  "made": "2026-12-23"
  },
  "fruitfly-lab-pose-female-member": {
   "src": null,
@@ -576,7 +576,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-20T23:50:35Z"
+  "pushed_at": "2026-12-22T02:28:58Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -1187,8 +1187,8 @@
  },
  "sphere_tag_lab": {
   "src": "name:img/cover_01.webp",
-  "pushed_at": "2026-12-05T20:41:50Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-22T03:11:54Z",
+  "made": "2026-12-23"
  },
  "statistics_note": {
   "src": "name:assets/cover_series.webp",
@@ -1274,8 +1274,9 @@
   "pushed_at": "2026-12-10T17:38:37Z"
  },
  "variational-ai": {
-  "src": null,
-  "pushed_at": "2026-12-20T03:59:49Z"
+  "src": "name:euler-lagrange/img/cover_el.webp",
+  "pushed_at": "2026-12-22T02:57:16Z",
+  "made": "2026-12-23"
  },
  "vasp_aml_risk_lab": {
   "src": "name:assets/cover.webp",
