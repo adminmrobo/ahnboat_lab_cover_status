@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 00:11 KST",
+ "updated": "2026-12-23 08:37 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 183,
+  "ok": 186,
   "none": 56,
   "warn": 24,
-  "low": 13
+  "low": 14
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -138,7 +138,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-22T01:13:16Z",
+   "pushed_at": "2026-12-22T15:21:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -158,7 +158,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-21T23:48:59Z",
+   "pushed_at": "2026-12-22T22:26:23Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -413,6 +413,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "basic_statistics_lab": {
+   "src": "manifest:assets/img/cover_index.webp",
+   "path": "assets/img/cover_index.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-22T23:20:01Z",
+   "declared": 11,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "bayesian-statistics-for-data-scientists": {
    "src": "name:assets/og/cover_00.jpg",
    "path": "assets/og/cover_00.jpg",
@@ -548,7 +558,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-22T08:03:15Z",
+   "pushed_at": "2026-12-22T16:38:00Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -1009,6 +1019,16 @@
    "w": 1600,
    "h": 900,
    "pushed_at": "2026-12-18T01:49:10Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "drawing_lab_18": {
+   "src": "name:assets/img/cover_01.webp",
+   "path": "assets/img/cover_01.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-22T23:09:04Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1658,7 +1678,7 @@
    "path": "assets/img/og_01.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-21T17:09:36Z",
+   "pushed_at": "2026-12-22T22:26:20Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1812,6 +1832,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
+  },
+  "machine_learning_class_lab": {
+   "src": "file:image_jobs/harubot3_site.png",
+   "path": "image_jobs/harubot3_site.png",
+   "w": 918,
+   "h": 478,
+   "pushed_at": "2026-12-22T23:09:30Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "low"
   },
   "machine_learning_in_3d": {
    "src": null,
@@ -2263,6 +2293,16 @@
    "declared_low": 0,
    "grade": "none"
   },
+  "ontology_review": {
+   "src": "name:assets/img/cover_index.webp",
+   "path": "assets/img/cover_index.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-22T23:09:42Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "ontology_second_barin_os": {
    "src": "name:assets/img/cover_index.webp",
    "path": "assets/img/cover_index.webp",
@@ -2458,7 +2498,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-21T18:35:15Z",
+   "pushed_at": "2026-12-22T21:58:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"

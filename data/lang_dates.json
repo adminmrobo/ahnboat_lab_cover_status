@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 00:11 KST",
+ "updated": "2026-12-23 08:37 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -121,7 +121,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-22T01:13:16Z",
+   "pushed_at": "2026-12-22T15:21:14Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -141,7 +141,7 @@
    "onto": null
   },
   "ahnboat_translations": {
-   "pushed_at": "2026-12-21T23:48:59Z",
+   "pushed_at": "2026-12-22T22:26:23Z",
    "langs": {},
    "onto": null
   },
@@ -422,6 +422,13 @@
    },
    "onto": "2026-11-29"
   },
+  "basic_statistics_lab": {
+   "pushed_at": "2026-12-22T23:20:01Z",
+   "langs": {
+    "ko": "2026-12-23"
+   },
+   "onto": "2026-12-23"
+  },
   "bayesian-statistics-for-data-scientists": {
    "pushed_at": "2026-12-10T17:35:43Z",
    "langs": {
@@ -584,7 +591,7 @@
    "onto": "2026-11-29"
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-12-22T08:03:15Z",
+   "pushed_at": "2026-12-22T16:38:00Z",
    "langs": {
     "ko": "2026-12-19",
     "en": "2026-12-19",
@@ -1107,6 +1114,13 @@
     "vi": "2026-12-18"
    },
    "onto": "2026-12-18"
+  },
+  "drawing_lab_18": {
+   "pushed_at": "2026-12-22T23:09:04Z",
+   "langs": {
+    "ko": "2026-12-23"
+   },
+   "onto": "2026-12-23"
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-10T17:40:09Z",
@@ -1829,11 +1843,11 @@
    "onto": null
   },
   "kmeans_clustering_lab": {
-   "pushed_at": "2026-12-21T17:09:36Z",
+   "pushed_at": "2026-12-22T22:26:20Z",
    "langs": {
-    "ko": "2026-12-22"
+    "ko": "2026-12-23"
    },
-   "onto": "2026-12-22"
+   "onto": "2026-12-23"
   },
   "knn_svc_svm_lab": {
    "pushed_at": "2026-12-10T17:36:57Z",
@@ -2013,6 +2027,13 @@
     "vi": "2026-11-30"
    },
    "onto": "2026-11-29"
+  },
+  "machine_learning_class_lab": {
+   "pushed_at": "2026-12-22T23:09:30Z",
+   "langs": {
+    "ko": "2026-12-23"
+   },
+   "onto": null
   },
   "machine_learning_in_3d": {
    "pushed_at": "2026-12-10T17:37:26Z",
@@ -2543,6 +2564,13 @@
    },
    "onto": "2026-11-19"
   },
+  "ontology_review": {
+   "pushed_at": "2026-12-22T23:09:42Z",
+   "langs": {
+    "ko": "2026-12-23"
+   },
+   "onto": "2026-12-23"
+  },
   "ontology_second_barin_os": {
    "pushed_at": "2026-12-20T04:26:47Z",
    "langs": {
@@ -2785,9 +2813,11 @@
    "onto": "2026-11-29"
   },
   "semi_supervised_fish_lab": {
-   "pushed_at": "2026-12-21T18:35:15Z",
-   "langs": {},
-   "onto": null
+   "pushed_at": "2026-12-22T21:58:58Z",
+   "langs": {
+    "ko": "2026-12-23"
+   },
+   "onto": "2026-12-23"
   },
   "smart_factory_world": {
    "pushed_at": "2026-12-10T17:38:30Z",

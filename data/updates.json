@@ -8,6 +8,22 @@
  },
  "log": [
   {
+   "date": "2026-12-23",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 19668
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "covariant_chase_lab",
+   "kind": "update",
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "link": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "size": 3
+  },
+  {
    "date": "2026-12-22",
    "repo": "variational-ai",
    "kind": "update",
@@ -6994,8 +7010,8 @@
    "size": 13200622
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-22T01:13:16Z",
-   "size": 54850755
+   "pushed_at": "2026-12-22T15:21:14Z",
+   "size": 54870423
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7110,8 +7126,8 @@
    "size": 48711381
   },
   "covariant_chase_lab": {
-   "pushed_at": "2026-12-22T08:03:15Z",
-   "size": 19064934
+   "pushed_at": "2026-12-22T16:38:00Z",
+   "size": 19064931
   },
   "creature_math_01_jellyfish": {
    "pushed_at": "2026-12-21T17:59:20Z",

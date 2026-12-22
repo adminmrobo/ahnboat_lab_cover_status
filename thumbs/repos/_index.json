@@ -55,7 +55,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-22T01:13:16Z",
+  "pushed_at": "2026-12-22T15:21:14Z",
   "made": "2026-12-23"
  },
  "ahnboat_server_room_guards": {
@@ -64,7 +64,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-21T23:48:59Z"
+  "pushed_at": "2026-12-22T22:26:23Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -186,6 +186,11 @@
   "pushed_at": "2026-12-03T16:58:14Z",
   "made": "2026-12-04"
  },
+ "basic_statistics_lab": {
+  "src": "manifest:assets/img/cover_index.webp",
+  "pushed_at": "2026-12-22T23:20:01Z",
+  "made": "2026-12-23"
+ },
  "bayesian-statistics-for-data-scientists": {
   "src": "name:assets/og/cover_00.jpg",
   "pushed_at": "2026-12-10T17:35:43Z",
@@ -247,7 +252,7 @@
  },
  "covariant_chase_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-22T08:03:15Z",
+  "pushed_at": "2026-12-22T16:38:00Z",
   "made": "2026-12-23"
  },
  "creature_math_01_jellyfish": {
@@ -477,6 +482,11 @@
   "src": "name:assets/img/cover_01.webp",
   "pushed_at": "2026-12-18T01:49:10Z",
   "made": "2026-12-18"
+ },
+ "drawing_lab_18": {
+  "src": "name:assets/img/cover_01.webp",
+  "pushed_at": "2026-12-22T23:09:04Z",
+  "made": "2026-12-23"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -787,8 +797,8 @@
  },
  "kmeans_clustering_lab": {
   "src": "name:assets/img/og_01.jpg",
-  "pushed_at": "2026-12-21T17:09:36Z",
-  "made": "2026-12-22"
+  "pushed_at": "2026-12-22T22:26:20Z",
+  "made": "2026-12-23"
  },
  "knn_svc_svm_lab": {
   "src": "name:assets/img/cover_index.png",
@@ -861,6 +871,11 @@
  "LoRA-fine-tuning-tutorial": {
   "src": null,
   "pushed_at": "2026-12-03T16:59:22Z"
+ },
+ "machine_learning_class_lab": {
+  "src": "file:image_jobs/harubot3_site.png",
+  "pushed_at": "2026-12-22T23:09:30Z",
+  "made": "2026-12-23"
  },
  "machine_learning_in_3d": {
   "src": null,
@@ -1078,6 +1093,11 @@
   "src": null,
   "pushed_at": "2026-12-03T16:57:58Z"
  },
+ "ontology_review": {
+  "src": "name:assets/img/cover_index.webp",
+  "pushed_at": "2026-12-22T23:09:42Z",
+  "made": "2026-12-23"
+ },
  "ontology_second_barin_os": {
   "src": "name:assets/img/cover_index.webp",
   "pushed_at": "2026-12-20T04:26:47Z",
@@ -1173,7 +1193,7 @@
  },
  "semi_supervised_fish_lab": {
   "src": null,
-  "pushed_at": "2026-12-21T18:35:15Z"
+  "pushed_at": "2026-12-22T21:58:58Z"
  },
  "smart_factory_world": {
   "src": "manifest:cement/img/cement_cover.webp",
