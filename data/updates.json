@@ -8,6 +8,38 @@
  },
  "log": [
   {
+   "date": "2026-12-24",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 6105
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 3670
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "statistics_note",
+   "kind": "update",
+   "title": "우연의 과학통계학",
+   "link": "https://adminmrobo.github.io/statistics_note/",
+   "size": 2214
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "fruitfly-lab-expressions",
+   "kind": "update",
+   "title": "캐릭터 표정 라이브러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
+   "size": 635
+  },
+  {
    "date": "2026-12-23",
    "repo": "statistics_note",
    "kind": "update",
@@ -7046,12 +7078,12 @@
    "size": 30173288
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-23T09:33:58Z",
-   "size": 13468533
+   "pushed_at": "2026-12-23T15:09:49Z",
+   "size": 13472203
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-23T12:34:02Z",
-   "size": 54870423
+   "pushed_at": "2026-12-23T15:02:31Z",
+   "size": 54876528
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7350,8 +7382,8 @@
    "size": 26523425
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-12-19T05:11:52Z",
-   "size": 577855533
+   "pushed_at": "2026-12-23T18:12:18Z",
+   "size": 577856168
   },
   "fruitfly-lab-expressions-for-image-prompt": {
    "pushed_at": "2026-12-20T10:01:49Z",
@@ -7738,8 +7770,8 @@
    "size": 11360653
   },
   "statistics_note": {
-   "pushed_at": "2026-12-23T09:27:33Z",
-   "size": 145080344
+   "pushed_at": "2026-12-23T22:10:05Z",
+   "size": 145082558
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-12-10T17:38:34Z",

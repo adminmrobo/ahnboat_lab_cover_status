@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 23:53 KST",
+ "updated": "2026-12-24 08:46 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -98,7 +98,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-20T05:03:43Z",
+   "pushed_at": "2026-12-23T18:12:15Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -108,7 +108,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-23T09:33:58Z",
+   "pushed_at": "2026-12-23T15:09:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +138,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-23T12:34:02Z",
+   "pushed_at": "2026-12-23T15:02:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -158,7 +158,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-22T22:26:23Z",
+   "pushed_at": "2026-12-23T22:10:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1028,7 +1028,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-23T04:53:43Z",
+   "pushed_at": "2026-12-23T22:09:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1178,7 +1178,7 @@
    "path": "images/scenes/optimization_first_step/fs_cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-19T05:11:52Z",
+   "pushed_at": "2026-12-23T18:12:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1208,7 +1208,7 @@
    "path": "img/full/src_543_haru.webp",
    "w": 1200,
    "h": 800,
-   "pushed_at": "2026-12-23T13:01:47Z",
+   "pushed_at": "2026-12-23T15:46:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1838,7 +1838,7 @@
    "path": "image_jobs/harubot3_site.png",
    "w": 918,
    "h": 478,
-   "pushed_at": "2026-12-22T23:09:30Z",
+   "pushed_at": "2026-12-23T22:10:03Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -2538,7 +2538,7 @@
    "path": "assets/cover_series.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-23T09:27:33Z",
+   "pushed_at": "2026-12-23T22:10:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

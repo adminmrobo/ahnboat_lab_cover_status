@@ -39,11 +39,11 @@
  },
  "ahnboat_lab_explainer": {
   "src": null,
-  "pushed_at": "2026-12-20T05:03:43Z"
+  "pushed_at": "2026-12-23T18:12:15Z"
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-23T09:33:58Z"
+  "pushed_at": "2026-12-23T15:09:49Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -55,8 +55,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-23T12:34:02Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-23T15:02:31Z",
+  "made": "2026-12-24"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -64,7 +64,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-22T22:26:23Z"
+  "pushed_at": "2026-12-23T22:10:07Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -485,8 +485,8 @@
  },
  "drawing_lab_18": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-23T04:53:43Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-23T22:09:59Z",
+  "made": "2026-12-24"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -558,8 +558,8 @@
  },
  "fruitfly-lab-expressions": {
   "src": "name:images/scenes/optimization_first_step/fs_cover_01.webp",
-  "pushed_at": "2026-12-19T05:11:52Z",
-  "made": "2026-12-19"
+  "pushed_at": "2026-12-23T18:12:18Z",
+  "made": "2026-12-24"
  },
  "fruitfly-lab-expressions-for-image-prompt": {
   "src": null,
@@ -572,8 +572,8 @@
  },
  "fruitfly-lab-gpt-image-gallery": {
   "src": "file:img/full/src_543_haru.webp",
-  "pushed_at": "2026-12-23T13:01:47Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-23T15:46:39Z",
+  "made": "2026-12-24"
  },
  "fruitfly-lab-pose-female-member": {
   "src": null,
@@ -874,8 +874,8 @@
  },
  "machine_learning_class_lab": {
   "src": "file:image_jobs/harubot3_site.png",
-  "pushed_at": "2026-12-22T23:09:30Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-23T22:10:03Z",
+  "made": "2026-12-24"
  },
  "machine_learning_in_3d": {
   "src": null,
@@ -1212,8 +1212,8 @@
  },
  "statistics_note": {
   "src": "name:assets/cover_series.webp",
-  "pushed_at": "2026-12-23T09:27:33Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-23T22:10:05Z",
+  "made": "2026-12-24"
  },
  "statistics_note_ch04_02": {
   "src": null,
