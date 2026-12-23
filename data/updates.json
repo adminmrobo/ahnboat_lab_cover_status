@@ -9,11 +9,51 @@
  "log": [
   {
    "date": "2026-12-23",
+   "repo": "statistics_note",
+   "kind": "update",
+   "title": "우연의 과학통계학",
+   "link": "https://adminmrobo.github.io/statistics_note/",
+   "size": 8035548
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "health_stats_lab",
+   "kind": "update",
+   "title": "보건통계 연구실",
+   "link": "https://adminmrobo.github.io/health_stats_lab/",
+   "size": 1674691
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 267911
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "adminmrobo-lhopital_lab",
+   "kind": "update",
+   "title": "로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션",
+   "link": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
+   "size": 43576
+  },
+  {
+   "date": "2026-12-23",
    "repo": "ahnboat_ontology_feed",
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
    "size": 19668
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3944
   },
   {
    "date": "2026-12-23",
@@ -6978,8 +7018,8 @@
    "size": 22846856
   },
   "adminmrobo-lhopital_lab": {
-   "pushed_at": "2026-12-10T17:34:55Z",
-   "size": 21113309
+   "pushed_at": "2026-12-23T08:00:15Z",
+   "size": 21156885
   },
   "adminmrobo-structure_first_drawing_lab": {
    "pushed_at": "2026-12-19T01:14:53Z",
@@ -7002,15 +7042,15 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-22T05:46:02Z",
-   "size": 30169344
+   "pushed_at": "2026-12-23T05:45:57Z",
+   "size": 30173288
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-22T10:08:14Z",
-   "size": 13200622
+   "pushed_at": "2026-12-23T09:33:58Z",
+   "size": 13468533
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-22T15:21:14Z",
+   "pushed_at": "2026-12-23T12:34:02Z",
    "size": 54870423
   },
   "ahnboat_server_room_guards": {
@@ -7378,8 +7418,8 @@
    "size": 5817398
   },
   "health_stats_lab": {
-   "pushed_at": "2026-12-03T16:58:08Z",
-   "size": 9131622
+   "pushed_at": "2026-12-23T10:51:17Z",
+   "size": 10806313
   },
   "heat_wave_lab": {
    "pushed_at": "2026-12-05T20:41:37Z",
@@ -7698,8 +7738,8 @@
    "size": 11360653
   },
   "statistics_note": {
-   "pushed_at": "2026-12-18T01:27:35Z",
-   "size": 137044796
+   "pushed_at": "2026-12-23T09:27:33Z",
+   "size": 145080344
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-12-10T17:38:34Z",

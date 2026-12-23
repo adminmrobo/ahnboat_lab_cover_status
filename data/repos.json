@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-lhopital_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:34:55Z",
+  "pushed_at": "2026-12-23T08:00:15Z",
   "has_manifest": true,
   "covers": [
    {
@@ -382,10 +382,10 @@
   "checked_at": "2026-12-23",
   "site_title": "로피탈 교실 · 미분이 아직 헷갈리는 학생도 따라오는 로피탈의 정리 12장 + 실전 연습장",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 14,
-   "pages_total": 14,
-   "pages_checked": 14,
+   "pages_total": 15,
+   "pages_checked": 15,
    "kg_links": [
     "https://adminmrobo.github.io/adminmrobo-lhopital_lab/01_limits.html#kg",
     "https://adminmrobo.github.io/adminmrobo-lhopital_lab/02_zero_over_zero.html#kg",
@@ -425,8 +425,8 @@
      "kg": 5
     },
     "ja": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "ru": {
      "checked": 4,
@@ -458,7 +458,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 14,
+    "ko": 15,
     "en": 14,
     "zh": 14,
     "ja": 14,
@@ -466,8 +466,15 @@
     "ru": 14,
     "vi": 14
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -507,9 +514,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 14,
+    "ko": 15,
     "en": 14,
     "zh": 14,
     "ja": 14,
@@ -532,18 +539,18 @@
      "versions": [
       "1"
      ],
-     "pages": 14
+     "pages": 15
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 2,
-   "px_fix": 14,
-   "pages_checked": 14
+   "px_fix": 15,
+   "pages_checked": 15
   },
   "has_pages": true,
-  "size_bytes": 21113309
+  "size_bytes": 21156885
  },
  {
   "repo": "adminmrobo-structure_first_drawing_lab",
@@ -2318,7 +2325,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T05:46:02Z",
+  "pushed_at": "2026-12-23T05:45:57Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2429,7 +2436,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30169344
+  "size_bytes": 30173288
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2612,7 +2619,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T10:08:14Z",
+  "pushed_at": "2026-12-23T09:33:58Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2723,7 +2730,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13200622
+  "size_bytes": 13468533
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2842,7 +2849,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T15:21:14Z",
+  "pushed_at": "2026-12-23T12:34:02Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6653,7 +6660,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T03:21:20Z",
+  "pushed_at": "2026-12-23T02:22:51Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6726,7 +6733,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6587570
+  "size_bytes": 6596855
  },
  {
   "repo": "AI_Model_Review",
@@ -9921,7 +9928,7 @@
   "repo_url": "https://github.com/adminmrobo/basic_statistics_lab",
   "pages_url": "https://adminmrobo.github.io/basic_statistics_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T23:20:01Z",
+  "pushed_at": "2026-12-23T10:24:38Z",
   "has_manifest": true,
   "covers": [
    {
@@ -10272,7 +10279,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 14194802
+  "size_bytes": 14889356
  },
  {
   "repo": "bayesian-statistics-for-data-scientists",
@@ -24752,7 +24759,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_18",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_18/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T23:09:04Z",
+  "pushed_at": "2026-12-23T04:53:43Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -24765,8 +24772,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 14,
-   "pages_total": 15,
-   "pages_checked": 15,
+   "pages_total": 16,
+   "pages_checked": 16,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_18/01_contrapposto.html#kg",
     "https://adminmrobo.github.io/drawing_lab_18/02_s_curve.html#kg",
@@ -24808,7 +24815,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 15
+    "ko": 16
    },
    "partial": [],
    "complete": true,
@@ -24827,7 +24834,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 15
+    "ko": 16
    }
   },
   "skills": {
@@ -24838,7 +24845,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 15
+     "pages": 16
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
@@ -24846,10 +24853,10 @@
    "explicit": true,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 15
+   "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 24510623
+  "size_bytes": 27902541
  },
  {
   "repo": "drawing_lab_fun",
@@ -25952,7 +25959,7 @@
   "repo_url": "https://github.com/adminmrobo/drug-crime-social-cost",
   "pages_url": "https://adminmrobo.github.io/drug-crime-social-cost/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T00:52:14Z",
+  "pushed_at": "2026-12-23T04:11:50Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -26010,7 +26017,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 49783077
+  "size_bytes": 52297726
  },
  {
   "repo": "economics_lab",
@@ -28575,26 +28582,26 @@
  },
  {
   "repo": "fruitfly-lab-gpt-image-gallery",
-  "series_ko": "초파리 연구실 GPT 이미지 갤러리",
-  "title_ko": "초파리 연구실 GPT 이미지 갤러리",
+  "series_ko": "초파리 연구실 이미지 생성 비교 갤러리",
+  "title_ko": "초파리 연구실 이미지 생성 비교 갤러리",
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T03:24:20Z",
+  "pushed_at": "2026-12-23T13:01:47Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/fruitfly-lab-gpt-image-gallery.jpg",
-  "site_desc": "GPT로 만든 화풍 이미지와 완성본 372장을 화풍 묶음별로 보여 줍니다.",
+  "site_desc": "같은 원본을 GPT · 로컬 Qwen · 로컬 + 화풍 세 가지로 다시 그린 1,016장을 화풍 묶음별로 비교합니다.",
   "status": "unknown",
   "checked_at": "2026-12-23",
-  "site_title": "초파리 연구실 GPT 이미지 갤러리",
+  "site_title": "초파리 연구실 이미지 생성 비교 갤러리",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
-   "pages_total": 1,
-   "pages_checked": 1,
+   "pages_total": 2,
+   "pages_checked": 2,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -28606,7 +28613,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 1
+    "ko": 2
    },
    "partial": [],
    "complete": true,
@@ -28625,7 +28632,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 2
    }
   },
   "skills": {
@@ -28635,10 +28642,10 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 1
+   "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 95886428
+  "size_bytes": 135630040
  },
  {
   "repo": "fruitfly-lab-pose-female-member",
@@ -29168,7 +29175,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T02:28:58Z",
+  "pushed_at": "2026-12-23T00:50:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -29226,7 +29233,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 65377023
+  "size_bytes": 65614135
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -32080,7 +32087,7 @@
   "repo_url": "https://github.com/adminmrobo/health_stats_lab",
   "pages_url": "https://adminmrobo.github.io/health_stats_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-03T16:58:08Z",
+  "pushed_at": "2026-12-23T10:51:17Z",
   "has_manifest": true,
   "covers": [
    {
@@ -32177,7 +32184,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "대기 — 요청문 발행"
+    "status": "반영 완료 — GPT 정식판"
    },
    {
     "path": "assets/img/comic_lv2a.webp",
@@ -32331,6 +32338,156 @@
     ],
     "robot": "jupanbot-v2",
     "status": "ok"
+   },
+   {
+    "path": "assets/img/stage_1.webp",
+    "role": "toc_card",
+    "id": "stage_1",
+    "size": [
+     560,
+     560
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/stage_2.webp",
+    "role": "toc_card",
+    "id": "stage_2",
+    "size": [
+     560,
+     560
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/stage_3.webp",
+    "role": "toc_card",
+    "id": "stage_3",
+    "size": [
+     560,
+     560
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/stage_4.webp",
+    "role": "toc_card",
+    "id": "stage_4",
+    "size": [
+     560,
+     560
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/stage_5.webp",
+    "role": "toc_card",
+    "id": "stage_5",
+    "size": [
+     560,
+     560
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv1.webp",
+    "role": "scene",
+    "id": "scene_lv1",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv2a.webp",
+    "role": "scene",
+    "id": "scene_lv2a",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv2b.webp",
+    "role": "scene",
+    "id": "scene_lv2b",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv3a.webp",
+    "role": "scene",
+    "id": "scene_lv3a",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv3b.webp",
+    "role": "scene",
+    "id": "scene_lv3b",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv4a.webp",
+    "role": "scene",
+    "id": "scene_lv4a",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv4b.webp",
+    "role": "scene",
+    "id": "scene_lv4b",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv4c.webp",
+    "role": "scene",
+    "id": "scene_lv4c",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv5a.webp",
+    "role": "scene",
+    "id": "scene_lv5a",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
+   },
+   {
+    "path": "assets/img/scene_lv5b.webp",
+    "role": "scene",
+    "id": "scene_lv5b",
+    "size": [
+     1200,
+     675
+    ],
+    "status": "반영 완료 — GPT"
    }
   ],
   "redraw_count": 0,
@@ -32470,7 +32627,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 9131622
+  "size_bytes": 10806313
  },
  {
   "repo": "heat_wave_lab",
@@ -37795,33 +37952,409 @@
  },
  {
   "repo": "kmeans_clustering_lab",
-  "series_ko": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
+  "series_ko": "K-평균 연구실",
   "title_ko": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
   "repo_url": "https://github.com/adminmrobo/kmeans_clustering_lab",
   "pages_url": "https://adminmrobo.github.io/kmeans_clustering_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-22T22:26:20Z",
-  "has_manifest": false,
+  "pushed_at": "2026-12-23T08:03:41Z",
+  "has_manifest": true,
   "covers": [
    {
-    "path": "assets/img/og_01.jpg",
-    "role": "og",
-    "estimated": true
-   },
-   {
-    "path": "assets/img/og_02.jpg",
-    "role": "og",
-    "estimated": true
+    "path": "_build/img/cover/cover_index.webp",
+    "role": "cover",
+    "id": "cover_index",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
    },
    {
     "path": "assets/img/og_index.jpg",
     "role": "og",
-    "estimated": true
+    "id": "og_index",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/thumb/thumb_index.webp",
+    "role": "thumb",
+    "id": "thumb_index",
+    "size": [
+     600,
+     338
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "_build/img/cover/cover_01.webp",
+    "role": "cover",
+    "id": "cover_01",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/og_01.jpg",
+    "role": "og",
+    "id": "og_01",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/thumb/thumb_01.webp",
+    "role": "thumb",
+    "id": "thumb_01",
+    "size": [
+     600,
+     338
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "_build/img/cover/cover_02.webp",
+    "role": "cover",
+    "id": "cover_02",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/og_02.jpg",
+    "role": "og",
+    "id": "og_02",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/thumb/thumb_02.webp",
+    "role": "thumb",
+    "id": "thumb_02",
+    "size": [
+     600,
+     338
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "_build/img/cover/cover_practice.webp",
+    "role": "cover",
+    "id": "cover_practice",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
    },
    {
     "path": "assets/img/og_practice.jpg",
     "role": "og",
-    "estimated": true
+    "id": "og_practice",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/thumb/thumb_practice.webp",
+    "role": "thumb",
+    "id": "thumb_practice",
+    "size": [
+     600,
+     338
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_1_laundry.webp",
+    "role": "scene",
+    "id": "b1_1_laundry",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_2_centroid.webp",
+    "role": "scene",
+    "id": "b1_2_centroid",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_3_assign.webp",
+    "role": "scene",
+    "id": "b1_3_assign",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_4_update.webp",
+    "role": "scene",
+    "id": "b1_4_update",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_5_inertia.webp",
+    "role": "scene",
+    "id": "b1_5_inertia",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_duel.webp",
+    "role": "scene",
+    "id": "b1_duel",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b1_old.webp",
+    "role": "scene",
+    "id": "b1_old",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_1_elbow.webp",
+    "role": "scene",
+    "id": "b2_1_elbow",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_2_scale.webp",
+    "role": "scene",
+    "id": "b2_2_scale",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_3_kpp.webp",
+    "role": "scene",
+    "id": "b2_3_kpp",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_4_silhouette.webp",
+    "role": "scene",
+    "id": "b2_4_silhouette",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_5_moons.webp",
+    "role": "scene",
+    "id": "b2_5_moons",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/b2_duel.webp",
+    "role": "scene",
+    "id": "b2_duel",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/pr_fish.webp",
+    "role": "scene",
+    "id": "pr_fish",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/pr_photo.webp",
+    "role": "scene",
+    "id": "pr_photo",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
+   },
+   {
+    "path": "assets/img/scene/pr_shop.webp",
+    "role": "scene",
+    "id": "pr_shop",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [],
+    "robot": "jupanbot-v2",
+    "status": "active"
    }
   ],
   "redraw_count": 0,
@@ -37830,19 +38363,21 @@
   "site_desc": "K-평균 군집의 원리(1부), K 고르기와 결과 판정(2부), 실전 연습장까지. 물고기 158마리 데이터로 주판봇 USER팀과 초파리와 features팀이 겨루고 박사가 판정하는, 직접 돌려 보며 배우는 비전공자용 K-평균 해설 시리즈.",
   "status": "ok",
   "checked_at": "2026-12-23",
-  "site_title": "K-평균 연구실 — 정답 없이 비슷한 것끼리 묶기 (비전공자판)",
+  "site_title": "K-평균 연구실",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 2,
-   "pages_total": 4,
-   "pages_checked": 4,
+   "pages_with_kg": 3,
+   "pages_total": 5,
+   "pages_checked": 5,
    "kg_links": [
     "https://adminmrobo.github.io/kmeans_clustering_lab/01_kmeans.html#kg",
-    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#kg"
+    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#kg",
+    "https://adminmrobo.github.io/kmeans_clustering_lab/03_other_methods.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/kmeans_clustering_lab/01_kmeans.html#export",
-    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#export"
+    "https://adminmrobo.github.io/kmeans_clustering_lab/02_choose_k.html#export",
+    "https://adminmrobo.github.io/kmeans_clustering_lab/03_other_methods.html#export"
    ],
    "files": [
     {
@@ -37852,6 +38387,10 @@
     {
      "path": "_build/kg/02_choose_k/kg.json",
      "url": "https://github.com/adminmrobo/kmeans_clustering_lab/blob/main/_build/kg/02_choose_k/kg.json"
+    },
+    {
+     "path": "_build/kg/03_other_methods/kg.json",
+     "url": "https://github.com/adminmrobo/kmeans_clustering_lab/blob/main/_build/kg/03_other_methods/kg.json"
     }
    ],
    "by_lang": {}
@@ -37862,7 +38401,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 4
+    "ko": 5
    },
    "partial": [],
    "complete": true,
@@ -37881,7 +38420,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 4
+    "ko": 5
    }
   },
   "skills": {
@@ -37892,13 +38431,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 2
+     "pages": 3
     },
     {
      "name": "px-fix",
@@ -37906,18 +38445,18 @@
      "versions": [
       "1"
      ],
-     "pages": 4
+     "pages": 5
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 2,
-   "px_fix": 4,
-   "pages_checked": 4
+   "retrofit": 3,
+   "px_fix": 5,
+   "pages_checked": 5
   },
   "has_pages": false,
-  "size_bytes": 1852817
+  "size_bytes": 7631970
  },
  {
   "repo": "knn_svc_svm_lab",
@@ -59134,7 +59673,7 @@
   "repo_url": "https://github.com/adminmrobo/statistics_note",
   "pages_url": "https://adminmrobo.github.io/statistics_note/",
   "default_branch": "main",
-  "pushed_at": "2026-12-18T01:27:35Z",
+  "pushed_at": "2026-12-23T09:27:33Z",
   "has_manifest": false,
   "covers": [
    {
@@ -59294,6 +59833,11 @@
    },
    {
     "path": "ch05/assets/cover_ch05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "mock/assets/cover_mock.jpg",
     "role": "cover",
     "estimated": true
    },
@@ -59463,6 +60007,16 @@
     "estimated": true
    },
    {
+    "path": "mock/assets/og_exam.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "mock/assets/og_practice.png",
+    "role": "og",
+    "estimated": true
+   },
+   {
     "path": "assets/thumb_series.png",
     "role": "thumb",
     "estimated": true
@@ -59521,21 +60075,6 @@
     "path": "ch03/assets/thumb_1_1_2.png",
     "role": "thumb",
     "estimated": true
-   },
-   {
-    "path": "ch03/assets/thumb_1_2.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch03/assets/thumb_ch03.png",
-    "role": "thumb",
-    "estimated": true
-   },
-   {
-    "path": "ch04/assets/thumb_2_10.png",
-    "role": "thumb",
-    "estimated": true
    }
   ],
   "redraw_count": 0,
@@ -59548,8 +60087,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 31,
-   "pages_total": 32,
-   "pages_checked": 32,
+   "pages_total": 35,
+   "pages_checked": 35,
    "kg_links": [
     "https://adminmrobo.github.io/statistics_note/ch01/1-1_sample_statistic.html#kg",
     "https://adminmrobo.github.io/statistics_note/ch01/1-2_data_distribution.html#kg",
@@ -59640,12 +60179,12 @@
      "kg": 3
     },
     "vi": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     },
     "zh": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     }
    }
   },
@@ -59661,7 +60200,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 32,
+    "ko": 35,
     "en": 29,
     "zh": 29,
     "ja": 29,
@@ -59719,7 +60258,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 32,
+    "ko": 35,
     "en": 29,
     "zh": 29,
     "ja": 29,
@@ -59734,7 +60273,7 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 7
+     "pages": 8
     },
     {
      "name": "px-fix",
@@ -59742,18 +60281,18 @@
      "versions": [
       "1"
      ],
-     "pages": 32
+     "pages": 33
     }
    ],
    "main": "",
    "estimate": "v1.14 이후",
    "explicit": false,
-   "retrofit": 7,
-   "px_fix": 32,
-   "pages_checked": 32
+   "retrofit": 8,
+   "px_fix": 33,
+   "pages_checked": 35
   },
   "has_pages": true,
-  "size_bytes": 137044796
+  "size_bytes": 145080344
  },
  {
   "repo": "statistics_note_ch04_02",
