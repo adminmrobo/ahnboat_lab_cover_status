@@ -1702,6 +1702,21 @@
    "thumb": "thumbs/repos/deep_learning_class_lab.jpg"
   },
   {
+   "title": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
+   "summary": "하루봇 2는 똑똑하지만 작은 컴퓨터에 안 들어가고 이유를 말하지 못한다. 작은 데이터로도 돌고 이유를 말하는 판단 회로를 15주 동안 하나씩 끼우며 배우는 머신러닝 기본서. 식과 코드를 한 줄씩 맞대고, 물고기 데이터로 직접 실행합니다.",
+   "cat": "딥러닝·뇌과학",
+   "mid": "딥러닝 모델",
+   "sub": "머신러닝 및 딥러닝",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/machine_learning_class_lab",
+   "site_url": "https://adminmrobo.github.io/machine_learning_class_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/machine_learning_class_lab.jpg"
+  },
+  {
    "title": "하루에 다 끝내는 딥러닝 서머리 노트 · 오후반",
    "summary": "딥러닝 필기 노트 열한 장을 6교시와 종례 모의고사 열 문제로 줄였습니다. 뉴런, 활성화 함수, 역전파, 과적합, CNN, RNN, 트랜스포머까지 비전공자용. 머신러닝 서머리 노트의 자매편.",
    "cat": "딥러닝·뇌과학",
@@ -2088,6 +2103,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_local_qwen21.jpg"
+  },
+  {
+   "title": "초파리 연구실 GPT 이미지 갤러리",
+   "summary": "실사풍 작화 샘플 82장을 연구실 캐릭터로 바꿔 그린 GPT 제작본과 로컬 · 로컬 + 화풍 그림 1,016장을 카테고리별로 견줍니다.",
+   "cat": "AI 감각·생성",
+   "mid": "이미지 생성",
+   "sub": "로컬_LLM",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
+   "site_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/fruitfly-lab-gpt-image-gallery.jpg"
   },
   {
    "title": "AI 글 읽기 어려움",
@@ -2513,6 +2543,22 @@
    ]
   },
   {
+   "title": "구조 먼저 그리기 연구실 18 · 포즈·격투 편 — 콘트라포스토에서 필살기와 마법까지",
+   "summary": "연구소 식구와 몬스터가 출연하는 그리기 해설 두 편. 1부에서 포즈와 격투로 몸을, 2부에서 카메라와 구도로 화면을 배우고 그림 AI에 건네는 문장으로 옮깁니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 G · 연출",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_18",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_18/",
+   "link": "",
+   "langs": [
+    "ko",
+    "en"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_18.jpg"
+  },
+  {
    "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
    "summary": "캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도)를 작화 선생님은 눈과 손으로, 주판봇은 숫자와 표로 풀고, 초파리가 실험 결과로 판정합니다. 연구실 다섯 명의 축제 코스튬을 디자인하고, 마지막에 AI에게 건네는 드로잉 규칙서로 묶습니다.",
    "cat": "AI 감각·생성",
@@ -2850,6 +2896,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/Automate_prompt_lab.jpg"
+  },
+  {
+   "title": "카페 메뉴판으로 만드는 첫 온톨로지 · 자연어 분석과 LLM 연구실",
+   "summary": "“우유가 든 걸 안 마시는데 뭘 시키면 될까요?” 손님 질문 하나로 온톨로지를 처음부터 만들어 본다. 묶음 나누기, 한 줄 쓰기, 추론, AI 초안 채점, 그래프 읽기까지 코드 없이 버튼으로 따라오는 입문 1편.",
+   "cat": "LLM·추론 엔지니어링",
+   "mid": "LLM 이해",
+   "sub": "LLM 기억",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/ontology_review",
+   "site_url": "https://adminmrobo.github.io/ontology_review/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/ontology_review.jpg"
   },
   {
    "title": "AI 점수는 무엇을 잰 것일까",
@@ -4049,6 +4110,21 @@
    "thumb": "thumbs/repos/greek_letters_lab.jpg"
   },
   {
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 262편을 분야별로 모은 목록.",
+   "cat": "경제·수학·최적화",
+   "mid": "수학",
+   "sub": "수학 기초",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
+   "site_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/cats/C05-O6.webp"
+  },
+  {
    "title": "큐브 교실 — 루빅스 큐브로 배우는 군·탐색·AI · 오리엔테이션",
    "summary": "중학생도 따라오는 루빅스 큐브의 수학 15장 + 실전 연습장. 사람의 풀이법, 군론, 컴퓨터 탐색과 AI를 박사 선생님·두 조교·수강생 6명과 함께.",
    "cat": "경제·수학·최적화",
@@ -4662,7 +4738,8 @@
    "link": "전경련 발표(2022.04.11) · https://adminmrobo.github.io/ahnboat_lab_cover_status/assets/articles/2022-04-11_vasp_aml_risk_assessment.pdf",
    "langs": [],
    "thumb": "thumbs/articles/2022-04-11_vasp_aml.webp",
-   "article": "기타 논문·발표"
+   "article": "기타 논문·발표",
+   "lecture": "Y"
   },
   {
    "title": "우리나라 주식시장의 변동성 분해 분석 (박사논문)",
@@ -5109,9 +5186,7 @@
    "repo_url": "https://github.com/adminmrobo/database_01of04",
    "site_url": "https://adminmrobo.github.io/database_01of04/",
    "link": "",
-   "langs": [
-    "ko"
-   ],
+   "langs": [],
    "thumb": "thumbs/R110.jpg",
    "lecture": "Y"
   },
@@ -5362,6 +5437,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/likelihood_vs_probability.jpg"
+  },
+  {
+   "title": "주판봇의 확률 장부 — 처음 만나는 확률",
+   "summary": "돈 계산을 좋아하는 주판봇이 시아·모아·하루에게 확률을 가르칩니다. 틀리면 돌림판 벌칙! 확률의 뜻부터 조건부확률, 베이즈 정리, 기댓값까지 작은 숫자로 배우는 8장과 실전 연습장.",
+   "cat": "통계·데이터 기초",
+   "mid": "확률·통계",
+   "sub": "통계 노트",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/basic_statistics_lab",
+   "site_url": "https://adminmrobo.github.io/basic_statistics_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/basic_statistics_lab.jpg"
   },
   {
    "title": "확률분포 딕셔너리와 분포표 연구실",
