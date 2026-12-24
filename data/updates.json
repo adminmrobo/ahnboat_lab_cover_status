@@ -41,6 +41,14 @@
   },
   {
    "date": "2026-12-25",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 7984418
+  },
+  {
+   "date": "2026-12-25",
    "repo": "ontology_review",
    "kind": "new",
    "title": "카페 메뉴판으로 만드는 첫 온톨로지 · 자연어 분석과 LLM 연구실",
@@ -49,11 +57,35 @@
   },
   {
    "date": "2026-12-25",
-   "repo": "adminmrobo-structure_first_drawing_lab",
+   "repo": "drawing_lab_15",
    "kind": "update",
-   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
-   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
-   "size": 4785489
+   "title": "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트",
+   "link": "https://adminmrobo.github.io/drawing_lab_15/",
+   "size": 3257474
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_05",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
+   "link": "https://adminmrobo.github.io/drawing_lab_05/",
+   "size": 3122419
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_16",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+   "link": "https://adminmrobo.github.io/drawing_lab_16/",
+   "size": 2808621
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_fun_02",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림",
+   "link": "https://adminmrobo.github.io/drawing_lab_fun_02/",
+   "size": 2643212
   },
   {
    "date": "2026-12-25",
@@ -65,35 +97,11 @@
   },
   {
    "date": "2026-12-25",
-   "repo": "drawing_lab_05",
+   "repo": "drawing_lab_fun",
    "kind": "update",
-   "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
-   "link": "https://adminmrobo.github.io/drawing_lab_05/",
-   "size": 2243652
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_15",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트",
-   "link": "https://adminmrobo.github.io/drawing_lab_15/",
-   "size": 2230516
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_16",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
-   "link": "https://adminmrobo.github.io/drawing_lab_16/",
-   "size": 1882472
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_fun_02",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림",
-   "link": "https://adminmrobo.github.io/drawing_lab_fun_02/",
-   "size": 1807202
+   "title": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
+   "link": "https://adminmrobo.github.io/drawing_lab_fun/",
+   "size": 2435520
   },
   {
    "date": "2026-12-25",
@@ -101,15 +109,7 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
    "link": "https://adminmrobo.github.io/drawing_lab_10/",
-   "size": 1705022
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_fun",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형",
-   "link": "https://adminmrobo.github.io/drawing_lab_fun/",
-   "size": 1551890
+   "size": 2429546
   },
   {
    "date": "2026-12-25",
@@ -117,15 +117,7 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
    "link": "https://adminmrobo.github.io/drawing_lab_11/",
-   "size": 1439182
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_08",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로",
-   "link": "https://adminmrobo.github.io/drawing_lab_08/",
-   "size": 1249704
+   "size": 2084906
   },
   {
    "date": "2026-12-25",
@@ -133,7 +125,15 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
    "link": "https://adminmrobo.github.io/drawing_lab_17/",
-   "size": 1175428
+   "size": 2001150
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_08",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로",
+   "link": "https://adminmrobo.github.io/drawing_lab_08/",
+   "size": 1913054
   },
   {
    "date": "2026-12-25",
@@ -141,7 +141,7 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로",
    "link": "https://adminmrobo.github.io/drawing_lab_09/",
-   "size": 1004693
+   "size": 1753365
   },
   {
    "date": "2026-12-25",
@@ -149,7 +149,55 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 06 표정 편 — 감정 낱말보다 부품 먼저",
    "link": "https://adminmrobo.github.io/drawing_lab_06/",
-   "size": 946724
+   "size": 1657265
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_02",
+   "kind": "update",
+   "title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
+   "link": "https://adminmrobo.github.io/drawing_lab_02/",
+   "size": 1146846
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_04",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
+   "link": "https://adminmrobo.github.io/drawing_lab_04/",
+   "size": 1133705
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_01",
+   "kind": "update",
+   "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
+   "link": "https://adminmrobo.github.io/drawing_lab_01/",
+   "size": 1085757
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_03",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
+   "link": "https://adminmrobo.github.io/drawing_lab_03/",
+   "size": 999520
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_14",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 14 · 몸 부품 편 — 손·발·팔다리·비율·포즈·렌즈·옷 주름",
+   "link": "https://adminmrobo.github.io/drawing_lab_14/",
+   "size": 971353
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "drawing_lab_12",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+   "link": "https://adminmrobo.github.io/drawing_lab_12/",
+   "size": 948855
   },
   {
    "date": "2026-12-25",
@@ -169,59 +217,11 @@
   },
   {
    "date": "2026-12-25",
-   "repo": "drawing_lab_04",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
-   "link": "https://adminmrobo.github.io/drawing_lab_04/",
-   "size": 466738
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_02",
-   "kind": "update",
-   "title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
-   "link": "https://adminmrobo.github.io/drawing_lab_02/",
-   "size": 451458
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_03",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
-   "link": "https://adminmrobo.github.io/drawing_lab_03/",
-   "size": 306187
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_01",
-   "kind": "update",
-   "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
-   "link": "https://adminmrobo.github.io/drawing_lab_01/",
-   "size": 296460
-  },
-  {
-   "date": "2026-12-25",
    "repo": "adminmrobo.github.io",
    "kind": "new",
    "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
    "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
-   "size": 252287
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_14",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 14 · 몸 부품 편 — 손·발·팔다리·비율·포즈·렌즈·옷 주름",
-   "link": "https://adminmrobo.github.io/drawing_lab_14/",
-   "size": 52100
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "drawing_lab_12",
-   "kind": "update",
-   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
-   "link": "https://adminmrobo.github.io/drawing_lab_12/",
-   "size": 50874
+   "size": 256203
   },
   {
    "date": "2026-12-25",
@@ -7406,12 +7406,12 @@
    "size": 21156885
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-24T17:33:42Z",
-   "size": 29028715
+   "pushed_at": "2026-12-24T18:01:44Z",
+   "size": 32227644
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-24T04:11:50Z",
-   "size": 252287
+   "pushed_at": "2026-12-24T18:01:44Z",
+   "size": 256203
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7439,7 +7439,7 @@
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-24T15:55:04Z",
-   "size": 52379534
+   "size": 55276185
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7642,80 +7642,80 @@
    "size": 65850271
   },
   "drawing_lab_01": {
-   "pushed_at": "2026-12-24T17:33:44Z",
-   "size": 29419292
+   "pushed_at": "2026-12-24T17:58:15Z",
+   "size": 30208589
   },
   "drawing_lab_02": {
-   "pushed_at": "2026-12-24T17:33:47Z",
-   "size": 34864023
+   "pushed_at": "2026-12-24T17:58:18Z",
+   "size": 35559411
   },
   "drawing_lab_03": {
-   "pushed_at": "2026-12-24T17:33:50Z",
-   "size": 47566906
+   "pushed_at": "2026-12-24T17:58:21Z",
+   "size": 48260239
   },
   "drawing_lab_04": {
-   "pushed_at": "2026-12-24T17:33:52Z",
-   "size": 34967349
+   "pushed_at": "2026-12-24T17:58:23Z",
+   "size": 35634316
   },
   "drawing_lab_05": {
-   "pushed_at": "2026-12-24T17:33:54Z",
-   "size": 38118784
+   "pushed_at": "2026-12-24T17:58:26Z",
+   "size": 38997551
   },
   "drawing_lab_06": {
-   "pushed_at": "2026-12-24T17:33:57Z",
-   "size": 134179676
+   "pushed_at": "2026-12-24T17:58:28Z",
+   "size": 134890217
   },
   "drawing_lab_07": {
    "pushed_at": "2026-12-10T17:36:19Z",
    "size": 29870382
   },
   "drawing_lab_08": {
-   "pushed_at": "2026-12-24T17:33:59Z",
-   "size": 122215088
+   "pushed_at": "2026-12-24T17:58:31Z",
+   "size": 122878438
   },
   "drawing_lab_09": {
-   "pushed_at": "2026-12-24T17:34:01Z",
-   "size": 66386515
+   "pushed_at": "2026-12-24T17:58:33Z",
+   "size": 67135187
   },
   "drawing_lab_10": {
-   "pushed_at": "2026-12-24T17:34:04Z",
-   "size": 31074126
+   "pushed_at": "2026-12-24T17:58:36Z",
+   "size": 31798650
   },
   "drawing_lab_11": {
-   "pushed_at": "2026-12-24T17:34:06Z",
-   "size": 41960598
+   "pushed_at": "2026-12-24T17:58:39Z",
+   "size": 42606322
   },
   "drawing_lab_12": {
-   "pushed_at": "2026-12-24T17:34:09Z",
-   "size": 45931759
+   "pushed_at": "2026-12-24T17:58:41Z",
+   "size": 46829740
   },
   "drawing_lab_14": {
-   "pushed_at": "2026-12-24T17:34:12Z",
-   "size": 52947386
+   "pushed_at": "2026-12-24T17:58:44Z",
+   "size": 53866639
   },
   "drawing_lab_15": {
-   "pushed_at": "2026-12-24T17:34:14Z",
-   "size": 238371884
+   "pushed_at": "2026-12-24T17:58:46Z",
+   "size": 239398842
   },
   "drawing_lab_16": {
-   "pushed_at": "2026-12-24T17:34:17Z",
-   "size": 67603604
+   "pushed_at": "2026-12-24T17:58:49Z",
+   "size": 68529753
   },
   "drawing_lab_17": {
-   "pushed_at": "2026-12-24T17:34:19Z",
-   "size": 39545781
+   "pushed_at": "2026-12-24T17:58:52Z",
+   "size": 40371503
   },
   "drawing_lab_18": {
    "pushed_at": "2026-12-24T17:27:55Z",
    "size": 83800741
   },
   "drawing_lab_fun": {
-   "pushed_at": "2026-12-24T17:34:21Z",
-   "size": 30668046
+   "pushed_at": "2026-12-24T17:58:54Z",
+   "size": 31551676
   },
   "drawing_lab_fun_02": {
-   "pushed_at": "2026-12-24T17:34:23Z",
-   "size": 24045933
+   "pushed_at": "2026-12-24T17:58:57Z",
+   "size": 24881943
   },
   "drawing_lab_local_qwen21": {
    "pushed_at": "2026-12-24T17:24:45Z",
@@ -8158,11 +8158,11 @@
    "size": 25217477
   },
   "structure_first_drawing_lab_01": {
-   "pushed_at": "2026-12-24T17:34:26Z",
+   "pushed_at": "2026-12-24T17:59:00Z",
    "size": 42909525
   },
   "structure_first_drawing_lab_02": {
-   "pushed_at": "2026-12-24T17:34:28Z",
+   "pushed_at": "2026-12-24T17:59:02Z",
    "size": 16438957
   },
   "technomagia_chronicles": {

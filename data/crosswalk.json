@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 174,
+"count": 175,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -291,7 +291,7 @@
 "lab:topic/diversification"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ahns_rewards_lab/index.html",
 "micro_economics/20_asset_markets.html",
@@ -1034,7 +1034,7 @@
 "lab:topic/gradient-descent"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f01_ai_model_overview.html"
 ]
@@ -1058,7 +1058,7 @@
 "lab:topic/deployment"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f08_anomaly_case_assignment_help.html"
 ]
@@ -1067,8 +1067,19 @@
 "node": "lab:concept/보상",
 "ko": "보상",
 "topics": [
-"lab:topic/compensation",
 "lab:topic/reward"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"ml_project_lab/f11_reinforcement_learning.html"
+]
+},
+{
+"node": "lab:concept/보상",
+"ko": "보상",
+"topics": [
+"lab:topic/compensation"
 ],
 "auto": true,
 "confidence": "low",
@@ -1083,7 +1094,7 @@
 "lab:topic/distribution-shift"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f08_anomaly_case_assignment_help.html"
 ]
@@ -1095,7 +1106,7 @@
 "lab:topic/anomaly-detection"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f09_phishing_site_detection.html"
 ]
@@ -1107,7 +1118,7 @@
 "lab:topic/supervised-learning"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f02_supervised_classification_regression.html"
 ]
@@ -1119,7 +1130,7 @@
 "lab:topic/exploration"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f11_reinforcement_learning.html"
 ]
@@ -1143,7 +1154,7 @@
 "lab:topic/confusion-matrix"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ml_project_lab/f03_model_evaluation.html"
 ]
