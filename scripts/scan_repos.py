@@ -345,8 +345,12 @@ def collect_site(paths, read, pages_url, blob_url, readme=None, pages_path=None,
     order = sorted(info, key=lambda i: (i["translated"], os.path.basename(i["path"]).split(".")[0] != "index",
                                         i["path"].count("/"), i["path"]))
     for i in (order if max_html is None else order[:max_html]):
+        n_fail = len(RAW_FAILED)
         t = read(i["path"])
         if t is None:
+            if len(RAW_FAILED) > n_fail and not i["translated"] and i["url"] in PREV_KG:
+                i["checked"] = True; i["kg"] = True; i["kept"] = True   # 받는 길이 막혔음 → 지난번 판정 유지
+                i["export"] = False
             continue
         if not_a_page(t):
             i["skip"] = True
@@ -542,12 +546,35 @@ class Api:
 def raw_file(repo, branch, path):
     """공개 저장소 파일을 raw.githubusercontent.com 에서 받는다 (API 호출 수에 들어가지 않음)."""
     url = "https://raw.githubusercontent.com/%s/%s/%s/%s" % (OWNER, repo, branch, urllib.parse.quote(path))
-    r = urllib.request.Request(url, headers={"User-Agent": SELF_REPO + "-scan"})
+    for attempt in range(4):   # 한 번 실패로 '없는 페이지'가 되지 않게 2·5·12초 쉬고 다시 (404는 정말 없음)
+        try:
+            r = urllib.request.Request(url, headers={"User-Agent": SELF_REPO + "-scan"})
+            with urllib.request.urlopen(r, timeout=60) as resp:
+                return resp.read(MAX_HTML_BYTES).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return None
+        except (urllib.error.URLError, OSError):
+            pass
+        if attempt < 3:
+            time.sleep((2, 5, 12)[attempt])
+    RAW_FAILED.add(url)
+    return None
+
+
+RAW_FAILED = set()   # 404가 아닌 이유로 끝내 받지 못한 raw 주소
+
+
+def _prev_kg():
+    """지난번 data/repos.json의 지식 색인 페이지 주소 — 이번에 받지 못한 페이지는 지난번 판정을 그대로 쓴다."""
     try:
-        with urllib.request.urlopen(r, timeout=60) as resp:
-            return resp.read(MAX_HTML_BYTES).decode("utf-8", "replace")
-    except (urllib.error.URLError, OSError):
-        return None
+        with open(OUT, encoding="utf-8") as f:
+            return {u.split("#")[0] for e in json.load(f) for u in ((e.get("ontology") or {}).get("kg_links") or [])}
+    except (OSError, ValueError):
+        return set()
+
+
+PREV_KG = _prev_kg()
 
 
 def keep_repo(name, fork=False, private=False):
@@ -692,6 +719,8 @@ def main():
     for e in data:
         counts[e["status"]] = counts.get(e["status"], 0) + 1
     print("data/repos.json: 저장소 %d개 %s%s" % (len(data), counts, "" if text != old else " (변경 없음)"))
+    if RAW_FAILED:
+        print("받지 못한 raw 주소 %d개 (4번 시도 · 색인 페이지였던 곳은 지난번 판정 유지)" % len(RAW_FAILED))
     return 0
 
 

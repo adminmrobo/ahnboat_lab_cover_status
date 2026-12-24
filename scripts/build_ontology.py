@@ -22,6 +22,8 @@ import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -49,14 +51,29 @@ def load(path, default):
         return default
 
 
+FAILED = set()   # 404가 아닌 이유(시간 초과·연결 끊김·5xx·429)로 끝내 받지 못한 주소
+
+
+def get_url(url, tries=4):
+    """한 번 실패로 포기하지 않는다: 2·5·12초 간격으로 다시 받는다. 404·410은 '정말 없음'이라 바로 None."""
+    for i in range(tries):
+        try:
+            r = urllib.request.Request(url, headers={"User-Agent": "ahnboat-ontology"})
+            with urllib.request.urlopen(r, timeout=60) as resp:
+                return resp.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return None
+        except Exception:
+            pass
+        if i < tries - 1:
+            time.sleep((2, 5, 12)[min(i, 2)])
+    FAILED.add(url)
+    return None
+
+
 def fetch_raw(repo, branch, path):
-    url = "https://raw.githubusercontent.com/%s/%s/%s/%s" % (OWNER, repo, branch, urllib.parse.quote(path))
-    r = urllib.request.Request(url, headers={"User-Agent": "ahnboat-ontology"})
-    try:
-        with urllib.request.urlopen(r, timeout=60) as resp:
-            return resp.read().decode("utf-8", "replace")
-    except Exception:
-        return None
+    return get_url("https://raw.githubusercontent.com/%s/%s/%s/%s" % (OWNER, repo, branch, urllib.parse.quote(path)))
 
 
 def local_reader(repos_dir):
@@ -187,6 +204,30 @@ def main():
         if m and m.group(1) not in public:
             public[m.group(1)] = it
 
+    # 지난번 결과: 이번에 받지 못한 페이지는 지난번 자료를 그대로 쓴다(404로 정말 사라진 페이지는 뺀다)
+    prev = load(OUT, {}) or {}
+    prev_pages = {p["url"]: p for p in prev.get("pages", [])}
+    prev_nodes_by_page = {}
+    for n in prev.get("nodes", []):
+        for pid, anc in n.get("p", []):
+            prev_nodes_by_page.setdefault(pid, []).append((n, anc))
+    prev_edges = prev.get("edges", [])
+    kept, gone = [], 0
+
+    def from_prev(url):
+        """지난 ontology.json의 그 페이지 자료를 kg-raw 모양으로 되살린다."""
+        op = prev_pages.get(url)
+        if not op:
+            return None, None
+        ns, ids = [], set()
+        for n, anc in prev_nodes_by_page.get(op["id"], []):
+            ids.add(n["id"])
+            ns.append({"id": n["id"], "type": n.get("t") or "Concept", "label": {"ko": n.get("ko"), "en": n.get("en")},
+                       "definition": n.get("def") or "", "anchor": anc, "domain": n.get("d") or []})
+        es = [{"s": s, "o": o, "p": pr} for s, o, pr in prev_edges if s in ids and o in ids]
+        es += [{"s": n["id"], "o": tp, "p": "broader"} for n, _ in prev_nodes_by_page.get(op["id"], []) for tp in n.get("tp", [])]
+        return {"nodes": ns, "edges": es}, op.get("title")
+
     pages, nodes, edges, missing = [], {}, {}, 0
     for r in repos:
         it = public.get(r["repo"])
@@ -196,24 +237,34 @@ def main():
         for link in onto["kg_links"]:
             url = link.split("#")[0]
             text = None
+            n_fail = len(FAILED)
             for p in page_paths(url, r["pages_url"]):
                 text = read(r["repo"], r.get("default_branch") or "main", p)
                 if text and KG_RAW.search(text):
                     break
+            if not (text and KG_RAW.search(text)) and read is fetch_raw:
+                text = get_url(url) or text          # 두 번째 길: 공개된 페이지(github.io)에서 바로 읽기
             m = KG_RAW.search(text or "")
-            if not m:
-                missing += 1
-                continue
-            try:
-                kg = json.loads(m.group(1))
-            except ValueError:
-                missing += 1
-                continue
-            t = TITLE.search(text)
+            kg, old_title = None, None
+            if m:
+                try:
+                    kg = json.loads(m.group(1))
+                except ValueError:
+                    kg = None
+            if kg is None:
+                if len(FAILED) > n_fail:            # 받는 길이 막혔던 것 → 지난번 자료 유지
+                    kg, old_title = from_prev(url)
+                    if kg is not None:
+                        kept.append(url)
+                if kg is None:
+                    missing += 1
+                    gone += len(FAILED) == n_fail
+                    continue
+            t = TITLE.search(text or "") if not old_title else None
             pid = "P%03d" % len(pages)
             page = {"id": pid, "repo": r["repo"], "url": url, "cat": it["cat"],
                     "d": [c for c in cdom.get(r["repo"], []) if c in DOM],
-                    "title": short(html.unescape(re.sub(r"<[^>]+>", "", t.group(1))) if t else r.get("site_title") or r["repo"], 80),
+                    "title": old_title or short(html.unescape(re.sub(r"<[^>]+>", "", t.group(1))) if t else r.get("site_title") or r["repo"], 80),
                     "content": it["title"], "n": 0}
             ids = set()
             for n in kg.get("nodes", []):
@@ -365,6 +416,14 @@ def main():
     with open(XWALK, "w", encoding="utf-8") as f:
         f.write(xw_text)
     text = json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n"
+    if kept:
+        print("받지 못해 지난번 자료를 그대로 쓴 페이지 %d곳: %s" % (len(kept), ", ".join(kept[:10]) + (" …" if len(kept) > 10 else "")))
+    # 페이지 수가 지난번보다 크게 줄면 덮어쓰지 않는다 (ONTO_ALLOW_SHRINK=1이면 그래도 쓴다)
+    n_old = len(prev.get("pages", []))
+    if n_old and len(pages) < n_old * 0.97 and n_old - len(pages) >= 10 and os.environ.get("ONTO_ALLOW_SHRINK") != "1":
+        print("::warning::온톨로지 페이지가 %d → %d로 크게 줄어 data/ontology.json을 덮어쓰지 않음 (받지 못한 주소 %d · 정말 없는 페이지 %d). "
+              "의도한 삭제라면 ONTO_ALLOW_SHRINK=1로 다시 실행." % (n_old, len(pages), len(FAILED), gone))
+        return 0
     old = None
     if os.path.exists(OUT):
         with open(OUT, encoding="utf-8") as f:

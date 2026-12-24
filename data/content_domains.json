@@ -539,6 +539,89 @@
   "fruitfly-lab-expressions-for-lacal-LLM": [
    "art",
    "genai"
+  ],
+  "ml_project_lab": [
+   "ml"
+  ],
+  "gradient_descent_zero_lab": [
+   "ml",
+   "math"
+  ],
+  "movie_x_ai": [
+   "genai",
+   "dl"
+  ],
+  "voice_x_ai": [
+   "genai",
+   "dl"
+  ],
+  "drawing_lab_prompt_design_00": [
+   "art",
+   "genai"
+  ],
+  "ontology_second_barin_os": [
+   "data",
+   "ai"
+  ],
+  "first_principles_lab": [
+   "logic",
+   "ai"
+  ],
+  "aging_ai_labor_research": [
+   "econ",
+   "ai"
+  ],
+  "air_flow_lab": [
+   "math",
+   "ai"
+  ],
+  "markov_player": [
+   "stats",
+   "math"
+  ],
+  "ahns_rewards_lab": [
+   "ai",
+   "biz"
+  ],
+  "mrobo_legacy_04_startup": [
+   "biz",
+   "ai"
+  ],
+  "creature_math_01_jellyfish": [
+   "math",
+   "ai"
+  ],
+  "creature_math_02_slime": [
+   "math",
+   "ai"
+  ],
+  "creature_math_03_amoeba": [
+   "math",
+   "ai"
+  ],
+  "creature_math_04_virus": [
+   "math",
+   "ai"
+  ],
+  "creature_math_05_firefly": [
+   "math",
+   "ai"
+  ],
+  "creature_math_06_ant": [
+   "math",
+   "ai"
+  ],
+  "creature_math_07_starling": [
+   "math",
+   "ai"
+  ],
+  "creature_math_08_snake": [
+   "math",
+   "ai"
+  ],
+  "creature_math_09_octopus": [
+   "math",
+   "ai"
   ]
  },
  "redirect": {
