@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "categories": [
   {
    "name": "머신러닝",
@@ -5109,7 +5109,9 @@
    "repo_url": "https://github.com/adminmrobo/database_01of04",
    "site_url": "https://adminmrobo.github.io/database_01of04/",
    "link": "",
-   "langs": [],
+   "langs": [
+    "ko"
+   ],
    "thumb": "thumbs/R110.jpg",
    "lecture": "Y"
   },

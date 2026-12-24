@@ -9,6 +9,118 @@
  "log": [
   {
    "date": "2026-12-24",
+   "repo": "structure_first_drawing_lab_01",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 01 · 옷장 편 — 같은 원리, 다른 옷",
+   "link": "https://adminmrobo.github.io/structure_first_drawing_lab_01/",
+   "size": 1572525
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_04",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 04 · 디테일 편 — 육각형 하나, 덩어리 몇 개",
+   "link": "https://adminmrobo.github.io/drawing_lab_04/",
+   "size": 1376950
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_03",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 03 · 얼굴 편 — 같은 기준선, 다른 얼굴",
+   "link": "https://adminmrobo.github.io/drawing_lab_03/",
+   "size": 1251651
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "structure_first_drawing_lab_02",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기",
+   "link": "https://adminmrobo.github.io/structure_first_drawing_lab_02/",
+   "size": 1224055
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_02",
+   "kind": "update",
+   "title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
+   "link": "https://adminmrobo.github.io/drawing_lab_02/",
+   "size": 1168670
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_14",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 14 · 몸 부품 편 — 손·발·팔다리·비율·포즈·렌즈·옷 주름",
+   "link": "https://adminmrobo.github.io/drawing_lab_14/",
+   "size": 1158621
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_12",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+   "link": "https://adminmrobo.github.io/drawing_lab_12/",
+   "size": 1049214
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_06",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 06 표정 편 — 감정 낱말보다 부품 먼저",
+   "link": "https://adminmrobo.github.io/drawing_lab_06/",
+   "size": 1041700
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_01",
+   "kind": "update",
+   "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
+   "link": "https://adminmrobo.github.io/drawing_lab_01/",
+   "size": 971731
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_09",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 헤어를 좌표로, 배역을 거리로",
+   "link": "https://adminmrobo.github.io/drawing_lab_09/",
+   "size": 767562
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_08",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편 — 기본 감정 여섯을 약·중·강으로",
+   "link": "https://adminmrobo.github.io/drawing_lab_08/",
+   "size": 726924
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "drawing_lab_17",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+   "link": "https://adminmrobo.github.io/drawing_lab_17/",
+   "size": 492533
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 136839
+  },
+  {
+   "date": "2026-12-24",
+   "repo": "fruitfly-lab-pose-female-member",
+   "kind": "update",
+   "title": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
+   "size": 93490
+  },
+  {
+   "date": "2026-12-24",
    "repo": "ahnboat_ontology_feed",
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
@@ -17,11 +129,11 @@
   },
   {
    "date": "2026-12-24",
-   "repo": "ahnboat_lab_gallery",
+   "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
-   "title": "Ahn-boat Lab 식구 갤러리",
-   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 3670
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3448
   },
   {
    "date": "2026-12-24",
@@ -7074,15 +7186,15 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-23T05:45:57Z",
-   "size": 30173288
+   "pushed_at": "2026-12-24T05:45:58Z",
+   "size": 30176736
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-23T15:09:49Z",
-   "size": 13472203
+   "pushed_at": "2026-12-24T08:56:51Z",
+   "size": 13605372
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-23T15:02:31Z",
+   "pushed_at": "2026-12-23T23:54:02Z",
    "size": 54876528
   },
   "ahnboat_server_room_guards": {
@@ -7282,40 +7394,40 @@
    "size": 65850271
   },
   "drawing_lab_01": {
-   "pushed_at": "2026-12-10T17:39:27Z",
-   "size": 28151101
+   "pushed_at": "2026-12-24T13:36:46Z",
+   "size": 29122832
   },
   "drawing_lab_02": {
-   "pushed_at": "2026-12-10T17:39:25Z",
-   "size": 33243895
+   "pushed_at": "2026-12-24T13:36:41Z",
+   "size": 34412565
   },
   "drawing_lab_03": {
-   "pushed_at": "2026-12-10T17:39:25Z",
-   "size": 46009068
+   "pushed_at": "2026-12-24T13:36:29Z",
+   "size": 47260719
   },
   "drawing_lab_04": {
-   "pushed_at": "2026-12-10T17:39:26Z",
-   "size": 33123661
+   "pushed_at": "2026-12-24T13:36:38Z",
+   "size": 34500611
   },
   "drawing_lab_05": {
    "pushed_at": "2026-12-10T17:39:25Z",
    "size": 35875132
   },
   "drawing_lab_06": {
-   "pushed_at": "2026-12-10T17:40:10Z",
-   "size": 132191252
+   "pushed_at": "2026-12-24T13:36:49Z",
+   "size": 133232952
   },
   "drawing_lab_07": {
    "pushed_at": "2026-12-10T17:36:19Z",
    "size": 29870382
   },
   "drawing_lab_08": {
-   "pushed_at": "2026-12-10T17:40:09Z",
-   "size": 120238460
+   "pushed_at": "2026-12-24T13:44:07Z",
+   "size": 120965384
   },
   "drawing_lab_09": {
-   "pushed_at": "2026-12-10T17:40:09Z",
-   "size": 64614260
+   "pushed_at": "2026-12-24T13:36:43Z",
+   "size": 65381822
   },
   "drawing_lab_10": {
    "pushed_at": "2026-12-10T17:40:10Z",
@@ -7326,12 +7438,12 @@
    "size": 40521416
   },
   "drawing_lab_12": {
-   "pushed_at": "2026-12-05T20:41:34Z",
-   "size": 44831671
+   "pushed_at": "2026-12-24T13:36:36Z",
+   "size": 45880885
   },
   "drawing_lab_14": {
-   "pushed_at": "2026-12-18T01:48:38Z",
-   "size": 51736665
+   "pushed_at": "2026-12-24T13:36:27Z",
+   "size": 52895286
   },
   "drawing_lab_15": {
    "pushed_at": "2026-12-18T01:48:53Z",
@@ -7342,8 +7454,8 @@
    "size": 65721132
   },
   "drawing_lab_17": {
-   "pushed_at": "2026-12-18T01:49:10Z",
-   "size": 37877820
+   "pushed_at": "2026-12-24T13:44:10Z",
+   "size": 38370353
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-10T17:40:09Z",
@@ -7394,8 +7506,8 @@
    "size": 153995719
   },
   "fruitfly-lab-pose-female-member": {
-   "pushed_at": "2026-12-17T16:01:43Z",
-   "size": 19843770
+   "pushed_at": "2026-12-24T13:43:54Z",
+   "size": 19937260
   },
   "functional_analysis_lab": {
    "pushed_at": "2026-12-18T01:49:22Z",
@@ -7782,12 +7894,12 @@
    "size": 25217477
   },
   "structure_first_drawing_lab_01": {
-   "pushed_at": "2026-12-18T01:50:45Z",
-   "size": 40420649
+   "pushed_at": "2026-12-24T13:36:32Z",
+   "size": 41993174
   },
   "structure_first_drawing_lab_02": {
-   "pushed_at": "2026-12-10T17:39:26Z",
-   "size": 14336201
+   "pushed_at": "2026-12-24T13:44:14Z",
+   "size": 15560256
   },
   "technomagia_chronicles": {
    "pushed_at": "2026-12-10T17:40:29Z",

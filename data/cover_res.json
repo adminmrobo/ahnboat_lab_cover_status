@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:46 KST",
+ "updated": "2026-12-25 00:35 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -8,7 +8,7 @@
  },
  "summary": {
   "ok": 186,
-  "none": 56,
+  "none": 57,
   "warn": 24,
   "low": 14
  },
@@ -32,6 +32,16 @@
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "adminmrobo.github.io": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-24T04:11:50Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "agent_secret_leak_lab": {
    "src": null,
@@ -78,7 +88,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-23T05:45:57Z",
+   "pushed_at": "2026-12-24T05:45:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -108,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-23T15:09:49Z",
+   "pushed_at": "2026-12-24T08:56:51Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -138,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-23T15:02:31Z",
+   "pushed_at": "2026-12-23T23:54:02Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -278,7 +288,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-23T02:22:51Z",
+   "pushed_at": "2026-12-24T02:40:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -858,7 +868,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-10T17:39:27Z",
+   "pushed_at": "2026-12-24T13:36:46Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -868,7 +878,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-10T17:39:25Z",
+   "pushed_at": "2026-12-24T13:36:41Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -878,7 +888,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-10T17:39:25Z",
+   "pushed_at": "2026-12-24T13:36:29Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -888,7 +898,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-10T17:39:26Z",
+   "pushed_at": "2026-12-24T13:36:38Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -908,7 +918,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-10T17:40:10Z",
+   "pushed_at": "2026-12-24T13:36:49Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -928,7 +938,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-10T17:40:09Z",
+   "pushed_at": "2026-12-24T13:44:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -938,7 +948,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-10T17:40:09Z",
+   "pushed_at": "2026-12-24T13:36:43Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -968,7 +978,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-05T20:41:34Z",
+   "pushed_at": "2026-12-24T13:36:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -988,7 +998,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-18T01:48:38Z",
+   "pushed_at": "2026-12-24T13:36:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1018,7 +1028,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-18T01:49:10Z",
+   "pushed_at": "2026-12-24T13:44:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1028,7 +1038,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-23T22:09:59Z",
+   "pushed_at": "2026-12-24T13:39:51Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1208,7 +1218,7 @@
    "path": "img/full/src_543_haru.webp",
    "w": 1200,
    "h": 800,
-   "pushed_at": "2026-12-23T15:46:39Z",
+   "pushed_at": "2026-12-24T13:43:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1218,7 +1228,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-17T16:01:43Z",
+   "pushed_at": "2026-12-24T13:43:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1238,7 +1248,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-23T00:50:40Z",
+   "pushed_at": "2026-12-24T00:50:21Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -2588,7 +2598,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-18T01:50:45Z",
+   "pushed_at": "2026-12-24T13:36:32Z",
    "declared": 8,
    "declared_low": 0,
    "grade": "ok"
@@ -2598,7 +2608,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-10T17:39:26Z",
+   "pushed_at": "2026-12-24T13:44:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
