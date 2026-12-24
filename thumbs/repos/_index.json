@@ -11,7 +11,7 @@
  },
  "adminmrobo.github.io": {
   "src": null,
-  "pushed_at": "2026-12-24T18:01:44Z"
+  "pushed_at": "2026-12-24T18:16:54Z"
  },
  "agent_secret_leak_lab": {
   "src": null,
@@ -34,7 +34,7 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-24T05:45:58Z",
+  "pushed_at": "2026-12-24T20:23:54Z",
   "made": "2026-12-25"
  },
  "ahnboat_lab_character_add_packs": {
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-24T16:04:20Z"
+  "pushed_at": "2026-12-24T18:21:56Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-24T15:55:04Z",
+  "pushed_at": "2026-12-24T18:34:29Z",
   "made": "2026-12-25"
  },
  "ahnboat_server_room_guards": {
@@ -68,7 +68,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-24T18:07:08Z"
+  "pushed_at": "2026-12-24T20:26:11Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -233,8 +233,8 @@
  },
  "character_x_ai_generate": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
-  "pushed_at": "2026-12-05T20:41:18Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:24:34Z",
+  "made": "2026-12-25"
  },
  "classic_ml_overview_01_lab": {
   "src": null,
@@ -454,12 +454,12 @@
  },
  "drawing_lab_11": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-24T17:58:39Z",
+  "pushed_at": "2026-12-24T20:24:45Z",
   "made": "2026-12-25"
  },
  "drawing_lab_12": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-24T17:58:41Z",
+  "pushed_at": "2026-12-24T20:24:56Z",
   "made": "2026-12-25"
  },
  "drawing_lab_13": {
@@ -489,7 +489,7 @@
  },
  "drawing_lab_18": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-24T17:27:55Z",
+  "pushed_at": "2026-12-24T19:21:23Z",
   "made": "2026-12-25"
  },
  "drawing_lab_fun": {
@@ -571,8 +571,8 @@
  },
  "fruitfly-lab-expressions-for-lacal-LLM": {
   "src": "file:images/doctor/L0245.webp",
-  "pushed_at": "2026-12-18T09:43:33Z",
-  "made": "2026-12-18"
+  "pushed_at": "2026-12-24T19:40:44Z",
+  "made": "2026-12-25"
  },
  "fruitfly-lab-gpt-image-gallery": {
   "src": "file:img/full/src_543_haru.webp",
@@ -682,8 +682,8 @@
  },
  "heat_wave_lab": {
   "src": "manifest:assets/cover/cover_01.webp",
-  "pushed_at": "2026-12-05T20:41:37Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:25:00Z",
+  "made": "2026-12-25"
  },
  "hello_space_lab": {
   "src": "name:img/cover_ch1.webp",
@@ -979,17 +979,17 @@
  },
  "mrobo_legacy_01_kisa": {
   "src": null,
-  "pushed_at": "2026-12-05T20:41:40Z"
+  "pushed_at": "2026-12-24T20:25:04Z"
  },
  "mrobo_legacy_02_kca": {
   "src": "manifest:kca2020/assets/img/cover_00.webp",
-  "pushed_at": "2026-12-05T20:41:43Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:25:07Z",
+  "made": "2026-12-25"
  },
  "mrobo_legacy_03_bigkinds": {
   "src": "name:bigkinds2017/img/cover_hub.webp",
-  "pushed_at": "2026-12-05T20:41:46Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:25:10Z",
+  "made": "2026-12-25"
  },
  "mrobo_legacy_04_startup": {
   "src": "manifest:startup2017/assets/img/cover_00.webp",
@@ -1123,8 +1123,8 @@
  },
  "Over_fitting_lab": {
   "src": "name:assets/img/cover_index.png",
-  "pushed_at": "2026-12-05T20:40:44Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:23:51Z",
+  "made": "2026-12-25"
  },
  "pacing_problem_lab": {
   "src": "manifest:index.html#cover",
@@ -1211,8 +1211,8 @@
  },
  "sphere_tag_lab": {
   "src": "name:img/cover_01.webp",
-  "pushed_at": "2026-12-22T03:11:54Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-24T20:25:18Z",
+  "made": "2026-12-25"
  },
  "statistics_note": {
   "src": "name:assets/cover_series.webp",
@@ -1234,8 +1234,8 @@
  },
  "stokes_theorem_lab": {
   "src": "name:img/cover_index.webp",
-  "pushed_at": "2026-12-05T20:41:56Z",
-  "made": "2026-12-06"
+  "pushed_at": "2026-12-24T20:25:31Z",
+  "made": "2026-12-25"
  },
  "structure_first_drawing_lab_01": {
   "src": "manifest:assets/img/cover_index.webp",

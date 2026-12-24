@@ -17,11 +17,19 @@
   },
   {
    "date": "2026-12-25",
+   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "kind": "update",
+   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+   "size": 161644365
+  },
+  {
+   "date": "2026-12-25",
    "repo": "drawing_lab_18",
    "kind": "new",
    "title": "구조 먼저 그리기 연구실 18 · 포즈·격투 편 — 콘트라포스토에서 필살기와 마법까지",
    "link": "https://adminmrobo.github.io/drawing_lab_18/",
-   "size": 83800741
+   "size": 87333075
   },
   {
    "date": "2026-12-25",
@@ -38,6 +46,14 @@
    "title": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
    "link": "https://adminmrobo.github.io/machine_learning_class_lab/",
    "size": 11980305
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "adminmrobo.github.io",
+   "kind": "new",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 10611838
   },
   {
    "date": "2026-12-25",
@@ -93,7 +109,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2496994
+   "size": 2499407
   },
   {
    "date": "2026-12-25",
@@ -117,7 +133,7 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
    "link": "https://adminmrobo.github.io/drawing_lab_11/",
-   "size": 2084906
+   "size": 2091213
   },
   {
    "date": "2026-12-25",
@@ -197,7 +213,7 @@
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
    "link": "https://adminmrobo.github.io/drawing_lab_12/",
-   "size": 948855
+   "size": 955081
   },
   {
    "date": "2026-12-25",
@@ -217,11 +233,19 @@
   },
   {
    "date": "2026-12-25",
-   "repo": "adminmrobo.github.io",
-   "kind": "new",
-   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
-   "size": 256203
+   "repo": "sphere_tag_lab",
+   "kind": "update",
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "link": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "size": 232721
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "character_x_ai_generate",
+   "kind": "update",
+   "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+   "link": "https://adminmrobo.github.io/character_x_ai_generate/",
+   "size": 102174
   },
   {
    "date": "2026-12-25",
@@ -229,7 +253,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 14052
+   "size": 33923
   },
   {
    "date": "2026-12-25",
@@ -246,6 +270,62 @@
    "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
    "link": "https://adminmrobo.github.io/ai_series_03/",
    "size": 1832
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "stokes_theorem_lab",
+   "kind": "update",
+   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
+   "link": "https://adminmrobo.github.io/stokes_theorem_lab/",
+   "size": 160
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "Over_fitting_lab",
+   "kind": "update",
+   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+   "link": "https://adminmrobo.github.io/Over_fitting_lab/",
+   "size": 119
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "heat_wave_lab",
+   "kind": "update",
+   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
+   "link": "https://adminmrobo.github.io/heat_wave_lab/",
+   "size": 85
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "mrobo_legacy_03_bigkinds",
+   "kind": "update",
+   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+   "size": 49
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "mrobo_legacy_01_kisa",
+   "kind": "update",
+   "title": "KISA 핀테크 API 3종",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "size": 28
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "mrobo_legacy_02_kca",
+   "kind": "update",
+   "title": "M-Robo 레거시 02 · KCA",
+   "link": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+   "size": 21
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 7
   },
   {
    "date": "2026-12-24",
@@ -7374,8 +7454,8 @@
    "size": 222857298
   },
   "Over_fitting_lab": {
-   "pushed_at": "2026-12-05T20:40:44Z",
-   "size": 18953622
+   "pushed_at": "2026-12-24T20:23:51Z",
+   "size": 18953741
   },
   "Recursive-Self-Improvement": {
    "pushed_at": "2026-12-03T16:58:16Z",
@@ -7410,8 +7490,8 @@
    "size": 32227644
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-24T18:01:44Z",
-   "size": 256203
+   "pushed_at": "2026-12-24T18:16:54Z",
+   "size": 10611838
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7430,16 +7510,16 @@
    "size": 22297131
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-24T05:45:58Z",
-   "size": 30176736
+   "pushed_at": "2026-12-24T20:23:54Z",
+   "size": 30176743
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-24T16:04:20Z",
-   "size": 13619424
+   "pushed_at": "2026-12-24T18:21:56Z",
+   "size": 13639295
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-24T15:55:04Z",
-   "size": 55276185
+   "pushed_at": "2026-12-24T18:34:29Z",
+   "size": 55278598
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7546,8 +7626,8 @@
    "size": 88333292
   },
   "character_x_ai_generate": {
-   "pushed_at": "2026-12-05T20:41:18Z",
-   "size": 127145841
+   "pushed_at": "2026-12-24T20:24:34Z",
+   "size": 127043667
   },
   "cnn_face_game_lab": {
    "pushed_at": "2026-12-03T16:58:12Z",
@@ -7682,12 +7762,12 @@
    "size": 31798650
   },
   "drawing_lab_11": {
-   "pushed_at": "2026-12-24T17:58:39Z",
-   "size": 42606322
+   "pushed_at": "2026-12-24T20:24:45Z",
+   "size": 42612629
   },
   "drawing_lab_12": {
-   "pushed_at": "2026-12-24T17:58:41Z",
-   "size": 46829740
+   "pushed_at": "2026-12-24T20:24:56Z",
+   "size": 46835966
   },
   "drawing_lab_14": {
    "pushed_at": "2026-12-24T17:58:44Z",
@@ -7706,8 +7786,8 @@
    "size": 40371503
   },
   "drawing_lab_18": {
-   "pushed_at": "2026-12-24T17:27:55Z",
-   "size": 83800741
+   "pushed_at": "2026-12-24T19:21:23Z",
+   "size": 87333075
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-24T17:58:54Z",
@@ -7754,8 +7834,8 @@
    "size": 12091087
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "pushed_at": "2026-12-18T09:43:33Z",
-   "size": 153995719
+   "pushed_at": "2026-12-24T19:40:44Z",
+   "size": 315640084
   },
   "fruitfly-lab-gpt-image-gallery": {
    "pushed_at": "2026-12-24T13:43:57Z",
@@ -7822,8 +7902,8 @@
    "size": 10806313
   },
   "heat_wave_lab": {
-   "pushed_at": "2026-12-05T20:41:37Z",
-   "size": 5842577
+   "pushed_at": "2026-12-24T20:25:00Z",
+   "size": 5842662
   },
   "hello_space_lab": {
    "pushed_at": "2026-12-03T16:58:07Z",
@@ -7978,16 +8058,16 @@
    "size": 16307629
   },
   "mrobo_legacy_01_kisa": {
-   "pushed_at": "2026-12-05T20:41:40Z",
-   "size": 3217999
+   "pushed_at": "2026-12-24T20:25:04Z",
+   "size": 3218027
   },
   "mrobo_legacy_02_kca": {
-   "pushed_at": "2026-12-05T20:41:43Z",
-   "size": 10686764
+   "pushed_at": "2026-12-24T20:25:07Z",
+   "size": 10686785
   },
   "mrobo_legacy_03_bigkinds": {
-   "pushed_at": "2026-12-05T20:41:46Z",
-   "size": 6975253
+   "pushed_at": "2026-12-24T20:25:10Z",
+   "size": 6975302
   },
   "mrobo_legacy_04_startup": {
    "pushed_at": "2026-12-20T05:40:10Z",
@@ -8142,8 +8222,8 @@
    "size": 22815204
   },
   "sphere_tag_lab": {
-   "pushed_at": "2026-12-22T03:11:54Z",
-   "size": 11360653
+   "pushed_at": "2026-12-24T20:25:18Z",
+   "size": 11593374
   },
   "statistics_note": {
    "pushed_at": "2026-12-23T22:10:05Z",
@@ -8154,8 +8234,8 @@
    "size": 10685513
   },
   "stokes_theorem_lab": {
-   "pushed_at": "2026-12-05T20:41:56Z",
-   "size": 25217477
+   "pushed_at": "2026-12-24T20:25:31Z",
+   "size": 25217637
   },
   "structure_first_drawing_lab_01": {
    "pushed_at": "2026-12-24T17:59:00Z",
