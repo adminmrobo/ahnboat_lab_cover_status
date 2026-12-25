@@ -89,19 +89,19 @@
   },
   {
    "date": "2026-12-25",
+   "repo": "adminmrobo.github.io",
+   "kind": "new",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 12078128
+  },
+  {
+   "date": "2026-12-25",
    "repo": "machine_learning_class_lab",
    "kind": "new",
    "title": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
    "link": "https://adminmrobo.github.io/machine_learning_class_lab/",
    "size": 11980305
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "adminmrobo.github.io",
-   "kind": "new",
-   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
-   "size": 10611838
   },
   {
    "date": "2026-12-25",
@@ -469,7 +469,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 119482
+   "size": 163090
   },
   {
    "date": "2026-12-25",
@@ -7714,8 +7714,8 @@
    "size": 32243142
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-24T22:52:35Z",
-   "size": 10611838
+   "pushed_at": "2026-12-25T02:54:45Z",
+   "size": 12078128
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -7738,12 +7738,12 @@
    "size": 30176743
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-25T00:10:01Z",
-   "size": 13724854
+   "pushed_at": "2026-12-25T02:35:49Z",
+   "size": 13768462
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-25T02:27:15Z",
-   "size": 55736187
+   "size": 55737204
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",

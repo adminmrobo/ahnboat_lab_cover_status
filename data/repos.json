@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T22:52:35Z",
+  "pushed_at": "2026-12-25T02:54:45Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -1738,7 +1738,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 10611838
+  "size_bytes": 12078128
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T00:10:01Z",
+  "pushed_at": "2026-12-25T02:35:49Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13724854
+  "size_bytes": 13768462
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55736187
+  "size_bytes": 55737204
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -6889,7 +6889,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T02:40:36Z",
+  "pushed_at": "2026-12-25T02:36:06Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6962,7 +6962,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6606492
+  "size_bytes": 6615745
  },
  {
   "repo": "AI_Model_Review",
@@ -7182,7 +7182,7 @@
    ],
    "by_lang": {
     "en": {
-     "checked": 4,
+     "checked": 3,
      "kg": 0
     },
     "ja": {
@@ -7582,7 +7582,7 @@
      "kg": 2
     },
     "vi": {
-     "checked": 4,
+     "checked": 3,
      "kg": 2
     },
     "zh": {
@@ -7808,12 +7808,12 @@
      "kg": 5
     },
     "uz": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "vi": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "zh": {
      "checked": 4,
@@ -9464,7 +9464,6 @@
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch01_genai_intro.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch02_llm.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch03_prompt_basic.html#export",
-    "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch04_prompt_design.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch05_prompt_advanced.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch06_chatgpt.html#export",
     "https://adminmrobo.github.io/ax_for_ulsan_lab/common/chapters/ch07_practice1.html#export",
@@ -9629,13 +9628,13 @@
      "versions": [
       "1.6"
      ],
-     "pages": 39
+     "pages": 38
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 39
+     "pages": 38
     },
     {
      "name": "px-fix",
@@ -9643,15 +9642,15 @@
      "versions": [
       "1"
      ],
-     "pages": 40
+     "pages": 39
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 39,
-   "px_fix": 40,
-   "pages_checked": 40
+   "retrofit": 38,
+   "px_fix": 39,
+   "pages_checked": 39
   },
   "has_pages": true,
   "size_bytes": 366368828
@@ -14965,8 +14964,8 @@
      "kg": 3
     },
     "uz": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     },
     "vi": {
      "checked": 3,
@@ -16050,7 +16049,6 @@
     "https://adminmrobo.github.io/creature_math_07_starling/ch07.html#export",
     "https://adminmrobo.github.io/creature_math_07_starling/index.html#export",
     "https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch02.html#export",
-    "https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch03.html#export",
     "https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch04.html#export",
     "https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch06.html#export"
    ],
@@ -16061,8 +16059,8 @@
      "kg": 3
     },
     "ja": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     },
     "ru": {
      "checked": 3,
@@ -16168,15 +16166,15 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 12
+     "pages": 11
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 12,
+   "retrofit": 11,
    "px_fix": 0,
-   "pages_checked": 20
+   "pages_checked": 19
   },
   "has_pages": true,
   "size_bytes": 23188052
@@ -21004,8 +21002,8 @@
      "kg": 3
     },
     "vi": {
-     "checked": 3,
-     "kg": 3
+     "checked": 2,
+     "kg": 2
     },
     "zh": {
      "checked": 3,
@@ -21564,8 +21562,8 @@
      "kg": 4
     },
     "zh": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     }
    }
   },
@@ -23751,8 +23749,8 @@
      "kg": 5
     },
     "ja": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "ru": {
      "checked": 5,
@@ -25162,8 +25160,7 @@
     "https://adminmrobo.github.io/drawing_lab_14/08_cloth.html#export",
     "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#export",
     "https://adminmrobo.github.io/drawing_lab_14/10_failure_lab.html#export",
-    "https://adminmrobo.github.io/drawing_lab_14/index.html#export",
-    "https://adminmrobo.github.io/drawing_lab_14/practice/index.html#export"
+    "https://adminmrobo.github.io/drawing_lab_14/index.html#export"
    ],
    "files": [],
    "by_lang": {
@@ -25272,7 +25269,7 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 14
+   "pages_checked": 13
   },
   "has_pages": true,
   "size_bytes": 53866639
@@ -26018,8 +26015,8 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "ja": {
      "checked": 5,
@@ -26182,8 +26179,8 @@
      "kg": 5
     },
     "ru": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "uz": {
      "checked": 5,
@@ -26383,8 +26380,8 @@
      "kg": 6
     },
     "ru": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "uz": {
      "checked": 6,
@@ -27172,7 +27169,7 @@
    "status": "none",
    "pages_with_kg": 0,
    "pages_total": 6,
-   "pages_checked": 6,
+   "pages_checked": 5,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -27213,7 +27210,7 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 6
+   "pages_checked": 5
   },
   "has_pages": true,
   "size_bytes": 52297726
@@ -27360,8 +27357,8 @@
    "files": [],
    "by_lang": {
     "en": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "ja": {
      "checked": 4,
@@ -27490,7 +27487,7 @@
    "status": "partial",
    "pages_with_kg": 1,
    "pages_total": 16,
-   "pages_checked": 16,
+   "pages_checked": 15,
    "kg_links": [
     "https://adminmrobo.github.io/fabric_ai_project/index.html#kg"
    ],
@@ -27541,15 +27538,15 @@
      "versions": [
       "1"
      ],
-     "pages": 15
+     "pages": 14
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 15,
-   "pages_checked": 16
+   "px_fix": 14,
+   "pages_checked": 15
   },
   "has_pages": true,
   "size_bytes": 7659075
@@ -28393,13 +28390,11 @@
     "https://adminmrobo.github.io/fintech_data_analysis/03_collection_plan.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#export",
-    "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/08_midterm_review.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#export",
-    "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/13_robo_advisor.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#export",
     "https://adminmrobo.github.io/fintech_data_analysis/15_final_review.html#export",
@@ -28516,19 +28511,19 @@
      "name": "ai-lab-explainer",
      "version": "",
      "versions": [],
-     "pages": 17
+     "pages": 15
     },
     {
      "name": "ai-lab-explainer-plain",
      "version": "",
      "versions": [],
-     "pages": 17
+     "pages": 15
     },
     {
      "name": "ai-lab-extend",
      "version": "",
      "versions": [],
-     "pages": 17
+     "pages": 15
     },
     {
      "name": "px-fix",
@@ -28536,15 +28531,15 @@
      "versions": [
       "1"
      ],
-     "pages": 17
+     "pages": 15
     }
    ],
    "main": "ai-lab-explainer",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 17,
-   "pages_checked": 17
+   "px_fix": 15,
+   "pages_checked": 15
   },
   "has_pages": true,
   "size_bytes": 392418119
@@ -29397,8 +29392,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 6,
@@ -29738,7 +29733,7 @@
    "status": "none",
    "pages_with_kg": 0,
    "pages_total": 509,
-   "pages_checked": 39,
+   "pages_checked": 38,
    "kg_links": [],
    "export_links": [],
    "files": [],
@@ -29823,7 +29818,7 @@
    "explicit": false,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 39
+   "pages_checked": 38
   },
   "has_pages": true,
   "size_bytes": 110954535
@@ -32442,8 +32437,8 @@
      "kg": 5
     },
     "ru": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "uz": {
      "checked": 5,
@@ -38243,8 +38238,8 @@
      "kg": 5
     },
     "zh": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     }
    }
   },
@@ -38590,8 +38585,8 @@
      "kg": 5
     },
     "zh": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     }
    }
   },
@@ -46386,7 +46381,7 @@
   "ontology": {
    "status": "full",
    "pages_with_kg": 8,
-   "pages_total": 8,
+   "pages_total": 9,
    "pages_checked": 8,
    "kg_links": [
     "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-0_index.html#kg",
@@ -46448,7 +46443,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 8,
+    "ko": 9,
     "en": 8,
     "zh": 8,
     "ja": 8,
@@ -46456,8 +46451,15 @@
     "ru": 8,
     "vi": 8
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [],
    "links": {
     "ko": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/index.html",
@@ -46489,9 +46491,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 8,
+    "ko": 9,
     "en": 8,
     "zh": 8,
     "ja": 8,
@@ -47040,7 +47042,7 @@
   "ontology": {
    "status": "full",
    "pages_with_kg": 34,
-   "pages_total": 60,
+   "pages_total": 61,
    "pages_checked": 34,
    "kg_links": [
     "https://adminmrobo.github.io/ML_model_hiring_committee/5-0_job_posting.html#kg",
@@ -47154,7 +47156,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 60,
+    "ko": 61,
     "en": 34,
     "zh": 34,
     "ja": 34,
@@ -47204,7 +47206,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 60,
+    "ko": 61,
     "en": 34,
     "zh": 34,
     "ja": 34,
@@ -54486,8 +54488,8 @@
      "kg": 2
     },
     "vi": {
-     "checked": 2,
-     "kg": 2
+     "checked": 1,
+     "kg": 1
     },
     "zh": {
      "checked": 2,
@@ -55478,8 +55480,8 @@
      "kg": 5
     },
     "uz": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "vi": {
      "checked": 5,
@@ -56292,8 +56294,8 @@
      "kg": 6
     },
     "ja": {
-     "checked": 6,
-     "kg": 6
+     "checked": 5,
+     "kg": 5
     },
     "ru": {
      "checked": 6,
@@ -60873,10 +60875,10 @@
   "checked_at": "2026-12-25",
   "site_title": "스마트 제조 연구실",
   "ontology": {
-   "status": "partial",
+   "status": "full",
    "pages_with_kg": 28,
    "pages_total": 29,
-   "pages_checked": 29,
+   "pages_checked": 28,
    "kg_links": [
     "https://adminmrobo.github.io/smart_product/index.html#kg",
     "https://adminmrobo.github.io/smart_product/weeks/appA/index.html#kg",
@@ -61167,7 +61169,7 @@
    "explicit": false,
    "retrofit": 28,
    "px_fix": 0,
-   "pages_checked": 29
+   "pages_checked": 28
   },
   "has_pages": true,
   "size_bytes": 22815204
@@ -65058,7 +65060,6 @@
     "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-8_handful.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-1_one_lap.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html#export",
-    "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-3_scores_split.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-4_underfit.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-5_complexity.html#export",
     "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-6_early_stop.html#export",
@@ -65212,15 +65213,15 @@
      "versions": [
       "1"
      ],
-     "pages": 40
+     "pages": 39
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 6,
-   "px_fix": 40,
-   "pages_checked": 40
+   "px_fix": 39,
+   "pages_checked": 39
   },
   "has_pages": true,
   "size_bytes": 218304074
@@ -65923,7 +65924,6 @@
     "https://adminmrobo.github.io/timeseries-trilogy/1_3_arima14.html#export",
     "https://adminmrobo.github.io/timeseries-trilogy/1_4_multi_vs_rolling.html#export",
     "https://adminmrobo.github.io/timeseries-trilogy/1_5_three_runners.html#export",
-    "https://adminmrobo.github.io/timeseries-trilogy/1_6_samples.html#export",
     "https://adminmrobo.github.io/timeseries-trilogy/1_7_duel_summary.html#export",
     "https://adminmrobo.github.io/timeseries-trilogy/2_1_calculator_vs_reader.html#export",
     "https://adminmrobo.github.io/timeseries-trilogy/2_2_lstm_gates.html#export",
@@ -66063,15 +66063,15 @@
      "versions": [
       "1"
      ],
-     "pages": 23
+     "pages": 22
     }
    ],
    "main": "",
    "estimate": "v1.13 이전",
    "explicit": false,
    "retrofit": 2,
-   "px_fix": 23,
-   "pages_checked": 23
+   "px_fix": 22,
+   "pages_checked": 22
   },
   "has_pages": true,
   "size_bytes": 93406342
@@ -67968,7 +67968,6 @@
    ],
    "export_links": [
     "https://adminmrobo.github.io/valuation_without_revenue/01_market_kpi.html#export",
-    "https://adminmrobo.github.io/valuation_without_revenue/02_proforma_vc.html#export",
     "https://adminmrobo.github.io/valuation_without_revenue/03_value_models.html#export",
     "https://adminmrobo.github.io/valuation_without_revenue/index.html#export"
    ],
@@ -68085,7 +68084,7 @@
      "versions": [
       "1.9"
      ],
-     "pages": 4
+     "pages": 3
     },
     {
      "name": "ai-lab-retrofit",
@@ -68099,15 +68098,15 @@
      "versions": [
       "1"
      ],
-     "pages": 4
+     "pages": 3
     }
    ],
    "main": "ai-lab-explainer 1.9",
    "estimate": "",
    "explicit": true,
    "retrofit": 1,
-   "px_fix": 4,
-   "pages_checked": 4
+   "px_fix": 3,
+   "pages_checked": 3
   },
   "has_pages": true,
   "size_bytes": 13195262
