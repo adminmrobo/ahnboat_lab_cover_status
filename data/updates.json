@@ -21,7 +21,7 @@
    "kind": "new",
    "title": "초파리 연구실 GPT 이미지 갤러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
-   "size": 175104726
+   "size": 175605078
   },
   {
    "date": "2026-12-25",
@@ -269,7 +269,7 @@
    "kind": "update",
    "title": "일할 사람이 줄어든다",
    "link": "https://adminmrobo.github.io/aging_ai_labor_research/",
-   "size": 3520434
+   "size": 3528655
   },
   {
    "date": "2026-12-25",
@@ -289,6 +289,14 @@
   },
   {
    "date": "2026-12-25",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 2956996
+  },
+  {
+   "date": "2026-12-25",
    "repo": "drawing_lab_16",
    "kind": "update",
    "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
@@ -302,14 +310,6 @@
    "title": "구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림",
    "link": "https://adminmrobo.github.io/drawing_lab_fun_02/",
    "size": 2643212
-  },
-  {
-   "date": "2026-12-25",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2512606
   },
   {
    "date": "2026-12-25",
@@ -7726,8 +7726,8 @@
    "size": 7092400
   },
   "aging_ai_labor_research": {
-   "pushed_at": "2026-12-25T01:44:28Z",
-   "size": 8819156
+   "pushed_at": "2026-12-25T02:21:34Z",
+   "size": 8827377
   },
   "ahn_boat_lab_town": {
    "pushed_at": "2026-12-10T17:39:25Z",
@@ -7742,8 +7742,8 @@
    "size": 13724854
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-25T00:00:55Z",
-   "size": 55291797
+   "pushed_at": "2026-12-25T02:27:15Z",
+   "size": 55736187
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-03T16:58:14Z",
@@ -8062,8 +8062,8 @@
    "size": 353929281
   },
   "fruitfly-lab-gpt-image-gallery": {
-   "pushed_at": "2026-12-24T13:43:57Z",
-   "size": 175104726
+   "pushed_at": "2026-12-25T02:26:02Z",
+   "size": 175605078
   },
   "fruitfly-lab-pose-female-member": {
    "pushed_at": "2026-12-25T01:49:03Z",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 11:17 KST",
+ "updated": "2026-12-25 11:55 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -68,7 +68,7 @@
    "path": "images/og.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-25T01:44:28Z",
+   "pushed_at": "2026-12-25T02:21:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-25T00:00:55Z",
+   "pushed_at": "2026-12-25T02:27:15Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1218,7 +1218,7 @@
    "path": "img/full/src_543_haru.webp",
    "w": 1200,
    "h": 800,
-   "pushed_at": "2026-12-24T13:43:57Z",
+   "pushed_at": "2026-12-25T02:26:02Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
