@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
 <style>
 /* 'AHNBOAT LAB 지식 노드 현황'(growth.html) 자세히 보기에서 이어지는 글.
-   그림: assets/coords/fig1~4.webp · 숫자: ahnboat_ontology_feed/feeds/layers.json(실시간, 못 읽으면 2026-12-13 값) */
+   그림: assets/coords/fig1~4.webp · 숫자: ahnboat_ontology_feed/feeds/layers.json(실시간, 못 읽으면 2026-12-25 값) */
 :root{--bg:#fff;--paper:#fbfaf7;--ink:#1f2224;--muted:#5f6663;--line:#1f2224;--violet:#6b4fd6;--orange:#b45309;--blue:#2f5bd3;
   --font:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -51,6 +51,19 @@ figcaption b{color:var(--ink)}
 .num span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
 .num.red b{color:#c23b3b}.num.org b{color:var(--orange)}.num.vio b{color:#5b3fd6}
 .viz{border:2px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);background:#fff;overflow:hidden;margin:0 6px}.viz svg,.viz img{display:block;width:100%;height:auto;border:0!important;box-shadow:none!important;border-radius:0!important}
+.globe{padding:20px 16px 6px;text-align:center}
+.globe h3{margin:0;font-size:clamp(20px,3.4vw,26px);line-height:1.3}
+.globe .sub{margin:4px 0 10px;font-size:14px;color:#55606a;line-height:1.6}
+.globe canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+.globe canvas.drag{cursor:grabbing}
+.globe .chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:4px 0 10px}
+.globe button{font:inherit;font-size:14px;font-weight:700;line-height:1.2;min-height:36px;padding:0 13px;border:1.5px solid currentColor;border-radius:99px;background:#fff;color:#1f2224;cursor:pointer}
+.globe button[aria-pressed=true]{background:#1f2224;color:#fff!important;border-color:#1f2224}
+.globe .info{min-height:84px;margin:0 0 12px;padding:10px 14px;border-radius:12px;background:#fbfaf7;font-size:14.5px;line-height:1.7;text-align:left}
+.globe .info b{color:#1f2224}
+.globe .key{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;font-size:13px;color:#55606a;margin:0 0 8px}
+.globe .key i{display:inline-block;width:24px;height:0;border-top:4px solid #f0a020;vertical-align:4px;margin-right:6px}
+.globe .key i.d{border-top:2px dashed #8b939b}
 .live figcaption .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2f9e5b;margin-right:4px;vertical-align:1px}
 .nums-note{font-size:12.5px;color:var(--muted);margin:-8px 0 16px}
 @media (max-width:620px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}body{font-size:16px}.lede{font-size:17.5px}}
@@ -76,7 +89,7 @@ a{color:var(--blue)}
   <h1>온톨로지로 본 지식 좌표</h1>
   <p class="by">글 · 안상선 ((주)M-Robo 대표) · 2026년 12월 13일</p>
 
-  <p class="lede">AHNBOAT LAB에 쌓인 지식 노드가 <span data-live="conceptsRound">7,500</span>개를 넘었다. 숫자가 늘수록 질문이 바뀐다. 얼마나 쌓았느냐보다 어디로 넓혀 왔고 어디가 비어 있느냐가 궁금해진다. 그래서 지식에 좌표를 붙여 봤다.</p>
+  <p class="lede">AHNBOAT LAB에 쌓인 지식 노드가 <span data-live="conceptsRound">8,500</span>개를 넘었다. 숫자가 늘수록 질문이 바뀐다. 얼마나 쌓았느냐보다 어디로 넓혀 왔고 어디가 비어 있느냐가 궁금해진다. 그래서 지식에 좌표를 붙여 봤다.</p>
 
   <div class="three">
     <b class="t">먼저 3줄</b>
@@ -120,27 +133,28 @@ a{color:var(--blue)}
   <h2><span class="n">05</span>온톨로지로 본 지식 좌표</h2>
   <p>그렇다면 어느 주제로 옮겨야 하는가. 갈 수 있는 방향은 많지만 의미 있는 방향은 드물다. 그래서 지도가 필요하다. 지식을 개념과 관계로 엮은 온톨로지가 그 지도다. 개념이 놓인 층이 위치이고, 층과 층을 잇는 관계가 통로다.</p>
   <p>층을 무엇으로 나눌지부터 정했다. 홈페이지의 랙은 콘텐츠를 보여 주려고 편의상 만든 묶음이라 지식의 분류가 될 수 없다. 그래서 층은 교육부·한국연구재단의 <b>학술표준분류 중분류</b>로 정했다. 연구실 콘텐츠에는 철학, 경제학, 경영학, 회계학, 수학, 통계학, 컴퓨터학, 미술, 뇌과학의 9개 층이 나온다. 개념은 지식 색인의 도메인 꼬리표로 층에 놓았고, 꼬리표가 없는 개념은 같은 해설 시리즈와 이웃 개념으로 층을 추정했다.</p>
+  <p>아홉 개 층 사이에는 위아래 순서가 없다. 앞의 그림에서 높이는 '다른 주제로 건너간다'는 뜻이지 순위가 아니다. 차곡차곡 쌓아 그리면 경제학과 미술을 잇는 선이 그 사이의 모든 층에 닿는 것처럼 보인다. 그래서 그림 4에서는 층을 공 모양 지도의 표면에 한 구역씩 놓고, 실제로 이어진 두 층만 공 안쪽으로 곧장 이었다.</p>
   <div class="box">
     <h3>이 틀로 들여다보니</h3>
     <ul>
-      <li><b>분야와 개념이 같은 등급에 있었다.</b> '머신러닝'이나 '미시경제학' 같은 분야 이름이 '극한' 같은 개념과 나란히 하나의 개념 노드로 들어 있었다. 이런 노드 <span data-live="rankHint">344</span>개를 층 노드와 같은 것으로 묶었다.</li>
+      <li><b>분야와 개념이 같은 등급에 있었다.</b> '머신러닝'이나 '미시경제학' 같은 분야 이름이 '극한' 같은 개념과 나란히 하나의 개념 노드로 들어 있었다. 이런 노드 <span data-live="rankHint">378</span>개를 층 노드와 같은 것으로 묶었다.</li>
       <li><b>관점 정보가 없었다.</b> 개념마다 어떤 시각으로 설명했는지 8종(수식·기전·측정·절차·생물·제도·역사·현장)으로 자동으로 붙였다.</li>
-      <li><b>한 층에 몰려 있었다.</b> 개념의 <span data-live="topShare">61%</span>가 <span data-live="topFloor">컴퓨터학</span> 층에 있다.</li>
-      <li><b>층을 직접 잇는 관계는 드물었다.</b> 겹치는 층이 없는 두 개념을 바로 잇는 관계는 <span data-live="crossRelations">41</span>개뿐이다. 층 사이 길은 대부분 여러 층에 함께 든 공유 개념을 거친다. <span data-live="floors">9</span>개 층이 만드는 <span data-live="pairsTotal">36</span>쌍 가운데 <span data-live="pairsLinked">31</span>쌍이 이어져 있고, <span data-live="missingText">철학–경제학, 철학–회계학, 철학–뇌과학, 회계학–미술, 회계학–뇌과학의 5쌍은 아직 길이 없다.</span></li>
+      <li><b>한 층에 몰려 있었다.</b> 개념의 <span data-live="topShare">53%</span>가 <span data-live="topFloor">컴퓨터학</span> 층에 있다.</li>
+      <li><b>층을 직접 잇는 관계는 드물었다.</b> 겹치는 층이 없는 두 개념을 바로 잇는 관계는 <span data-live="crossRelations">40</span>개뿐이다. 층 사이 길은 대부분 여러 층에 함께 든 공유 개념을 거친다. <span data-live="floors">9</span>개 층이 만드는 <span data-live="pairsTotal">36</span>쌍 가운데 <span data-live="pairsLinked">33</span>쌍이 이어져 있고, <span data-live="missingText">철학–회계학, 철학–뇌과학, 회계학–뇌과학의 3쌍은 아직 길이 없다.</span></li>
     </ul>
   </div>
   <div class="nums" id="nums">
-    <div class="num"><b data-n="concepts">7,521</b><span>개념</span></div>
-    <div class="num red"><b data-n="crossRelations">41</b><span>층을 직접 잇는 관계</span></div>
-    <div class="num org"><b data-n="junction">1,271</b><span>공유 개념 = 통로</span></div>
-    <div class="num vio"><b data-n="pairs">31/36</b><span>이어진 층 쌍</span></div>
+    <div class="num"><b data-n="concepts">8,551</b><span>개념</span></div>
+    <div class="num red"><b data-n="crossRelations">40</b><span>층을 직접 잇는 관계</span></div>
+    <div class="num org"><b data-n="junction">1,493</b><span>공유 개념 = 통로</span></div>
+    <div class="num vio"><b data-n="pairs">33/36</b><span>이어진 층 쌍</span></div>
   </div>
-  <p class="nums-note" id="numsNote">숫자는 2026-12-13 기준입니다.</p>
+  <p class="nums-note" id="numsNote">숫자는 2026-12-25 기준입니다.</p>
   <figure class="live" id="fig4">
-    <div class="viz" id="coordViz" role="img" aria-label="학술표준분류 중분류를 층으로 쌓고 공유 개념을 주황 세로선으로 이은 지식 좌표 대시보드">
-      <img src="assets/coords/fig4.webp" width="1600" height="1911" loading="lazy" alt="온톨로지로 본 지식 좌표(실시간 데이터를 읽지 못했을 때 보이는 정적 그림)">
+    <div class="viz" id="coordViz" role="group" aria-label="학술표준분류 중분류 9개 층을 공의 표면에 한 구역씩 놓고, 개념을 함께 가진 두 층을 공 안쪽의 주황 선으로 이은 지식 좌표 지도">
+      <img src="assets/coords/fig4.webp" width="1600" height="2171" loading="lazy" alt="온톨로지로 본 지식 좌표(실시간 데이터를 읽지 못했을 때 보이는 정적 그림)">
     </div>
-    <figcaption><b>그림 4.</b> 온톨로지로 본 지식 좌표 — <span id="fig4when">2026-12-13 기준 정적 그림</span>. 페이지를 열 때마다 온톨로지 피드를 읽어 새로 그린다. 해설 페이지의 지식 색인이 바뀌면 층·통로·수치·관점 막대가 함께 바뀐다.</figcaption>
+    <figcaption><b>그림 4.</b> 온톨로지로 본 지식 좌표 — <span id="fig4when">2026-12-25 기준 정적 그림</span>. 페이지를 열 때마다 온톨로지 피드를 읽어 새로 그린다. 구역 하나가 층 하나이고, 구역이 클수록 개념이 많다. 선은 두 층이 함께 가진 개념이 많을수록 굵다. 공을 끌면 돌아가고, 층을 고르면 그 층과 이어진 층만 남는다. 해설 페이지의 지식 색인이 바뀌면 층·통로·수치·관점 막대가 함께 바뀐다.</figcaption>
   </figure>
   <p>관점 분포가 가장 뼈아팠다. 대부분의 개념을 '어떻게 하는가'와 '어떻게 재는가'로 설명해 왔고, '왜 그렇게 되는가'와 '언제 어디서 나왔는가'는 드물었다. 같은 시각만 되풀이하면 상한에 갇힌다고 말하면서, 정작 연구실 지도도 같은 시각으로 쌓여 있었던 셈이다.</p>
   <div class="cta">
@@ -172,9 +186,6 @@ a{color:var(--blue)}
   function fmt(n){return Number(n).toLocaleString('ko-KR');}
   function txt(x,y,t,size,w,fill,anchor){return '<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" '+F+' font-size="'+size+'" font-weight="'+(w||400)+'" fill="'+(fill||'#16212b')+'" text-anchor="'+(anchor||'middle')+'">'+esc(t)+'</text>';}
   function hexA(h,a){var n=parseInt(h.slice(1),16);return 'rgba('+(n>>16&255)+','+(n>>8&255)+','+(n&255)+','+a+')';}
-  // 재현 가능한 의사난수(같은 데이터면 같은 그림)
-  function rng(seed){return function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};}
-
   function stats(d){
     var N=d.nodes,F=d.fields,s=d.stats,pairs={},i,j;
     d.edges.forEach(function(e){N[e[0]][3].forEach(function(a){N[e[1]][3].forEach(function(b){if(a!==b)pairs[Math.min(a,b)+','+Math.max(a,b)]=1;});});});
@@ -187,74 +198,184 @@ a{color:var(--blue)}
       conceptsRound:fmt(Math.floor(s.concepts/100)*100)};
   }
 
-  function draw(d,st){
-    var W=1080,H=1290,o=[],Fs=d.fields,n=Fs.length,P=d.persp;
-    o.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+' '+H+'">');
-    o.push('<rect width="'+W+'" height="'+H+'" fill="#fff"/>');
-    o.push(txt(540,62,'온톨로지로 본 지식 좌표',36,800));
-    o.push(txt(540,100,'연구실 개념 '+fmt(st.concepts)+'개를 학술표준분류 중분류(층) · 관점 · 통로로 다시 놓은 모습',19,400,'#55606a'));
-    var gap=Math.min(76,640/Math.max(1,n-1)),L=245,FW=330,SX=120,SY=56,base=170+gap*(n-1)+SY+10;
-    function XY(fi,u,v){return [L+u*FW+v*SX, base-fi*gap-v*SY];}
-    var R=rng(7),pos={};
-    d.floors.forEach(function(fl,fi){fl.pts.forEach(function(p){(pos[p[0]]=pos[p[0]]||{})[fi]=[p[1],p[2]];});});
-    // 층 면
-    for(var fi=0;fi<n;fi++){
-      var c=[XY(fi,0,0),XY(fi,1,0),XY(fi,1,1),XY(fi,0,1)],col=Fs[fi].color;
-      o.push('<polygon points="'+c.map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1);}).join(' ')+'" fill="'+hexA(col,0.09)+'" stroke="'+col+'" stroke-width="1.4"/>');
-    }
-    // 통로: 여러 층에 함께 든 개념(아래층 위치에서 수직선), 최대 110개
-    var shared=[];Object.keys(pos).forEach(function(k){var fl=Object.keys(pos[k]).map(Number).sort(function(a,b){return a-b;});if(fl.length>1)shared.push([+k,fl]);});
-    var step=Math.max(1,Math.ceil(shared.length/110));
-    for(var si=0;si<shared.length;si+=step){
-      var nd=shared[si],fl=nd[1],q=pos[nd[0]][fl[0]],a=XY(fl[0],q[0],q[1]),b=XY(fl[fl.length-1],q[0],q[1]);
-      o.push('<line x1="'+a[0].toFixed(1)+'" y1="'+a[1].toFixed(1)+'" x2="'+b[0].toFixed(1)+'" y2="'+b[1].toFixed(1)+'" stroke="#f0a020" stroke-opacity="0.45" stroke-width="'+(0.8+fl.length*0.35).toFixed(1)+'" stroke-linecap="round"/>');
-    }
-    // 점: 층마다 실제 배치 좌표에서 표본
-    d.floors.forEach(function(flr,fi){
-      var pts=flr.pts,k=Math.max(6,Math.round(pts.length/40)),stp=Math.max(1,Math.floor(pts.length/k));
-      for(var t=0;t<pts.length;t+=stp){var p=pts[t],q=XY(fi,p[1],p[2]);o.push('<circle cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="2.3" fill="'+Fs[fi].color+'" opacity="0.8"/>');}
-      var a=XY(fi,0,0);
-      o.push(txt(a[0]-12,a[1]+5,(Fs[fi].code?Fs[fi].code+' ':'')+Fs[fi].name,15,700,Fs[fi].color,'end'));
-      o.push(txt(a[0]-12,a[1]+23,'개념 '+fmt(pts.length),12,400,'#55606a','end'));
-    });
-    var zx=L+FW+SX+26,zt=base-(n-1)*gap-SY-10;
-    o.push('<line x1="'+zx+'" y1="'+(base-20)+'" x2="'+zx+'" y2="'+(zt+8)+'" stroke="#f0a020" stroke-width="3"/><polygon points="'+zx+','+zt+' '+(zx-6)+','+(zt+12)+' '+(zx+6)+','+(zt+12)+'" fill="#f0a020"/>');
-    o.push(txt(zx+10,zt-6,'주제 (층)',14,700,'#a8620a','start'));
-    var ax=XY(0,0,0);
-    o.push('<line x1="'+(ax[0]+30)+'" y1="'+(base+40)+'" x2="'+(ax[0]+142)+'" y2="'+(base+40)+'" stroke="#1f7a73" stroke-width="2.4"/><polygon points="'+(ax[0]+150)+','+(base+40)+' '+(ax[0]+138)+','+(base+34)+' '+(ax[0]+138)+','+(base+46)+'" fill="#1f7a73"/>');
-    o.push(txt(ax[0]+160,base+46,'관점 (같은 층을 넓힘)',14,600,'#1f7a73','start'));
-    // KPI 카드
-    function card(y,big,lab,sub,col){
-      o.push('<rect x="790" y="'+y+'" width="215" height="92" rx="14" fill="#fff" stroke="#1f2224" stroke-width="2"/>');
-      o.push(txt(897,y+40,big,30,800,col));o.push(txt(897,y+64,lab,14,700));o.push(txt(897,y+82,sub,12,400,'#55606a'));
-    }
-    card(170,fmt(st.relations),'개념 사이 관계','해설마다 적은 관계','#16212b');
-    card(282,fmt(st.crossRelations),'층을 직접 잇는 관계','겹치는 층이 없는 두 개념 사이','#c23b3b');
-    card(394,fmt(st.junction),'공유 개념 = 통로','여러 층에 함께 든 개념','#a8620a');
-    card(506,st.pairsLinked+'/'+st.pairsTotal,'이어진 층 쌍','관계로 닿는 층의 짝','#5b3fd6');
-    // 관점 막대
-    var top=Math.max(base+70,930);
-    o.push('<line x1="70" y1="'+top+'" x2="1010" y2="'+top+'" stroke="#dde1e7" stroke-width="1.2"/>');
-    o.push(txt(540,top+44,'개념을 어떤 관점으로 설명했나 (자동 태깅)',22,800));
-    var mx=Math.max.apply(null,P.map(function(p){return p.n;}))||1,bx0=300,bw=560;
+  // 관점 막대
+  function bars(d,st){
+    var P=d.persp,W=1080,o=[],mx=Math.max.apply(null,P.map(function(p){return p.n;}))||1,bx0=300,bw=560;
+    o.push('<line x1="70" y1="4" x2="1010" y2="4" stroke="#dde1e7" stroke-width="1.2"/>');
+    o.push(txt(540,50,'개념을 어떤 관점으로 설명했나 (자동 태깅)',28,800));
     P.forEach(function(p,i){
-      var y=top+76+i*32,w=Math.max(4,bw*p.n/mx);
-      o.push(txt(bx0-14,y+5,p.ko,15,600,'#16212b','end'));
-      o.push('<rect x="'+bx0+'" y="'+(y-10)+'" width="'+bw+'" height="18" rx="9" fill="#f1f3f6"/>');
-      o.push('<rect x="'+bx0+'" y="'+(y-10)+'" width="'+w.toFixed(1)+'" height="18" rx="9" fill="'+p.color+'"/>');
-      o.push(txt(bx0+w+10,y+5,fmt(p.n),14,700,p.color,'start'));
+      var y=92+i*42,w=Math.max(4,bw*p.n/mx);
+      o.push(txt(bx0-14,y+7,p.ko,22,600,'#16212b','end'));
+      o.push('<rect x="'+bx0+'" y="'+(y-12)+'" width="'+bw+'" height="24" rx="12" fill="#f1f3f6"/>');
+      o.push('<rect x="'+bx0+'" y="'+(y-12)+'" width="'+w.toFixed(1)+'" height="24" rx="12" fill="'+p.color+'"/>');
+      o.push(txt(bx0+w+12,y+7,fmt(p.n),21,700,p.color,'start'));
     });
-    var by=top+76+P.length*32+24;
-    o.push(txt(540,by,'개념의 '+st.topShare+'가 '+st.topFloor+' 층에 있다. 층을 직접 잇는 관계는 '+fmt(st.crossRelations)+'개, 이어진 층 쌍은 '+st.pairsLinked+'/'+st.pairsTotal+'.',17,700));
-    H=by+26;
-    o[0]='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+' '+H+'">';o[1]='<rect width="'+W+'" height="'+H+'" fill="#fff"/>';
-    o.push('</svg>');
-    return o.join('');
+    var H=92+P.length*42+6;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="관점별 개념 수">'+o.join('')+'</svg>';
+  }
+
+  // 층을 공 표면의 구역으로, 이어진 두 층만 공 안쪽의 선으로 그리는 지도
+  function globe(box,d,st){
+    var Fs=d.fields,n=Fs.length,i,j,k;
+    function mat(){return Fs.map(function(){return Fs.map(function(){return 0;});});}
+    var sh=mat(),rel=mat(),max=1;
+    d.nodes.forEach(function(nd){var f=nd[3];for(var a=0;a<f.length;a++)for(var b=0;b<f.length;b++)if(a!==b)sh[f[a]][f[b]]++;});
+    d.edges.forEach(function(e){d.nodes[e[0]][3].forEach(function(a){d.nodes[e[1]][3].forEach(function(b){if(a!==b){rel[a][b]++;rel[b][a]++;}});});});
+    var links=[];
+    for(i=0;i<n;i++)for(j=i+1;j<n;j++)if(sh[i][j]||rel[i][j]){links.push([i,j,sh[i][j]]);max=Math.max(max,sh[i][j]);}
+
+    function dot(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2];}
+    function cross(a,b){return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];}
+    function unit(a){var l=Math.hypot(a[0],a[1],a[2])||1;return [a[0]/l,a[1]/l,a[2]/l];}
+    // 1) 층 수만큼 공 위에 고르게 흩어진 자리 (서로 밀어내기, 매번 같은 결과)
+    var S=[];for(i=0;i<n;i++){var y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),t=i*2.399963;S.push([r*Math.cos(t),y,r*Math.sin(t)]);}
+    for(k=0;k<400;k++)S=S.map(function(p,a){
+      var f=[0,0,0];S.forEach(function(q,b){if(a===b)return;var v=[p[0]-q[0],p[1]-q[1],p[2]-q[2]],l=Math.pow(dot(v,v)||1e-6,2);f[0]+=v[0]/l;f[1]+=v[1]/l;f[2]+=v[2]/l;});
+      return unit([p[0]+f[0]*.02,p[1]+f[1]*.02,p[2]+f[2]*.02]);});
+    var minD=Math.PI;for(i=0;i<n;i++)for(j=i+1;j<n;j++)minD=Math.min(minD,Math.acos(Math.max(-1,Math.min(1,dot(S[i],S[j])))));
+    // 2) 많이 이어진 층끼리 가까운 자리에 놓기 (자리 맞바꾸기)
+    var at=Fs.map(function(_,q){return q;});
+    function cost(){var c=0;links.forEach(function(l){c-=Math.sqrt(l[2])*dot(S[at[l[0]]],S[at[l[1]]]);});return c;}
+    var best=cost(),moved=true;
+    while(moved){moved=false;for(i=0;i<n;i++)for(j=i+1;j<n;j++){var x=at[i];at[i]=at[j];at[j]=x;var c=cost();if(c<best-1e-9){best=c;moved=true;}else{x=at[i];at[i]=at[j];at[j]=x;}}}
+    // 3) 구역 크기와 점
+    var big=Math.max.apply(null,d.floors.map(function(f){return f.pts.length;}))||1;
+    var Z=Fs.map(function(f,fi){
+      var c=S[at[fi]],u=unit(cross(Math.abs(c[1])>.9?[1,0,0]:[0,1,0],c)),v=cross(c,u),pts=d.floors[fi].pts;
+      var ang=minD*(.15+.2*Math.sqrt(pts.length/big));
+      function on(rr,th){var s=Math.sin(rr),a=s*Math.cos(th),b=s*Math.sin(th),q=Math.cos(rr);return [c[0]*q+u[0]*a+v[0]*b,c[1]*q+u[1]*a+v[1]*b,c[2]*q+u[2]*a+v[2]*b];}
+      var rim=[],ds=[],m=Math.max(6,Math.round(pts.length/20)),q;
+      for(q=0;q<72;q++)rim.push(on(ang,q/72*2*Math.PI));
+      for(k=1;k<6;k++)for(q=0;q<48;q++)rim.push(on(ang*k/6,q/48*2*Math.PI));
+      for(q=0;q<m;q++)ds.push(on(ang*.93*Math.sqrt((q+.5)/m),q*2.399963));
+      return {c:c,rim:rim,dots:ds,ang:ang,n:pts.length};
+    });
+
+    box.innerHTML='<div class="globe"><h3>온톨로지로 본 지식 좌표</h3>'+
+      '<p class="sub">연구실 개념 '+fmt(st.concepts)+'개 · 개념 사이 관계 '+fmt(st.relations)+'개를 '+n+'개 층에 놓은 모습</p>'+
+      '<canvas role="img" aria-label="공 표면에 놓인 '+n+'개 층과 층 사이를 잇는 선. 자세한 연결은 아래 단추로 층을 고르면 글로 나온다."></canvas>'+
+      '<div class="key"><span><i></i>함께 가진 개념(굵을수록 많음)</span><span><i class="d"></i>관계만 있음</span></div>'+
+      '<div class="chips"></div><div class="info" aria-live="polite"></div></div>'+bars(d,st);
+    var cv=box.querySelector('canvas'),g=cv.getContext('2d'),chips=box.querySelector('.chips'),info=box.querySelector('.info');
+    var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sel=-1,spin=!still,goal=null,held=false,seen=true,W=0,H=0,DPR=1,R=1,raf=0;
+    var M=[[1,0,0],[0,1,0],[0,0,1]];
+    function ap(p){return [dot(M[0],p),dot(M[1],p),dot(M[2],p)];}
+    function turn(ax,a){ // 화면 기준 축으로 돌리기
+      var c=Math.cos(a),s=Math.sin(a),t=1-c,x=ax[0],y=ax[1],z=ax[2];
+      var Q=[[t*x*x+c,t*x*y-s*z,t*x*z+s*y],[t*x*y+s*z,t*y*y+c,t*y*z-s*x],[t*x*z-s*y,t*y*z+s*x,t*z*z+c]];
+      var N=Q.map(function(q){return [0,1,2].map(function(k){return q[0]*M[0][k]+q[1]*M[1][k]+q[2]*M[2][k];});});
+      N[0]=unit(N[0]);N[2]=unit(cross(N[0],N[1]));N[1]=cross(N[2],N[0]);M=N;}
+    function toward(G,frac){ // 목표 자세 G까지 남은 회전을 frac만큼 돌리기
+      var D=G.map(function(r){return M.map(function(m){return dot(r,m);});});
+      var ax=[D[2][1]-D[1][2],D[0][2]-D[2][0],D[1][0]-D[0][1]],l=Math.hypot(ax[0],ax[1],ax[2]),an=Math.atan2(l,D[0][0]+D[1][1]+D[2][2]-1);
+      if(an<.01){M=G;return true;}if(l<1e-6)ax=[0,1,0];turn(unit(ax),an*frac);if(frac>=1)M=G;return frac>=1;}
+    // q층의 선이 다른 구역 위를 지나 보이지 않고 구역끼리도 덜 겹치는 자세 찾기
+    var memo={};
+    function view(q){
+      if(memo[q])return memo[q];
+      var keep=M,bestG=null,bc=1e9;
+      for(var t=1;t<=2500;t++){
+        var u1=(t*.754877666)%1,u2=(t*.569840291)%1,u3=(t*.618033989)%1;
+        var A=Math.sqrt(1-u1),B=Math.sqrt(u1),x=A*Math.sin(6.283185*u2),y=A*Math.cos(6.283185*u2),z=B*Math.sin(6.283185*u3),w=B*Math.cos(6.283185*u3);
+        M=[[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w)],[2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w)],[2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]];
+        var c=Z.map(function(o){var e=ap(o.c),k=4.2/(4.2-e[2]);return [e[0]*k,e[1]*k,e[2]];}),v=c[q][2]<.35?9:0;
+        for(var a=0;a<n&&v<bc;a++){
+          for(var b=a+1;b<n;b++){var g1=Math.sin(Z[a].ang)+Math.sin(Z[b].ang)+.06-Math.hypot(c[a][0]-c[b][0],c[a][1]-c[b][1]);if(g1>0)v+=g1*g1*6;}
+          if(a!==q&&linked(q,a))for(b=0;b<n;b++)if(b!==a&&b!==q){
+            var dx=c[a][0]-c[q][0],dy=c[a][1]-c[q][1],f=Math.max(0,Math.min(1,((c[b][0]-c[q][0])*dx+(c[b][1]-c[q][1])*dy)/(dx*dx+dy*dy||1)));
+            var g2=.3-Math.hypot(c[q][0]+f*dx-c[b][0],c[q][1]+f*dy-c[b][1]);if(g2>0)v+=g2*g2*12;}
+        }
+        if(v<bc){bc=v;bestG=M;}
+      }
+      M=keep;return memo[q]=bestG;}
+    function pr(p){var k=4.2/(4.2-p[2]);return [W/2+p[0]*R*k,H/2-p[1]*R*k];}
+    function ease(z){var t=Math.max(0,Math.min(1,(z+.12)/.4));return t*t*(3-2*t);}
+    function linked(a,b){return sh[a][b]||rel[a][b];}
+    // 화면에 보이는 구역의 바깥 테두리 (공 가장자리에서 접히는 부분까지 감싼다)
+    function path(q){
+      var p=q.map(pr).sort(function(a,b){return a[0]-b[0]||a[1]-b[1];});
+      function half(l){var h=[];l.forEach(function(c){while(h.length>1){var a=h[h.length-2],b=h[h.length-1];if((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])<=0)h.pop();else break;}h.push(c);});h.pop();return h;}
+      g.beginPath();half(p).concat(half(p.slice().reverse())).forEach(function(s,m){if(m)g.lineTo(s[0],s[1]);else g.moveTo(s[0],s[1]);});g.closePath();}
+
+    function paint(){
+      g.setTransform(DPR,0,0,DPR,0,0);g.clearRect(0,0,W,H);
+      var rr=R*4.2/Math.sqrt(4.2*4.2-1),gr=g.createRadialGradient(W/2-rr*.3,H/2-rr*.35,rr*.1,W/2,H/2,rr);
+      gr.addColorStop(0,'#ffffff');gr.addColorStop(1,'#eef1f5');
+      g.beginPath();g.arc(W/2,H/2,rr,0,7);g.fillStyle=gr;g.fill();g.strokeStyle='#c9d0d8';g.lineWidth=1.4;g.stroke();
+      var V=Z.map(function(z,q){return {i:q,c:ap(z.c),rim:z.rim.map(ap),dots:z.dots.map(ap)};});
+      function zone(v,al,solid){
+        var off=sel>=0&&v.i!==sel&&!linked(sel,v.i),col=off?'#9aa1a8':Fs[v.i].color;
+        g.globalAlpha=al;path(v.rim);
+        if(solid){g.fillStyle='#fff';g.globalAlpha=al*.96;g.fill();g.globalAlpha=al;}
+        g.fillStyle=hexA(col,v.i===sel?.24:.13);g.fill();g.strokeStyle=col;g.lineWidth=v.i===sel?3:1.6;g.stroke();
+        g.fillStyle=col;var r=Math.max(1.1,R*.0068);
+        v.dots.forEach(function(p){var s=pr(p);g.globalAlpha=al*.55;g.beginPath();g.arc(s[0],s[1],r,0,7);g.fill();});
+        g.globalAlpha=1;}
+      // 뒤쪽 구역 → 안쪽의 선 → 앞쪽 구역 순서로 덮어 그려 앞뒤가 보이게 한다
+      V.sort(function(a,b){return a.c[2]-b.c[2];});
+      V.forEach(function(v){if(v.c[2]<.28)zone(v,.42,false);});
+      var C=[];V.forEach(function(v){C[v.i]=v.c;});
+      links.slice().sort(function(a,b){return C[a[0]][2]+C[a[1]][2]-C[b[0]][2]-C[b[1]][2];}).forEach(function(l){
+        var on=sel<0||l[0]===sel||l[1]===sel;if(!on)return;
+        var a=pr(C[l[0]]),b=pr(C[l[1]]);
+        g.lineCap='round';g.globalAlpha=sel<0?.5:.85;
+        if(l[2]){g.strokeStyle='#f0a020';g.lineWidth=(1+9*Math.sqrt(l[2]/max))*R/260;g.setLineDash([]);}
+        else{g.strokeStyle='#8b939b';g.lineWidth=1.8;g.setLineDash([6,5]);}
+        g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);
+        g.fillStyle=g.strokeStyle;[a,b].forEach(function(e){g.beginPath();g.arc(e[0],e[1],Math.max(3,g.lineWidth*.8),0,7);g.fill();});});
+      var fs=Math.max(12.5,Math.min(18,R*.064));g.textAlign='center';g.lineJoin='round';
+      function name(v){
+        var s=pr(v.c),f=Fs[v.i],off=sel>=0&&v.i!==sel&&!linked(sel,v.i),e=ease(v.c[2]);
+        var sub=sel<0||v.i===sel?'개념 '+fmt(Z[v.i].n):off?'아직 길 없음':sh[sel][v.i]?'함께 '+fmt(sh[sel][v.i]):'관계만 있음';
+        g.globalAlpha=.5+.5*e;g.strokeStyle='#fff';g.lineWidth=4.5;
+        g.font='800 '+fs+'px "IBM Plex Sans KR","Noto Sans KR",sans-serif';g.strokeText(f.name,s[0],s[1]);g.fillStyle=off?'#767d84':f.color;g.fillText(f.name,s[0],s[1]);
+        g.font='600 '+(fs*.78)+'px "IBM Plex Sans KR","Noto Sans KR",sans-serif';g.strokeText(sub,s[0],s[1]+fs*1.05);g.fillStyle='#3d464e';g.fillText(sub,s[0],s[1]+fs*1.05);}
+      // 뒤쪽 이름표는 앞쪽 구역에 가려진다
+      V.forEach(function(v){if(v.c[2]<=0)name(v);});
+      V.forEach(function(v){var e=ease(v.c[2]);if(e>0)zone(v,e,true);});
+      V.forEach(function(v){if(v.c[2]>0)name(v);});
+      g.globalAlpha=1;
+    }
+    var last=0;
+    function loop(t){raf=0;var dt=Math.min(50,t-last||16);last=t;
+      if(goal&&toward(goal,still?1:1-Math.pow(.88,dt/16)))goal=null;
+      if(spin&&!held&&sel<0&&!goal)turn([0,1,0],dt*.00016);
+      paint();if(seen&&(goal||(spin&&!held&&sel<0)))ask();}
+    function ask(){if(!raf)raf=requestAnimationFrame(loop);}
+    function say(){
+      if(sel<0){info.innerHTML='층을 하나 고르면 그 층과 이어진 층만 남는다. 층 '+n+'개가 만드는 '+st.pairsTotal+'쌍 가운데 '+st.pairsLinked+'쌍이 이어져 있다.';return;}
+      var on=[],no=[],ro=[];Fs.forEach(function(f,q){if(q===sel)return;if(sh[sel][q])on.push([sh[sel][q],f.name]);else if(rel[sel][q])ro.push(f.name);else no.push(f.name);});
+      on.sort(function(a,b){return b[0]-a[0];});
+      info.innerHTML='<b>'+esc(Fs[sel].name)+'</b> · 개념 '+fmt(Z[sel].n)+'개<br><b>함께 가진 개념</b> '+(on.map(function(o){return esc(o[1])+' '+fmt(o[0]);}).join(', ')||'없음')+
+        (ro.length?'<br><b>관계만 있음</b> '+esc(ro.join(', ')):'')+(no.length?'<br><b>아직 길 없음</b> '+esc(no.join(', ')):'');}
+    function pick(q){sel=q===sel?-1:q;goal=sel>=0?view(sel):null;
+      chips.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.f===sel));});say();ask();}
+    chips.innerHTML='<button type="button" data-f="-1" aria-pressed="true">전체</button>'+Fs.map(function(f,q){return '<button type="button" data-f="'+q+'" aria-pressed="false" style="color:'+f.color+'">'+esc(f.name)+'</button>';}).join('')+
+      '<button type="button" data-spin>'+(spin?'회전 멈춤':'회전')+'</button>';
+    chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+      if(b.dataset.spin!=null){spin=!spin;b.textContent=spin?'회전 멈춤':'회전';if(spin&&sel>=0)pick(-1);ask();return;}
+      var q=+b.dataset.f;if(q!==sel)pick(q);});
+    var px,py,far;
+    cv.addEventListener('pointerdown',function(e){held=true;far=0;px=e.clientX;py=e.clientY;goal=null;cv.setPointerCapture(e.pointerId);cv.classList.add('drag');});
+    cv.addEventListener('pointermove',function(e){if(!held)return;var dx=e.clientX-px,dy=e.clientY-py;px=e.clientX;py=e.clientY;far+=Math.abs(dx)+Math.abs(dy);turn([0,1,0],dx/R);turn([1,0,0],dy/R);ask();});
+    function up(e){if(!held)return;held=false;cv.classList.remove('drag');
+      if(e.type==='pointerup'&&far<6){var b=cv.getBoundingClientRect(),mx=e.clientX-b.left,my=e.clientY-b.top,hit=-1,hd=1e9;
+        Z.forEach(function(z,q){var c=ap(z.c),s=pr(c),l=Math.hypot(s[0]-mx,s[1]-my);if(l<R*Math.sin(z.ang)*1.05){var w=l-c[2]*R;if(w<hd){hd=w;hit=q;}}});
+        if(hit>=0)pick(hit);else if(sel>=0)pick(-1);}
+      ask();}
+    cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+    function size(){W=cv.parentNode.clientWidth-32;H=Math.min(W*.98,620);DPR=Math.min(2,window.devicePixelRatio||1);cv.width=W*DPR;cv.height=H*DPR;cv.style.height=H+'px';R=Math.min(W,H)*.44;paint();ask();}
+    window.addEventListener('resize',size);
+    if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;if(seen)ask();}).observe(cv);
+    var bi=0;Z.forEach(function(z,q){if(z.n>Z[bi].n)bi=q;});
+    M=view(bi);say();size();
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ask);
   }
 
   fetch(URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     var st=stats(d),when=String(d.updated||'').slice(0,10);
-    var v=document.getElementById('coordViz');if(v)v.innerHTML=draw(d,st);
+    var v=document.getElementById('coordViz');if(v)globe(v,d,st);
     var w=document.getElementById('fig4when');if(w)w.innerHTML='<span class="dot"></span>실시간 · 온톨로지 기준 '+esc(when);
     var map={concepts:fmt(st.concepts),crossRelations:fmt(st.crossRelations),junction:fmt(st.junction),pairs:st.pairsLinked+'/'+st.pairsTotal};
     document.querySelectorAll('#nums [data-n]').forEach(function(b){if(map[b.dataset.n]!=null)b.textContent=map[b.dataset.n];});

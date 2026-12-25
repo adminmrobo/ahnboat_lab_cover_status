@@ -71,7 +71,7 @@ python3 scripts/make_thumbs.py --fetch                     # 바뀐 저장소만
 
 ## 콘텐츠 현황판 · 공개 카탈로그
 
-- `growth_coords.html` — **온톨로지로 본 지식 좌표**(글). growth.html 자세히 보기(`?view=full`) 아래 링크에서 이어진다. 관점은 면을 넓히고 주제의 전환은 층을 바꾼다는 틀로 연구실 지식 노드를 교육부·한국연구재단 학술표준분류 중분류(층)·관점·통로로 다시 본 글. 그림 1~3은 `assets/coords/fig1~3.webp`(개념도). 그림 4(층·통로·수치·관점 막대)와 본문 수치는 ahnboat_ontology_feed의 `feeds/layers.json`을 페이지를 열 때마다 읽어 SVG로 새로 그리는 동적 대시보드다(못 읽으면 `fig4.webp` 정적 그림과 2026-12-13 값).
+- `growth_coords.html` — **온톨로지로 본 지식 좌표**(글). growth.html 자세히 보기(`?view=full`) 아래 링크에서 이어진다. 관점은 면을 넓히고 주제의 전환은 층을 바꾼다는 틀로 연구실 지식 노드를 교육부·한국연구재단 학술표준분류 중분류(층)·관점·통로로 다시 본 글. 그림 1~3은 `assets/coords/fig1~3.webp`(개념도). 그림 4(층을 공 표면의 구역으로, 이어진 두 층만 안쪽 선으로 놓은 돌려 보는 지도 + 관점 막대)와 본문 수치는 ahnboat_ontology_feed의 `feeds/layers.json`을 페이지를 열 때마다 읽어 새로 그리는 동적 대시보드다(못 읽으면 `fig4.webp` 정적 그림과 2026-12-25 값).
 - `growth_crime.html` — **AI 범죄학 지식 노드 현황**. growth.html의 AI 범죄 전용판. 데이터는 ai_crime_lab의 `data/crime_kg.json`(AI 범죄학 뼈대 13개 영역)을 `scripts/build_growth_crime.py`가 받아 `data/growth_crime.json`으로 만든다(하루 두 번, scan.yml).
 - `admin.html` — **콘텐츠 관리실**. 비밀번호로 들어가 표를 바로 고치고 저장한다(아래 설명).
 - `hub.html` — 콘텐츠 현황판(관리용). **관리자 키**를 넣어야 열린다. 키는 브라우저 안에서만 쓰인다.
