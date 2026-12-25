@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T03:08:04Z",
+  "pushed_at": "2026-12-25T12:20:22Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55737204
+  "size_bytes": 55710541
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3288,7 +3288,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T11:07:40Z",
+  "pushed_at": "2026-12-25T13:31:33Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3479,7 +3479,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 822925441
+  "size_bytes": 846986160
  },
  {
   "repo": "ahns_rewards_lab",
@@ -29835,7 +29835,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T01:36:10Z",
+  "pushed_at": "2026-12-25T13:23:37Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -29857,30 +29857,74 @@
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.html"
+    "ko": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.html",
+    "en": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.en.html",
+    "zh": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.zh.html",
+    "ja": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.ja.html",
+    "uz": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.uz.html",
+    "ru": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.ru.html",
+    "vi": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 1
+    "ko": 1,
+    "en": 1,
+    "zh": 1,
+    "ja": 1,
+    "uz": 1,
+    "ru": 1,
+    "vi": 1
    }
   },
   "skills": {
@@ -29893,7 +29937,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 353929281
+  "size_bytes": 359707903
  },
  {
   "repo": "fruitfly-lab-gpt-image-gallery",
@@ -29902,7 +29946,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T02:26:02Z",
+  "pushed_at": "2026-12-25T13:29:59Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -29924,30 +29968,74 @@
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 3
+    "ko": 3,
+    "en": 3,
+    "zh": 3,
+    "ja": 3,
+    "uz": 3,
+    "ru": 3,
+    "vi": 3
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.html"
+    "ko": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.html",
+    "en": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.en.html",
+    "zh": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.zh.html",
+    "ja": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.ja.html",
+    "uz": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.uz.html",
+    "ru": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.ru.html",
+    "vi": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 3
+    "ko": 3,
+    "en": 3,
+    "zh": 3,
+    "ja": 3,
+    "uz": 3,
+    "ru": 3,
+    "vi": 3
    }
   },
   "skills": {
@@ -29960,7 +30048,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 175605078
+  "size_bytes": 254092883
  },
  {
   "repo": "fruitfly-lab-pose-female-member",

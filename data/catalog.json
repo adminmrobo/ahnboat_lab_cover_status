@@ -2169,7 +2169,13 @@
    "site_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fruitfly-lab-gpt-image-gallery.jpg"
   },
@@ -6677,7 +6683,13 @@
    "site_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/fruitfly-lab-expressions-for-lacal-LLM.jpg"
   },

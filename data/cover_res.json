@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 20:51 KST",
+ "updated": "2026-12-25 23:29 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-25T03:08:04Z",
+   "pushed_at": "2026-12-25T12:20:22Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T11:07:40Z",
+   "pushed_at": "2026-12-25T13:31:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1208,7 +1208,7 @@
    "path": "images/doctor/L0245.webp",
    "w": 1200,
    "h": 678,
-   "pushed_at": "2026-12-25T01:36:10Z",
+   "pushed_at": "2026-12-25T13:23:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1218,7 +1218,7 @@
    "path": "img/full/src_543_haru.webp",
    "w": 1200,
    "h": 800,
-   "pushed_at": "2026-12-25T02:26:02Z",
+   "pushed_at": "2026-12-25T13:29:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

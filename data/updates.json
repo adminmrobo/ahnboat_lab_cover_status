@@ -9,19 +9,19 @@
  "log": [
   {
    "date": "2026-12-25",
-   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
-   "kind": "update",
-   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
-   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
-   "size": 199933562
-  },
-  {
-   "date": "2026-12-25",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "new",
    "title": "초파리 연구실 GPT 이미지 갤러리",
    "link": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
-   "size": 175605078
+   "size": 254092883
+  },
+  {
+   "date": "2026-12-25",
+   "repo": "fruitfly-lab-expressions-for-lacal-LLM",
+   "kind": "update",
+   "title": "연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
+   "size": 205712184
   },
   {
    "date": "2026-12-25",
@@ -661,7 +661,7 @@
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 2956996
+   "size": 2983659
   },
   {
    "date": "2026-12-25",
@@ -8854,8 +8854,8 @@
    "size": 12055406
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-25T03:08:04Z",
-   "size": 55737204
+   "pushed_at": "2026-12-25T12:20:22Z",
+   "size": 55710541
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -9170,12 +9170,12 @@
    "size": 110972920
   },
   "fruitfly-lab-expressions-for-lacal-LLM": {
-   "pushed_at": "2026-12-25T01:36:10Z",
-   "size": 353929281
+   "pushed_at": "2026-12-25T13:23:37Z",
+   "size": 359707903
   },
   "fruitfly-lab-gpt-image-gallery": {
-   "pushed_at": "2026-12-25T02:26:02Z",
-   "size": 175605078
+   "pushed_at": "2026-12-25T13:29:59Z",
+   "size": 254092883
   },
   "fruitfly-lab-pose-female-member": {
    "pushed_at": "2026-12-25T10:30:09Z",
