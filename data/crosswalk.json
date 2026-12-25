@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 178,
+"count": 177,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -91,20 +91,6 @@
 "lock_and_key_lab/ontology.html",
 "lock_and_key_lab/signals.html",
 "lock_and_key_lab/workbook.html"
-]
-},
-{
-"node": "lab:concept/autoregressive",
-"ko": "자기회귀 생성",
-"topics": [
-"lab:topic/autoregressive-generation"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"inference_engineering_study/01_transformer.html",
-"inference_engineering_study/index.html",
-"inference_engineering_study/index.html"
 ]
 },
 {
@@ -219,7 +205,7 @@
 "pages": [
 "character_x_ai_classify/index.html",
 "character_x_ai_generate/index.html",
-"deep_learning_class_lab/w14_gpt_chatgpt.html"
+"creature_math_06_ant/index.html"
 ]
 },
 {
@@ -232,6 +218,20 @@
 "confidence": "low",
 "pages": [
 "topology_ai_lab/03_connectedness.html"
+]
+},
+{
+"node": "lab:concept/continuity",
+"ko": "연속",
+"topics": [
+"lab:topic/continuity-topology"
+],
+"auto": true,
+"confidence": "low",
+"pages": [
+"creature_math_04_virus/ch06.html",
+"creature_math_09_octopus/ch02.html",
+"creature_math_09_octopus/ch03.html"
 ]
 },
 {
@@ -353,18 +353,6 @@
 "ko": "트랜스포머",
 "topics": [
 "lab:topic/transformer"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/01_how_genai_works.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-01-how-genai-works/9",
-"ko": "환각",
-"topics": [
-"lab:topic/hallucination"
 ],
 "auto": true,
 "confidence": "mid",
@@ -996,7 +984,7 @@
 "pages": [
 "ai_rendering/1-3_faces_on_a_map.html",
 "bayesian-statistics-for-data-scientists/01_what_is_statistics.html",
-"deep_learning_class_lab/w04_gradient_descent.html"
+"creature_math_09_octopus/ch01.html"
 ]
 },
 {
@@ -1022,9 +1010,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"creature_math_01_jellyfish/ch07.html",
 "deep_learning_class_lab/w09_cnn_family_transfer.html",
-"deep_learning_class_lab/w10_autoencoder_gan.html",
-"DL_model_hiring_committee/6-0_job_posting.html"
+"deep_learning_class_lab/w10_autoencoder_gan.html"
 ]
 },
 {

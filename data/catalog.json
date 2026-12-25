@@ -1261,7 +1261,13 @@
    "site_url": "https://adminmrobo.github.io/ml_project_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ml_project_lab.jpg",
    "lecture": "Y"
@@ -1277,7 +1283,13 @@
    "site_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/gradient_descent_zero_lab.jpg"
   },
@@ -1958,7 +1970,13 @@
    "site_url": "https://adminmrobo.github.io/movie_x_ai/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/movie_x_ai.jpg"
   },
@@ -1973,7 +1991,13 @@
    "site_url": "https://adminmrobo.github.io/voice_x_ai/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/voice_x_ai.jpg"
   },
@@ -2773,7 +2797,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_prompt_design_00.jpg"
   },
@@ -2788,7 +2818,13 @@
    "site_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C03-M5.webp"
   },
@@ -3154,7 +3190,13 @@
    "site_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ontology_second_barin_os.jpg"
   },
@@ -3169,7 +3211,13 @@
    "site_url": "https://adminmrobo.github.io/first_principles_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/first_principles_lab.jpg"
   },
@@ -3731,7 +3779,13 @@
    "site_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/aging_ai_labor_research.jpg"
   },
@@ -4105,7 +4159,13 @@
    "site_url": "https://adminmrobo.github.io/greek_letters_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/greek_letters_lab.jpg"
   },
@@ -4156,7 +4216,13 @@
    "site_url": "https://adminmrobo.github.io/air_flow_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/air_flow_lab.jpg"
   },
@@ -4171,7 +4237,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_01_jellyfish.jpg"
   },
@@ -4186,7 +4258,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_02_slime/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_02_slime.jpg"
   },
@@ -4201,7 +4279,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_03_amoeba.jpg"
   },
@@ -4216,7 +4300,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_04_virus/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_04_virus.jpg"
   },
@@ -4231,7 +4321,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_05_firefly.jpg"
   },
@@ -4246,7 +4342,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_06_ant/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_06_ant.jpg"
   },
@@ -4261,7 +4363,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_07_starling/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_07_starling.jpg"
   },
@@ -4276,7 +4384,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_08_snake/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_08_snake.jpg"
   },
@@ -4291,7 +4405,13 @@
    "site_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/creature_math_09_octopus.jpg"
   },
@@ -4600,7 +4720,13 @@
    "site_url": "https://adminmrobo.github.io/variational-ai/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/variational-ai.jpg"
   },
@@ -5285,7 +5411,13 @@
    "site_url": "https://adminmrobo.github.io/markov_player/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/markov_player.jpg"
   },
@@ -6130,7 +6262,13 @@
    "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/ahns_rewards_lab.jpg"
   },
@@ -6326,7 +6464,13 @@
    "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/mrobo_legacy_04_startup.jpg"
   },
@@ -6518,7 +6662,13 @@
    "site_url": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/cats/C10-M2.webp"
   },
