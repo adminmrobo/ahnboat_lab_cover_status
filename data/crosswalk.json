@@ -1934,8 +1934,7 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html",
-"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
+"ai-nlp-data-analysis/06-2_vector_visualization.html"
 ]
 },
 {
@@ -1972,8 +1971,7 @@
 "confidence": "low",
 "pages": [
 "ai-nlp-data-analysis/06-2_vector_visualization.html",
-"cnn_face_game_lab/index.html",
-"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
+"cnn_face_game_lab/index.html"
 ]
 },
 {
@@ -2135,8 +2133,7 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
-"python_machine_learning_lab/w01_ai_model_overview.html",
-"python_machine_learning_lab/w12_unsupervised_kmeans_pca.html"
+"python_machine_learning_lab/w01_ai_model_overview.html"
 ]
 },
 {
