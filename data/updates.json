@@ -8,6 +8,30 @@
  },
  "log": [
   {
+   "date": "2026-12-26",
+   "repo": "fruitfly-lab-gpt-image-gallery",
+   "kind": "update",
+   "title": "초파리 연구실 GPT 이미지 갤러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
+   "size": 172016
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "fruitfly-lab-pose-female-member",
+   "kind": "update",
+   "title": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
+   "size": 130633
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "adminmrobo.github.io",
+   "kind": "update",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 97933
+  },
+  {
    "date": "2026-12-25",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "new",
@@ -8826,8 +8850,8 @@
    "size": 30159901
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-25T02:54:45Z",
-   "size": 12078128
+   "pushed_at": "2026-12-25T17:15:49Z",
+   "size": 12176061
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-25T09:46:05Z",
@@ -9174,12 +9198,12 @@
    "size": 359707903
   },
   "fruitfly-lab-gpt-image-gallery": {
-   "pushed_at": "2026-12-25T13:29:59Z",
-   "size": 254092883
+   "pushed_at": "2026-12-25T22:13:26Z",
+   "size": 254264899
   },
   "fruitfly-lab-pose-female-member": {
-   "pushed_at": "2026-12-25T10:30:09Z",
-   "size": 20620413
+   "pushed_at": "2026-12-25T22:13:28Z",
+   "size": 20751046
   },
   "functional_analysis_lab": {
    "pushed_at": "2026-12-25T10:30:20Z",
