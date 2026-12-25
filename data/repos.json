@@ -559,7 +559,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T18:01:44Z",
+  "pushed_at": "2026-12-24T22:11:24Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1660,18 +1660,18 @@
      "versions": [
       "1"
      ],
-     "pages": 11
+     "pages": 13
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
    "retrofit": 1,
-   "px_fix": 11,
+   "px_fix": 13,
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 32227644
+  "size_bytes": 32243142
  },
  {
   "repo": "adminmrobo.github.io",
@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T18:16:54Z",
+  "pushed_at": "2026-12-24T22:52:35Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2686,7 +2686,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T18:21:56Z",
+  "pushed_at": "2026-12-24T21:16:38Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2797,7 +2797,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13639295
+  "size_bytes": 13724854
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -2916,7 +2916,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T18:34:29Z",
+  "pushed_at": "2026-12-24T21:07:24Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3074,7 +3074,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55278598
+  "size_bytes": 55283331
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3203,7 +3203,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T20:26:11Z",
+  "pushed_at": "2026-12-24T22:11:31Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3394,7 +3394,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 808877468
+  "size_bytes": 808901290
  },
  {
   "repo": "ahns_rewards_lab",
@@ -23311,7 +23311,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_10/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T17:58:36Z",
+  "pushed_at": "2026-12-24T22:11:26Z",
   "has_manifest": false,
   "covers": [
    {
@@ -23540,18 +23540,18 @@
      "versions": [
       "1"
      ],
-     "pages": 8
+     "pages": 9
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 8,
+   "px_fix": 9,
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 31798650
+  "size_bytes": 31806399
  },
  {
   "repo": "drawing_lab_11",
@@ -62231,7 +62231,7 @@
   "repo_url": "https://github.com/adminmrobo/structure_first_drawing_lab_02",
   "pages_url": "https://adminmrobo.github.io/structure_first_drawing_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-12-24T17:59:02Z",
+  "pushed_at": "2026-12-24T22:11:29Z",
   "has_manifest": false,
   "covers": [
    {
@@ -62436,18 +62436,18 @@
      "versions": [
       "1"
      ],
-     "pages": 7
+     "pages": 8
     }
    ],
    "main": "",
    "estimate": "",
    "explicit": false,
    "retrofit": 0,
-   "px_fix": 7,
+   "px_fix": 8,
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 16438957
+  "size_bytes": 16446706
  },
  {
   "repo": "task_maker_lab",
