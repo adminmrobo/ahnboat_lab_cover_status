@@ -182,7 +182,8 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
 .guide .gh p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
 .guide .acts{margin-top:18px;padding:0;align-items:center}
 .guide .acts .btn{font-size:15px;padding:9px 16px}
-@media (max-width:760px){.guide{padding:18px 16px}.guide .gv,.guide .gq,.guide .gh{grid-template-columns:1fr}.guide .gv a+a img,.guide .gv a+a .gabc{display:none}}
+.guide.gsub{margin:0 0 18px}.guide .gtop{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:24px;align-items:center}.guide .gpic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.guide.gsub h2{font-size:clamp(20px,2.8vw,27px)}
+@media (max-width:760px){.guide .gtop{grid-template-columns:1fr;gap:14px}.guide{padding:18px 16px}.guide .gv,.guide .gq,.guide .gh{grid-template-columns:1fr}.guide .gv a+a img,.guide .gv a+a .gabc{display:none}}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
@@ -424,7 +425,6 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
       box.appendChild(v);}
     var q=el('ul','gq');(g.ask||[]).forEach(function(p){var li=el('li');li.appendChild(el('b','',T(p[0])));li.appendChild(document.createTextNode(T(p[1])));q.appendChild(li);});box.appendChild(q);
     var ac=el('div','acts');ac.appendChild(out(el('a','btn',T(g.button)),url));
-    (g.more||[]).forEach(function(o){ac.appendChild(out(el('a','btn ghost',T(o.button)+(L==='ko'?'':' · '+T('한국어 페이지'))),o.url));});
     var h=el('div','gh');(g.halls||[]).forEach(function(o){
       var mine=its.filter(function(i){return S(i).indexOf(o.prefix)===0;});if(!mine.length)return;
       var a=el('a');a.href=H([c.name,md,S(mine[0])]);
@@ -433,6 +433,18 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
     });
     box.appendChild(ac);if(h.childNodes.length)box.appendChild(h);
     m.appendChild(box);
+  }
+  /* 소분류 안내: guides[].subs에 적은 소분류의 소개 카드 바로 아래, 콘텐츠 카드보다 먼저 나온다 */
+  function subGuide(sec,c,md,s){
+    var g=guideOf(c.name,md),o=g&&(g.subs||[]).filter(function(x){return x.sub===s;})[0];if(!o)return;
+    function out(a){a.href=o.url;a.target='_blank';a.rel='noopener';gcTag(a,{repo_url:'',title:'guide '+o.url.split('/').pop()});return a;}
+    var box=el('section','guide gsub');box.style.setProperty('--c',c.color);
+    var top=el('div','gtop');
+    if(o.image){var pa=out(el('a','gpic'));pa.setAttribute('aria-label',T(o.title));var im=el('img');im.alt='';im.src=o.image;im.addEventListener('load',post);im.addEventListener('error',function(){pa.remove();});pa.appendChild(im);top.appendChild(pa);}
+    var tx=el('div');if(o.kicker)tx.appendChild(el('p','gk',T(o.kicker)));tx.appendChild(el('h2','',T(o.title)));tx.appendChild(el('p','gl',T(o.lead)));
+    var ac=el('div','acts');ac.appendChild(out(el('a','btn',T(o.button)+(AhnI18n.lang==='ko'||o.translated?'':' · '+T('한국어 페이지')))));tx.appendChild(ac);top.appendChild(tx);box.appendChild(top);
+    var q=el('ul','gq');(o.ask||[]).forEach(function(p){var li=el('li');li.appendChild(el('b','',T(p[0])));li.appendChild(document.createTextNode(T(p[1])));q.appendChild(li);});if(q.childNodes.length)box.appendChild(q);
+    sec.appendChild(box);
   }
   /* 3단계: 중분류 안의 소분류를 묶음 제목으로, 항목을 바로 보여 준다 */
   var st3sub='';
@@ -461,6 +473,7 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
         if(si.keywords&&si.keywords.length){var kw=el('span','kw');kw.setAttribute('aria-label',T('주요 색인어'));si.keywords.forEach(function(x){kw.appendChild(el('span','','#'+(AhnI18n.lang==='ko'?T(x).replace(/\s+/g,''):T(x))));});sb.appendChild(kw);}
         sc.appendChild(sb);sec.appendChild(sc);
       }else{var h=el('h3','subh',T(s));h.appendChild(el('small','',T('{0}개',its.length)));sec.appendChild(h);}
+      subGuide(sec,c,md,s);
       var g=el('div','cards');its.forEach(function(i){g.appendChild(card(i,c));});sec.appendChild(g);
       m.appendChild(sec);
     });
