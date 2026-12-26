@@ -2,7 +2,7 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-25 22:41 KST**
+- 갱신: **2026-12-26 14:54 KST**
 - 홈페이지 글 32 · 페이지 4
 - GitHub 해설 콘텐츠 280 · 포트폴리오 40 · 일정 18
 - 기계용 원본: `data/site_contents.json`
@@ -123,7 +123,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 얼굴 알아맞히기 게임 · 20챕터로 배우는 CNN | 보고 알아보기 / 이미지 인식 | https://adminmrobo.github.io/cnn_face_game_lab/ | ko en zh ja uz ru vi |
 | 그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개 | 이미지 생성 / 로컬_LLM | https://adminmrobo.github.io/ai_series_03/ | ko en zh ja uz ru vi |
 | 내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편 | 이미지 생성 / 로컬_LLM | https://adminmrobo.github.io/drawing_lab_local_qwen21/ | ko en zh ja uz ru vi |
-| 초파리 연구실 GPT 이미지 갤러리 | 이미지 생성 / 로컬_LLM | https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/ | ko |
+| 초파리 연구실 GPT 이미지 갤러리 | 이미지 생성 / 로컬_LLM | https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/ | ko en zh ja uz ru vi |
 | AI 글 읽기 어려움 | 읽고 이해하기 / AI 글 읽기 | https://adminmrobo.github.io/ai_text_read_ability/ | ko en zh ja uz ru vi |
 | 구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지 | 캐릭터 디자인 / 1관 A · 기초 | https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙 | 캐릭터 디자인 / 1관 B · 몸 | https://adminmrobo.github.io/drawing_lab_12/ | ko en zh ja uz ru vi |
@@ -381,7 +381,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 초파리 연구원과 주판봇이 소개하는 안상선 | 연구실 소개 / 소개 | https://adminmrobo.github.io/who_am_i/ | ko en zh ja uz ru vi |
 | 캐릭터 표정 라이브러리 | 제작 도구 / 제작 도구 | https://adminmrobo.github.io/fruitfly-lab-expressions/ | ko en zh ja uz ru vi |
 | Ahn-boat Lab 식구 갤러리 | 제작 도구 / 캐릭터 디자인 | https://adminmrobo.github.io/ahnboat_lab_gallery/ | ko en zh ja uz ru vi |
-| 연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용 | 제작 도구 / 캐릭터 디자인 | https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/ | ko |
+| 연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용 | 제작 도구 / 캐릭터 디자인 | https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/ | ko en zh ja uz ru vi |
 | 초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구) | 제작 도구 / 캐릭터 디자인 | https://adminmrobo.github.io/fruitfly-lab-pose-female-member/ | ko en zh ja uz ru vi |
 | Haru & Intern's TIMER | 제작 도구 / 타이머 | https://adminmrobo.github.io/timer_ver001/ | ko en zh ja uz ru vi |
 

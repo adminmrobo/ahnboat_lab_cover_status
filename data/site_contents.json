@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25 22:41 KST",
+ "fetched_at": "2026-12-26 14:54 KST",
  "site": "https://ahnboat.xyz",
  "errors": [],
  "wordpress": {
@@ -1474,7 +1474,13 @@
    "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "실사풍 작화 샘플 82장을 연구실 캐릭터로 바꿔 그린 GPT 제작본과 로컬 · 로컬 + 화풍 그림 1,016장을 카테고리별로 견줍니다."
   },
@@ -5396,7 +5402,13 @@
    "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "summary": "연구소 옷이 아닌 다양한 착장·화풍의 식구 그림만 모은 참고 그림 라이브러리. 인물·쓰임·화풍과 해시태그로 고르고, 그림마다 만든 프롬프트와 원본 위치를 확인해 로컬 그림 모델과 영상 제작에 바로 쓸 수 있습니다."
   },
