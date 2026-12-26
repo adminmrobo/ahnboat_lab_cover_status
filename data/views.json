@@ -200,6 +200,12 @@
       "name": "2관 · AI로 그리는 캐릭터",
       "desc": "박사·작화 선생님과 AI 원리로 배웁니다 — 목차(2-0), 비지도학습(2-1), 분류편(2-2), 생성편(2-3) 순서로 캐릭터를 가르고 그려 냅니다."
      }
+    ],
+    "more": [
+     {
+      "button": "2관 통합 정리 보기",
+      "url": "https://adminmrobo.github.io/character_x_ai/method_all.html"
+     }
     ]
    }
   ]

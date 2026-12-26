@@ -424,6 +424,7 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
       box.appendChild(v);}
     var q=el('ul','gq');(g.ask||[]).forEach(function(p){var li=el('li');li.appendChild(el('b','',T(p[0])));li.appendChild(document.createTextNode(T(p[1])));q.appendChild(li);});box.appendChild(q);
     var ac=el('div','acts');ac.appendChild(out(el('a','btn',T(g.button)),url));
+    (g.more||[]).forEach(function(o){ac.appendChild(out(el('a','btn ghost',T(o.button)+(L==='ko'?'':' · '+T('한국어 페이지'))),o.url));});
     var h=el('div','gh');(g.halls||[]).forEach(function(o){
       var mine=its.filter(function(i){return S(i).indexOf(o.prefix)===0;});if(!mine.length)return;
       var a=el('a');a.href=H([c.name,md,S(mine[0])]);
