@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:40 KST",
+ "updated": "2026-12-26 18:10 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -8,7 +8,7 @@
  },
  "summary": {
   "ok": 186,
-  "none": 57,
+  "none": 58,
   "warn": 24,
   "low": 14
  },
@@ -28,7 +28,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T09:45:57Z",
+   "pushed_at": "2026-12-26T08:40:18Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T17:15:49Z",
+   "pushed_at": "2026-12-26T00:32:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -88,7 +88,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T09:46:25Z",
+   "pushed_at": "2026-12-26T05:45:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T09:46:28Z",
+   "pushed_at": "2026-12-26T06:58:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-25T12:20:22Z",
+   "pushed_at": "2026-12-25T23:52:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -288,7 +288,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-25T02:36:06Z",
+   "pushed_at": "2026-12-26T02:21:56Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1248,7 +1248,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T00:37:12Z",
+   "pushed_at": "2026-12-26T00:23:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1492,6 +1492,16 @@
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "img_maker_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-26T08:18:05Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "industrial-accident-prediction": {
    "src": "manifest:img/cover_00.webp",

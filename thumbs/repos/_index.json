@@ -6,12 +6,12 @@
  },
  "adminmrobo-structure_first_drawing_lab": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2026-12-25T09:45:57Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-26T08:40:18Z",
+  "made": "2026-12-26"
  },
  "adminmrobo.github.io": {
   "src": null,
-  "pushed_at": "2026-12-25T17:15:49Z"
+  "pushed_at": "2026-12-26T00:32:24Z"
  },
  "agent_secret_leak_lab": {
   "src": null,
@@ -34,8 +34,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-25T09:46:25Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-26T05:45:14Z",
+  "made": "2026-12-26"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-25T09:46:28Z"
+  "pushed_at": "2026-12-26T06:58:19Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,8 +59,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-25T12:20:22Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-25T23:52:31Z",
+  "made": "2026-12-26"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -125,8 +125,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-25T02:36:06Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-26T02:21:56Z",
+  "made": "2026-12-26"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -590,7 +590,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-25T00:37:12Z"
+  "pushed_at": "2026-12-26T00:23:12Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -707,6 +707,10 @@
   "src": "manifest:images/cover_iclr27.jpg",
   "pushed_at": "2026-12-25T10:33:55Z",
   "made": "2026-12-25"
+ },
+ "img_maker_lab": {
+  "src": null,
+  "pushed_at": "2026-12-26T08:18:05Z"
  },
  "industrial-accident-prediction": {
   "src": "manifest:img/cover_00.webp",

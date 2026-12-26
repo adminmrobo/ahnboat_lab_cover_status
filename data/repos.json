@@ -559,7 +559,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:45:57Z",
+  "pushed_at": "2026-12-26T08:40:18Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1671,7 +1671,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 30159901
+  "size_bytes": 30162187
  },
  {
   "repo": "adminmrobo.github.io",
@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T17:15:49Z",
+  "pushed_at": "2026-12-26T00:32:24Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2477,7 +2477,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:46:25Z",
+  "pushed_at": "2026-12-26T05:45:14Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2588,7 +2588,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30180067
+  "size_bytes": 30182927
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:46:28Z",
+  "pushed_at": "2026-12-26T06:58:19Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T12:20:22Z",
+  "pushed_at": "2026-12-25T23:52:31Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6889,7 +6889,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T02:36:06Z",
+  "pushed_at": "2026-12-26T02:21:56Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6962,7 +6962,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6615745
+  "size_bytes": 6624475
  },
  {
   "repo": "AI_Model_Review",
@@ -30640,7 +30640,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T00:37:12Z",
+  "pushed_at": "2026-12-26T00:23:12Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -30698,7 +30698,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 66101763
+  "size_bytes": 66103989
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -35593,6 +35593,60 @@
   },
   "has_pages": true,
   "size_bytes": 9123944
+ },
+ {
+  "repo": "img_maker_lab",
+  "series_ko": "img_maker_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/img_maker_lab",
+  "pages_url": "https://adminmrobo.github.io/img_maker_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-26T08:18:05Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-26",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false
  },
  {
   "repo": "industrial-accident-prediction",

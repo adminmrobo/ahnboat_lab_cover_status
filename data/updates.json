@@ -32,6 +32,38 @@
    "size": 97933
   },
   {
+   "date": "2026-12-26",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 2860
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 2286
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 0
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 0
+  },
+  {
    "date": "2026-12-25",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "new",
@@ -8846,11 +8878,11 @@
    "size": 18539425
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-25T09:45:57Z",
-   "size": 30159901
+   "pushed_at": "2026-12-26T08:40:18Z",
+   "size": 30162187
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-25T17:15:49Z",
+   "pushed_at": "2026-12-26T00:32:24Z",
    "size": 12176061
   },
   "agent_secret_leak_lab": {
@@ -8870,15 +8902,15 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-25T09:46:25Z",
-   "size": 30180067
+   "pushed_at": "2026-12-26T05:45:14Z",
+   "size": 30182927
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-25T09:46:28Z",
+   "pushed_at": "2026-12-26T06:58:19Z",
    "size": 12055406
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-25T12:20:22Z",
+   "pushed_at": "2026-12-25T23:52:31Z",
    "size": 55710541
   },
   "ahnboat_server_room_guards": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:40 KST",
+ "updated": "2026-12-26 18:10 KST",
  "note": "언어별 대표 파일(첫 페이지)과 지식 색인(kg/ 또는 색인이 붙은 첫 페이지)의 마지막 커밋 날짜(KST)",
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -16,7 +16,7 @@
    "onto": "2026-11-29"
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-25T09:45:57Z",
+   "pushed_at": "2026-12-26T08:40:18Z",
    "langs": {
     "ko": "2026-12-25",
     "en": "2026-12-25",
@@ -29,7 +29,7 @@
    "onto": "2026-11-24"
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-25T17:15:49Z",
+   "pushed_at": "2026-12-26T00:32:24Z",
    "langs": {
     "ko": "2026-12-26"
    },
@@ -88,7 +88,7 @@
    "onto": null
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-25T09:46:25Z",
+   "pushed_at": "2026-12-26T05:45:14Z",
    "langs": {
     "ko": "2026-12-25",
     "en": "2026-12-25",
@@ -111,7 +111,7 @@
    "onto": null
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-25T09:46:28Z",
+   "pushed_at": "2026-12-26T06:58:19Z",
    "langs": {
     "ko": "2026-12-25",
     "en": "2026-12-25",
@@ -134,7 +134,7 @@
    "onto": null
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-25T12:20:22Z",
+   "pushed_at": "2026-12-25T23:52:31Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -280,7 +280,7 @@
    "onto": "2026-11-29"
   },
   "ai_industry_lab": {
-   "pushed_at": "2026-12-25T02:36:06Z",
+   "pushed_at": "2026-12-26T02:21:56Z",
    "langs": {
     "ko": "2026-12-11"
    },
@@ -1443,7 +1443,7 @@
    "onto": "2026-12-18"
   },
   "g2b-bid-strategy": {
-   "pushed_at": "2026-12-25T00:37:12Z",
+   "pushed_at": "2026-12-26T00:23:12Z",
    "langs": {
     "ko": "2026-11-19"
    },
@@ -1746,6 +1746,11 @@
     "vi": "2026-12-25"
    },
    "onto": "2026-12-25"
+  },
+  "img_maker_lab": {
+   "pushed_at": "2026-12-26T08:18:05Z",
+   "langs": {},
+   "onto": null
   },
   "industrial-accident-prediction": {
    "pushed_at": "2026-12-25T10:34:10Z",
