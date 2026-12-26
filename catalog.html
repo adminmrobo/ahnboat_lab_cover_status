@@ -437,7 +437,8 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
   /* 소분류 안내: guides[].subs에 적은 소분류의 소개 카드 바로 아래, 콘텐츠 카드보다 먼저 나온다 */
   function subGuide(sec,c,md,s){
     var g=guideOf(c.name,md),o=g&&(g.subs||[]).filter(function(x){return x.sub===s;})[0];if(!o)return;
-    function out(a){a.href=o.url;a.target='_blank';a.rel='noopener';gcTag(a,{repo_url:'',title:'guide '+o.url.split('/').pop()});return a;}
+    var LG=AhnI18n.lang,U=(o.translated&&LG!=='ko'?o.url.replace(/\.html$/,'.'+LG+'.html'):o.url)+'?lang='+(o.translated?LG:'ko');
+    function out(a){a.href=U;a.target='_blank';a.rel='noopener';gcTag(a,{repo_url:'',title:'guide '+o.url.split('/').pop()});return a;}
     var box=el('section','guide gsub');box.style.setProperty('--c',c.color);
     var top=el('div','gtop');
     if(o.image){var pa=out(el('a','gpic'));pa.setAttribute('aria-label',T(o.title));var im=el('img');im.alt='';im.src=o.image;im.addEventListener('load',post);im.addEventListener('error',function(){pa.remove();});pa.appendChild(im);top.appendChild(pa);}
