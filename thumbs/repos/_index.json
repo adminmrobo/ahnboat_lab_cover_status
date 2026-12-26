@@ -222,9 +222,9 @@
   "made": "2026-12-25"
  },
  "character_x_ai": {
-  "src": "file:shared/refs/judges_ref.png",
-  "pushed_at": "2026-12-25T10:11:20Z",
-  "made": "2026-12-25"
+  "src": "name:assets/method/cover.webp",
+  "pushed_at": "2026-12-26T09:09:36Z",
+  "made": "2026-12-26"
  },
  "character_x_ai_classify": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",

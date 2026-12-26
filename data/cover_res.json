@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 18:10 KST",
+ "updated": "2026-12-26 18:48 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -494,11 +494,11 @@
    "grade": "ok"
   },
   "character_x_ai": {
-   "src": "file:shared/refs/judges_ref.png",
-   "path": "shared/refs/judges_ref.png",
-   "w": 1230,
-   "h": 460,
-   "pushed_at": "2026-12-25T10:11:20Z",
+   "src": "name:assets/method/cover.webp",
+   "path": "assets/method/cover.webp",
+   "w": 1200,
+   "h": 675,
+   "pushed_at": "2026-12-26T09:09:36Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"

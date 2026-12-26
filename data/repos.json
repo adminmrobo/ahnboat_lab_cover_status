@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55710541
+  "size_bytes": 55711448
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -12292,21 +12292,32 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:11:20Z",
+  "pushed_at": "2026-12-26T09:09:36Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "assets/method/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/method/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/character_x_ai.jpg",
   "site_desc": null,
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-26",
   "site_title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
   "ontology": {
-   "status": "full",
+   "status": "partial",
    "pages_with_kg": 1,
-   "pages_total": 1,
-   "pages_checked": 1,
+   "pages_total": 2,
+   "pages_checked": 2,
    "kg_links": [
     "https://adminmrobo.github.io/character_x_ai/index.html#kg"
    ],
@@ -12353,7 +12364,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 1,
+    "ko": 2,
     "en": 1,
     "zh": 1,
     "ja": 1,
@@ -12361,8 +12372,15 @@
     "ru": 1,
     "vi": 1
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -12402,9 +12420,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 1,
+    "ko": 2,
     "en": 1,
     "zh": 1,
     "ja": 1,
@@ -12427,10 +12445,10 @@
    "explicit": false,
    "retrofit": 1,
    "px_fix": 0,
-   "pages_checked": 1
+   "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 19124537
+  "size_bytes": 20685274
  },
  {
   "repo": "character_x_ai_classify",

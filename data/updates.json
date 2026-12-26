@@ -9,6 +9,14 @@
  "log": [
   {
    "date": "2026-12-26",
+   "repo": "character_x_ai",
+   "kind": "update",
+   "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
+   "link": "https://adminmrobo.github.io/character_x_ai/",
+   "size": 1560737
+  },
+  {
+   "date": "2026-12-26",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "update",
    "title": "초파리 연구실 GPT 이미지 갤러리",
@@ -8911,7 +8919,7 @@
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-25T23:52:31Z",
-   "size": 55710541
+   "size": 55711448
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -9010,8 +9018,8 @@
    "size": 22000067
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-25T10:11:20Z",
-   "size": 19124537
+   "pushed_at": "2026-12-26T09:09:36Z",
+   "size": 20685274
   },
   "character_x_ai_classify": {
    "pushed_at": "2026-12-25T10:11:53Z",
