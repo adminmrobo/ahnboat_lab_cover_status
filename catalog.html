@@ -160,6 +160,29 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
 .subh{display:flex;align-items:baseline;gap:8px;margin:0 0 10px;font-size:17px;padding-left:10px;border-left:4px solid var(--c)}
 .meta .kol{opacity:.75}
 .subh small{font-size:12.5px;color:var(--muted);font-weight:500}
+/* 중분류 첫머리 안내(views.json guides) */
+.guide{--gb:#2458d6;--ge:#c3ccd6;--ga:#e8731a;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:22px 24px;margin:0 0 26px}
+.lightview .guide{border:2px solid #1f2224;box-shadow:5px 5px 0 #1f2224}
+.guide .gk{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--c)}
+.guide h2{margin:0;font-size:clamp(22px,3.4vw,32px);line-height:1.25}
+.guide .gl{margin:10px 0 0;max-width:72ch}
+.guide .gv,.guide .gq,.guide .gh{display:grid;gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.guide .gv,.guide .gq{grid-template-columns:repeat(3,minmax(0,1fr))}
+.guide .gh{grid-template-columns:repeat(2,minmax(0,1fr))}
+.guide .gv a{display:block;border:1px solid var(--rule);border-top:6px solid var(--k);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;background:#fff;color:#1f2224}
+.guide .gv a:hover,.guide .gh a:hover{border-color:var(--c)}
+.guide .gv img{display:block;width:100%;height:auto;aspect-ratio:608/300}
+.guide .gabc{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:12px;color:#5f6663;border-bottom:1px solid #dcd8cf;padding:2px 0}
+.guide .gn{display:block;padding:8px 14px 12px}
+.guide .gn b{font-size:24px;margin-right:8px}
+.guide .gq li b{display:block;font-size:17px;line-height:1.4;margin-bottom:4px}
+.guide .gq li{border-top:2px solid var(--rule);padding-top:10px}
+.guide .gh a{display:block;border:1px solid var(--rule);border-radius:12px;padding:14px 16px;color:inherit;text-decoration:none}
+.guide .gh b{font-size:17px}.guide .gh .gc{float:right;margin-left:10px;font-weight:700;color:var(--c)}
+.guide .gh p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.guide .acts{margin-top:18px;padding:0;align-items:center}
+.guide .acts .btn{font-size:15px;padding:9px 16px}
+@media (max-width:760px){.guide{padding:18px 16px}.guide .gv,.guide .gq,.guide .gh{grid-template-columns:1fr}.guide .gv a+a img,.guide .gv a+a .gabc{display:none}}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
@@ -379,6 +402,37 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
     if(acts.childNodes.length)b.appendChild(acts);
     k.appendChild(b);return k;
   }
+  /* 중분류 첫머리 안내: views.json <화면>.guides에 적은 중분류에서 목록보다 먼저 보인다.
+     관(halls)별 콘텐츠 수는 카탈로그에서 바로 세므로 새 편이 공개되면 저절로 늘고, 쌍 수·결과는 통합 정리 쪽 요약 파일(summary)에서 읽는다. 요약을 못 읽으면 그 부분만 빠진다 */
+  var GSUM={};
+  function guideOf(cat,md){return (VC.guides||[]).filter(function(g){return g.cat===cat&&g.mid===md;})[0];}
+  function loadGuides(){return Promise.all((VC.guides||[]).map(function(g){if(!g.summary)return null;
+    return Promise.race([getJSON(g.base+g.summary),new Promise(function(r){setTimeout(function(){r(null);},2500);})]).then(function(x){if(x&&x.pairs&&x.result)GSUM[g.summary]=x;}).catch(function(){});}));}
+  function guidePanel(m,c,md){
+    var g=guideOf(c.name,md);if(!g)return;
+    var L=AhnI18n.lang,url=g.base+(L==='ko'?g.page:g.page.replace(/\.html$/,'.'+L+'.html'))+'?lang='+L,X=GSUM[g.summary],its=inMid(c.name,md);
+    function out(a,u){a.href=u;a.target='_blank';a.rel='noopener';gcTag(a,{repo_url:'',title:'guide '+g.page});return a;}
+    var box=el('section','guide');box.style.setProperty('--c',c.color);
+    if(g.kicker)box.appendChild(el('p','gk',T(g.kicker)));
+    box.appendChild(el('h2','',T(g.title)));
+    box.appendChild(el('p','gl',X?T(g.lead,X.pairs):T(g.lead_short)));
+    if(X){var v=el('div','gv');[['B','--gb'],['=','--ge'],['A','--ga']].forEach(function(k){
+      var e=(X.examples||{})[k[0]],a=out(el('a'),url+'#cats');a.style.setProperty('--k','var('+k[1]+')');
+      if(e){var im=el('img');im.src=g.base+e.img;im.alt='';im.addEventListener('load',post);a.appendChild(im);
+        var ab=el('span','gabc');g.cols.forEach(function(t){ab.appendChild(el('span','',T(t)));});a.appendChild(ab);}
+      var n=el('span','gn');n.appendChild(el('b','',T('{0}쌍',X.result[k[0]]||0)));n.appendChild(document.createTextNode(T(g.verdict[k[0]])));a.appendChild(n);v.appendChild(a);});
+      box.appendChild(v);}
+    var q=el('ul','gq');(g.ask||[]).forEach(function(p){var li=el('li');li.appendChild(el('b','',T(p[0])));li.appendChild(document.createTextNode(T(p[1])));q.appendChild(li);});box.appendChild(q);
+    var ac=el('div','acts');ac.appendChild(out(el('a','btn',T(g.button)),url));
+    var h=el('div','gh');(g.halls||[]).forEach(function(o){
+      var mine=its.filter(function(i){return S(i).indexOf(o.prefix)===0;});if(!mine.length)return;
+      var a=el('a');a.href=H([c.name,md,S(mine[0])]);
+      a.appendChild(el('span','gc',T('{0}편',mine.length)));a.appendChild(el('b','',T(o.name)));a.appendChild(el('p','',T(o.desc)));h.appendChild(a);
+      if(o.counted&&X&&X.volumes)ac.appendChild(el('span','note',T(g.covered,mine.length,Math.min(X.volumes,mine.length))));
+    });
+    box.appendChild(ac);if(h.childNodes.length)box.appendChild(h);
+    m.appendChild(box);
+  }
   /* 3단계: 중분류 안의 소분류를 묶음 제목으로, 항목을 바로 보여 준다 */
   var st3sub='';
   /* 소분류(공유 주소 3번째 칸)로 들어오면 그 묶음까지 스크롤하고 잠깐 반짝인다 */
@@ -387,6 +441,7 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
     if(!EMBED)t.scrollIntoView({behavior:'smooth',block:'start'});return Math.max(0,Math.round(t.getBoundingClientRect().top+window.scrollY));}
   function step3(m,c,md){
     var info=midInfo(c.name,md);
+    guidePanel(m,c,md);
     m.appendChild(el('p','step',T(SINGLE?'2단계 · 콘텐츠 열기':'마지막 단계 · 콘텐츠 열기')));
     m.appendChild(el('h2','sec',midName(md)));
     m.appendChild(el('p','secdesc',(SINGLE?'':T(c.name)+(info.desc?' · ':''))+(info.desc?T(info.desc):'')));
@@ -499,7 +554,7 @@ footer{color:var(--muted);font-size:12.5px;padding-block:0 32px}
   Promise.all([getJSON('data/views.json').catch(function(){return {};}),getJSON('data/routes.json').catch(function(){return {};})]).then(function(r){
     var views=r[0];ROUTES=r[1]||{};
     VC=views[VIEW]||{};
-    return getJSON(VC.source||'data/catalog.json');
+    return Promise.all([getJSON(VC.source||'data/catalog.json'),loadGuides()]).then(function(x){return x[0];});
   }).then(function(d){
     D=d;CATS=d.categories||[];MIDS=d.mids||[];ALIAS=VC.mid_alias||{};
     var SRC=d.items||[];

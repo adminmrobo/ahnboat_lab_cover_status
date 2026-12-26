@@ -108,6 +108,7 @@ https://adminmrobo.github.io/ahnboat_lab_cover_status/admin.html
 ## 홈페이지(ahnboat.xyz)에 붙이는 화면
 
 - `catalog.html` — AHNBOAT LAB Server (콘텐츠 10개 랙)
+- **캐릭터 디자인 첫머리 안내** — `#/lab-server/rack03/character-design`을 열면 목록보다 먼저 '구조도를 그릴까, 문장으로 충분할까'(1관 통합 정리) 안내가 나온다. 설정은 `data/views.json`의 `server.guides`. 1관·2관의 편 수는 카탈로그에서 바로 세므로 새 편이 공개되면 저절로 늘고, 쌍 수·결과·담긴 편 수는 adminmrobo-structure_first_drawing_lab의 `structure_all_summary.json`에서 읽는다(그 저장소의 `build/structure_all.json`에 새 편을 넣고 `python3 build/structure_all.py`를 돌리면 함께 바뀜).
 - `catalog.html?view=articles` — Ahn's Articles & Presentations. 주인장이 직접 쓴 논문·학술대회 발표만 모은다. 랙 이름이 아니라 관리실의 **주인장 저자** 체크(hub.csv `주인장_저자_여부` = Y)로 모이고, 체크하지 않으면 Articles(논문·발표·강연)에서 빠진다. 관리실의 **저자강의** 체크(`저자_강의_여부` = Y)는 LECTURE 갈래로 모인다. 논문 갈래는 `Articles_갈래` 칸(AI 응용 논문·경제·사회 논문·금융·자산 논문·외부_콘텐츠, 비우면 기타 논문·발표). 그래서, 같은 글이 Lab Server에서는 주제에 맞는 랙에 들어 있다.
 - `catalog.html?view=portfolio` — Ahn's Portfolio. 목록은 `data/portfolio.csv`(엑셀로 고쳐 그대로 올림: 대분류, 중분류, 제목, 소개, 링크, 이미지, 버튼글씨, 비고, 순서, 공개), 추가링크 — "버튼글씨|주소"를 ; 로 이어 쓰면 보조 버튼이 붙는다(예: 저서 카드의 보충본·Lab Server 위치), 분야 설정은 `data/portfolio_meta.json`. 링크가 비면 '링크 준비 중'.
 - `series.html` — **대표 시리즈** 화면(따로 연 페이지, 7개 언어). 홈에는 상자를 두지 않고 '연구실 멤버 소개' 블록의 [저자 소개 보기] 옆 [대표 시리즈] 버튼으로 연다(블록 v12~, 현재 `docs/wp_intro_block_v13.html`). 목록은 파일 안 `SERIES` 한 곳에서 고친다. 언어는 `?lang=en` 등.
