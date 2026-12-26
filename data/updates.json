@@ -8,12 +8,20 @@
  },
  "log": [
   {
+   "date": "2026-12-27",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 1424374
+  },
+  {
    "date": "2026-12-26",
    "repo": "character_x_ai",
    "kind": "update",
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "link": "https://adminmrobo.github.io/character_x_ai/",
-   "size": 1817667
+   "size": 3728345
   },
   {
    "date": "2026-12-26",
@@ -22,6 +30,14 @@
    "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
    "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
    "size": 1752585
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "Recursive-Self-Improvement",
+   "kind": "update",
+   "title": "스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설",
+   "link": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
+   "size": 347437
   },
   {
    "date": "2026-12-26",
@@ -49,11 +65,19 @@
   },
   {
    "date": "2026-12-26",
+   "repo": "statistics_note",
+   "kind": "update",
+   "title": "우연의 과학통계학",
+   "link": "https://adminmrobo.github.io/statistics_note/",
+   "size": 77110
+  },
+  {
+   "date": "2026-12-26",
    "repo": "ahnboat_lab_gallery",
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 3965
+   "size": 26685
   },
   {
    "date": "2026-12-26",
@@ -8858,8 +8882,8 @@
    "size": 18954337
   },
   "Recursive-Self-Improvement": {
-   "pushed_at": "2026-12-25T09:44:39Z",
-   "size": 16076327
+   "pushed_at": "2026-12-26T10:44:22Z",
+   "size": 16423764
   },
   "Regression_model_lab_01": {
    "pushed_at": "2026-12-25T09:44:47Z",
@@ -8886,8 +8910,8 @@
    "size": 18539425
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-26T09:47:17Z",
-   "size": 31912486
+   "pushed_at": "2026-12-26T21:05:24Z",
+   "size": 33336860
   },
   "adminmrobo.github.io": {
    "pushed_at": "2026-12-26T00:32:24Z",
@@ -8914,11 +8938,11 @@
    "size": 30182927
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-26T09:24:26Z",
-   "size": 12059371
+   "pushed_at": "2026-12-26T14:00:51Z",
+   "size": 12082091
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-26T09:17:47Z",
+   "pushed_at": "2026-12-26T10:13:46Z",
    "size": 55712358
   },
   "ahnboat_server_room_guards": {
@@ -9018,8 +9042,8 @@
    "size": 22000067
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-26T09:32:36Z",
-   "size": 20942204
+   "pushed_at": "2026-12-26T10:58:22Z",
+   "size": 22852882
   },
   "character_x_ai_classify": {
    "pushed_at": "2026-12-25T10:11:53Z",
@@ -9626,8 +9650,8 @@
    "size": 11594882
   },
   "statistics_note": {
-   "pushed_at": "2026-12-25T11:03:10Z",
-   "size": 208333986
+   "pushed_at": "2026-12-26T11:09:35Z",
+   "size": 208411096
   },
   "statistics_note_ch04_Statistical-Estimation_01_a": {
    "pushed_at": "2026-12-25T11:03:18Z",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:10 KST",
+ "updated": "2026-12-27 07:37 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 187,
-  "none": 58,
+  "ok": 188,
+  "none": 57,
   "warn": 24,
   "low": 14
  },
@@ -28,7 +28,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-26T09:47:17Z",
+   "pushed_at": "2026-12-26T21:05:24Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-26T09:24:26Z",
+   "pushed_at": "2026-12-26T14:00:51Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-26T09:17:47Z",
+   "pushed_at": "2026-12-26T10:13:46Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T22:13:30Z",
+   "pushed_at": "2026-12-26T21:05:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -498,7 +498,7 @@
    "path": "assets/method/cover.webp",
    "w": 1200,
    "h": 675,
-   "pushed_at": "2026-12-26T09:32:36Z",
+   "pushed_at": "2026-12-26T10:58:22Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1184,12 +1184,12 @@
    "grade": "ok"
   },
   "formula_discovery_lab": {
-   "src": "name:img/og_formula.jpg",
-   "path": "img/og_formula.jpg",
-   "w": 1200,
-   "h": 630,
-   "pushed_at": "2026-12-26T09:56:14Z",
-   "declared": 1,
+   "src": "manifest:img/cover_formula.webp",
+   "path": "img/cover_formula.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-26T10:29:07Z",
+   "declared": 2,
    "declared_low": 0,
    "grade": "ok"
   },
@@ -1504,14 +1504,14 @@
    "grade": "ok"
   },
   "img_maker_lab": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-26T08:18:05Z",
+   "src": "name:assets/og.jpg",
+   "path": "assets/og.jpg",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-26T21:05:06Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "industrial-accident-prediction": {
    "src": "manifest:img/cover_00.webp",
@@ -2458,7 +2458,7 @@
    "path": "img/cover_rsi.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T09:44:39Z",
+   "pushed_at": "2026-12-26T10:44:22Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -2568,7 +2568,7 @@
    "path": "assets/cover_series.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T11:03:10Z",
+   "pushed_at": "2026-12-26T11:09:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
