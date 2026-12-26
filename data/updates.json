@@ -13,7 +13,15 @@
    "kind": "update",
    "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
    "link": "https://adminmrobo.github.io/character_x_ai/",
-   "size": 1560737
+   "size": 1817667
+  },
+  {
+   "date": "2026-12-26",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 1752585
   },
   {
    "date": "2026-12-26",
@@ -41,6 +49,14 @@
   },
   {
    "date": "2026-12-26",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 3965
+  },
+  {
+   "date": "2026-12-26",
    "repo": "ahn_boat_reviewer_lab",
    "kind": "update",
    "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
@@ -49,27 +65,11 @@
   },
   {
    "date": "2026-12-26",
-   "repo": "adminmrobo-structure_first_drawing_lab",
-   "kind": "update",
-   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
-   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
-   "size": 2286
-  },
-  {
-   "date": "2026-12-26",
-   "repo": "ahnboat_lab_gallery",
-   "kind": "update",
-   "title": "Ahn-boat Lab 식구 갤러리",
-   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 0
-  },
-  {
-   "date": "2026-12-26",
    "repo": "ahnboat_ontology_feed",
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 0
+   "size": 910
   },
   {
    "date": "2026-12-25",
@@ -8886,8 +8886,8 @@
    "size": 18539425
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-26T08:40:18Z",
-   "size": 30162187
+   "pushed_at": "2026-12-26T09:47:17Z",
+   "size": 31912486
   },
   "adminmrobo.github.io": {
    "pushed_at": "2026-12-26T00:32:24Z",
@@ -8914,12 +8914,12 @@
    "size": 30182927
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-26T06:58:19Z",
-   "size": 12055406
+   "pushed_at": "2026-12-26T09:24:26Z",
+   "size": 12059371
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-25T23:52:31Z",
-   "size": 55711448
+   "pushed_at": "2026-12-26T09:17:47Z",
+   "size": 55712358
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -9018,8 +9018,8 @@
    "size": 22000067
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-26T09:09:36Z",
-   "size": 20685274
+   "pushed_at": "2026-12-26T09:32:36Z",
+   "size": 20942204
   },
   "character_x_ai_classify": {
    "pushed_at": "2026-12-25T10:11:53Z",

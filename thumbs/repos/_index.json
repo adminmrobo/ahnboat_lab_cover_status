@@ -6,7 +6,7 @@
  },
  "adminmrobo-structure_first_drawing_lab": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2026-12-26T08:40:18Z",
+  "pushed_at": "2026-12-26T09:47:17Z",
   "made": "2026-12-26"
  },
  "adminmrobo.github.io": {
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-26T06:58:19Z"
+  "pushed_at": "2026-12-26T09:24:26Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-25T23:52:31Z",
+  "pushed_at": "2026-12-26T09:17:47Z",
   "made": "2026-12-26"
  },
  "ahnboat_server_room_guards": {
@@ -223,7 +223,7 @@
  },
  "character_x_ai": {
   "src": "name:assets/method/cover.webp",
-  "pushed_at": "2026-12-26T09:09:36Z",
+  "pushed_at": "2026-12-26T09:32:36Z",
   "made": "2026-12-26"
  },
  "character_x_ai_classify": {
@@ -559,6 +559,11 @@
   "src": "name:cover_fof01.webp",
   "pushed_at": "2026-12-25T10:26:15Z",
   "made": "2026-12-25"
+ },
+ "formula_discovery_lab": {
+  "src": "name:img/og_formula.jpg",
+  "pushed_at": "2026-12-26T09:56:14Z",
+  "made": "2026-12-26"
  },
  "fruitfly-lab-expressions": {
   "src": "name:images/scenes/optimization_first_step/fs_cover_01.webp",

@@ -559,7 +559,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T08:40:18Z",
+  "pushed_at": "2026-12-26T09:47:17Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1507,8 +1507,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 9,
-   "pages_total": 13,
-   "pages_checked": 13,
+   "pages_total": 14,
+   "pages_checked": 14,
    "kg_links": [
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#kg",
     "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#kg",
@@ -1542,8 +1542,8 @@
      "kg": 5
     },
     "ru": {
-     "checked": 5,
-     "kg": 5
+     "checked": 4,
+     "kg": 4
     },
     "uz": {
      "checked": 4,
@@ -1571,7 +1571,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 13,
+    "ko": 14,
     "en": 12,
     "zh": 12,
     "ja": 12,
@@ -1629,7 +1629,7 @@
    "count": 7,
    "complete": false,
    "pages_by_lang": {
-    "ko": 13,
+    "ko": 14,
     "en": 12,
     "zh": 12,
     "ja": 12,
@@ -1668,10 +1668,10 @@
    "explicit": true,
    "retrofit": 1,
    "px_fix": 13,
-   "pages_checked": 13
+   "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 30162187
+  "size_bytes": 31912486
  },
  {
   "repo": "adminmrobo.github.io",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T06:58:19Z",
+  "pushed_at": "2026-12-26T09:24:26Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12055406
+  "size_bytes": 12059371
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T23:52:31Z",
+  "pushed_at": "2026-12-26T09:17:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55711448
+  "size_bytes": 55712358
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -12292,7 +12292,7 @@
   "repo_url": "https://github.com/adminmrobo/character_x_ai",
   "pages_url": "https://adminmrobo.github.io/character_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T09:09:36Z",
+  "pushed_at": "2026-12-26T09:32:36Z",
   "has_manifest": false,
   "covers": [
    {
@@ -12365,22 +12365,15 @@
    "count": 7,
    "pages": {
     "ko": 2,
-    "en": 1,
-    "zh": 1,
-    "ja": 1,
-    "uz": 1,
-    "ru": 1,
-    "vi": 1
+    "en": 2,
+    "zh": 2,
+    "ja": 2,
+    "uz": 2,
+    "ru": 2,
+    "vi": 2
    },
-   "partial": [
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "complete": false,
+   "partial": [],
+   "complete": true,
    "readme_langs": [
     "ko",
     "en",
@@ -12420,15 +12413,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": false,
+   "complete": true,
    "pages_by_lang": {
     "ko": 2,
-    "en": 1,
-    "zh": 1,
-    "ja": 1,
-    "uz": 1,
-    "ru": 1,
-    "vi": 1
+    "en": 2,
+    "zh": 2,
+    "ja": 2,
+    "uz": 2,
+    "ru": 2,
+    "vi": 2
    }
   },
   "skills": {
@@ -12448,7 +12441,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 20685274
+  "size_bytes": 20942204
  },
  {
   "repo": "character_x_ai_classify",
@@ -29534,6 +29527,236 @@
   },
   "has_pages": true,
   "size_bytes": 22359182
+ },
+ {
+  "repo": "formula_discovery_lab",
+  "series_ko": "연구실 해설 · 공식 발견 연구실",
+  "title_ko": "AI는 어떻게 공식을 찾아낼까 — 적고, 채점받고, 고치는 되풀이 · 연구실 해설",
+  "repo_url": "https://github.com/adminmrobo/formula_discovery_lab",
+  "pages_url": "https://adminmrobo.github.io/formula_discovery_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-26T09:56:14Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "img/cover_formula.webp",
+    "role": "cover",
+    "id": "cover_formula",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "fly",
+     "jupanbot",
+     "doc",
+     "asst"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "requested"
+   },
+   {
+    "path": "img/fm1_1.webp",
+    "role": "scene",
+    "id": "fm1_1",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "requested"
+   },
+   {
+    "path": "img/fm1_2.webp",
+    "role": "scene",
+    "id": "fm1_2",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "asst"
+    ],
+    "robot": "none",
+    "status": "requested"
+   },
+   {
+    "path": "img/fm1_3.webp",
+    "role": "scene",
+    "id": "fm1_3",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "fly"
+    ],
+    "robot": "none",
+    "status": "requested"
+   },
+   {
+    "path": "img/fm1_4.webp",
+    "role": "scene",
+    "id": "fm1_4",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "doc"
+    ],
+    "robot": "none",
+    "status": "requested"
+   },
+   {
+    "path": "img/fmo_1.webp",
+    "role": "outro",
+    "id": "fmo_1",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "asst"
+    ],
+    "robot": "none",
+    "status": "requested"
+   },
+   {
+    "path": "img/fmo_2.webp",
+    "role": "outro",
+    "id": "fmo_2",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "fly"
+    ],
+    "robot": "none",
+    "status": "requested"
+   },
+   {
+    "path": "img/fmo_3.webp",
+    "role": "outro",
+    "id": "fmo_3",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "requested"
+   },
+   {
+    "path": "img/fmo_4.webp",
+    "role": "outro",
+    "id": "fmo_4",
+    "size": [
+     1024,
+     1024
+    ],
+    "characters": [
+     "doc",
+     "moa"
+    ],
+    "robot": "none",
+    "status": "requested"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/formula_discovery_lab.jpg",
+  "site_desc": "AI가 숫자 표에서 공식을 찾아내는 과정을 택시 요금표로 따라가는 연구실 해설. 후보 적기, 채점, 고치기를 직접 눌러 보고 2026년 물리 논문과 재귀적 자기개선까지 잇는다.",
+  "status": "ok",
+  "checked_at": "2026-12-26",
+  "site_title": "AI는 어떻게 공식을 찾아낼까 — 적고, 채점받고, 고치는 되풀이 · 연구실 해설",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 1,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [
+    "https://adminmrobo.github.io/formula_discovery_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/formula_discovery_lab/index.html#export"
+   ],
+   "files": [
+    {
+     "path": "kg/kg.json",
+     "url": "https://github.com/adminmrobo/formula_discovery_lab/blob/main/kg/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/formula_discovery_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 1,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 712034
  },
  {
   "repo": "fruitfly-lab-expressions",
