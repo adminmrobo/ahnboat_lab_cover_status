@@ -16,6 +16,38 @@
    "size": 1424374
   },
   {
+   "date": "2026-12-27",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 379673
+  },
+  {
+   "date": "2026-12-27",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 6182
+  },
+  {
+   "date": "2026-12-27",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 161
+  },
+  {
+   "date": "2026-12-27",
+   "repo": "adminmrobo.github.io",
+   "kind": "update",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 0
+  },
+  {
    "date": "2026-12-26",
    "repo": "character_x_ai",
    "kind": "update",
@@ -8914,7 +8946,7 @@
    "size": 33336860
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-26T00:32:24Z",
+   "pushed_at": "2026-12-27T09:47:53Z",
    "size": 12176061
   },
   "agent_secret_leak_lab": {
@@ -8934,16 +8966,16 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-26T05:45:14Z",
-   "size": 30182927
+   "pushed_at": "2026-12-27T05:45:45Z",
+   "size": 30189109
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-26T14:00:51Z",
-   "size": 12082091
+   "pushed_at": "2026-12-27T08:08:25Z",
+   "size": 12461764
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-26T10:13:46Z",
-   "size": 55712358
+   "pushed_at": "2026-12-26T22:43:32Z",
+   "size": 55712197
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",

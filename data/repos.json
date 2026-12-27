@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T00:32:24Z",
+  "pushed_at": "2026-12-27T09:47:53Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2477,7 +2477,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T05:45:14Z",
+  "pushed_at": "2026-12-27T05:45:45Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2588,7 +2588,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30182927
+  "size_bytes": 30189109
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T14:00:51Z",
+  "pushed_at": "2026-12-27T08:08:25Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12082091
+  "size_bytes": 12461764
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T10:13:46Z",
+  "pushed_at": "2026-12-26T22:43:32Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55712358
+  "size_bytes": 55712197
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -30903,7 +30903,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T00:23:12Z",
+  "pushed_at": "2026-12-26T23:57:45Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -30961,7 +30961,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 66103989
+  "size_bytes": 66105460
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -35864,7 +35864,7 @@
   "repo_url": "https://github.com/adminmrobo/img_maker_lab",
   "pages_url": "https://adminmrobo.github.io/img_maker_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T21:05:06Z",
+  "pushed_at": "2026-12-27T02:37:24Z",
   "has_manifest": false,
   "covers": [
    {
@@ -35928,7 +35928,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 246221409
+  "size_bytes": 251941482
  },
  {
   "repo": "industrial-accident-prediction",
