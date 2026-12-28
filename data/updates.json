@@ -8,6 +8,134 @@
  },
  "log": [
   {
+   "date": "2026-12-29",
+   "repo": "fruitfly-lab-gpt-image-gallery",
+   "kind": "update",
+   "title": "초파리 연구실 GPT 이미지 갤러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
+   "size": 1102552
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_12",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — 얼굴에서 몸짓까지, 그리고 AI에게 건네는 규칙",
+   "link": "https://adminmrobo.github.io/drawing_lab_12/",
+   "size": 23491
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "fruitfly-lab-expressions",
+   "kind": "update",
+   "title": "캐릭터 표정 라이브러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
+   "size": 3475
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 2912
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_prompt_design_00",
+   "kind": "update",
+   "title": "구조로 이해하는 이미지 생성",
+   "link": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
+   "size": 748
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_15",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트",
+   "link": "https://adminmrobo.github.io/drawing_lab_15/",
+   "size": 671
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_17",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
+   "link": "https://adminmrobo.github.io/drawing_lab_17/",
+   "size": 553
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_16",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+   "link": "https://adminmrobo.github.io/drawing_lab_16/",
+   "size": 472
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_10",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
+   "link": "https://adminmrobo.github.io/drawing_lab_10/",
+   "size": 391
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_18",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 18 · 포즈·격투 편 — 콘트라포스토에서 필살기와 마법까지",
+   "link": "https://adminmrobo.github.io/drawing_lab_18/",
+   "size": 350
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "drawing_lab_11",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지",
+   "link": "https://adminmrobo.github.io/drawing_lab_11/",
+   "size": 307
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "character_x_ai",
+   "kind": "update",
+   "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
+   "link": "https://adminmrobo.github.io/character_x_ai/",
+   "size": 96
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "fruitfly-lab-pose-female-member",
+   "kind": "update",
+   "title": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
+   "size": 7
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "adminmrobo.github.io",
+   "kind": "update",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 0
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 0
+  },
+  {
+   "date": "2026-12-28",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 0
+  },
+  {
    "date": "2026-12-27",
    "repo": "adminmrobo-structure_first_drawing_lab",
    "kind": "update",
@@ -8946,7 +9074,7 @@
    "size": 33336860
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-27T09:47:53Z",
+   "pushed_at": "2026-12-28T00:14:03Z",
    "size": 12176061
   },
   "agent_secret_leak_lab": {
@@ -8966,15 +9094,15 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-27T05:45:45Z",
-   "size": 30189109
+   "pushed_at": "2026-12-28T05:44:37Z",
+   "size": 30192021
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-27T08:08:25Z",
+   "pushed_at": "2026-12-28T12:07:31Z",
    "size": 12461764
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-26T22:43:32Z",
+   "pushed_at": "2026-12-27T23:06:22Z",
    "size": 55712197
   },
   "ahnboat_server_room_guards": {
@@ -9074,8 +9202,8 @@
    "size": 22000067
   },
   "character_x_ai": {
-   "pushed_at": "2026-12-26T10:58:22Z",
-   "size": 22852882
+   "pushed_at": "2026-12-28T07:19:01Z",
+   "size": 22852978
   },
   "character_x_ai_classify": {
    "pushed_at": "2026-12-25T10:11:53Z",
@@ -9214,36 +9342,36 @@
    "size": 67132514
   },
   "drawing_lab_10": {
-   "pushed_at": "2026-12-24T22:11:26Z",
-   "size": 31806399
+   "pushed_at": "2026-12-28T07:18:39Z",
+   "size": 31806790
   },
   "drawing_lab_11": {
-   "pushed_at": "2026-12-25T10:20:21Z",
-   "size": 42625474
+   "pushed_at": "2026-12-28T07:18:42Z",
+   "size": 42625781
   },
   "drawing_lab_12": {
-   "pushed_at": "2026-12-25T10:20:33Z",
-   "size": 46836362
+   "pushed_at": "2026-12-28T07:23:02Z",
+   "size": 46859853
   },
   "drawing_lab_14": {
    "pushed_at": "2026-12-25T10:20:44Z",
    "size": 53870411
   },
   "drawing_lab_15": {
-   "pushed_at": "2026-12-25T10:21:06Z",
-   "size": 239403788
+   "pushed_at": "2026-12-28T07:18:48Z",
+   "size": 239404459
   },
   "drawing_lab_16": {
-   "pushed_at": "2026-12-25T10:21:25Z",
-   "size": 68543881
+   "pushed_at": "2026-12-28T07:18:52Z",
+   "size": 68544353
   },
   "drawing_lab_17": {
-   "pushed_at": "2026-12-25T10:21:35Z",
-   "size": 40365612
+   "pushed_at": "2026-12-28T07:18:54Z",
+   "size": 40366165
   },
   "drawing_lab_18": {
-   "pushed_at": "2026-12-24T19:21:23Z",
-   "size": 87333075
+   "pushed_at": "2026-12-28T07:18:56Z",
+   "size": 87333425
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-25T10:21:42Z",
@@ -9258,8 +9386,8 @@
    "size": 38258240
   },
   "drawing_lab_prompt_design_00": {
-   "pushed_at": "2026-12-25T10:22:12Z",
-   "size": 139800080
+   "pushed_at": "2026-12-28T07:18:59Z",
+   "size": 139800828
   },
   "euclidean_space_lab": {
    "pushed_at": "2026-11-23T23:25:40Z",
@@ -9282,8 +9410,8 @@
    "size": 22359182
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-12-25T10:26:29Z",
-   "size": 571515574
+   "pushed_at": "2026-12-28T09:11:35Z",
+   "size": 571519049
   },
   "fruitfly-lab-expressions-for-image-prompt": {
    "pushed_at": "2026-12-25T10:30:05Z",
@@ -9294,12 +9422,12 @@
    "size": 359707903
   },
   "fruitfly-lab-gpt-image-gallery": {
-   "pushed_at": "2026-12-25T22:13:26Z",
-   "size": 254264899
+   "pushed_at": "2026-12-28T16:32:10Z",
+   "size": 255367451
   },
   "fruitfly-lab-pose-female-member": {
-   "pushed_at": "2026-12-25T22:13:28Z",
-   "size": 20751046
+   "pushed_at": "2026-12-28T07:18:36Z",
+   "size": 20751039
   },
   "functional_analysis_lab": {
    "pushed_at": "2026-12-25T10:30:20Z",

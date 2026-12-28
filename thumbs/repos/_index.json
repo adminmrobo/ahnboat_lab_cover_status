@@ -11,7 +11,7 @@
  },
  "adminmrobo.github.io": {
   "src": null,
-  "pushed_at": "2026-12-27T09:47:53Z"
+  "pushed_at": "2026-12-28T00:14:03Z"
  },
  "agent_secret_leak_lab": {
   "src": null,
@@ -34,8 +34,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-27T05:45:45Z",
-  "made": "2026-12-27"
+  "pushed_at": "2026-12-28T05:44:37Z",
+  "made": "2026-12-29"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -43,11 +43,11 @@
  },
  "ahnboat_lab_explainer": {
   "src": null,
-  "pushed_at": "2026-12-23T18:12:15Z"
+  "pushed_at": "2026-12-28T09:19:18Z"
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-27T08:08:25Z"
+  "pushed_at": "2026-12-28T12:07:31Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,8 +59,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-26T22:43:32Z",
-  "made": "2026-12-27"
+  "pushed_at": "2026-12-27T23:06:22Z",
+  "made": "2026-12-29"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -68,7 +68,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-27T21:36:00Z"
+  "pushed_at": "2026-12-28T07:23:05Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -223,8 +223,8 @@
  },
  "character_x_ai": {
   "src": "name:assets/method/cover.webp",
-  "pushed_at": "2026-12-26T10:58:22Z",
-  "made": "2026-12-27"
+  "pushed_at": "2026-12-28T07:19:01Z",
+  "made": "2026-12-29"
  },
  "character_x_ai_classify": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
@@ -449,18 +449,18 @@
  },
  "drawing_lab_10": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-24T22:11:26Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:39Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_11": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:20:21Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:42Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_12": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:20:33Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:23:02Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_13": {
   "src": "name:assets/refs/pixel_style_ref_prev_cover.png",
@@ -474,23 +474,23 @@
  },
  "drawing_lab_15": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:21:06Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:48Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_16": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:21:25Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:52Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_17": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:21:35Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:54Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_18": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-24T19:21:23Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:56Z",
+  "made": "2026-12-29"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -509,8 +509,8 @@
  },
  "drawing_lab_prompt_design_00": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2026-12-25T10:22:12Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T07:18:59Z",
+  "made": "2026-12-29"
  },
  "Dropout-neural-network-tutorial": {
   "src": null,
@@ -567,8 +567,8 @@
  },
  "fruitfly-lab-expressions": {
   "src": "name:images/scenes/optimization_first_step/fs_cover_01.webp",
-  "pushed_at": "2026-12-25T10:26:29Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-28T09:11:35Z",
+  "made": "2026-12-29"
  },
  "fruitfly-lab-expressions-for-image-prompt": {
   "src": null,
@@ -580,13 +580,13 @@
   "made": "2026-12-25"
  },
  "fruitfly-lab-gpt-image-gallery": {
-  "src": "file:img/full/src_543_haru.webp",
-  "pushed_at": "2026-12-25T22:13:26Z",
-  "made": "2026-12-26"
+  "src": "name:img/intro/cover.webp",
+  "pushed_at": "2026-12-28T16:32:10Z",
+  "made": "2026-12-29"
  },
  "fruitfly-lab-pose-female-member": {
   "src": null,
-  "pushed_at": "2026-12-25T22:13:28Z"
+  "pushed_at": "2026-12-28T07:18:36Z"
  },
  "functional_analysis_lab": {
   "src": "file:img/source/src01.webp",
@@ -595,7 +595,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-26T23:57:45Z"
+  "pushed_at": "2026-12-28T00:18:47Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -1120,6 +1120,11 @@
  "ontology_trend_report": {
   "src": null,
   "pushed_at": "2026-12-25T10:55:27Z"
+ },
+ "open_character_image_gpt_vs_qwen21_local_lab_01": {
+  "src": "name:assets/intro/cover.webp",
+  "pushed_at": "2026-12-28T16:51:38Z",
+  "made": "2026-12-29"
  },
  "optimization_3d_map": {
   "src": "manifest:img/cover_index.webp",
