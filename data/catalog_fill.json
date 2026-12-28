@@ -93,6 +93,10 @@
   },
   "fruitfly-lab-pose-female-member": {
    "summary": "그대로 복사해 쓰는 포즈 문장 6종과 카메라 문장 4종. 그 문장으로 실제 어떤 그림이 나오는지 하루·시아·모아·작화선생의 로컬 생성 그림 192장과 뼈대 검사 결과로 비교해 봅니다."
+  },
+  "open_character_image_gpt_vs_qwen21_local_lab_01": {
+   "title": "같은 장면, GPT 1장과 로컬 Qwen 4장",
+   "summary": "같은 310장면을 GPT와 내 컴퓨터의 Qwen-Image-2.1이 각각 그린 공개 비교 자료. 두 모델에 준 캐릭터 ref와 프롬프트까지 함께 볼 수 있습니다."
   }
  }
 }
