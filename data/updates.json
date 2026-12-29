@@ -8,6 +8,14 @@
  },
  "log": [
   {
+   "date": "2026-12-30",
+   "repo": "my_article_09_color_vector_vs_text",
+   "kind": "new",
+   "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
+   "link": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
+   "size": 138072942
+  },
+  {
    "date": "2026-12-29",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "update",
@@ -21,7 +29,7 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 383112
+   "size": 396372
   },
   {
    "date": "2026-12-29",
@@ -65,11 +73,19 @@
   },
   {
    "date": "2026-12-29",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 5228
+  },
+  {
+   "date": "2026-12-29",
    "repo": "ahnboat_ontology_feed",
    "kind": "update",
    "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
    "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 3064
+   "size": 4442
   },
   {
    "date": "2026-12-29",
@@ -9158,16 +9174,16 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-28T05:44:37Z",
-   "size": 30192021
+   "pushed_at": "2026-12-29T05:46:14Z",
+   "size": 30197249
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-28T18:00:40Z",
-   "size": 12844876
+   "pushed_at": "2026-12-29T13:01:06Z",
+   "size": 12858136
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-28T17:52:12Z",
-   "size": 55715261
+   "pushed_at": "2026-12-29T02:29:33Z",
+   "size": 55713883
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -9756,6 +9772,10 @@
   "my_article_08_poll_reweighting_lab": {
    "pushed_at": "2026-12-25T10:54:07Z",
    "size": 8849116
+  },
+  "my_article_09_color_vector_vs_text": {
+   "pushed_at": "2026-12-29T03:18:40Z",
+   "size": 138072942
   },
   "nabla_field_lab": {
    "pushed_at": "2026-12-25T10:54:11Z",

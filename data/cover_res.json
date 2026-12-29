@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 11:23 KST",
+ "updated": "2026-12-30 00:45 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 189,
-  "none": 59,
+  "ok": 190,
+  "none": 60,
   "warn": 24,
   "low": 14
  },
@@ -88,7 +88,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T05:44:37Z",
+   "pushed_at": "2026-12-29T05:46:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T18:00:40Z",
+   "pushed_at": "2026-12-29T13:01:06Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-28T17:52:12Z",
+   "pushed_at": "2026-12-29T02:29:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -288,7 +288,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-26T02:21:56Z",
+   "pushed_at": "2026-12-29T04:14:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1268,7 +1268,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T00:18:47Z",
+   "pushed_at": "2026-12-29T04:07:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -2223,6 +2223,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "my_article_09_color_vector_vs_text": {
+   "src": "file:assets/design.webp",
+   "path": "assets/design.webp",
+   "w": 1700,
+   "h": 949,
+   "pushed_at": "2026-12-29T03:18:40Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "my_document_01": {
    "src": null,
    "path": null,
@@ -2378,10 +2388,20 @@
    "path": "assets/intro/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T22:32:52Z",
+   "pushed_at": "2026-12-29T10:14:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "open_character_image_qwen21_lora_swap_lab_02": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-29T10:57:58Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "optimization_3d_map": {
    "src": "manifest:img/cover_index.webp",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "categories": [
   {
    "name": "머신러닝",
@@ -3994,6 +3994,21 @@
     "vi"
    ],
    "thumb": "thumbs/repos/vector_db_lab.jpg"
+  },
+  {
+   "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
+   "summary": "How well a local model reproduces original images when color is written as text or as numbers: 1,176 images, 49 scenes, open data.",
+   "cat": "경제·수학·최적화",
+   "mid": "선형대수",
+   "sub": "벡터 미적분",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text",
+   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/my_article_09_color_vector_vs_text.jpg"
   },
   {
    "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",

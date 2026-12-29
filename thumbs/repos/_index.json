@@ -34,8 +34,8 @@
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2026-12-28T05:44:37Z",
-  "made": "2026-12-29"
+  "pushed_at": "2026-12-29T05:46:14Z",
+  "made": "2026-12-30"
  },
  "ahnboat_lab_character_add_packs": {
   "src": null,
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-28T18:00:40Z"
+  "pushed_at": "2026-12-29T13:01:06Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,8 +59,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-28T17:52:12Z",
-  "made": "2026-12-29"
+  "pushed_at": "2026-12-29T02:29:33Z",
+  "made": "2026-12-30"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -125,8 +125,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2026-12-26T02:21:56Z",
-  "made": "2026-12-26"
+  "pushed_at": "2026-12-29T04:14:24Z",
+  "made": "2026-12-30"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -599,7 +599,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2026-12-28T00:18:47Z"
+  "pushed_at": "2026-12-29T04:07:37Z"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
@@ -1058,6 +1058,11 @@
   "pushed_at": "2026-12-25T10:54:07Z",
   "made": "2026-12-25"
  },
+ "my_article_09_color_vector_vs_text": {
+  "src": "file:assets/design.webp",
+  "pushed_at": "2026-12-29T03:18:40Z",
+  "made": "2026-12-30"
+ },
  "my_document_01": {
   "src": null,
   "pushed_at": "2026-11-21T03:13:10Z"
@@ -1131,8 +1136,12 @@
  },
  "open_character_image_gpt_vs_qwen21_local_lab_01": {
   "src": "name:assets/intro/cover.webp",
-  "pushed_at": "2026-12-28T22:32:52Z",
-  "made": "2026-12-29"
+  "pushed_at": "2026-12-29T10:14:33Z",
+  "made": "2026-12-30"
+ },
+ "open_character_image_qwen21_lora_swap_lab_02": {
+  "src": null,
+  "pushed_at": "2026-12-29T10:57:58Z"
  },
  "optimization_3d_map": {
   "src": "manifest:img/cover_index.webp",
