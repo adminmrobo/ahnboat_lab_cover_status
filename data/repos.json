@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T00:14:03Z",
+  "pushed_at": "2026-12-28T19:46:13Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T12:07:31Z",
+  "pushed_at": "2026-12-28T18:00:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12461764
+  "size_bytes": 12844876
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-27T23:06:22Z",
+  "pushed_at": "2026-12-28T17:52:12Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55712197
+  "size_bytes": 55715261
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3288,7 +3288,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T07:23:05Z",
+  "pushed_at": "2026-12-29T01:16:38Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3479,7 +3479,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 847747787
+  "size_bytes": 847748555
  },
  {
   "repo": "ahns_rewards_lab",
@@ -7696,7 +7696,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_series_03",
   "pages_url": "https://adminmrobo.github.io/ai_series_03/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:50:45Z",
+  "pushed_at": "2026-12-28T22:36:30Z",
   "has_manifest": false,
   "covers": [
    {
@@ -7918,7 +7918,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 23101199
+  "size_bytes": 23113572
  },
  {
   "repo": "ai_text_read_ability",
@@ -8568,6 +8568,61 @@
   },
   "has_pages": true,
   "size_bytes": 5088245
+ },
+ {
+  "repo": "approximation_lab",
+  "series_ko": "approximation_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/approximation_lab",
+  "pages_url": "https://adminmrobo.github.io/approximation_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-28T17:41:21Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-29",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false,
+  "size_bytes": 10799
  },
  {
   "repo": "article_02_crypto_asset_price_predict",
@@ -24596,7 +24651,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_11",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_11/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T07:18:42Z",
+  "pushed_at": "2026-12-28T22:36:38Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24860,7 +24915,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 42625781
+  "size_bytes": 42638154
  },
  {
   "repo": "drawing_lab_12",
@@ -26306,7 +26361,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_local_qwen21",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:21:56Z",
+  "pushed_at": "2026-12-28T22:36:33Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26507,7 +26562,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 38258240
+  "size_bytes": 38270613
  },
  {
   "repo": "drawing_lab_prompt_design_00",
@@ -26516,7 +26571,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T07:18:59Z",
+  "pushed_at": "2026-12-28T22:36:35Z",
   "has_manifest": true,
   "covers": [
    {
@@ -27018,7 +27073,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 139800828
+  "size_bytes": 139813201
  },
  {
   "repo": "Dropout-neural-network-tutorial",
@@ -30209,14 +30264,25 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T16:32:10Z",
+  "pushed_at": "2026-12-28T22:51:34Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "img/intro/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "img/intro/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/fruitfly-lab-gpt-image-gallery.jpg",
   "site_desc": "실사풍 작화 샘플 82장을 연구실 캐릭터로 바꿔 그린 GPT 제작본과 로컬 · 로컬 + 화풍 그림 1,016장을 카테고리별로 견줍니다.",
-  "status": "unknown",
+  "status": "ok",
   "checked_at": "2026-12-29",
   "site_title": "초파리 연구실 이미지 생성 비교 갤러리",
   "ontology": {
@@ -30320,7 +30386,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 255367451
+  "size_bytes": 256525504
  },
  {
   "repo": "fruitfly-lab-pose-female-member",
@@ -30329,7 +30395,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-pose-female-member",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T07:18:36Z",
+  "pushed_at": "2026-12-28T22:36:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -30440,7 +30506,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 20751039
+  "size_bytes": 20763412
  },
  {
   "repo": "functional_analysis_lab",
@@ -44108,6 +44174,61 @@
   "size_bytes": 2575509
  },
  {
+  "repo": "loss_function_lab",
+  "series_ko": "loss_function_lab",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/loss_function_lab",
+  "pages_url": "https://adminmrobo.github.io/loss_function_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-28T17:41:19Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": null,
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2026-12-29",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false,
+  "size_bytes": 12583
+ },
+ {
   "repo": "machine_learning_class_lab",
   "series_ko": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
   "title_ko": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
@@ -55221,9 +55342,14 @@
   "repo_url": "https://github.com/adminmrobo/open_character_image_gpt_vs_qwen21_local_lab_01",
   "pages_url": "https://adminmrobo.github.io/open_character_image_gpt_vs_qwen21_local_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T16:51:38Z",
+  "pushed_at": "2026-12-28T22:32:52Z",
   "has_manifest": false,
   "covers": [
+   {
+    "path": "assets/intro/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
    {
     "path": "assets/og.jpg",
     "role": "og",
@@ -55285,7 +55411,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 297700422
+  "size_bytes": 298926093
  },
  {
   "repo": "optimization_3d_map",

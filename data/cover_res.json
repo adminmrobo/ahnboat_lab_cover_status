@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 02:44 KST",
+ "updated": "2026-12-29 11:23 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -8,7 +8,7 @@
  },
  "summary": {
   "ok": 189,
-  "none": 57,
+  "none": 59,
   "warn": 24,
   "low": 14
  },
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T00:14:03Z",
+   "pushed_at": "2026-12-28T19:46:13Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T12:07:31Z",
+   "pushed_at": "2026-12-28T18:00:40Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-27T23:06:22Z",
+   "pushed_at": "2026-12-28T17:52:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T07:23:05Z",
+   "pushed_at": "2026-12-29T01:16:38Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -328,7 +328,7 @@
    "path": "assets/img/cover_series.webp",
    "w": 1100,
    "h": 880,
-   "pushed_at": "2026-12-25T09:50:45Z",
+   "pushed_at": "2026-12-28T22:36:30Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"
@@ -362,6 +362,16 @@
    "declared": 2,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "approximation_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-28T17:41:21Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "article_02_crypto_asset_price_predict": {
    "src": null,
@@ -968,7 +978,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T07:18:42Z",
+   "pushed_at": "2026-12-28T22:36:38Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1068,7 +1078,7 @@
    "path": "assets/og/cover_01.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-25T10:21:56Z",
+   "pushed_at": "2026-12-28T22:36:33Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1078,7 +1088,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T07:18:59Z",
+   "pushed_at": "2026-12-28T22:36:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1228,7 +1238,7 @@
    "path": "img/intro/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T16:32:10Z",
+   "pushed_at": "2026-12-28T22:51:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1238,7 +1248,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T07:18:36Z",
+   "pushed_at": "2026-12-28T22:36:40Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1863,6 +1873,16 @@
    "declared_low": 0,
    "grade": "none"
   },
+  "loss_function_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-28T17:41:19Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
+  },
   "machine_learning_class_lab": {
    "src": "file:image_jobs/harubot3_site.png",
    "path": "image_jobs/harubot3_site.png",
@@ -2358,7 +2378,7 @@
    "path": "assets/intro/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T16:51:38Z",
+   "pushed_at": "2026-12-28T22:32:52Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
