@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 177,
+"count": 75,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -29,44 +29,6 @@
 ]
 },
 {
-"node": "crime:reidentification",
-"ko": "재식별",
-"topics": [
-"lab:topic/reidentification"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"lock_and_key_lab/index.html",
-"lock_and_key_lab/ontology.html",
-"lock_and_key_lab/references.html"
-]
-},
-{
-"node": "crime:synthetic-identity",
-"ko": "합성 신원",
-"topics": [
-"lab:topic/synthetic-identity"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"lock_and_key_lab/teach.html"
-]
-},
-{
-"node": "econ:information-asymmetry",
-"ko": "정보 비대칭",
-"topics": [
-"lab:topic/information-asymmetry"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"lock_and_key_lab/index.html"
-]
-},
-{
 "node": "econ:scarcity",
 "ko": "희소성",
 "topics": [
@@ -77,57 +39,6 @@
 "pages": [
 "lock_and_key_lab/index.html",
 "lock_and_key_lab/ontology.html"
-]
-},
-{
-"node": "fin:bitcoin",
-"ko": "비트코인",
-"topics": [
-"lab:topic/bitcoin"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"lock_and_key_lab/ontology.html",
-"lock_and_key_lab/signals.html",
-"lock_and_key_lab/workbook.html"
-]
-},
-{
-"node": "lab:concept/benchmark",
-"ko": "벤치마크",
-"topics": [
-"lab:topic/llm-benchmarks"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"LLM_evaluation/llm_evaluation.html"
-]
-},
-{
-"node": "lab:concept/bias-variance",
-"ko": "편향-분산",
-"topics": [
-"lab:topic/bias-variance"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Over_fitting_lab/part1_sia.html",
-"Regression_model_lab_01/part4_learn.html"
-]
-},
-{
-"node": "lab:concept/bias-variance-tradeoff",
-"ko": "편향-분산 균형",
-"topics": [
-"lab:topic/bias-variance"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"technomagia_chronicles/4-5_complexity.html"
 ]
 },
 {
@@ -157,18 +68,6 @@
 ]
 },
 {
-"node": "lab:concept/ci",
-"ko": "95% 신뢰구간",
-"topics": [
-"lab:topic/confidence-interval"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"Regression_model_lab_01/part2_table.html"
-]
-},
-{
 "node": "lab:concept/classification",
 "ko": "분류",
 "topics": [
@@ -177,21 +76,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"ai-nlp-data-analysis/07-1_nlp_ai_models.html",
 "AI_for_cement_produce/cement_quality.html",
-"ax_for_product_lab/index.html",
-"ax_for_ulsan_lab/index.html"
-]
-},
-{
-"node": "lab:concept/compactness",
-"ko": "콤팩트",
-"topics": [
-"lab:topic/compactness"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"topology_ai_lab/04_compactness.html"
+"AI_image_classification/index.html"
 ]
 },
 {
@@ -235,18 +122,6 @@
 ]
 },
 {
-"node": "lab:concept/data-split",
-"ko": "데이터 나누기",
-"topics": [
-"lab:topic/data-splitting"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Over_fitting_lab/part2_moa.html"
-]
-},
-{
 "node": "lab:concept/deepfake",
 "ko": "딥페이크",
 "topics": [
@@ -258,18 +133,6 @@
 "ai_crime_lab/ch03.html",
 "ai_crime_lab/references.html",
 "ai_crime_lab/index.html"
-]
-},
-{
-"node": "lab:concept/defense-in-depth",
-"ko": "다층 방어",
-"topics": [
-"lab:topic/layered-defense"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"technomagia_chronicles/epilogue.html"
 ]
 },
 {
@@ -294,20 +157,8 @@
 "confidence": "mid",
 "pages": [
 "ahns_rewards_lab/index.html",
-"micro_economics/20_asset_markets.html",
-"my_article_00_Korean_stockmarket_volatility_study/2-6_independence-correlation.html"
-]
-},
-{
-"node": "lab:concept/early-stopping",
-"ko": "조기 종료",
-"topics": [
-"lab:topic/early-stopping"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Over_fitting_lab/part2_moa.html"
+"bayesian-statistics-for-data-scientists/06_financial_risk.html",
+"bayesian-statistics-for-data-scientists/07m_midterm_review.html"
 ]
 },
 {
@@ -337,90 +188,6 @@
 ]
 },
 {
-"node": "lab:concept/genai-strategy-01-how-genai-works/0",
-"ko": "토큰화",
-"topics": [
-"lab:topic/tokenization"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/01_how_genai_works.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-01-how-genai-works/11",
-"ko": "트랜스포머",
-"topics": [
-"lab:topic/transformer"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/01_how_genai_works.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-06-startup-process/9",
-"ko": "자기 일관성",
-"topics": [
-"lab:topic/self-consistency"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/06_prompt_startup.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-07-character-prompt/11",
-"ko": "재현성",
-"topics": [
-"lab:topic/reproducibility"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/07_character_prompt.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-08-data-analysis/0",
-"ko": "분류",
-"topics": [
-"lab:topic/fi-classification"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"generative-ai-prompt-strategy/08_data_analysis.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-08-data-analysis/8",
-"ko": "혼동행렬",
-"topics": [
-"lab:topic/confusion-matrix"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/08_data_analysis.html"
-]
-},
-{
-"node": "lab:concept/genai-strategy-08-data-analysis/9",
-"ko": "정밀도·재현율",
-"topics": [
-"lab:topic/precision-recall"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"generative-ai-prompt-strategy/08_data_analysis.html"
-]
-},
-{
 "node": "lab:concept/instruction-tuning",
 "ko": "지시 튜닝",
 "topics": [
@@ -441,45 +208,8 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"labor_economics/07_education.html",
 "micro_economics/12_econometrics.html"
-]
-},
-{
-"node": "lab:concept/kv-cache",
-"ko": "KV 캐시",
-"topics": [
-"lab:topic/kv-cache"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"inference_engineering_study/index.html",
-"inference_engineering_study/index.html",
-"inference_engineering_study/index.html"
-]
-},
-{
-"node": "lab:concept/lagrange-multipliers",
-"ko": "라그랑주 승수",
-"topics": [
-"lab:topic/lagrange-multipliers"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"pacing_problem_lab/index.html"
-]
-},
-{
-"node": "lab:concept/law-of-large-numbers",
-"ko": "큰수의 법칙",
-"topics": [
-"lab:topic/law-of-large-numbers"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ai_game_lab/index.html"
 ]
 },
 {
@@ -495,30 +225,6 @@
 ]
 },
 {
-"node": "lab:concept/logistic",
-"ko": "로지스틱 회귀",
-"topics": [
-"lab:topic/logistic-regression"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"Regression_model_lab_01/part6_family.html"
-]
-},
-{
-"node": "lab:concept/logistic",
-"ko": "로지스틱 회귀",
-"topics": [
-"lab:topic/glm-logistic"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"Regression_model_lab_01/part6_family.html"
-]
-},
-{
 "node": "lab:concept/logistic-regression",
 "ko": "로지스틱 회귀",
 "topics": [
@@ -527,9 +233,9 @@
 "auto": true,
 "confidence": "mid",
 "pages": [
+"ai-nlp-data-analysis/07-1_nlp_ai_models.html",
 "industrial-accident-prediction/ch3_models.html",
-"python_machine_learning_lab/w06_logistic_perceptron_svm.html",
-"Reinforcement-Learning-lab_project_01/ch2_text.html"
+"LLM_evaluation/llm_evaluation.html"
 ]
 },
 {
@@ -542,30 +248,6 @@
 "confidence": "mid",
 "pages": [
 "inference_engineering_study/index.html"
-]
-},
-{
-"node": "lab:concept/m06-cond",
-"ko": "조건부 확률 맛보기",
-"topics": [
-"lab:topic/conditional-probability"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"math_basic_for_ai_dictionary/06_probability.html"
-]
-},
-{
-"node": "lab:concept/m07-bayes",
-"ko": "베이즈 정리",
-"topics": [
-"lab:topic/bayes-theorem"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"math_basic_for_ai_dictionary/07_bayes.html"
 ]
 },
 {
@@ -590,30 +272,6 @@
 "confidence": "low",
 "pages": [
 "math_basic_for_ai_dictionary/08_statistics.html"
-]
-},
-{
-"node": "lab:concept/m12-grad",
-"ko": "그래디언트",
-"topics": [
-"lab:topic/gradient"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"math_basic_for_ai_dictionary/12_gradient.html"
-]
-},
-{
-"node": "lab:concept/m13-gd",
-"ko": "경사하강",
-"topics": [
-"lab:topic/gradient-descent"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"math_basic_for_ai_dictionary/13_optimization.html"
 ]
 },
 {
@@ -643,18 +301,6 @@
 ]
 },
 {
-"node": "lab:concept/npv",
-"ko": "순현재가치",
-"topics": [
-"lab:topic/npv"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"micro_economics/19_time.html"
-]
-},
-{
 "node": "lab:concept/ontology-inference",
 "ko": "온톨로지 추론",
 "topics": [
@@ -679,18 +325,6 @@
 ]
 },
 {
-"node": "lab:concept/perceptron",
-"ko": "퍼셉트론",
-"topics": [
-"lab:topic/perceptron"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w06_logistic_perceptron_svm.html"
-]
-},
-{
 "node": "lab:concept/perspective",
 "ko": "원근",
 "topics": [
@@ -700,6 +334,7 @@
 "confidence": "low",
 "pages": [
 "ai_rendering/2-1_why_photos_are_flat.html",
+"ontology_kg_vfx/index.html",
 "ontology_second_barin_os/post.html"
 ]
 },
@@ -724,9 +359,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"ai-nlp-data-analysis/06-2_vector_visualization.html",
 "ai_rendering/1-3_faces_on_a_map.html",
-"motion_ai_series_01/5-3_encoder_decoder.html",
-"motion_ai_series_lab/5-3_encoder_decoder.html"
+"cnn_face_game_lab/index.html"
 ]
 },
 {
@@ -754,42 +389,6 @@
 ]
 },
 {
-"node": "lab:concept/q-learning",
-"ko": "Q러닝",
-"topics": [
-"lab:topic/q-learning"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w13_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:concept/quantization",
-"ko": "양자화",
-"topics": [
-"lab:topic/quantization"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"data_to_numbers_lab/01_why_numbers.html"
-]
-},
-{
-"node": "lab:concept/retrieval-augmented-generation",
-"ko": "검색 증강 생성",
-"topics": [
-"lab:topic/rag"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ax_for_product_lab/ch15_n8n1.html"
-]
-},
-{
 "node": "lab:concept/scaling-law",
 "ko": "스케일링 법칙",
 "topics": [
@@ -799,30 +398,6 @@
 "confidence": "mid",
 "pages": [
 "rulebase_to_agent/1-7_scaling.html"
-]
-},
-{
-"node": "lab:concept/self-consistency",
-"ko": "자기 일관성(Self-Consistency)",
-"topics": [
-"lab:topic/self-consistency"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ax_for_ulsan_lab/ch12_genai_lab.html"
-]
-},
-{
-"node": "lab:concept/self-supervised",
-"ko": "자기 지도 학습",
-"topics": [
-"lab:topic/self-supervised"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai_rendering/1-4_mask_and_predict.html"
 ]
 },
 {
@@ -982,9 +557,9 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"ai-nlp-data-analysis/06-2_vector_visualization.html",
 "ai_rendering/1-3_faces_on_a_map.html",
-"bayesian-statistics-for-data-scientists/01_what_is_statistics.html",
-"creature_math_09_octopus/ch01.html"
+"bayesian-statistics-for-data-scientists/01_what_is_statistics.html"
 ]
 },
 {
@@ -1016,187 +591,6 @@
 ]
 },
 {
-"node": "lab:concept/경사하강법",
-"ko": "경사하강법",
-"topics": [
-"lab:topic/gradient-descent"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f01_ai_model_overview.html"
-]
-},
-{
-"node": "lab:concept/교차검증",
-"ko": "교차검증",
-"topics": [
-"lab:topic/cross-validation"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ml_project_lab/f04_features_cross_validation.html"
-]
-},
-{
-"node": "lab:concept/배포",
-"ko": "배포",
-"topics": [
-"lab:topic/deployment"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f08_anomaly_case_assignment_help.html"
-]
-},
-{
-"node": "lab:concept/보상",
-"ko": "보상",
-"topics": [
-"lab:topic/reward"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f11_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:concept/보상",
-"ko": "보상",
-"topics": [
-"lab:topic/compensation"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ml_project_lab/f11_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:concept/분포-이동",
-"ko": "분포 이동",
-"topics": [
-"lab:topic/distribution-shift"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f08_anomaly_case_assignment_help.html"
-]
-},
-{
-"node": "lab:concept/비지도학습",
-"ko": "비지도학습",
-"topics": [
-"lab:topic/unsupervised-learning"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f10_unsupervised_kmeans_pca.html"
-]
-},
-{
-"node": "lab:concept/이상탐지",
-"ko": "이상탐지",
-"topics": [
-"lab:topic/anomaly-detection"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f09_phishing_site_detection.html"
-]
-},
-{
-"node": "lab:concept/정보-누수",
-"ko": "정보 누수",
-"topics": [
-"lab:topic/data-leakage"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f09_phishing_site_detection.html"
-]
-},
-{
-"node": "lab:concept/지도학습",
-"ko": "지도학습",
-"topics": [
-"lab:topic/supervised-learning"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f02_supervised_classification_regression.html"
-]
-},
-{
-"node": "lab:concept/탐험과-활용",
-"ko": "탐험과 활용",
-"topics": [
-"lab:topic/exploration"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f11_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:concept/텐서",
-"ko": "텐서",
-"topics": [
-"lab:topic/tensors-algebra"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ml_project_lab/f01_ai_model_overview.html"
-]
-},
-{
-"node": "lab:concept/특성-공학",
-"ko": "특성 공학",
-"topics": [
-"lab:topic/feature-engineering"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f02_supervised_classification_regression.html",
-"ml_project_lab/f04_features_cross_validation.html"
-]
-},
-{
-"node": "lab:concept/혼동행렬",
-"ko": "혼동행렬",
-"topics": [
-"lab:topic/confusion-matrix"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ml_project_lab/f03_model_evaluation.html"
-]
-},
-{
-"node": "lab:method/activation-function",
-"ko": "활성화 함수",
-"topics": [
-"lab:topic/activation-function"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"one_day_deep_learning/index.html"
-]
-},
-{
 "node": "lab:method/bayes",
 "ko": "베이즈 정리(장면을 사전 확률로)",
 "topics": [
@@ -1218,19 +612,6 @@
 "confidence": "mid",
 "pages": [
 "fish_market_learning_epoch_etc/05_many_shooters.html"
-]
-},
-{
-"node": "lab:method/diffusion-model",
-"ko": "확산 모델",
-"topics": [
-"lab:topic/diffusion"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"neural_network_atlas/2_neural_network_atlas_after.html",
-"neural_network_atlas/4_fruitfly_robot_match.html"
 ]
 },
 {
@@ -1272,18 +653,6 @@
 ]
 },
 {
-"node": "lab:method/llm-as-a-judge",
-"ko": "LLM 심판",
-"topics": [
-"lab:topic/llm-as-judge"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"LLM_evaluation/llm_evaluation.html"
-]
-},
-{
 "node": "lab:method/matrix-factorization",
 "ko": "행렬분해",
 "topics": [
@@ -1296,20 +665,8 @@
 ]
 },
 {
-"node": "lab:method/min-max-normalization",
-"ko": "정규화(최소-최대)",
-"topics": [
-"lab:topic/normalization-db"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"one_day_machine_learning/index.html"
-]
-},
-{
-"node": "lab:method/mixture-of-experts",
-"ko": "전문가 혼합 (MoE)",
+"node": "lab:method/moe",
+"ko": "전문가 혼합",
 "topics": [
 "lab:topic/mixture-of-experts"
 ],
@@ -1317,86 +674,8 @@
 "confidence": "mid",
 "pages": [
 "inference_engineering_study/02_models.html",
-"inference_engineering_study/index.html"
-]
-},
-{
-"node": "lab:method/moe",
-"ko": "전문가 혼합",
-"topics": [
-"lab:topic/mixture-of-experts"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"neural_network_atlas/2_neural_network_atlas_after.html",
-"neural_network_atlas/4_fruitfly_robot_match.html"
-]
-},
-{
-"node": "lab:method/multi-head",
-"ko": "멀티헤드 어텐션",
-"topics": [
-"lab:topic/multi-head-attention"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/08-3_transformer.html"
-]
-},
-{
-"node": "lab:method/multi-head-attention",
-"ko": "여러 색 형광펜",
-"topics": [
-"lab:topic/multi-head-attention"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"inference_engineering_study/01_transformer.html",
-"inference_engineering_study/index.html"
-]
-},
-{
-"node": "lab:method/regularization",
-"ko": "정규화",
-"topics": [
-"lab:topic/normalization-db"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"AI_Model_Review/3-6_timeseries_stock.html",
-"deep_learning_00_neural_net_learns/1_perceptron.html",
-"deep_learning_00_neural_net_learns/4_normalization.html"
-]
-},
-{
-"node": "lab:method/rlhf",
-"ko": "사람 피드백 강화학습",
-"topics": [
-"lab:topic/rlhf"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai_text_read_ability/07_ai_text_readability.html",
-"neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html",
-"rulebase_to_agent/1-8_rlhf.html"
-]
-},
-{
-"node": "lab:method/self-consistency",
-"ko": "자기 일관성(다수결)",
-"topics": [
-"lab:topic/self-consistency"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ax_for_ulsan_lab/index.html",
-"rulebase_to_agent/1-9_reasoning_model.html"
+"inference_engineering_study/index.html",
+"neural_network_atlas/2_neural_network_atlas_after.html"
 ]
 },
 {
@@ -1426,58 +705,6 @@
 ]
 },
 {
-"node": "lab:method/tokenization",
-"ko": "토큰화",
-"topics": [
-"lab:topic/tokenization"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/02-1_analysis_process.html",
-"ai-nlp-data-analysis/03-1_morpheme_overview.html",
-"ai-nlp-data-analysis/05_midterm_review.html"
-]
-},
-{
-"node": "lab:method/train-val-test",
-"ko": "훈련·검증·테스트 분할",
-"topics": [
-"lab:topic/data-splitting"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"what_is_p_value_lab/index.html"
-]
-},
-{
-"node": "lab:method/word-embedding",
-"ko": "단어 임베딩",
-"topics": [
-"lab:topic/word-embedding"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"LLM_summary_note/index.html"
-]
-},
-{
-"node": "lab:metric/confusion-matrix",
-"ko": "혼동행렬",
-"topics": [
-"lab:topic/confusion-matrix"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"catch_phishing/ch5_final.html",
-"how_to_make_ai_model_factory_version/testlab.html",
-"LLM_evaluation/index.html"
-]
-},
-{
 "node": "lab:metric/npv",
 "ko": "순현재가치",
 "topics": [
@@ -1486,6 +713,7 @@
 "auto": true,
 "confidence": "low",
 "pages": [
+"micro_economics/19_time.html",
 "python-accounting-analytics/11_managerial_accounting.html"
 ]
 },
@@ -1502,18 +730,6 @@
 ]
 },
 {
-"node": "lab:term/activation",
-"ko": "활성화 함수",
-"topics": [
-"lab:topic/activation-function"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/07-2_rnn_lstm.html"
-]
-},
-{
 "node": "lab:term/annotation",
 "ko": "주석",
 "topics": [
@@ -1523,123 +739,6 @@
 "confidence": "low",
 "pages": [
 "Data_visuialization_lecture_lab/w11_smartcity-logistics.html"
-]
-},
-{
-"node": "lab:term/anomaly-detection",
-"ko": "이상 탐지",
-"topics": [
-"lab:topic/anomaly-detection"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ax_for_product_lab/ch28_anomaly.html"
-]
-},
-{
-"node": "lab:term/bayes-theorem",
-"ko": "베이즈 정리",
-"topics": [
-"lab:topic/bayes-theorem"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"basic_statistics_lab/ch07.html",
-"basic_statistics_lab/index.html",
-"basic_statistics_lab/index.html"
-]
-},
-{
-"node": "lab:term/bootstrap",
-"ko": "부트스트랩",
-"topics": [
-"lab:topic/bootstrap"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w11_fish_trees_forest_gradient.html"
-]
-},
-{
-"node": "lab:term/chain-of-thought",
-"ko": "사고 사슬",
-"topics": [
-"lab:topic/chain-of-thought"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ax_for_ulsan_lab/ch05_prompt_advanced.html"
-]
-},
-{
-"node": "lab:term/classification",
-"ko": "분류",
-"topics": [
-"lab:topic/fi-classification"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ai-nlp-data-analysis/07-1_nlp_ai_models.html",
-"AI_image_classification/index.html",
-"ax_for_product_lab/ch20_analysis_design.html"
-]
-},
-{
-"node": "lab:term/conditional-probability",
-"ko": "조건부확률",
-"topics": [
-"lab:topic/conditional-probability"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"basic_statistics_lab/ch04.html",
-"basic_statistics_lab/index.html",
-"ontology_review/index.html"
-]
-},
-{
-"node": "lab:term/connectome",
-"ko": "커넥톰",
-"topics": [
-"lab:topic/connectome"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"neural_network_atlas/1_neural_network_atlas_chart.html",
-"neural_network_atlas/2_neural_network_atlas_after.html",
-"neural_network_atlas/3_fruitfly_robot_rules.html"
-]
-},
-{
-"node": "lab:term/correlation",
-"ko": "상관계수",
-"topics": [
-"lab:topic/correlation"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ax_for_product_lab/ch26_eda.html",
-"greek_letters_lab/part05.html"
-]
-},
-{
-"node": "lab:term/credible-interval",
-"ko": "95% 구간",
-"topics": [
-"lab:topic/credible-interval"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w14_bayesian_and_language_models.html"
 ]
 },
 {
@@ -1655,45 +754,6 @@
 ]
 },
 {
-"node": "lab:term/cross-validation",
-"ko": "교차검증",
-"topics": [
-"lab:topic/cross-validation"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ax_for_product_lab/ch24_classifier.html",
-"python_machine_learning_lab/w03_scores_and_cross_validation.html"
-]
-},
-{
-"node": "lab:term/dashboard",
-"ko": "대시보드",
-"topics": [
-"lab:topic/dashboards"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ax_for_product_lab/ch31_dashboard.html",
-"ax_for_ulsan_lab/ch21_viz2.html",
-"Data_visuialization_lecture_lab/w04_industry-fintech.html"
-]
-},
-{
-"node": "lab:term/decision-tree",
-"ko": "의사결정나무",
-"topics": [
-"lab:topic/decision-tree"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w11_fish_trees_forest_gradient.html"
-]
-},
-{
 "node": "lab:term/deployment",
 "ko": "배포 방식",
 "topics": [
@@ -1703,54 +763,6 @@
 "confidence": "mid",
 "pages": [
 "ax_for_product_lab/ch32_final_project.html"
-]
-},
-{
-"node": "lab:term/early-stopping",
-"ko": "조기 종료",
-"topics": [
-"lab:topic/early-stopping"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w11_fish_trees_forest_gradient.html"
-]
-},
-{
-"node": "lab:term/elasticity",
-"ko": "탄력성",
-"topics": [
-"lab:topic/elasticity"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w09_reading_regression_models.html"
-]
-},
-{
-"node": "lab:term/fairness",
-"ko": "공정성",
-"topics": [
-"lab:topic/fairness"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w10_real_cases_insurance.html"
-]
-},
-{
-"node": "lab:term/feature-engineering",
-"ko": "특성공학",
-"topics": [
-"lab:topic/feature-engineering"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w05_one_function_rule_knn_tree.html"
 ]
 },
 {
@@ -1778,18 +790,6 @@
 ]
 },
 {
-"node": "lab:term/indifference-curve",
-"ko": "무차별곡선",
-"topics": [
-"lab:topic/indifference-curves"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"labor_economics/02_labor_supply.html"
-]
-},
-{
 "node": "lab:term/information-system",
 "ko": "정보 시스템",
 "topics": [
@@ -1814,45 +814,6 @@
 ]
 },
 {
-"node": "lab:term/iv",
-"ko": "도구변수",
-"topics": [
-"lab:topic/instrumental-variables"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"labor_economics/07_education.html"
-]
-},
-{
-"node": "lab:term/law-of-large-numbers",
-"ko": "큰 수의 법칙",
-"topics": [
-"lab:topic/law-of-large-numbers"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"basic_statistics_lab/ch01.html",
-"basic_statistics_lab/ch08.html"
-]
-},
-{
-"node": "lab:term/logistic-regression",
-"ko": "로지스틱 회귀",
-"topics": [
-"lab:topic/glm-logistic"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/07-1_nlp_ai_models.html",
-"LLM_evaluation/llm_evaluation.html",
-"vector_calculus_lab/07_fish_market.html"
-]
-},
-{
 "node": "lab:term/loss-function",
 "ko": "손실함수",
 "topics": [
@@ -1866,18 +827,6 @@
 ]
 },
 {
-"node": "lab:term/naive-bayes",
-"ko": "나이브 베이즈",
-"topics": [
-"lab:topic/naive-bayes"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w14_bayesian_and_language_models.html"
-]
-},
-{
 "node": "lab:term/normalization",
 "ko": "정규화",
 "topics": [
@@ -1887,18 +836,6 @@
 "confidence": "low",
 "pages": [
 "ax_for_product_lab/ch29_vision1.html"
-]
-},
-{
-"node": "lab:term/p-value",
-"ko": "p값",
-"topics": [
-"lab:topic/p-value"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w09_reading_regression_models.html"
 ]
 },
 {
@@ -1926,142 +863,17 @@
 ]
 },
 {
-"node": "lab:term/pca",
-"ko": "PCA",
-"topics": [
-"lab:topic/pca"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html"
-]
-},
-{
-"node": "lab:term/perceptron",
-"ko": "퍼셉트론",
-"topics": [
-"lab:topic/perceptron"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w06_logistic_perceptron_svm.html"
-]
-},
-{
-"node": "lab:term/phishing",
-"ko": "피싱",
-"topics": [
-"lab:topic/phishing"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"fintech_data_analysis/hands_on_01.html"
-]
-},
-{
-"node": "lab:term/principal-component",
-"ko": "주성분",
-"topics": [
-"lab:topic/principal-components"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html",
-"cnn_face_game_lab/index.html"
-]
-},
-{
-"node": "lab:term/production-function",
-"ko": "생산함수",
-"topics": [
-"lab:topic/production-function"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"greek_letters_lab/part07.html"
-]
-},
-{
-"node": "lab:term/q-learning",
-"ko": "Q러닝",
-"topics": [
-"lab:topic/q-learning"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w13_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:term/random-forest",
-"ko": "랜덤포레스트",
-"topics": [
-"lab:topic/random-forest"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w11_fish_trees_forest_gradient.html"
-]
-},
-{
-"node": "lab:term/residual",
-"ko": "잔차 연결",
-"topics": [
-"lab:topic/residual-connections"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/08-1_seq2seq_limits.html",
-"ax_for_product_lab/ch22_m1_review.html",
-"python_machine_learning_lab/w07_improving_models_battery.html"
-]
-},
-{
-"node": "lab:term/reward",
-"ko": "보상",
-"topics": [
-"lab:topic/compensation",
-"lab:topic/reward"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"python_machine_learning_lab/w13_reinforcement_learning.html"
-]
-},
-{
-"node": "lab:term/rlhf",
-"ko": "사람 피드백 강화학습",
-"topics": [
-"lab:topic/rlhf"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"agentic_ai_crash_guide/index.html",
-"ai-nlp-data-analysis/08-1_seq2seq_limits.html",
-"python_machine_learning_lab/w13_reinforcement_learning.html"
-]
-},
-{
 "node": "lab:term/self-consistency",
 "ko": "자기일관성",
 "topics": [
 "lab:topic/self-consistency"
 ],
 "auto": true,
-"confidence": "low",
+"confidence": "mid",
 "pages": [
 "ax_for_ulsan_lab/ch05_prompt_advanced.html",
-"ax_for_ulsan_lab/ch12_genai_lab.html"
+"ax_for_ulsan_lab/ch12_genai_lab.html",
+"ax_for_ulsan_lab/index.html"
 ]
 },
 {
@@ -2089,30 +901,6 @@
 ]
 },
 {
-"node": "lab:term/supervised-learning",
-"ko": "지도학습",
-"topics": [
-"lab:topic/supervised-learning"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w01_ai_model_overview.html"
-]
-},
-{
-"node": "lab:term/tokenization",
-"ko": "토큰화",
-"topics": [
-"lab:topic/tokenization"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"bayesian-statistics-for-data-scientists/10_nlp_bayes.html"
-]
-},
-{
 "node": "lab:term/unemployment-rate",
 "ko": "실업률",
 "topics": [
@@ -2125,18 +913,6 @@
 ]
 },
 {
-"node": "lab:term/unsupervised-learning",
-"ko": "비지도학습",
-"topics": [
-"lab:topic/unsupervised-learning"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"python_machine_learning_lab/w01_ai_model_overview.html"
-]
-},
-{
 "node": "lab:term/value-function",
 "ko": "가치함수",
 "topics": [
@@ -2146,31 +922,6 @@
 "confidence": "low",
 "pages": [
 "micro_economics/03_profit_function.html"
-]
-},
-{
-"node": "lab:term/variance",
-"ko": "분산",
-"topics": [
-"lab:topic/diversification"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ai-nlp-data-analysis/06-2_vector_visualization.html",
-"greek_letters_lab/part07.html"
-]
-},
-{
-"node": "lab:term/vector-db",
-"ko": "벡터 데이터베이스",
-"topics": [
-"lab:topic/vector-database"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"ai-nlp-data-analysis/09-3_llm_rag.html"
 ]
 },
 {
@@ -2197,20 +948,6 @@
 "confidence": "low",
 "pages": [
 "nlp20_five_floor_map/index.html"
-]
-},
-{
-"node": "stats:bayes-theorem",
-"ko": "베이즈 정리",
-"topics": [
-"lab:topic/bayes-theorem"
-],
-"auto": true,
-"confidence": "mid",
-"pages": [
-"lock_and_key_lab/index.html",
-"lock_and_key_lab/ontology.html",
-"lock_and_key_lab/teach.html"
 ]
 }
 ]

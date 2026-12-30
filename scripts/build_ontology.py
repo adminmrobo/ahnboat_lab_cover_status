@@ -12,6 +12,8 @@
 분야는 두 가지다.
   fields  — 콘텐츠 분류(서버랙 8개). 노드의 c
   domains — 학문 분야(등록부 18개). 노드의 d. 노드 자신의 domain → 뼈대 주제(broader·이름 맞춤) → 콘텐츠의 주 분야 순으로 정한다.
+같은 개념에 페이지마다 다른 id가 붙은 것은 data/concept_same.json의 표로 대표 id 하나에 모은다(페이지는 고치지 않는다).
+  합쳐진 노드의 same에 원래 id가 남는다. 표에 없는 새 겹침 후보는 data/concept_same_todo.json에 적는다.
 뼈대 주제와 이름이 맞는 노드는 data/crosswalk.json에 후보로 남긴다(다시 걸기용, ai-lab-retrofit 15장).
 """
 import html
@@ -41,6 +43,8 @@ MAX_DEF = 110
 SKILL_REPO = "ahnboat_lab_explainer"
 TAXO_CACHE = os.path.join(DATA, "taxonomy_cache.json")   # 스킬 저장소를 못 읽을 때 쓰는 마지막 사본
 XWALK = os.path.join(DATA, "crosswalk.json")
+SAME = os.path.join(DATA, "concept_same.json")            # 같은 개념의 id 대응표 (사람이 정함)
+SAME_TODO = os.path.join(DATA, "concept_same_todo.json")  # 표에 없는 새 겹침 후보 (자동)
 
 
 def load(path, default):
@@ -228,6 +232,10 @@ def main():
         es += [{"s": n["id"], "o": tp, "p": "broader"} for n, _ in prev_nodes_by_page.get(op["id"], []) for tp in n.get("tp", [])]
         return {"nodes": ns, "edges": es}, op.get("title")
 
+    same = load(SAME, {})
+    CANON = {a: k for k, v in same.get("map", {}).items() for a in v}   # 다른 id → 대표 id
+    rep_seen, merged_ids = set(), {}
+
     pages, nodes, edges, missing = [], {}, {}, 0
     for r in repos:
         it = public.get(r["repo"])
@@ -275,7 +283,19 @@ def main():
                     continue
                 d = n.get("definition")
                 d = d.get("ko") if isinstance(d, dict) else d
+                raw = n["id"]
+                if raw in CANON:
+                    n = dict(n, id=CANON[raw])
+                    merged_ids.setdefault(n["id"], set()).add(raw)
                 e = nodes.get(n["id"])
+                if e and raw == n["id"] and raw in same.get("map", {}) and raw not in rep_seen:
+                    # 대표 id가 뒤늦게 나왔으면 이름·종류·정의는 대표 것을 쓴다
+                    if re.search("[\uac00-\ud7a3]", en or ""):
+                        en = ""
+                    e.update(t=n.get("type") or "Concept", ko=ko, en=en or EN_FILL.get(raw) or EN_KO.get(ko, "") or e["en"])
+                    e["def"] = short(d, MAX_DEF) or e["def"]
+                if raw == n["id"]:
+                    rep_seen.add(raw)
                 if not e:
                     if re.search("[\uac00-\ud7a3]", en or ""):   # 영어 자리에 한국어가 들어간 경우도 비어 있는 것으로 본다
                         en = ""
@@ -295,15 +315,36 @@ def main():
                         if dm not in declared[n["id"]]:
                             declared[n["id"]].append(dm)
             for ed in kg.get("edges", []):
-                if (ed.get("p") or "").replace("lab:", "") == "broader" and ed.get("s") in ids and ed.get("o") in TOP:
-                    linked.setdefault(ed["s"], set()).add(ed["o"])
-                s, o = ed.get("s"), ed.get("o")
+                if (ed.get("p") or "").replace("lab:", "") == "broader" and CANON.get(ed.get("s"), ed.get("s")) in ids and ed.get("o") in TOP:
+                    linked.setdefault(CANON.get(ed["s"], ed["s"]), set()).add(ed["o"])
+                s, o = CANON.get(ed.get("s"), ed.get("s")), CANON.get(ed.get("o"), ed.get("o"))
                 if s in ids and o in ids and s != o:
                     k = (s, o)
                     if k not in edges:
                         edges[k] = [s, o, (ed.get("p") or "").replace("lab:", "")]
             page["n"] = len(ids)
             pages.append(page)
+
+    for k, v in merged_ids.items():
+        nodes[k]["same"] = sorted(v)
+    # 지난번 자료로 되살린 페이지의 노드는 이미 대표 id라 원래 id를 모른다 → 지난번 same을 이어 준다
+    if kept:
+        for n in prev.get("nodes", []):
+            if n.get("same") and n["id"] in nodes:
+                nodes[n["id"]]["same"] = sorted(set(n["same"]) & set(CANON) | set(nodes[n["id"]].get("same", [])))
+
+    # 우리말·영문 이름이 모두 같은데 표에 없는 묶음 → 후보로 적어 둔다 (자동으로 합치지 않는다)
+    apart = [set(g) for g in same.get("keep_apart", [])]
+    by_name = {}
+    for n in nodes.values():
+        if norm_name(n["ko"]) and norm_name(n["en"]) and n["id"] not in TOP:   # 뼈대 주제는 분류용이라 뺀다
+            by_name.setdefault((norm_name(n["ko"]), norm_name(n["en"])), []).append(n)
+    todo = [[{"id": n["id"], "ko": n["ko"], "en": n["en"], "def": n["def"]} for n in g] for g in by_name.values()
+            if len(g) > 1 and not any({n["id"] for n in g} <= a for a in apart)]
+    with open(SAME_TODO, "w", encoding="utf-8") as f:
+        json.dump({"note": "이름이 같은데 id가 다른 새 묶음. 같은 뜻이면 concept_same.json의 map에, 다른 뜻이면 keep_apart에 옮긴다.",
+                   "count": len(todo), "groups": todo}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
 
     # 학문 분야 정하기: 노드 자신의 domain + 뼈대 주제(페이지가 건 것 · 이름이 맞는 것) → 없으면 콘텐츠 주 분야
     PAGE = {p["id"]: p for p in pages}
@@ -402,7 +443,7 @@ def main():
         "updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d"),
         "summary": {"fields": len(totals), "contents": len({p["repo"] for p in pages}), "pages": len(pages),
                     "listed_indexed": sum(t["contents"] for t in totals), "listed": sum(t["listed"] for t in totals),
-                    "concepts": len(nodes), "relations": len(edges), "shared": shared},
+                    "concepts": len(nodes), "relations": len(edges), "shared": shared, "merged_ids": sum(len(n.get("same", [])) for n in nodes.values())},
         "fields": totals,
         "domains": domains,
         "pages": pages,
