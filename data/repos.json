@@ -1680,7 +1680,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T18:16:23Z",
+  "pushed_at": "2026-12-30T01:32:58Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2477,7 +2477,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T05:46:14Z",
+  "pushed_at": "2026-12-30T05:45:05Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2588,7 +2588,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30197249
+  "size_bytes": 30200533
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T15:54:50Z",
+  "pushed_at": "2026-12-30T08:46:07Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12944859
+  "size_bytes": 12960515
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -6889,7 +6889,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T04:14:24Z",
+  "pushed_at": "2026-12-30T02:42:55Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6962,7 +6962,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6633796
+  "size_bytes": 6643097
  },
  {
   "repo": "AI_Model_Review",
@@ -26051,7 +26051,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_19",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_19/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T18:13:07Z",
+  "pushed_at": "2026-12-30T09:18:54Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26140,6 +26140,46 @@
     "estimated": true
    },
    {
+    "path": "assets/og/og_05.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_06.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_07.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_08.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_09.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_10.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_11.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_12.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
     "path": "assets/og/og_index.jpg",
     "role": "og",
     "estimated": true
@@ -26153,25 +26193,45 @@
   "checked_at": "2026-12-30",
   "site_title": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
   "ontology": {
-   "status": "full",
-   "pages_with_kg": 6,
-   "pages_total": 6,
-   "pages_checked": 6,
+   "status": "partial",
+   "pages_with_kg": 16,
+   "pages_total": 17,
+   "pages_checked": 17,
    "kg_links": [
     "https://adminmrobo.github.io/drawing_lab_19/01_distance.html#kg",
     "https://adminmrobo.github.io/drawing_lab_19/02_attack_line.html#kg",
     "https://adminmrobo.github.io/drawing_lab_19/03_moment.html#kg",
     "https://adminmrobo.github.io/drawing_lab_19/04_reaction.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/05_grab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/06_weapon.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/07_clash.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/08_background.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/09_team.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/10_four_cuts.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/11_failure_lab.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/12_practice.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/camera.html#kg",
     "https://adminmrobo.github.io/drawing_lab_19/index.html#kg",
-    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#kg"
+    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/video.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/drawing_lab_19/01_distance.html#export",
     "https://adminmrobo.github.io/drawing_lab_19/02_attack_line.html#export",
     "https://adminmrobo.github.io/drawing_lab_19/03_moment.html#export",
     "https://adminmrobo.github.io/drawing_lab_19/04_reaction.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/05_grab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/06_weapon.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/07_clash.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/08_background.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/09_team.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/10_four_cuts.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/11_failure_lab.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/12_practice.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/camera.html#export",
     "https://adminmrobo.github.io/drawing_lab_19/index.html#export",
-    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#export"
+    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/video.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -26182,7 +26242,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 6
+    "ko": 17
    },
    "partial": [],
    "complete": true,
@@ -26201,7 +26261,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 6
+    "ko": 17
    }
   },
   "skills": {
@@ -26212,7 +26272,7 @@
      "versions": [
       "1.6"
      ],
-     "pages": 6
+     "pages": 16
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
@@ -26220,10 +26280,77 @@
    "explicit": true,
    "retrofit": 0,
    "px_fix": 0,
-   "pages_checked": 6
+   "pages_checked": 17
   },
-  "has_pages": false,
-  "size_bytes": 21387535
+  "has_pages": true,
+  "size_bytes": 68683957
+ },
+ {
+  "repo": "drawing_lab_engine_part01",
+  "series_ko": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
+  "title_ko": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part01",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part01/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-30T09:16:06Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_engine_part01.jpg",
+  "site_desc": "연구소 식구 인형의 자세, 표정, 카메라, 옷을 바꾸고 원래 2D 그림과 나란히 보는 연구실 도구",
+  "status": "unknown",
+  "checked_at": "2026-12-30",
+  "site_title": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_engine_part01/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": true,
+  "size_bytes": 24829043
  },
  {
   "repo": "drawing_lab_fun",
@@ -31150,7 +31277,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T04:07:37Z",
+  "pushed_at": "2026-12-30T01:40:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -31208,7 +31335,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 66111402
+  "size_bytes": 66580026
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -52143,7 +52270,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text",
   "pages_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T03:18:40Z",
+  "pushed_at": "2026-12-30T09:18:39Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -52206,7 +52333,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 138072942
+  "size_bytes": 139200403
  },
  {
   "repo": "my_document_01",
@@ -55673,12 +55800,12 @@
   "repo_url": "https://github.com/adminmrobo/open_character_image_qwen21_lora_swap_lab_02",
   "pages_url": "https://adminmrobo.github.io/open_character_image_qwen21_lora_swap_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T10:57:58Z",
+  "pushed_at": "2026-12-30T06:45:19Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/open_character_image_qwen21_lora_swap_lab_02.jpg",
   "site_desc": null,
   "status": "unknown",
   "checked_at": "2026-12-30",
@@ -55718,7 +55845,8 @@
    "px_fix": 0,
    "pages_checked": 0
   },
-  "has_pages": false
+  "has_pages": false,
+  "size_bytes": 165427195
  },
  {
   "repo": "optimization_3d_map",

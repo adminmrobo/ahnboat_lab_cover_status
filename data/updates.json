@@ -13,7 +13,15 @@
    "kind": "new",
    "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
    "link": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
-   "size": 138072942
+   "size": 139200403
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "drawing_lab_19",
+   "kind": "new",
+   "title": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
+   "link": "https://adminmrobo.github.io/drawing_lab_19/",
+   "size": 68683957
   },
   {
    "date": "2026-12-30",
@@ -21,7 +29,15 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 86723
+   "size": 102379
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 3284
   },
   {
    "date": "2026-12-30",
@@ -9178,7 +9194,7 @@
    "size": 33336860
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-29T18:16:23Z",
+   "pushed_at": "2026-12-30T01:32:58Z",
    "size": 12176434
   },
   "agent_secret_leak_lab": {
@@ -9198,12 +9214,12 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-29T05:46:14Z",
-   "size": 30197249
+   "pushed_at": "2026-12-30T05:45:05Z",
+   "size": 30200533
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-29T15:54:50Z",
-   "size": 12944859
+   "pushed_at": "2026-12-30T08:46:07Z",
+   "size": 12960515
   },
   "ahnboat_ontology_feed": {
    "pushed_at": "2026-12-29T15:50:35Z",
@@ -9476,6 +9492,10 @@
   "drawing_lab_18": {
    "pushed_at": "2026-12-28T07:18:56Z",
    "size": 87333425
+  },
+  "drawing_lab_19": {
+   "pushed_at": "2026-12-30T09:18:54Z",
+   "size": 68683957
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-25T10:21:42Z",
@@ -9798,8 +9818,8 @@
    "size": 8849116
   },
   "my_article_09_color_vector_vs_text": {
-   "pushed_at": "2026-12-29T03:18:40Z",
-   "size": 138072942
+   "pushed_at": "2026-12-30T09:18:39Z",
+   "size": 139200403
   },
   "nabla_field_lab": {
    "pushed_at": "2026-12-25T10:54:11Z",

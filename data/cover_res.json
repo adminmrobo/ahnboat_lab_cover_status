@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 09:21 KST",
+ "updated": "2026-12-30 18:39 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 191,
-  "none": 60,
+  "ok": 192,
+  "none": 59,
   "warn": 24,
-  "low": 14
+  "low": 15
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-29T18:16:23Z",
+   "pushed_at": "2026-12-30T01:32:58Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -88,7 +88,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-29T05:46:14Z",
+   "pushed_at": "2026-12-30T05:45:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-29T15:54:50Z",
+   "pushed_at": "2026-12-30T08:46:07Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -288,7 +288,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-29T04:14:24Z",
+   "pushed_at": "2026-12-30T02:42:55Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1058,10 +1058,20 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-29T18:13:07Z",
+   "pushed_at": "2026-12-30T09:18:54Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "drawing_lab_engine_part01": {
+   "src": "file:scenes/haru/d04.webp",
+   "path": "scenes/haru/d04.webp",
+   "w": 760,
+   "h": 507,
+   "pushed_at": "2026-12-30T09:16:06Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "low"
   },
   "drawing_lab_fun": {
    "src": "name:assets/img/cover_01.webp",
@@ -1278,7 +1288,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-29T04:07:37Z",
+   "pushed_at": "2026-12-30T01:40:40Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -2238,7 +2248,7 @@
    "path": "assets/design.webp",
    "w": 1700,
    "h": 949,
-   "pushed_at": "2026-12-29T03:18:40Z",
+   "pushed_at": "2026-12-30T09:18:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2404,14 +2414,14 @@
    "grade": "ok"
   },
   "open_character_image_qwen21_lora_swap_lab_02": {
-   "src": null,
-   "path": null,
-   "w": 0,
-   "h": 0,
-   "pushed_at": "2026-12-29T10:57:58Z",
+   "src": "file:originals_gpt/o081_teacher.webp",
+   "path": "originals_gpt/o081_teacher.webp",
+   "w": 1536,
+   "h": 1024,
+   "pushed_at": "2026-12-30T06:45:19Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "none"
+   "grade": "ok"
   },
   "optimization_3d_map": {
    "src": "manifest:img/cover_index.webp",
