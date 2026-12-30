@@ -13,7 +13,7 @@
    "kind": "new",
    "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
    "link": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
-   "size": 139200403
+   "size": 139254048
   },
   {
    "date": "2026-12-30",
@@ -21,7 +21,23 @@
    "kind": "new",
    "title": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
    "link": "https://adminmrobo.github.io/drawing_lab_19/",
-   "size": 68683957
+   "size": 70081667
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "my_article_08_poll_reweighting_lab",
+   "kind": "update",
+   "title": "여론조사 보정 연구실",
+   "link": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
+   "size": 36006104
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "my_article_09_color_vector_vs_text_lab",
+   "kind": "new",
+   "title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+   "link": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
+   "size": 7344753
   },
   {
    "date": "2026-12-30",
@@ -29,7 +45,31 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 102379
+   "size": 173186
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 128423
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "adminmrobo-structure_first_drawing_lab",
+   "kind": "update",
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "size": 113827
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "who_am_i",
+   "kind": "update",
+   "title": "초파리 연구원과 주판봇이 소개하는 안상선",
+   "link": "https://adminmrobo.github.io/who_am_i/",
+   "size": 3649
   },
   {
    "date": "2026-12-30",
@@ -45,15 +85,23 @@
    "kind": "update",
    "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
    "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
-   "size": 373
+   "size": 1937
   },
   {
    "date": "2026-12-30",
-   "repo": "ahnboat_ontology_feed",
+   "repo": "drawing_lab_05",
    "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 0
+   "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
+   "link": "https://adminmrobo.github.io/drawing_lab_05/",
+   "size": 1690
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "drawing_lab_10",
+   "kind": "update",
+   "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 눈과 손, 숫자와 좌표",
+   "link": "https://adminmrobo.github.io/drawing_lab_10/",
+   "size": 4
   },
   {
    "date": "2026-12-29",
@@ -9190,12 +9238,12 @@
    "size": 18539425
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2026-12-26T21:05:24Z",
-   "size": 33336860
+   "pushed_at": "2026-12-30T12:54:05Z",
+   "size": 33450687
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-30T01:32:58Z",
-   "size": 12176434
+   "pushed_at": "2026-12-30T12:33:34Z",
+   "size": 12177998
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-25T09:46:05Z",
@@ -9218,12 +9266,12 @@
    "size": 30200533
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-30T08:46:07Z",
-   "size": 12960515
+   "pushed_at": "2026-12-30T09:49:29Z",
+   "size": 13031322
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-29T15:50:35Z",
-   "size": 55713883
+   "pushed_at": "2026-12-30T09:45:01Z",
+   "size": 55842306
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -9442,8 +9490,8 @@
    "size": 33589518
   },
   "drawing_lab_05": {
-   "pushed_at": "2026-12-25T10:19:34Z",
-   "size": 37139745
+   "pushed_at": "2026-12-30T12:54:00Z",
+   "size": 37141435
   },
   "drawing_lab_06": {
    "pushed_at": "2026-12-25T10:19:46Z",
@@ -9462,8 +9510,8 @@
    "size": 67132514
   },
   "drawing_lab_10": {
-   "pushed_at": "2026-12-28T07:18:39Z",
-   "size": 31806790
+   "pushed_at": "2026-12-30T12:54:03Z",
+   "size": 31806786
   },
   "drawing_lab_11": {
    "pushed_at": "2026-12-28T22:36:38Z",
@@ -9494,8 +9542,8 @@
    "size": 87333425
   },
   "drawing_lab_19": {
-   "pushed_at": "2026-12-30T09:18:54Z",
-   "size": 68683957
+   "pushed_at": "2026-12-30T10:21:35Z",
+   "size": 70081667
   },
   "drawing_lab_fun": {
    "pushed_at": "2026-12-25T10:21:42Z",
@@ -9814,12 +9862,16 @@
    "size": 28039877
   },
   "my_article_08_poll_reweighting_lab": {
-   "pushed_at": "2026-12-25T10:54:07Z",
-   "size": 8849116
+   "pushed_at": "2026-12-30T14:31:35Z",
+   "size": 44855220
   },
   "my_article_09_color_vector_vs_text": {
-   "pushed_at": "2026-12-30T09:18:39Z",
-   "size": 139200403
+   "pushed_at": "2026-12-30T13:21:46Z",
+   "size": 139254048
+  },
+  "my_article_09_color_vector_vs_text_lab": {
+   "pushed_at": "2026-12-30T14:17:51Z",
+   "size": 7344753
   },
   "nabla_field_lab": {
    "pushed_at": "2026-12-25T10:54:11Z",
@@ -10010,8 +10062,8 @@
    "size": 32306134
   },
   "who_am_i": {
-   "pushed_at": "2026-12-25T11:06:53Z",
-   "size": 7136873
+   "pushed_at": "2026-12-30T13:49:15Z",
+   "size": 7140522
   }
  }
 }

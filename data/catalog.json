@@ -4034,6 +4034,21 @@
    "thumb": "thumbs/repos/my_article_09_color_vector_vs_text.jpg"
   },
   {
+   "title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+   "summary": "AI에게 색을 알려 줄 때 색 이름이 나을까, 색 코드가 나을까? 원본 그림 196장과 생성 기록 1,176건을 공개한 GitHub 저장소를 연구실 식구들과 함께 둘러봅니다.",
+   "cat": "경제·수학·최적화",
+   "mid": "선형대수",
+   "sub": "벡터 미적분",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text_lab",
+   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/my_article_09_color_vector_vs_text_lab.jpg"
+  },
+  {
    "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
    "summary": "데이터·코드를 처음 배우는 분을 위한 그래프 이론 9장 + 실전 연습장. 심판 박사, 조장 초파리·주판봇, 조원 여섯이 조별발표·개인발표·상담으로 배우는 연구실 해설 시리즈.",
    "cat": "경제·수학·최적화",
@@ -4245,7 +4260,7 @@
   },
   {
    "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 269편을 분야별로 모은 목록.",
+   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 270편을 분야별로 모은 목록.",
    "cat": "경제·수학·최적화",
    "mid": "수학",
    "sub": "수학 기초",

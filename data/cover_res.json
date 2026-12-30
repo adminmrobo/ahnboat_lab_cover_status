@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 18:39 KST",
+ "updated": "2026-12-30 23:56 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,10 +7,10 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 192,
+  "ok": 194,
   "none": 59,
   "warn": 24,
-  "low": 15
+  "low": 14
  },
  "repos": {
   "adminmrobo-lhopital_lab": {
@@ -28,7 +28,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-26T21:05:24Z",
+   "pushed_at": "2026-12-30T12:54:05Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T01:32:58Z",
+   "pushed_at": "2026-12-30T12:33:34Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T08:46:07Z",
+   "pushed_at": "2026-12-30T09:49:29Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-29T15:50:35Z",
+   "pushed_at": "2026-12-30T09:45:01Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-29T22:50:56Z",
+   "pushed_at": "2026-12-30T13:04:27Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -918,7 +918,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T10:19:34Z",
+   "pushed_at": "2026-12-30T12:54:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -968,7 +968,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-28T07:18:39Z",
+   "pushed_at": "2026-12-30T12:54:03Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1058,20 +1058,20 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T09:18:54Z",
+   "pushed_at": "2026-12-30T10:21:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
   },
   "drawing_lab_engine_part01": {
-   "src": "file:scenes/haru/d04.webp",
-   "path": "scenes/haru/d04.webp",
-   "w": 760,
-   "h": 507,
-   "pushed_at": "2026-12-30T09:16:06Z",
+   "src": "name:og.png",
+   "path": "og.png",
+   "w": 1200,
+   "h": 630,
+   "pushed_at": "2026-12-30T14:24:32Z",
    "declared": 0,
    "declared_low": 0,
-   "grade": "low"
+   "grade": "ok"
   },
   "drawing_lab_fun": {
    "src": "name:assets/img/cover_01.webp",
@@ -2238,7 +2238,7 @@
    "path": "images/cover_index.webp",
    "w": 1600,
    "h": 686,
-   "pushed_at": "2026-12-25T10:54:07Z",
+   "pushed_at": "2026-12-30T14:31:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2248,7 +2248,17 @@
    "path": "assets/design.webp",
    "w": 1700,
    "h": 949,
-   "pushed_at": "2026-12-30T09:18:39Z",
+   "pushed_at": "2026-12-30T13:21:46Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "my_article_09_color_vector_vs_text_lab": {
+   "src": "name:img/cover.webp",
+   "path": "img/cover.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-30T14:17:51Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2898,7 +2908,7 @@
    "path": "who_am_i.en.html",
    "w": 1100,
    "h": 733,
-   "pushed_at": "2026-12-25T11:06:53Z",
+   "pushed_at": "2026-12-30T13:49:15Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "warn"

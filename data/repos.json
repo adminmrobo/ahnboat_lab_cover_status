@@ -559,7 +559,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-26T21:05:24Z",
+  "pushed_at": "2026-12-30T12:54:05Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1671,7 +1671,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 33336860
+  "size_bytes": 33450687
  },
  {
   "repo": "adminmrobo.github.io",
@@ -1680,13 +1680,13 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-30T01:32:58Z",
+  "pushed_at": "2026-12-30T12:33:34Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": null,
-  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 269편을 분야별로 모은 목록.",
+  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 270편을 분야별로 모은 목록.",
   "status": "unknown",
   "checked_at": "2026-12-30",
   "site_title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
@@ -1738,7 +1738,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12176434
+  "size_bytes": 12177998
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-30T08:46:07Z",
+  "pushed_at": "2026-12-30T09:49:29Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12960515
+  "size_bytes": 13031322
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T15:50:35Z",
+  "pushed_at": "2026-12-30T09:45:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3159,7 +3159,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 55713883
+  "size_bytes": 55842306
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3288,7 +3288,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T22:50:56Z",
+  "pushed_at": "2026-12-30T13:04:27Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3479,7 +3479,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 847749090
+  "size_bytes": 847760879
  },
  {
   "repo": "ahns_rewards_lab",
@@ -23620,7 +23620,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_05",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_05/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:19:34Z",
+  "pushed_at": "2026-12-30T12:54:00Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23767,7 +23767,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 37139745
+  "size_bytes": 37141435
  },
  {
   "repo": "drawing_lab_06",
@@ -24402,7 +24402,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_10/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T07:18:39Z",
+  "pushed_at": "2026-12-30T12:54:03Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24642,7 +24642,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 31806790
+  "size_bytes": 31806786
  },
  {
   "repo": "drawing_lab_11",
@@ -26051,7 +26051,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_19",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_19/",
   "default_branch": "main",
-  "pushed_at": "2026-12-30T09:18:54Z",
+  "pushed_at": "2026-12-30T10:21:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26283,25 +26283,31 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 68683957
+  "size_bytes": 70081667
  },
  {
   "repo": "drawing_lab_engine_part01",
-  "series_ko": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
-  "title_ko": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
+  "series_ko": "캐릭터 엔진 1부 — 자세와 표정, 카메라, 옷",
+  "title_ko": "캐릭터 엔진 1부 — 자세와 표정, 카메라, 옷",
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-30T09:16:06Z",
+  "pushed_at": "2026-12-30T14:24:32Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "og.png",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/drawing_lab_engine_part01.jpg",
-  "site_desc": "연구소 식구 인형의 자세, 표정, 카메라, 옷을 바꾸고 원래 2D 그림과 나란히 보는 연구실 도구",
-  "status": "unknown",
+  "site_desc": "입체 캐릭터 인형의 자세, 표정, 카메라, 옷을 바꾸고 원래 2D 그림과 나란히 보는 도구",
+  "status": "ok",
   "checked_at": "2026-12-30",
-  "site_title": "캐릭터 엔진 1부 — 연구소 식구의 자세와 표정, 카메라, 옷",
+  "site_title": "캐릭터 엔진 1부 — 자세와 표정, 카메라, 옷",
   "ontology": {
    "status": "none",
    "pages_with_kg": 0,
@@ -26350,7 +26356,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 24829043
+  "size_bytes": 28793443
  },
  {
   "repo": "drawing_lab_fun",
@@ -52016,7 +52022,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_08_poll_reweighting_lab",
   "pages_url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:54:07Z",
+  "pushed_at": "2026-12-30T14:31:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -52128,15 +52134,17 @@
   "site_title": "여론조사 보정 연구실",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 2,
-   "pages_total": 3,
-   "pages_checked": 3,
+   "pages_with_kg": 3,
+   "pages_total": 5,
+   "pages_checked": 5,
    "kg_links": [
     "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/X1_poll_reweighting.html#kg",
+    "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/assembly_2028.html#kg",
     "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/frame_v0.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/X1_poll_reweighting.html#export",
+    "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/assembly_2028.html#export",
     "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/frame_v0.html#export"
    ],
    "files": [
@@ -52184,7 +52192,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 3,
+    "ko": 5,
     "en": 3,
     "zh": 3,
     "ja": 3,
@@ -52192,8 +52200,15 @@
     "ru": 3,
     "vi": 3
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -52233,9 +52248,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 3,
+    "ko": 5,
     "en": 3,
     "zh": 3,
     "ja": 3,
@@ -52250,18 +52265,18 @@
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 1
+     "pages": 2
     }
    ],
    "main": "",
    "estimate": "v1.13 이전",
    "explicit": false,
-   "retrofit": 1,
+   "retrofit": 2,
    "px_fix": 0,
-   "pages_checked": 3
+   "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 8849116
+  "size_bytes": 44855220
  },
  {
   "repo": "my_article_09_color_vector_vs_text",
@@ -52270,7 +52285,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text",
   "pages_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
   "default_branch": "main",
-  "pushed_at": "2026-12-30T09:18:39Z",
+  "pushed_at": "2026-12-30T13:21:46Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -52333,7 +52348,101 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 139200403
+  "size_bytes": 139254048
+ },
+ {
+  "repo": "my_article_09_color_vector_vs_text_lab",
+  "series_ko": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+  "title_ko": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+  "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text_lab",
+  "pages_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-30T14:17:51Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "img/og.png",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/my_article_09_color_vector_vs_text_lab.jpg",
+  "site_desc": "AI에게 색을 알려 줄 때 색 이름이 나을까, 색 코드가 나을까? 원본 그림 196장과 생성 기록 1,176건을 공개한 GitHub 저장소를 연구실 식구들과 함께 둘러봅니다.",
+  "status": "ok",
+  "checked_at": "2026-12-30",
+  "site_title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 1,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [
+    "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 1,
+   "pages_checked": 1
+  },
+  "has_pages": true,
+  "size_bytes": 7344753
  },
  {
   "repo": "my_document_01",
@@ -71481,7 +71590,7 @@
   "repo_url": "https://github.com/adminmrobo/who_am_i",
   "pages_url": "https://adminmrobo.github.io/who_am_i/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T11:06:53Z",
+  "pushed_at": "2026-12-30T13:49:15Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -71575,7 +71684,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 7136873
+  "size_bytes": 7140522
  },
  {
   "repo": "who_am_i_package",
