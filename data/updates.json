@@ -16,6 +16,30 @@
    "size": 138072942
   },
   {
+   "date": "2026-12-30",
+   "repo": "ahnboat_lab_gallery",
+   "kind": "update",
+   "title": "Ahn-boat Lab 식구 갤러리",
+   "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
+   "size": 86723
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "adminmrobo.github.io",
+   "kind": "update",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 373
+  },
+  {
+   "date": "2026-12-30",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 0
+  },
+  {
    "date": "2026-12-29",
    "repo": "fruitfly-lab-gpt-image-gallery",
    "kind": "update",
@@ -9154,8 +9178,8 @@
    "size": 33336860
   },
   "adminmrobo.github.io": {
-   "pushed_at": "2026-12-28T19:46:13Z",
-   "size": 12176061
+   "pushed_at": "2026-12-29T18:16:23Z",
+   "size": 12176434
   },
   "agent_secret_leak_lab": {
    "pushed_at": "2026-12-25T09:46:05Z",
@@ -9178,11 +9202,11 @@
    "size": 30197249
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2026-12-29T13:01:06Z",
-   "size": 12858136
+   "pushed_at": "2026-12-29T15:54:50Z",
+   "size": 12944859
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2026-12-29T02:29:33Z",
+   "pushed_at": "2026-12-29T15:50:35Z",
    "size": 55713883
   },
   "ahnboat_server_room_guards": {

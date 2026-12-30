@@ -1680,13 +1680,13 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T19:46:13Z",
+  "pushed_at": "2026-12-29T18:16:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": null,
-  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 268편을 분야별로 모은 목록.",
+  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 269편을 분야별로 모은 목록.",
   "status": "unknown",
   "checked_at": "2026-12-30",
   "site_title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
@@ -1738,7 +1738,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12176061
+  "size_bytes": 12176434
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2771,7 +2771,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T13:01:06Z",
+  "pushed_at": "2026-12-29T15:54:50Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2882,7 +2882,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12858136
+  "size_bytes": 12944859
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3001,7 +3001,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T02:29:33Z",
+  "pushed_at": "2026-12-29T15:50:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3288,7 +3288,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T01:16:38Z",
+  "pushed_at": "2026-12-29T22:50:56Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3479,7 +3479,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 847748555
+  "size_bytes": 847749090
  },
  {
   "repo": "ahns_rewards_lab",
@@ -26043,6 +26043,187 @@
   },
   "has_pages": true,
   "size_bytes": 87333425
+ },
+ {
+  "repo": "drawing_lab_19",
+  "series_ko": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
+  "title_ko": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
+  "repo_url": "https://github.com/adminmrobo/drawing_lab_19",
+  "pages_url": "https://adminmrobo.github.io/drawing_lab_19/",
+  "default_branch": "main",
+  "pushed_at": "2026-12-29T18:13:07Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/cover_01.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_02.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_03.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_04.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_05.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_06.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_07.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_08.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_09.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_10.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_11.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_12.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_01.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_02.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_03.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_04.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/og/og_index.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/drawing_lab_19.jpg",
+  "site_desc": "왜 이 그림은 때리는 척하는 것처럼 보일까? 연구소 식구의 단체전으로 거리, 힘의 길, 근육을 실험합니다.",
+  "status": "ok",
+  "checked_at": "2026-12-30",
+  "site_title": "구조 먼저 그리기 연구실 19 · 격투·전투 편",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 6,
+   "pages_total": 6,
+   "pages_checked": 6,
+   "kg_links": [
+    "https://adminmrobo.github.io/drawing_lab_19/01_distance.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/02_attack_line.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/03_moment.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/04_reaction.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/index.html#kg",
+    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/drawing_lab_19/01_distance.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/02_attack_line.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/03_moment.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/04_reaction.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/index.html#export",
+    "https://adminmrobo.github.io/drawing_lab_19/muscle.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 6
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/drawing_lab_19/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 6
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 6
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 6
+  },
+  "has_pages": false,
+  "size_bytes": 21387535
  },
  {
   "repo": "drawing_lab_fun",
