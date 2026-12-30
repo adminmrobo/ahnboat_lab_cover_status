@@ -2,14 +2,10 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2026-12-29 23:57 KST**
-- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
-- GitHub 해설 콘텐츠 280 · 포트폴리오 40 · 일정 18
+- 갱신: **2026-12-30 15:30 KST**
+- 홈페이지 글 32 · 페이지 4
+- GitHub 해설 콘텐츠 281 · 포트폴리오 40 · 일정 18
 - 기계용 원본: `data/site_contents.json`
-
-> ⚠ 이번에 읽지 못한 곳
-
-> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -50,7 +46,12 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-(없음 또는 읽지 못함)
+| 제목 | 주소 | 고친 날 |
+|---|---|---|
+| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
+| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
+| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-12-20 |
+| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
@@ -201,7 +202,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 6장 발표 · 다품종 라인 쉬운 슬라이드 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/slides.html | ko |
 | 7장 논문 발표 · AgentDojo 쉬운 슬라이드 | 추론 엔지니어링 스터디 / 부록 · 발표 자료 | https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/slide/ | ko |
 
-### 경제·수학·최적화 (52)
+### 경제·수학·최적화 (53)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -218,6 +219,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 돈의 경맥 · 목차 | 금융 연구 / 경제·사회 | https://adminmrobo.github.io/fof-money-meridian-/ | ko en zh ja uz ru vi |
 | 벡터 분석 랩 — 네 개의 자로 읽는 화살표 | 선형대수 / 벡터 미적분 | https://adminmrobo.github.io/vector_analysis_lab/ | ko en zh ja uz ru vi |
 | 벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 \| 목차 | 선형대수 / 벡터 미적분 | https://adminmrobo.github.io/vector_db_lab/ | ko en zh ja uz ru vi |
+| 색상 벡터와 텍스트의 비교 \| Color Vectors vs. Text | 선형대수 / 벡터 미적분 | https://adminmrobo.github.io/my_article_09_color_vector_vs_text/ | ko |
 | 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션 | 수학 / 그래프 이론 | https://adminmrobo.github.io/graph_theory_lab/ | ko en zh ja uz ru vi |
 | 로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션 | 수학 / 로피탈 정리 | https://adminmrobo.github.io/adminmrobo-lhopital_lab/ | ko en zh ja uz ru vi |
 | 하루의 첫 브리핑 — 리만 가설 | 수학 / 리만가설 | https://adminmrobo.github.io/riemann_hypothesis_lab/ | ko en zh ja uz ru vi |
