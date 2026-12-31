@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "categories": [
   {
    "name": "머신러닝",
@@ -2477,6 +2477,31 @@
    ]
   },
   {
+   "title": "구조 먼저 그리기 연구실 13 · 장면·풍부한 표정 편 — 장면 표정·풍부한 표정·표정 아이템",
+   "summary": "연애·음식·휴식의 장면 표정 열한 가지, 진지함부터 얼버무림까지 풍부한 표정 열여섯 가지를 실험으로 익히고, 홍조·땀·그늘·창백·깜짝·눈물 여섯 아이템으로 속마음을 바꾼 뒤, 캐릭터 성격과 다섯 줄 문장으로 AI에게 장면 표정을 건네는 방법까지.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 E · 표정",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_13",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_13/",
+   "link": "",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "thumb": "thumbs/repos/drawing_lab_13.jpg",
+   "labels": [
+    "E-4",
+    "룰베이스"
+   ]
+  },
+  {
    "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
    "summary": "기쁨·놀람·분노·슬픔·싫음·두려움 여섯 계열 26가지 기본 표정을 다섯 배우가 연기하고, 주판봇과 초파리가 감정을 지도하고, X1·X2·X3이 얼굴 위·얼굴 아래와 기호·몸과 각도를 돕습니다. 얼굴 밖 연기와 제미나이 감정 지시문 여섯 줄, 작법서 79쪽 컨버팅까지.",
    "cat": "AI 감각·생성",
@@ -2614,7 +2639,12 @@
    "link": "",
    "langs": [
     "ko",
-    "en"
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_18.jpg",
    "labels": [
@@ -2633,7 +2663,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_19/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_19.jpg",
    "labels": [

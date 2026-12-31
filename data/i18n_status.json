@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-31 09:34 KST",
+ "updated": "2027-01-01 00:11 KST",
  "rule": "공개 콘텐츠마다 min(1, 그 언어 페이지 수 / 한국어 페이지 수)의 평균",
- "contents": 234,
+ "contents": 235,
  "states": {
-  "all": 201,
-  "some": 23,
-  "ko": 10
+  "all": 204,
+  "some": 22,
+  "ko": 9
  },
  "langs": {
   "ko": {
    "rate": 1.0,
-   "full": 234,
+   "full": 235,
    "partial": 0
   },
   "en": {
-   "rate": 0.932,
-   "full": 202,
-   "partial": 22
+   "rate": 0.9403,
+   "full": 205,
+   "partial": 21
   },
   "zh": {
-   "rate": 0.9322,
-   "full": 203,
+   "rate": 0.9406,
+   "full": 206,
    "partial": 20
   },
   "ja": {
-   "rate": 0.932,
-   "full": 202,
+   "rate": 0.9403,
+   "full": 205,
    "partial": 21
   },
   "uz": {
-   "rate": 0.932,
-   "full": 202,
+   "rate": 0.9403,
+   "full": 205,
    "partial": 21
   },
   "ru": {
-   "rate": 0.932,
-   "full": 202,
+   "rate": 0.9403,
+   "full": 205,
    "partial": 21
   },
   "vi": {
-   "rate": 0.9307,
-   "full": 201,
+   "rate": 0.9391,
+   "full": 204,
    "partial": 22
   }
  }

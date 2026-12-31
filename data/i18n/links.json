@@ -1660,7 +1660,12 @@
   "vi": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.vi.html"
  },
  "drawing_lab_18": {
-  "en": "https://adminmrobo.github.io/drawing_lab_18/ko_en.html"
+  "en": "https://adminmrobo.github.io/drawing_lab_18/ko_en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_18/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_18/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_18/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_18/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_18/index.vi.html"
  },
  "aging_ai_labor_research": {
   "en": "https://adminmrobo.github.io/aging_ai_labor_research/index.en.html",
@@ -1893,5 +1898,21 @@
   "uz": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.uz.html",
   "ru": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.ru.html",
   "vi": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/index.vi.html"
+ },
+ "drawing_lab_13": {
+  "en": "https://adminmrobo.github.io/drawing_lab_13/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_13/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_13/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_13/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_13/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_13/index.vi.html"
+ },
+ "drawing_lab_19": {
+  "en": "https://adminmrobo.github.io/drawing_lab_19/index.en.html",
+  "zh": "https://adminmrobo.github.io/drawing_lab_19/index.zh.html",
+  "ja": "https://adminmrobo.github.io/drawing_lab_19/index.ja.html",
+  "uz": "https://adminmrobo.github.io/drawing_lab_19/index.uz.html",
+  "ru": "https://adminmrobo.github.io/drawing_lab_19/index.ru.html",
+  "vi": "https://adminmrobo.github.io/drawing_lab_19/index.vi.html"
  }
 }

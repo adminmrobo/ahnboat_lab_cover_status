@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 09:22 KST",
+ "updated": "2027-01-01 00:08 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,8 +7,8 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 194,
-  "none": 59,
+  "ok": 195,
+  "none": 60,
   "warn": 24,
   "low": 14
  },
@@ -28,7 +28,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:13Z",
+   "pushed_at": "2026-12-31T12:51:30Z",
    "declared": 16,
    "declared_low": 0,
    "grade": "ok"
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T19:57:22Z",
+   "pushed_at": "2026-12-31T01:00:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -88,7 +88,7 @@
    "path": "characters/hero/guestbook_banner.png",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T05:45:05Z",
+   "pushed_at": "2026-12-31T05:47:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T22:35:06Z",
+   "pushed_at": "2026-12-31T10:51:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-30T17:41:41Z",
+   "pushed_at": "2026-12-31T00:35:10Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -288,7 +288,7 @@
    "path": "assets/og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-30T02:42:55Z",
+   "pushed_at": "2026-12-31T02:44:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -878,7 +878,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-30T18:02:43Z",
+   "pushed_at": "2026-12-31T12:51:35Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -888,7 +888,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-30T18:02:45Z",
+   "pushed_at": "2026-12-31T12:51:37Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -898,7 +898,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:02:48Z",
+   "pushed_at": "2026-12-31T12:51:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -908,7 +908,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:02:50Z",
+   "pushed_at": "2026-12-31T12:51:42Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -918,7 +918,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:02:52Z",
+   "pushed_at": "2026-12-31T12:51:44Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -928,7 +928,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T17:35:16Z",
+   "pushed_at": "2026-12-31T12:51:46Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -938,7 +938,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1376,
    "h": 774,
-   "pushed_at": "2026-12-30T18:02:55Z",
+   "pushed_at": "2026-12-31T12:51:48Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -948,7 +948,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T17:35:19Z",
+   "pushed_at": "2026-12-31T12:51:50Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -958,7 +958,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:02:57Z",
+   "pushed_at": "2026-12-31T12:51:53Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -968,7 +968,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:02:59Z",
+   "pushed_at": "2026-12-31T12:51:55Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -978,7 +978,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:01Z",
+   "pushed_at": "2026-12-31T12:52:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -988,7 +988,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:04Z",
+   "pushed_at": "2026-12-31T12:52:03Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -998,7 +998,7 @@
    "path": "assets/refs/pixel_style_ref_prev_cover.png",
    "w": 768,
    "h": 432,
-   "pushed_at": "2026-12-14T18:17:04Z",
+   "pushed_at": "2026-12-31T12:52:05Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "low"
@@ -1008,7 +1008,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:06Z",
+   "pushed_at": "2026-12-31T10:03:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1018,7 +1018,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:17Z",
+   "pushed_at": "2026-12-31T12:52:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1028,7 +1028,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:08Z",
+   "pushed_at": "2026-12-31T12:52:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1038,7 +1038,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:19Z",
+   "pushed_at": "2026-12-31T12:52:15Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1048,7 +1048,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T16:35:07Z",
+   "pushed_at": "2026-12-31T10:50:12Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1058,7 +1058,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T17:34:39Z",
+   "pushed_at": "2026-12-31T10:03:28Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1068,7 +1068,7 @@
    "path": "og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-30T18:41:19Z",
+   "pushed_at": "2026-12-31T10:03:44Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1288,7 +1288,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T01:40:40Z",
+   "pushed_at": "2026-12-31T01:23:59Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1332,6 +1332,26 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
+  },
+  "genai_book_01": {
+   "src": "file:02_refs/gpt_jobs_all/refs/ch09_bopul_sheet.png",
+   "path": "02_refs/gpt_jobs_all/refs/ch09_bopul_sheet.png",
+   "w": 1536,
+   "h": 1024,
+   "pushed_at": "2026-12-31T13:46:43Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
+  },
+  "genai_book_01_lab": {
+   "src": null,
+   "path": null,
+   "w": 0,
+   "h": 0,
+   "pushed_at": "2026-12-31T02:35:02Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "none"
   },
   "generative-ai-prompt-strategy": {
    "src": "og:assets/og_index.webp",
@@ -2238,7 +2258,7 @@
    "path": "images/cover_index.webp",
    "w": 1600,
    "h": 686,
-   "pushed_at": "2026-12-30T18:04:27Z",
+   "pushed_at": "2026-12-31T04:31:56Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2424,11 +2444,11 @@
    "grade": "ok"
   },
   "open_character_image_qwen21_lora_swap_lab_02": {
-   "src": "file:originals_gpt/o081_teacher.webp",
-   "path": "originals_gpt/o081_teacher.webp",
-   "w": 1536,
-   "h": 1024,
-   "pushed_at": "2026-12-30T06:45:19Z",
+   "src": "file:03_text_vs_picture/example_picture.jpg",
+   "path": "03_text_vs_picture/example_picture.jpg",
+   "w": 2100,
+   "h": 526,
+   "pushed_at": "2026-12-31T04:56:56Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2698,7 +2718,7 @@
    "path": "assets/img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-30T18:03:11Z",
+   "pushed_at": "2026-12-31T12:51:32Z",
    "declared": 8,
    "declared_low": 0,
    "grade": "ok"
