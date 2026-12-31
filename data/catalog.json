@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "categories": [
   {
    "name": "머신러닝",
@@ -4044,7 +4044,13 @@
    "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/my_article_09_color_vector_vs_text_lab.jpg"
   },
@@ -4260,7 +4266,7 @@
   },
   {
    "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 270편을 분야별로 모은 목록.",
+   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 271편을 분야별로 모은 목록.",
    "cat": "경제·수학·최적화",
    "mid": "수학",
    "sub": "수학 기초",
