@@ -6,7 +6,7 @@
  },
  "adminmrobo-structure_first_drawing_lab": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2027-01-01T12:07:58Z",
+  "pushed_at": "2027-01-01T12:42:42Z",
   "made": "2027-01-01"
  },
  "adminmrobo.github.io": {
@@ -29,12 +29,12 @@
  },
  "ahn_boat_lab_town": {
   "src": "redraw:R019:assets/cut1_panic.webp",
-  "pushed_at": "2027-01-01T12:19:36Z",
+  "pushed_at": "2027-01-01T13:24:51Z",
   "made": "2027-01-01"
  },
  "ahn_boat_reviewer_lab": {
   "src": "file:characters/hero/guestbook_banner.png",
-  "pushed_at": "2027-01-01T05:45:27Z",
+  "pushed_at": "2027-01-01T13:44:48Z",
   "made": "2027-01-01"
  },
  "ahnboat_lab_character_add_packs": {
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2027-01-01T07:10:40Z"
+  "pushed_at": "2027-01-01T13:01:14Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2027-01-01T07:05:08Z",
+  "pushed_at": "2027-01-01T12:52:57Z",
   "made": "2027-01-01"
  },
  "ahnboat_server_room_guards": {
@@ -508,7 +508,7 @@
  },
  "drawing_lab_engine_part02": {
   "src": "name:og.png",
-  "pushed_at": "2027-01-01T12:16:43Z",
+  "pushed_at": "2027-01-01T13:43:39Z",
   "made": "2027-01-01"
  },
  "drawing_lab_fun": {
@@ -591,8 +591,8 @@
  },
  "fruitfly-lab-expressions": {
   "src": "name:images/scenes/optimization_first_step/fs_cover_01.webp",
-  "pushed_at": "2026-12-28T09:11:35Z",
-  "made": "2026-12-29"
+  "pushed_at": "2027-01-01T12:38:50Z",
+  "made": "2027-01-01"
  },
  "fruitfly-lab-expressions-for-image-prompt": {
   "src": null,
@@ -697,6 +697,11 @@
   "src": "name:images/cover.webp",
   "pushed_at": "2026-12-25T10:32:07Z",
   "made": "2026-12-25"
+ },
+ "haru_3d_latlon_distance_01_lab": {
+  "src": "name:images/cover.webp",
+  "pushed_at": "2027-01-01T13:24:49Z",
+  "made": "2027-01-01"
  },
  "haru_3d_neural_net_learns_01_lab": {
   "src": "name:images/cover.webp",
@@ -1103,6 +1108,11 @@
   "pushed_at": "2026-12-30T17:41:03Z",
   "made": "2026-12-31"
  },
+ "my_article_10_color_target_notation": {
+  "src": "file:figures/fig01_design.png",
+  "pushed_at": "2027-01-01T12:44:29Z",
+  "made": "2027-01-01"
+ },
  "my_document_01": {
   "src": null,
   "pushed_at": "2026-11-21T03:13:10Z"
@@ -1256,7 +1266,7 @@
  },
  "reinforcement_learning_incentive_lab": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2027-01-01T11:53:49Z",
+  "pushed_at": "2027-01-01T12:54:07Z",
   "made": "2027-01-01"
  },
  "riemann_frontiers_lab": {
@@ -1275,7 +1285,7 @@
  },
  "sea_temp_lab": {
   "src": null,
-  "pushed_at": "2027-01-01T06:32:49Z"
+  "pushed_at": "2027-01-01T12:28:40Z"
  },
  "semi_supervised_fish_lab": {
   "src": null,

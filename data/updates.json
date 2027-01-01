@@ -45,7 +45,7 @@
    "kind": "update",
    "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
    "link": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
-   "size": 3361413
+   "size": 3990957
   },
   {
    "date": "2027-01-01",
@@ -153,19 +153,11 @@
   },
   {
    "date": "2027-01-01",
-   "repo": "adminmrobo.github.io",
+   "repo": "fruitfly-lab-expressions",
    "kind": "update",
-   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
-   "size": 328910
-  },
-  {
-   "date": "2027-01-01",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 277069
+   "title": "캐릭터 표정 라이브러리",
+   "link": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
+   "size": 465002
   },
   {
    "date": "2027-01-01",
@@ -173,7 +165,23 @@
    "kind": "update",
    "title": "Ahn-boat Lab 식구 갤러리",
    "link": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
-   "size": 261893
+   "size": 368540
+  },
+  {
+   "date": "2027-01-01",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 340468
+  },
+  {
+   "date": "2027-01-01",
+   "repo": "adminmrobo.github.io",
+   "kind": "update",
+   "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
+   "link": "https://adminmrobo.github.io/adminmrobo.github.io/",
+   "size": 328910
   },
   {
    "date": "2027-01-01",
@@ -222,6 +230,14 @@
    "title": "그리기 연구실 02 · 머리카락 편 — 같은 얼굴, 다른 머리",
    "link": "https://adminmrobo.github.io/drawing_lab_02/",
    "size": 25464
+  },
+  {
+   "date": "2027-01-01",
+   "repo": "ahn_boat_lab_town",
+   "kind": "update",
+   "title": "안보트 연구실 타운 (Ahn Lab Town)",
+   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
+   "size": 23247
   },
   {
    "date": "2027-01-01",
@@ -305,6 +321,14 @@
   },
   {
    "date": "2027-01-01",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 6543
+  },
+  {
+   "date": "2027-01-01",
    "repo": "python-accounting-analytics",
    "kind": "update",
    "title": "AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석",
@@ -318,14 +342,6 @@
    "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
    "link": "https://adminmrobo.github.io/graph_theory_lab/",
    "size": 4977
-  },
-  {
-   "date": "2027-01-01",
-   "repo": "ahn_boat_reviewer_lab",
-   "kind": "update",
-   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
-   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
-   "size": 4464
   },
   {
    "date": "2027-01-01",
@@ -414,14 +430,6 @@
    "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
    "link": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
    "size": 366
-  },
-  {
-   "date": "2027-01-01",
-   "repo": "ahn_boat_lab_town",
-   "kind": "update",
-   "title": "안보트 연구실 타운 (Ahn Lab Town)",
-   "link": "https://adminmrobo.github.io/ahn_boat_lab_town/",
-   "size": 134
   },
   {
    "date": "2027-01-01",
@@ -9878,8 +9886,8 @@
    "size": 20594363
   },
   "adminmrobo-structure_first_drawing_lab": {
-   "pushed_at": "2027-01-01T12:07:58Z",
-   "size": 37105499
+   "pushed_at": "2027-01-01T12:42:42Z",
+   "size": 37735043
   },
   "adminmrobo.github.io": {
    "pushed_at": "2027-01-01T10:40:18Z",
@@ -9898,20 +9906,20 @@
    "size": 8842204
   },
   "ahn_boat_lab_town": {
-   "pushed_at": "2027-01-01T12:19:36Z",
-   "size": 16826219
+   "pushed_at": "2027-01-01T13:24:51Z",
+   "size": 16849332
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2027-01-01T05:45:27Z",
-   "size": 30210979
+   "pushed_at": "2027-01-01T13:44:48Z",
+   "size": 30213058
   },
   "ahnboat_lab_gallery": {
-   "pushed_at": "2027-01-01T07:10:40Z",
-   "size": 13562182
+   "pushed_at": "2027-01-01T13:01:14Z",
+   "size": 13668829
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2027-01-01T07:05:08Z",
-   "size": 54626639
+   "pushed_at": "2027-01-01T12:52:57Z",
+   "size": 54690038
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -10230,8 +10238,8 @@
    "size": 24170416
   },
   "fruitfly-lab-expressions": {
-   "pushed_at": "2026-12-28T09:11:35Z",
-   "size": 571519049
+   "pushed_at": "2027-01-01T12:38:50Z",
+   "size": 571984051
   },
   "fruitfly-lab-expressions-for-image-prompt": {
    "pushed_at": "2026-12-25T10:30:05Z",

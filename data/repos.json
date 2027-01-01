@@ -645,7 +645,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T12:07:58Z",
+  "pushed_at": "2027-01-01T12:42:42Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1757,7 +1757,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 37105499
+  "size_bytes": 37735043
  },
  {
   "repo": "adminmrobo.github.io",
@@ -2432,7 +2432,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_lab_town",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_lab_town/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T12:19:36Z",
+  "pushed_at": "2027-01-01T13:24:51Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 3,
@@ -2554,7 +2554,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 16826219
+  "size_bytes": 16849332
  },
  {
   "repo": "ahn_boat_reviewer_lab",
@@ -2563,7 +2563,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T05:45:27Z",
+  "pushed_at": "2027-01-01T13:44:48Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2674,7 +2674,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30210979
+  "size_bytes": 30213058
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2857,7 +2857,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T07:10:40Z",
+  "pushed_at": "2027-01-01T13:01:14Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2968,7 +2968,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13562182
+  "size_bytes": 13668829
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3087,7 +3087,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T07:05:08Z",
+  "pushed_at": "2027-01-01T12:52:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3245,7 +3245,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54626639
+  "size_bytes": 54690038
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -26751,7 +26751,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 36247315
+  "size_bytes": 37364675
  },
  {
   "repo": "drawing_lab_engine_part02",
@@ -26760,7 +26760,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part02/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T12:16:43Z",
+  "pushed_at": "2027-01-01T13:43:39Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26909,7 +26909,7 @@
    "pages_checked": 2
   },
   "has_pages": false,
-  "size_bytes": 87987112
+  "size_bytes": 109792809
  },
  {
   "repo": "drawing_lab_fun",
@@ -30874,7 +30874,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T09:11:35Z",
+  "pushed_at": "2027-01-01T12:38:50Z",
   "has_manifest": false,
   "covers": [
    {
@@ -30918,8 +30918,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 8,
-   "pages_total": 13,
-   "pages_checked": 13,
+   "pages_total": 14,
+   "pages_checked": 14,
    "kg_links": [
     "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html#kg",
     "https://adminmrobo.github.io/fruitfly-lab-expressions/factory.html#kg",
@@ -30980,7 +30980,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 13,
+    "ko": 14,
     "en": 13,
     "zh": 13,
     "ja": 13,
@@ -30988,8 +30988,15 @@
     "ru": 13,
     "vi": 13
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -31029,9 +31036,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 13,
+    "ko": 14,
     "en": 13,
     "zh": 13,
     "ja": 13,
@@ -31062,10 +31069,10 @@
    "explicit": false,
    "retrofit": 8,
    "px_fix": 10,
-   "pages_checked": 13
+   "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 571519049
+  "size_bytes": 571984051
  },
  {
   "repo": "fruitfly-lab-expressions-for-image-prompt",
@@ -34903,6 +34910,79 @@
   },
   "has_pages": true,
   "size_bytes": 3462446
+ },
+ {
+  "repo": "haru_3d_latlon_distance_01_lab",
+  "series_ko": "하루의 실험실 EP.13 : 같은 1도인데 왜 거리가 다를까 — 위도 · 경도로 거리 재기",
+  "title_ko": "하루의 실험실 EP.13 : 같은 1도인데 왜 거리가 다를까 — 위도 · 경도로 거리 재기",
+  "repo_url": "https://github.com/adminmrobo/haru_3d_latlon_distance_01_lab",
+  "pages_url": "https://adminmrobo.github.io/haru_3d_latlon_distance_01_lab/",
+  "default_branch": "main",
+  "pushed_at": "2027-01-01T13:24:49Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "images/cover.webp",
+    "role": "cover",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/haru_3d_latlon_distance_01_lab.jpg",
+  "site_desc": "조수 하루가 시아·모아·초파리·주판봇과 함께 서울에서 런던까지의 거리를 세 가지 방법으로 재며, 경도 1도의 길이가 위도마다 왜 다른지, 위도·경도를 AI 모델에 그대로 넣으면 이웃이 왜 바뀌는지 직접 계산해 봅니다.",
+  "status": "ok",
+  "checked_at": "2027-01-01",
+  "site_title": "하루의 실험실 EP.13 : 같은 1도인데 왜 거리가 다를까 — 위도 · 경도로 거리 재기",
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/haru_3d_latlon_distance_01_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 1807794
  },
  {
   "repo": "haru_3d_neural_net_learns_01_lab",
@@ -53631,6 +53711,64 @@
   "size_bytes": 11283520
  },
  {
+  "repo": "my_article_10_color_target_notation",
+  "series_ko": "my_article_10_color_target_notation",
+  "title_ko": null,
+  "repo_url": "https://github.com/adminmrobo/my_article_10_color_target_notation",
+  "pages_url": "https://adminmrobo.github.io/my_article_10_color_target_notation/",
+  "default_branch": "main",
+  "pushed_at": "2027-01-01T12:44:29Z",
+  "has_manifest": false,
+  "covers": [],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/my_article_10_color_target_notation.jpg",
+  "site_desc": null,
+  "status": "unknown",
+  "checked_at": "2027-01-01",
+  "site_title": null,
+  "ontology": {
+   "status": "none",
+   "pages_with_kg": 0,
+   "pages_total": 0,
+   "pages_checked": 0,
+   "kg_links": [],
+   "export_links": [],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [],
+   "count": 0,
+   "pages": {},
+   "partial": [],
+   "complete": true,
+   "readme_langs": [
+    "ko",
+    "en"
+   ],
+   "links": {},
+   "first_path": {}
+  },
+  "languages": {
+   "codes": [],
+   "count": 0,
+   "complete": true,
+   "pages_by_lang": {}
+  },
+  "skills": {
+   "items": [],
+   "main": "",
+   "estimate": "",
+   "explicit": false,
+   "retrofit": 0,
+   "px_fix": 0,
+   "pages_checked": 0
+  },
+  "has_pages": false,
+  "size_bytes": 110238763
+ },
+ {
   "repo": "my_document_01",
   "series_ko": "보증금 반환 합의서",
   "title_ko": "보증금 반환 합의서",
@@ -62158,7 +62296,7 @@
   "repo_url": "https://github.com/adminmrobo/reinforcement_learning_incentive_lab",
   "pages_url": "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T11:53:49Z",
+  "pushed_at": "2027-01-01T12:54:07Z",
   "has_manifest": true,
   "covers": [
    {
@@ -62197,6 +62335,22 @@
     "path": "assets/img/cover_01b.webp",
     "role": "cover",
     "id": "cover_01b",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "status": "active"
+   },
+   {
+    "path": "assets/img/cover_01c.webp",
+    "role": "cover",
+    "id": "cover_01c",
     "size": [
      1600,
      900
@@ -62381,7 +62535,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 27217674
+  "size_bytes": 28705997
  },
  {
   "repo": "riemann_frontiers_lab",
@@ -62959,7 +63113,7 @@
   "repo_url": "https://github.com/adminmrobo/sea_temp_lab",
   "pages_url": "https://adminmrobo.github.io/sea_temp_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T06:32:49Z",
+  "pushed_at": "2027-01-01T12:28:40Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
