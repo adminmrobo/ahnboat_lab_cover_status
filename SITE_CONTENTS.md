@@ -2,10 +2,14 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2027-01-01 15:56 KST**
-- 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 284 · 포트폴리오 40 · 일정 18
+- 갱신: **2027-01-01 23:54 KST**
+- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
+- GitHub 해설 콘텐츠 286 · 포트폴리오 40 · 일정 18
 - 기계용 원본: `data/site_contents.json`
+
+> ⚠ 이번에 읽지 못한 곳
+
+> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -46,12 +50,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-| 제목 | 주소 | 고친 날 |
-|---|---|---|
-| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
-| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
-| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-12-20 |
-| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
+(없음 또는 읽지 못함)
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
@@ -110,7 +109,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
-### AI 감각·생성 (40)
+### AI 감각·생성 (42)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
@@ -140,6 +139,8 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도 | 캐릭터 디자인 / 1관 E · 표정 | https://adminmrobo.github.io/drawing_lab_17/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 01 · 옷장 편 — 같은 원리, 다른 옷 | 캐릭터 디자인 / 1관 F · 옷 | https://adminmrobo.github.io/structure_first_drawing_lab_01/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기 | 캐릭터 디자인 / 1관 F · 옷 | https://adminmrobo.github.io/structure_first_drawing_lab_02/ | ko en zh ja uz ru vi |
+| 구조 먼저 그리기 연구실 특별편 · 천의 기하학 — 평평한 천과 둥근 몸, 주름이 생기는 수학 | 캐릭터 디자인 / 1관 F · 옷 | https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html | ko en zh ja uz ru vi |
+| 드로잉 연구실 · 소품 특집 — 작은 물건을 주인공으로 | 캐릭터 디자인 / 1관 F · 옷 | https://adminmrobo.github.io/drawing_lab_props/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_05/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_15/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 18 · 포즈·격투 편 — 콘트라포스토에서 필살기와 마법까지 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_18/ | ko en zh ja uz ru vi |
