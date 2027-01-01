@@ -478,6 +478,20 @@
    "open": true
   },
   {
+   "pattern": "^drawing_lab_props$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 F · 옷",
+   "force": true,
+   "labels": [
+    "F-4",
+    "룰베이스",
+    "특별편"
+   ],
+   "order": 16,
+   "open": true
+  },
+  {
    "pattern": "^drawing_lab_05$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",

@@ -6,7 +6,7 @@
 - 혼자 돌리면(인자 없이) 지금 있는 data/catalog.json에 바로 반영한다 — 관리자 키 없이 카드만 고칠 때.
 - --fetch 를 붙이면 각 시리즈의 source 주소에서 catalog_cards.json을 새로 받아 data/series/에 덮어쓴다.
 """
-import json, os, sys, urllib.request
+import json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -73,7 +73,10 @@ def apply(items):
                 "repo_url": c["repo_url"], "site_url": c["site_url"], "link": "", "langs": c.get("langs", []), "thumb": c.get("thumb", "")}
         if c.get("labels"):
             card["labels"] = list(c["labels"])
-        items.insert(pos[-1] + 1 if pos else len(items), card)
+        # 표시 번호(F-3)보다 큰 번호(F-4)의 카드가 있으면 그 앞에, 없으면 맨 뒤에
+        num = lambda it: int((re.findall(r"-(\d+)$", (it.get("labels") or [""])[0]) or [0])[0])
+        later = [i for i in pos if num(card) and num(items[i]) > num(card)]
+        items.insert(later[0] if later else (pos[-1] + 1 if pos else len(items)), card)
     return items
 
 
