@@ -2596,10 +2596,36 @@
     "ru",
     "vi"
    ],
-   "thumb": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/assets/og/og_cloth.jpg",
+   "thumb": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/assets/og/og_cloth_cover.jpg",
    "labels": [
     "F-3",
     "룰베이스 + 숫자",
+    "특별편"
+   ]
+  },
+  {
+   "title": "드로잉 연구실 소품 특집 — 작은 물건을 주인공으로",
+   "summary": "하루·시아·모아·박사·작화선생의 소품 20개를 카메라 구도, 강조 구도, 빛의 명암으로 하나씩 바꿔 봅니다. 마지막 착장 촬영대에서는 인형을 돌려 카메라 위치를 정하면 그대로 쓸 수 있는 프롬프트가 나옵니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 F · 옷",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_props",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_props/",
+   "link": "",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "thumb": "https://adminmrobo.github.io/drawing_lab_props/assets/img/cover.webp",
+   "labels": [
+    "F-4",
+    "룰베이스",
     "특별편"
    ]
   },
