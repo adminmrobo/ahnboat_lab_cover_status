@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 23:00 KST",
+ "updated": "2027-01-02 00:47 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,7 +7,7 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 201,
+  "ok": 202,
   "none": 60,
   "warn": 25,
   "low": 14
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2027-01-01T13:01:14Z",
+   "pushed_at": "2027-01-01T14:08:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2027-01-01T12:52:57Z",
+   "pushed_at": "2027-01-01T14:03:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1068,7 +1068,7 @@
    "path": "og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2027-01-01T10:55:43Z",
+   "pushed_at": "2027-01-01T15:06:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1078,7 +1078,7 @@
    "path": "og.png",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2027-01-01T13:43:39Z",
+   "pushed_at": "2027-01-01T15:06:08Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1322,6 +1322,16 @@
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
+  },
+  "game_design_lab_01": {
+   "src": "file:assets/slime/bg_track.webp",
+   "path": "assets/slime/bg_track.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2027-01-01T14:41:21Z",
+   "declared": 0,
+   "declared_low": 0,
+   "grade": "ok"
   },
   "Gen_AI_Hannam_univ": {
    "src": "redraw:R109:index.html#px",

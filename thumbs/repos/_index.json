@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2027-01-01T13:01:14Z"
+  "pushed_at": "2027-01-01T14:08:19Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,8 +59,8 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2027-01-01T12:52:57Z",
-  "made": "2027-01-01"
+  "pushed_at": "2027-01-01T14:03:45Z",
+  "made": "2027-01-02"
  },
  "ahnboat_server_room_guards": {
   "src": null,
@@ -503,13 +503,13 @@
  },
  "drawing_lab_engine_part01": {
   "src": "name:og.png",
-  "pushed_at": "2027-01-01T10:55:43Z",
-  "made": "2027-01-01"
+  "pushed_at": "2027-01-01T15:06:39Z",
+  "made": "2027-01-02"
  },
  "drawing_lab_engine_part02": {
   "src": "name:og.png",
-  "pushed_at": "2027-01-01T13:43:39Z",
-  "made": "2027-01-01"
+  "pushed_at": "2027-01-01T15:06:08Z",
+  "made": "2027-01-02"
  },
  "drawing_lab_fun": {
   "src": "name:assets/img/cover_01.webp",
@@ -625,6 +625,11 @@
  "g2b-bid-strategy": {
   "src": null,
   "pushed_at": "2027-01-01T01:37:23Z"
+ },
+ "game_design_lab_01": {
+  "src": "file:assets/slime/bg_track.webp",
+  "pushed_at": "2027-01-01T14:41:21Z",
+  "made": "2027-01-02"
  },
  "Gen_AI_Hannam_univ": {
   "src": "redraw:R109:index.html#px",
