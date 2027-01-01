@@ -21,7 +21,7 @@
    "kind": "update",
    "title": "기억 3부작 · LLM은 어디까지 기억할 수 있을까",
    "link": "https://adminmrobo.github.io/llm_memory_trilogy/",
-   "size": 5256310
+   "size": 17917096
   },
   {
    "date": "2027-01-01",
@@ -129,11 +129,19 @@
   },
   {
    "date": "2027-01-01",
+   "repo": "ahnboat_ontology_feed",
+   "kind": "update",
+   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
+   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
+   "size": 276693
+  },
+  {
+   "date": "2027-01-01",
    "repo": "gradient_descent_zero_lab",
    "kind": "update",
    "title": "제로부터 시작하는 경사하강법",
    "link": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
-   "size": 259397
+   "size": 260960
   },
   {
    "date": "2027-01-01",
@@ -145,19 +153,11 @@
   },
   {
    "date": "2027-01-01",
-   "repo": "ahnboat_ontology_feed",
-   "kind": "update",
-   "title": "내 아이디어 검증하기 — ahnboat lab 온톨로지 피드",
-   "link": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
-   "size": 235950
-  },
-  {
-   "date": "2027-01-01",
    "repo": "optimization_test_lab",
    "kind": "update",
    "title": "최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습",
    "link": "https://adminmrobo.github.io/optimization_test_lab/",
-   "size": 215999
+   "size": 217838
   },
   {
    "date": "2027-01-01",
@@ -181,7 +181,7 @@
    "kind": "update",
    "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
    "link": "https://adminmrobo.github.io/deep_learning_class_lab/",
-   "size": 55341
+   "size": 55474
   },
   {
    "date": "2027-01-01",
@@ -189,7 +189,7 @@
    "kind": "update",
    "title": "수리 도감 — 인공지능을 위한 수리적 기초 | 연구소 식구가 돌아가며 안내하는 열다섯 장",
    "link": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
-   "size": 39218
+   "size": 41169
   },
   {
    "date": "2027-01-01",
@@ -257,6 +257,14 @@
   },
   {
    "date": "2027-01-01",
+   "repo": "optimization_3d_map",
+   "kind": "update",
+   "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
+   "link": "https://adminmrobo.github.io/optimization_3d_map/",
+   "size": 7572
+  },
+  {
+   "date": "2027-01-01",
    "repo": "data_visualization_lab",
    "kind": "update",
    "title": "시각화 차트 도감 — 차트 32장이 답하는 질문",
@@ -273,14 +281,6 @@
   },
   {
    "date": "2027-01-01",
-   "repo": "optimization_3d_map",
-   "kind": "update",
-   "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
-   "link": "https://adminmrobo.github.io/optimization_3d_map/",
-   "size": 5760
-  },
-  {
-   "date": "2027-01-01",
    "repo": "python-accounting-analytics",
    "kind": "update",
    "title": "AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석",
@@ -294,6 +294,14 @@
    "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
    "link": "https://adminmrobo.github.io/graph_theory_lab/",
    "size": 4977
+  },
+  {
+   "date": "2027-01-01",
+   "repo": "ahn_boat_reviewer_lab",
+   "kind": "update",
+   "title": "고객의 목소리 — AHNBOAT AI 리뷰어",
+   "link": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
+   "size": 4464
   },
   {
    "date": "2027-01-01",
@@ -9846,16 +9854,16 @@
    "size": 16826085
   },
   "ahn_boat_reviewer_lab": {
-   "pushed_at": "2026-12-31T05:47:00Z",
-   "size": 30206515
+   "pushed_at": "2027-01-01T05:45:27Z",
+   "size": 30210979
   },
   "ahnboat_lab_gallery": {
    "pushed_at": "2027-01-01T05:00:18Z",
    "size": 13537784
   },
   "ahnboat_ontology_feed": {
-   "pushed_at": "2027-01-01T00:11:42Z",
-   "size": 54585520
+   "pushed_at": "2027-01-01T06:22:11Z",
+   "size": 54626263
   },
   "ahnboat_server_room_guards": {
    "pushed_at": "2026-12-25T09:46:31Z",
@@ -10042,8 +10050,8 @@
    "size": 30657390
   },
   "deep_learning_class_lab": {
-   "pushed_at": "2027-01-01T05:34:54Z",
-   "size": 82956784
+   "pushed_at": "2027-01-01T06:18:31Z",
+   "size": 82956917
   },
   "deep_learning_model_design_lab_01": {
    "pushed_at": "2026-12-25T10:18:24Z",
@@ -10202,8 +10210,8 @@
    "size": 62187798
   },
   "gradient_descent_zero_lab": {
-   "pushed_at": "2027-01-01T04:15:19Z",
-   "size": 15041434
+   "pushed_at": "2027-01-01T06:07:52Z",
+   "size": 15042997
   },
   "graph_theory_lab": {
    "pushed_at": "2027-01-01T05:04:52Z",
@@ -10342,8 +10350,8 @@
    "size": 16268951
   },
   "llm_memory_trilogy": {
-   "pushed_at": "2027-01-01T04:19:44Z",
-   "size": 55855454
+   "pushed_at": "2027-01-01T06:11:30Z",
+   "size": 68516240
   },
   "lock_and_key_lab": {
    "pushed_at": "2026-12-10T17:40:12Z",
@@ -10366,8 +10374,8 @@
    "size": 9000539
   },
   "math_basic_for_ai_dictionary": {
-   "pushed_at": "2027-01-01T05:39:30Z",
-   "size": 86669658
+   "pushed_at": "2027-01-01T06:21:27Z",
+   "size": 86671609
   },
   "math_for_ai_lab": {
    "pushed_at": "2026-12-25T10:46:37Z",
@@ -10450,7 +10458,7 @@
    "size": 28039877
   },
   "my_article_08_poll_reweighting_lab": {
-   "pushed_at": "2027-01-01T05:04:25Z",
+   "pushed_at": "2027-01-01T06:08:45Z",
    "size": 49952245
   },
   "my_article_09_color_vector_vs_text": {
@@ -10518,12 +10526,12 @@
    "size": 3121142
   },
   "optimization_3d_map": {
-   "pushed_at": "2026-12-31T18:57:18Z",
-   "size": 37347933
+   "pushed_at": "2027-01-01T06:07:44Z",
+   "size": 37349745
   },
   "optimization_test_lab": {
-   "pushed_at": "2027-01-01T05:39:47Z",
-   "size": 4969686
+   "pushed_at": "2027-01-01T06:21:36Z",
+   "size": 4971525
   },
   "pacing_problem_lab": {
    "pushed_at": "2026-12-25T10:56:05Z",
@@ -10563,7 +10571,7 @@
   },
   "rulebase_to_agent": {
    "pushed_at": "2027-01-01T04:19:37Z",
-   "size": 68714514
+   "size": 68853187
   },
   "smart_factory_world": {
    "pushed_at": "2026-12-25T10:58:45Z",
@@ -10586,7 +10594,7 @@
    "size": 8826745
   },
   "stokes_theorem_lab": {
-   "pushed_at": "2026-12-31T18:57:24Z",
+   "pushed_at": "2027-01-01T06:07:47Z",
    "size": 25242335
   },
   "structure_first_drawing_lab_01": {
@@ -10630,7 +10638,7 @@
    "size": 14453977
   },
   "vector_calculus_lab": {
-   "pushed_at": "2026-12-31T18:57:28Z",
+   "pushed_at": "2027-01-01T06:07:55Z",
    "size": 21357235
   },
   "vector_db_lab": {
