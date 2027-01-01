@@ -230,6 +230,8 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
       <div class="find">
         <form id="sf" action="search.html" target="_blank" role="search"><input id="sq" name="q" type="search" autocomplete="off"><button type="submit" id="sgo">🔍</button></form>
         <a class="map" id="omap" href="ontology.html" target="_blank" rel="noopener">🧭 <span id="omapT">온톨로지 3D 지도</span></a>
+        <a class="map" id="oSch" href="schedule.html" target="_blank" rel="noopener">📅 Ahn's Schedule</a>
+        <a class="map" id="oVis" href="https://adminmrobo.github.io/ahn_boat_reviewer_lab/" target="_blank" rel="noopener">✍️ AI Visitors' Book</a>
         <button type="button" class="map gbtn" id="gBtn">📖 <span id="gBtnT">이용 안내</span></button>
       </div>
     </div>
@@ -369,6 +371,9 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
     document.getElementById('sq').placeholder=T('콘텐츠 찾아보기 (제목·개념)');document.getElementById('sq').setAttribute('aria-label',T('콘텐츠 찾아보기'));
     document.getElementById('sgo').setAttribute('aria-label',T('찾기'));
     document.getElementById('omapT').textContent=T('온톨로지 3D 지도');
+    /* 일정·방문록 색인: 지금 고른 언어로 연다 */
+    document.getElementById('oSch').href='schedule.html?lang='+AhnI18n.lang;
+    document.getElementById('oVis').href='https://adminmrobo.github.io/ahn_boat_reviewer_lab/'+(AhnI18n.lang==='ko'?'':'index.'+AhnI18n.lang+'.html')+'?lang='+AhnI18n.lang;
     var IDEA={ko:['🧪 연구실 도구함','아이디어 검증 · 결과물 평가 →',''],
       en:['🧪 Lab Toolbox','Idea check · Work review →','Opens pages in Korean'],
       zh:['🧪 研究室工具箱','想法验证 · 成果评估 →','打开韩文页面'],

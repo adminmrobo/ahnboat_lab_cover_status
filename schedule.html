@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ahn's Schedule · AHNBOAT LAB</title>
-<meta name="description" content="안상선(Reon Ahn) 연구실의 예정·진행 중·완료 프로젝트 일정">
+<meta name="description" content="안상선(Reon Ahn) 연구실의 공개 콘텐츠 일정 — 곧 시작할 일·진행 중·완료">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
@@ -22,7 +22,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font
 .embed .wrap{max-width:1760px}
 .embed body{font-size:16px}
 .head{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0 0 10px}
-.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff}
+.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;color:inherit;text-decoration:none}
+a.kicker:hover{background:var(--ink);color:#fff}
 h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.15}
 .sub{margin:0 0 16px;color:var(--muted);font-size:14px}
 .sub b{color:var(--ink)}
@@ -32,7 +33,7 @@ h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.15}
 .sc .txt{position:absolute;left:0;top:0;bottom:0;width:47%;padding:18px 0 16px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
 .sc .lab{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--violet);font-weight:700}
 .sc h2{margin:0;font-size:22px;line-height:1.2}
-.sc .when{font-size:13px;color:var(--muted);margin-top:-4px}
+.sc .when{font-size:13px;color:var(--muted);margin:-4px 0 0}
 .sc ul{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;overflow:hidden}
 .sc li{background:rgba(255,255,255,.88);border:1.5px solid var(--line);border-radius:10px;padding:5px 9px;box-shadow:2px 2px 0 var(--line);min-width:0}
 .sc li .t{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.35}
@@ -60,7 +61,7 @@ h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.15}
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
 <body>
 <div class="wrap">
-  <div class="head"><span class="kicker">AHNBOAT LAB · SCHEDULE</span><h1>Ahn's Schedule</h1></div>
+  <div class="head"><a class="kicker" id="kick" href="schedule.html" target="_blank" rel="noopener">AHNBOAT LAB · SCHEDULE ↗</a><h1>Ahn's Schedule</h1></div>
   <p class="sub" id="sub">일정을 불러오는 중…</p>
   <div class="cards" id="cards"></div>
   <p class="foot" id="foot"></p>
@@ -72,79 +73,48 @@ h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.15}
   var T=AhnI18n.t;
   var Q=new URLSearchParams(location.search);
   if(Q.get('embed')==='1')document.documentElement.classList.add('embed');
-  var SRC=Q.get('src')||'https://adminmrobo.github.io/ahn_boat_lab_town/projects.csv';
-  var ALL='https://adminmrobo.github.io/ahn_boat_lab_town/projects.html';
+  var EMBED=Q.get('embed')==='1';
+  var SRC='data/schedule.json';   /* scripts/build_schedule.py가 표지 현황 수집 때마다 만든다 */
+  function ALL(){return 'schedule.html?lang='+AhnI18n.lang;}
   var CARDS=[
-    {key:'todo',img:'thumbs/schedule/01.webp',lab:'TO DO',name:'곧 시작할 일',empty:'예정된 프로젝트가 없습니다.'},
-    {key:'doing',img:'thumbs/schedule/02.webp',lab:'IN PROGRESS',name:'진행 중',empty:'지금 진행 중인 프로젝트가 없습니다.'},
-    {key:'done',img:'thumbs/schedule/03.webp',lab:'DONE',name:'완료',empty:'아직 완료한 프로젝트가 없습니다.'}
+    {key:'todo',rule:'번역을 기다리는 공개 콘텐츠',img:'thumbs/schedule/01.webp',lab:'TO DO',name:'곧 시작할 일',empty:'예정된 프로젝트가 없습니다.'},
+    {key:'doing',rule:'번역·온톨로지를 채우는 공개 콘텐츠',img:'thumbs/schedule/02.webp',lab:'IN PROGRESS',name:'진행 중',empty:'지금 진행 중인 프로젝트가 없습니다.'},
+    {key:'done',rule:'6개 외국어 번역과 온톨로지까지 마친 콘텐츠',img:'thumbs/schedule/03.webp',lab:'DONE',name:'완료',empty:'아직 완료한 프로젝트가 없습니다.'}
   ];
-  var MAX=5;
+  var MAX=EMBED?5:1e9;
   function post(){if(window.parent!==window){try{window.parent.postMessage({type:'ahnboat-catalog-height',height:Math.ceil(document.body.getBoundingClientRect().height),nav:false},'*');}catch(e){}}}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
-  function decode(buf){var u=new Uint8Array(buf);try{return new TextDecoder('utf-8',{fatal:true}).decode(u).replace(/^﻿/,'');}catch(e){try{return new TextDecoder('euc-kr').decode(u);}catch(e2){return new TextDecoder().decode(u);}}}
-  function parseCSV(t){var rows=[],r=[],f='',q=false;
-    for(var i=0;i<t.length;i++){var c=t[i];
-      if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++;}else q=false;}else f+=c;}
-      else if(c==='"')q=true;else if(c===','){r.push(f);f='';}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);rows.push(r);r=[];f='';}else f+=c;}
-    if(f!==''||r.length){r.push(f);rows.push(r);}
-    return rows.filter(function(x){return x.join('').trim();});}
-  var HEAD={status:['상태','status'],cat:['카테고리','분류','category'],name:['프로젝트명','이름','name','project'],link:['프로젝트링크','링크','link','url'],start:['시작일','시작','start'],end:['완료일','마감일','종료일','end','due'],owner:['담당','담당자','owner'],prog:['진행률','progress']};
-  function pdate(s){var m=String(s||'').trim().match(/^(\d{4})[-./년\s]*(\d{1,2})[-./월\s]*(\d{1,2})/);return m?new Date(+m[1],+m[2]-1,+m[3]):null;}
-  function md(d){return (d.getMonth()+1)+'.'+d.getDate();}
-  function stat(s){s=String(s||'').replace(/\s/g,'').toLowerCase();if(/완료|done|complete|finished/.test(s))return 'done';if(/진행|doing|progress|wip/.test(s))return 'doing';if(/예정|todo|plan|schedul|준비/.test(s))return 'todo';return '';}
-  function build(text){
-    var rows=parseCSV(text);if(rows.length<2)return [];
-    var h=rows[0].map(function(x){return x.trim().toLowerCase();}),col={};
-    Object.keys(HEAD).forEach(function(k){col[k]=h.findIndex(function(x){return HEAD[k].some(function(a){return a.toLowerCase()===x;});});});
-    var today=new Date();today.setHours(0,0,0,0);
-    return rows.slice(1).map(function(r){
-      function g(k){return col[k]>=0?String(r[col[k]]||'').trim():'';}
-      var name=g('name');if(!name)return null;
-      var st=pdate(g('start')),en=pdate(g('end')),s=stat(g('status'));
-      if(!s)s=en&&en<today?'done':st&&st>today?'todo':(st||en)?'doing':'todo';
-      var p=g('prog')!==''?Math.max(0,Math.min(100,parseFloat(g('prog'))||0)):null;
-      if(p==null&&s==='doing'&&st&&en&&en>st)p=Math.round(Math.max(0,Math.min(1,(today-st)/(en-st)))*100);
-      return {s:s,cat:g('cat'),name:name,link:g('link'),st:st,en:en,owner:g('owner'),p:p};
-    }).filter(Boolean);
-  }
   function item(e){
     var li=el('li');
-    var meta=[];if(e.cat)meta.push(T(e.cat));
-    if(e.st&&e.en)meta.push(md(e.st)+' ~ '+md(e.en));else if(e.en)meta.push('~ '+md(e.en));else if(e.st)meta.push(T('{0} 시작',md(e.st)));
-    if(e.owner)meta.push(T(e.owner));
-    li.appendChild(el('span','t',meta.join(' · ')));
-    var n;if(e.link&&/^https?:\/\//.test(e.link)){n=el('a','n',T(e.name));n.href=e.link;n.target='_blank';n.rel='noopener';}else n=el('span','n',T(e.name));
-    li.appendChild(n);li.title=e.name;
-    if(e.s==='doing'&&e.p!=null){var bar=el('span','bar');var f=el('i');f.style.width=e.p+'%';bar.appendChild(f);bar.appendChild(el('b','',e.p+'%'));li.appendChild(bar);}
+    li.appendChild(el('span','t',T(e.cat)+' · '+T('갱신 {0}',e.date.replace(/-/g,'.'))));
+    var n=el('a','n',T(e.title));n.href=AhnI18n.link(e.repo_url,e.site_url,e.langs)[0];n.target='_blank';n.rel='noopener';
+    li.appendChild(n);li.title=T(e.title);
+    if(e.progress!=null){var bar=el('span','bar');var f=el('i');f.style.width=e.progress+'%';bar.appendChild(f);bar.appendChild(el('b','',e.progress+'%'));li.appendChild(bar);}
     return li;
   }
   function card(c,list){
     var a=el('article','sc '+c.key);var im=el('img','bg');im.alt='';im.src=c.img;im.addEventListener('load',post);a.appendChild(im);
     var tx=el('div','txt');tx.appendChild(el('span','lab',c.lab));
-    var h=el('h2','',T(c.name));h.appendChild(el('span','cnt',String(list.length)));tx.appendChild(h);
+    var h=el('h2','',T(c.name));h.appendChild(el('span','cnt',String(list.length)));tx.appendChild(h);tx.appendChild(el('p','when',T(c.rule)));
     if(!list.length)tx.appendChild(el('p','empty',T(c.empty)));
     else{var ul=el('ul');list.slice(0,MAX).forEach(function(e){ul.appendChild(item(e));});tx.appendChild(ul);
-      if(list.length>MAX){var m=el('a','more',T('외 {0}건 더 보기 →',list.length-MAX));m.href=ALL;m.target='_blank';m.rel='noopener';tx.appendChild(m);}}
+      if(list.length>MAX){var m=el('a','more',T('외 {0}건 더 보기 →',list.length-MAX));m.href=ALL();m.target='_blank';m.rel='noopener';tx.appendChild(m);}}
     a.appendChild(tx);return a;
   }
-  function t(d){return d?d.getTime():0;}
-  function render(list){
-    var g={todo:[],doing:[],done:[]};list.forEach(function(e){(g[e.s]||g.todo).push(e);});
-    g.todo.sort(function(a,b){return t(a.st)-t(b.st);});
-    g.doing.sort(function(a,b){return (t(a.en)||9e15)-(t(b.en)||9e15);});
-    g.done.sort(function(a,b){return t(b.en)-t(a.en);});
+  function render(){
     var box=document.getElementById('cards');box.textContent='';
-    CARDS.forEach(function(c){box.appendChild(card(c,g[c.key]));});
-    var sub=document.getElementById('sub');sub.textContent='';
-    sub.textContent=T('진행 중 {0}건 · 예정 {1}건 · 완료 {2}건',g.doing.length,g.todo.length,g.done.length);
-    var f=document.getElementById('foot');f.textContent=T('AHNBOAT Lab의 프로젝트 목록과 같은 내용입니다')+' · ';var a=el('a','',T('전체 일정 보기 →'));a.href=ALL;a.target='_blank';a.rel='noopener';f.appendChild(a);
+    CARDS.forEach(function(c){box.appendChild(card(c,DATA[c.key]||[]));});
+    document.getElementById('sub').textContent=T('진행 중 {0}건 · 예정 {1}건 · 완료 {2}건',DATA.doing.length,DATA.todo.length,DATA.done.length)+(DATA.updated?' · '+T('갱신 {0}',DATA.updated.replace(/-/g,'.')):'');
+    var k=document.getElementById('kick');k.href=ALL();
+    var f=document.getElementById('foot');f.textContent='';
+    if(EMBED){var a=el('a','',T('전체 일정 보기 →'));a.href=ALL();a.target='_blank';a.rel='noopener';f.appendChild(a);}
     post();
   }
-  fetch(SRC,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.arrayBuffer();})
-    .then(function(b){LIST=build(decode(b));return AhnI18n.ready;}).then(function(){render(LIST);})
-    .catch(function(){render([]);document.getElementById('sub').textContent=T('일정을 읽지 못했습니다. 잠시 뒤 다시 열어 주세요.');});
-  var LIST=[];AhnI18n.onChange(function(){render(LIST);});
+  var DATA={todo:[],doing:[],done:[],updated:''};
+  fetch(SRC,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(d){DATA=d;return AhnI18n.ready;}).then(render)
+    .catch(function(){render();document.getElementById('sub').textContent=T('일정을 읽지 못했습니다. 잠시 뒤 다시 열어 주세요.');});
+  AhnI18n.onChange(render);
   document.getElementById('sub').textContent=T('일정을 불러오는 중…');
   addEventListener('resize',post);
 })();

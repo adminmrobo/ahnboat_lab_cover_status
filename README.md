@@ -120,6 +120,7 @@ https://adminmrobo.github.io/ahnboat_lab_cover_status/admin.html
 - **서울 시계·음악(top.html 왼쪽 위)** — 대한민국 표준시(Asia/Seoul)로 날짜·요일·시:분을 보여 주고, 옆 ▶ 버튼으로 OST를 튼다. 설정은 `data/music.json`(켜기·순서·음량·곡 목록), 음원은 `music/` 폴더. 콘텐츠 관리실 '음악' 탭에서 파일 올리기·곡 정리·저장. 소리 자동 재생은 브라우저가 막으므로 방문자가 눌러야 재생된다.
 - **하루의 실험실 썸네일 규격** — `docs/haru_thumb_spec.md`: 16:9 · 960×540 WebP, 고해상도 픽셀아트 · 3D 좌표축 · 하루 등장 · 그림 안 글자 금지. `python3 scripts/haru_thumb.py <원본> <회차>`로 `thumbs/haru_lab/epNN.webp`를 만든다.
 - `progress.html` — Progress Board. 공개 콘텐츠만, 랙별 온톨로지·외국어팩 진행, 언어별 콘텐츠, 최근 업데이트, 다음에 손볼 곳.
+- `schedule.html` — Ahn's Schedule. `data/schedule.json`(scripts/build_schedule.py, 수집 때마다 자동)을 읽는다. 공개 콘텐츠를 저장소 단위로 셋으로 나눔: 곧 시작할 일 = 번역 시작 전, 진행 중 = 번역·온톨로지 일부, 완료 = 6개 외국어 번역 + 원본·번역판 온톨로지까지. `?embed=1`이면 5건씩, 그냥 열면 전체.
 - 화면 설정(제목·배너·갈래 이름 바꾸기)은 `data/views.json`.
 - 모두 `?embed=1&theme=light`를 붙여 끼워 넣으면 머리글 없이 보이고, 높이를 바깥 페이지에 알려 준다.
 
