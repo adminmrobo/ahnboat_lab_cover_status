@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-lhopital_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T18:57:12Z",
+  "pushed_at": "2027-01-01T04:56:28Z",
   "has_manifest": true,
   "covers": [
    {
@@ -372,6 +372,97 @@
      800
     ],
     "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#top",
+    "role": "cover",
+    "id": "cover_mvt",
+    "size": [
+     1920,
+     1080
+    ],
+    "characters": [
+     "doc",
+     "fly",
+     "robo",
+     "asst"
+    ],
+    "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#s1",
+    "role": "scene",
+    "id": "scene_mvt_s1",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "fly",
+     "robo",
+     "asst"
+    ],
+    "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#s2",
+    "role": "scene",
+    "id": "scene_mvt_s2",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "doc",
+     "sia",
+     "moa"
+    ],
+    "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#s3",
+    "role": "scene",
+    "id": "scene_mvt_s3",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "sia",
+     "moa",
+     "robo"
+    ],
+    "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#s4",
+    "role": "scene",
+    "id": "scene_mvt_s4",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "robo",
+     "fly",
+     "asst"
+    ],
+    "status": "final"
+   },
+   {
+    "path": "mean_value_theorem.html#s5",
+    "role": "scene",
+    "id": "scene_mvt_s5",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly"
+    ],
+    "status": "final"
    }
   ],
   "redraw_count": 0,
@@ -461,22 +552,15 @@
    "count": 7,
    "pages": {
     "ko": 16,
-    "en": 15,
-    "zh": 15,
-    "ja": 15,
-    "uz": 15,
-    "ru": 15,
-    "vi": 15
+    "en": 16,
+    "zh": 16,
+    "ja": 16,
+    "uz": 16,
+    "ru": 16,
+    "vi": 16
    },
-   "partial": [
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "complete": false,
+   "partial": [],
+   "complete": true,
    "readme_langs": [
     "ko",
     "en",
@@ -516,15 +600,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": false,
+   "complete": true,
    "pages_by_lang": {
     "ko": 16,
-    "en": 15,
-    "zh": 15,
-    "ja": 15,
-    "uz": 15,
-    "ru": 15,
-    "vi": 15
+    "en": 16,
+    "zh": 16,
+    "ja": 16,
+    "uz": 16,
+    "ru": 16,
+    "vi": 16
    }
   },
   "skills": {
@@ -552,7 +636,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 18838580
+  "size_bytes": 20594363
  },
  {
   "repo": "adminmrobo-structure_first_drawing_lab",
@@ -561,7 +645,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:30Z",
+  "pushed_at": "2027-01-01T04:23:57Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1673,7 +1757,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 33744086
+  "size_bytes": 33954860
  },
  {
   "repo": "adminmrobo.github.io",
@@ -1682,7 +1766,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T16:25:42Z",
+  "pushed_at": "2027-01-01T01:38:03Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -1740,7 +1824,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12492242
+  "size_bytes": 12500359
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2773,7 +2857,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T15:23:19Z",
+  "pushed_at": "2027-01-01T05:00:18Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2884,7 +2968,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13523622
+  "size_bytes": 13537784
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3003,7 +3087,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T15:16:40Z",
+  "pushed_at": "2027-01-01T00:11:42Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3161,7 +3245,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54500926
+  "size_bytes": 54585520
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3290,7 +3374,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T22:52:09Z",
+  "pushed_at": "2027-01-01T05:40:36Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3481,7 +3565,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 847876457
+  "size_bytes": 848134173
  },
  {
   "repo": "ahns_rewards_lab",
@@ -6891,7 +6975,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_industry_lab",
   "pages_url": "https://adminmrobo.github.io/ai_industry_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T02:44:09Z",
+  "pushed_at": "2027-01-01T02:45:43Z",
   "has_manifest": false,
   "covers": [
    {
@@ -6964,7 +7048,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 6652382
+  "size_bytes": 6661628
  },
  {
   "repo": "AI_Model_Review",
@@ -11630,7 +11714,7 @@
   "repo_url": "https://github.com/adminmrobo/cashflow-lab",
   "pages_url": "https://adminmrobo.github.io/cashflow-lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:11:04Z",
+  "pushed_at": "2027-01-01T05:04:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -11761,7 +11845,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 2824556
+  "size_bytes": 2826858
  },
  {
   "repo": "catch_phishing",
@@ -11770,7 +11854,7 @@
   "repo_url": "https://github.com/adminmrobo/catch_phishing",
   "pages_url": "https://adminmrobo.github.io/catch_phishing/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:11:17Z",
+  "pushed_at": "2027-01-01T05:04:39Z",
   "has_manifest": true,
   "covers": [
    {
@@ -12340,7 +12424,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 22000067
+  "size_bytes": 22004003
  },
  {
   "repo": "character_x_ai",
@@ -14360,7 +14444,7 @@
   "repo_url": "https://github.com/adminmrobo/covariant_chase_lab",
   "pages_url": "https://adminmrobo.github.io/covariant_chase_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T18:51:54Z",
+  "pushed_at": "2027-01-01T04:56:28Z",
   "has_manifest": true,
   "covers": [
    {
@@ -14847,16 +14931,16 @@
    ],
    "by_lang": {
     "en": {
-     "checked": 5,
-     "kg": 5
+     "checked": 6,
+     "kg": 6
     },
     "ja": {
-     "checked": 5,
-     "kg": 5
+     "checked": 6,
+     "kg": 6
     },
     "ru": {
-     "checked": 5,
-     "kg": 5
+     "checked": 6,
+     "kg": 6
     },
     "uz": {
      "checked": 5,
@@ -14885,22 +14969,15 @@
    "count": 7,
    "pages": {
     "ko": 7,
-    "en": 5,
-    "zh": 5,
-    "ja": 5,
-    "uz": 5,
-    "ru": 5,
-    "vi": 5
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    },
-   "partial": [
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "complete": false,
+   "partial": [],
+   "complete": true,
    "readme_langs": [
     "ko",
     "en",
@@ -14940,15 +15017,15 @@
     "vi"
    ],
    "count": 7,
-   "complete": false,
+   "complete": true,
    "pages_by_lang": {
     "ko": 7,
-    "en": 5,
-    "zh": 5,
-    "ja": 5,
-    "uz": 5,
-    "ru": 5,
-    "vi": 5
+    "en": 7,
+    "zh": 7,
+    "ja": 7,
+    "uz": 7,
+    "ru": 7,
+    "vi": 7
    }
   },
   "skills": {
@@ -14984,7 +15061,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 17817361
+  "size_bytes": 22499275
  },
  {
   "repo": "creature_math_01_jellyfish",
@@ -19800,7 +19877,7 @@
   "repo_url": "https://github.com/adminmrobo/data_visualization_lab",
   "pages_url": "https://adminmrobo.github.io/data_visualization_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:16:43Z",
+  "pushed_at": "2027-01-01T05:04:42Z",
   "has_manifest": false,
   "covers": [
    {
@@ -19985,7 +20062,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 8611092
+  "size_bytes": 8618455
  },
  {
   "repo": "Data_visuialization_lecture_01",
@@ -21012,7 +21089,7 @@
   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
   "pages_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:03:16Z",
+  "pushed_at": "2027-01-01T05:34:54Z",
   "has_manifest": false,
   "covers": [
    {
@@ -21211,7 +21288,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 82903793
+  "size_bytes": 82956784
  },
  {
   "repo": "deep_learning_model_design_lab_01",
@@ -23026,7 +23103,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:35Z",
+  "pushed_at": "2027-01-01T04:04:37Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23171,7 +23248,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 28019798
+  "size_bytes": 28042117
  },
  {
   "repo": "drawing_lab_02",
@@ -23180,7 +23257,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:37Z",
+  "pushed_at": "2027-01-01T04:04:39Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23325,7 +23402,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 33245173
+  "size_bytes": 33270637
  },
  {
   "repo": "drawing_lab_03",
@@ -23334,7 +23411,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_03",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_03/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:39Z",
+  "pushed_at": "2027-01-01T04:04:43Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23479,7 +23556,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 47035402
+  "size_bytes": 47057765
  },
  {
   "repo": "drawing_lab_04",
@@ -23488,7 +23565,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_04",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_04/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:42Z",
+  "pushed_at": "2027-01-01T04:04:45Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23633,7 +23710,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 33984375
+  "size_bytes": 34016433
  },
  {
   "repo": "drawing_lab_05",
@@ -23642,7 +23719,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_05",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_05/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:44Z",
+  "pushed_at": "2027-01-01T04:04:48Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23789,7 +23866,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 37499233
+  "size_bytes": 37518225
  },
  {
   "repo": "drawing_lab_06",
@@ -23798,7 +23875,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_06",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_06/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:46Z",
+  "pushed_at": "2027-01-01T04:04:51Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -23947,7 +24024,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 133183959
+  "size_bytes": 133203594
  },
  {
   "repo": "drawing_lab_07",
@@ -23956,7 +24033,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_07",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_07/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:48Z",
+  "pushed_at": "2027-01-01T04:04:55Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -24103,7 +24180,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 30062447
+  "size_bytes": 32011633
  },
  {
   "repo": "drawing_lab_08",
@@ -24112,7 +24189,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_08",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_08/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:50Z",
+  "pushed_at": "2027-01-01T04:04:58Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -24261,7 +24338,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 123495639
+  "size_bytes": 124281252
  },
  {
   "repo": "drawing_lab_09",
@@ -24270,7 +24347,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_09",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_09/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:53Z",
+  "pushed_at": "2027-01-01T04:05:01Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -24415,7 +24492,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 67299623
+  "size_bytes": 67852656
  },
  {
   "repo": "drawing_lab_10",
@@ -24424,7 +24501,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_10",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_10/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:55Z",
+  "pushed_at": "2027-01-01T04:05:04Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24664,7 +24741,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 32111942
+  "size_bytes": 32130507
  },
  {
   "repo": "drawing_lab_11",
@@ -24673,7 +24750,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_11",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_11/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:52:00Z",
+  "pushed_at": "2027-01-01T04:05:07Z",
   "has_manifest": false,
   "covers": [
    {
@@ -24937,7 +25014,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 43011643
+  "size_bytes": 43678825
  },
  {
   "repo": "drawing_lab_12",
@@ -24946,7 +25023,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_12",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_12/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:52:03Z",
+  "pushed_at": "2027-01-01T04:05:10Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -25104,7 +25181,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 47329932
+  "size_bytes": 48671975
  },
  {
   "repo": "drawing_lab_13",
@@ -25284,7 +25361,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_14",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_14/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T10:03:09Z",
+  "pushed_at": "2027-01-01T04:05:14Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -25437,7 +25514,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 54432747
+  "size_bytes": 55540648
  },
  {
   "repo": "drawing_lab_15",
@@ -25446,7 +25523,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_15",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_15/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:52:08Z",
+  "pushed_at": "2027-01-01T04:05:18Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -25597,7 +25674,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 240168028
+  "size_bytes": 241061596
  },
  {
   "repo": "drawing_lab_16",
@@ -25606,7 +25683,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_16/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:52:12Z",
+  "pushed_at": "2027-01-01T04:05:21Z",
   "has_manifest": false,
   "covers": [
    {
@@ -25838,7 +25915,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 68658504
+  "size_bytes": 68851433
  },
  {
   "repo": "drawing_lab_17",
@@ -25847,7 +25924,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_17",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_17/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:52:15Z",
+  "pushed_at": "2027-01-01T04:05:24Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -25888,7 +25965,12 @@
     "https://adminmrobo.github.io/drawing_lab_17/index.html#export",
     "https://adminmrobo.github.io/drawing_lab_17/practice/index.html#export"
    ],
-   "files": [],
+   "files": [
+    {
+     "path": "build/kg_en.json",
+     "url": "https://github.com/adminmrobo/drawing_lab_17/blob/main/build/kg_en.json"
+    }
+   ],
    "by_lang": {
     "en": {
      "checked": 5,
@@ -26007,7 +26089,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 41209264
+  "size_bytes": 41799193
  },
  {
   "repo": "drawing_lab_18",
@@ -26520,7 +26602,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T10:03:44Z",
+  "pushed_at": "2027-01-01T05:37:58Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27709,7 +27791,7 @@
   "repo_url": "https://github.com/adminmrobo/Dropout-neural-network-tutorial",
   "pages_url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:42:07Z",
+  "pushed_at": "2027-01-01T05:04:32Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -27847,7 +27929,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 3146629
+  "size_bytes": 3147328
  },
  {
   "repo": "drug-crime-social-cost",
@@ -31136,6 +31218,279 @@
   "size_bytes": 20763412
  },
  {
+  "repo": "fruitfly_special_04",
+  "series_ko": "딥러닝 A to Z · 초파리 특별편",
+  "title_ko": "실제 초파리와 우리가 그린 뉴런 | 초파리 특별편 4",
+  "repo_url": "https://github.com/adminmrobo/fruitfly_special_04",
+  "pages_url": "https://adminmrobo.github.io/fruitfly_special_04/",
+  "default_branch": "main",
+  "pushed_at": "2027-01-01T04:17:09Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "assets/img/cover_04.webp",
+    "role": "cover",
+    "id": "cover_04",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_lv1.webp",
+    "role": "scene",
+    "id": "scene_04_lv1",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "fly",
+     "jupanbot",
+     "sia",
+     "x1"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_lv2.webp",
+    "role": "scene",
+    "id": "scene_04_lv2",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "asst",
+     "jupanbot",
+     "moa",
+     "x2"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_lv3.webp",
+    "role": "scene",
+    "id": "scene_04_lv3",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "fly",
+     "asst",
+     "sia",
+     "x1"
+    ],
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_lv4.webp",
+    "role": "scene",
+    "id": "scene_04_lv4",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "fly",
+     "jupanbot",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_lv5.webp",
+    "role": "scene",
+    "id": "scene_04_lv5",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "fly",
+     "doc",
+     "moa",
+     "x1",
+     "x2"
+    ],
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/scene_04_outro.webp",
+    "role": "scene",
+    "id": "scene_04_outro",
+    "size": [
+     1200,
+     800
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/og_04.jpg",
+    "role": "og",
+    "id": "og_04",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/thumb_04.webp",
+    "role": "thumb",
+    "id": "thumb_04",
+    "size": [
+     600,
+     400
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/fruitfly_special_04.jpg",
+  "site_desc": "초파리의 실제 신경 회로와 신경망 모델에게 같은 일을 시켜 놓고 시간, 값을 정하는 법, 연결, 몸 네 가지로 비교하는 해설. 글 안상선.",
+  "status": "ok",
+  "checked_at": "2027-01-01",
+  "site_title": "실제 초파리와 우리가 그린 뉴런 · 초파리 특별편 4",
+  "ontology": {
+   "status": "full",
+   "pages_with_kg": 1,
+   "pages_total": 1,
+   "pages_checked": 1,
+   "kg_links": [
+    "https://adminmrobo.github.io/fruitfly_special_04/index.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/fruitfly_special_04/index.html#export"
+   ],
+   "files": [
+    {
+     "path": "kg/kg.json",
+     "url": "https://github.com/adminmrobo/fruitfly_special_04/blob/main/kg/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 1
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/fruitfly_special_04/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 1
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.6",
+     "versions": [
+      "1.6"
+     ],
+     "pages": 1
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 1
+    },
+    {
+     "name": "px-fix",
+     "version": "1",
+     "versions": [
+      "1"
+     ],
+     "pages": 1
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.6",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 1,
+   "px_fix": 1,
+   "pages_checked": 1
+  },
+  "has_pages": false,
+  "size_bytes": 4139755
+ },
+ {
   "repo": "functional_analysis_lab",
   "series_ko": "무한 차원 교실 — 함수해석학과 연산자",
   "title_ko": "무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션",
@@ -31596,7 +31951,7 @@
   "repo_url": "https://github.com/adminmrobo/g2b-bid-strategy",
   "pages_url": "https://adminmrobo.github.io/g2b-bid-strategy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T01:23:59Z",
+  "pushed_at": "2027-01-01T01:37:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -31654,7 +32009,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 66773564
+  "size_bytes": 66875728
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -32245,7 +32600,7 @@
   "repo_url": "https://github.com/adminmrobo/genai_book_01",
   "pages_url": "https://adminmrobo.github.io/genai_book_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:07:39Z",
+  "pushed_at": "2027-01-01T05:33:38Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -32291,7 +32646,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 333978160
+  "size_bytes": 341662956
  },
  {
   "repo": "genai_book_01_lab",
@@ -32784,7 +33139,7 @@
   "repo_url": "https://github.com/adminmrobo/google-sheets-lab",
   "pages_url": "https://adminmrobo.github.io/google-sheets-lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:31:26Z",
+  "pushed_at": "2027-01-01T05:04:21Z",
   "has_manifest": false,
   "covers": [
    {
@@ -33025,7 +33380,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 62184044
+  "size_bytes": 62187798
  },
  {
   "repo": "gradient_descent_zero_lab",
@@ -33034,7 +33389,7 @@
   "repo_url": "https://github.com/adminmrobo/gradient_descent_zero_lab",
   "pages_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T18:57:26Z",
+  "pushed_at": "2027-01-01T04:15:19Z",
   "has_manifest": false,
   "covers": [
    {
@@ -33058,8 +33413,8 @@
   "ontology": {
    "status": "partial",
    "pages_with_kg": 5,
-   "pages_total": 30,
-   "pages_checked": 30,
+   "pages_total": 32,
+   "pages_checked": 32,
    "kg_links": [
     "https://adminmrobo.github.io/gradient_descent_zero_lab/cheatsheet.html#kg",
     "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#kg",
@@ -33102,12 +33457,12 @@
      "kg": 4
     },
     "ru": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "uz": {
-     "checked": 4,
-     "kg": 4
+     "checked": 3,
+     "kg": 3
     },
     "vi": {
      "checked": 3,
@@ -33131,7 +33486,7 @@
    ],
    "count": 7,
    "pages": {
-    "ko": 30,
+    "ko": 32,
     "en": 30,
     "zh": 30,
     "ja": 30,
@@ -33139,8 +33494,15 @@
     "ru": 30,
     "vi": 30
    },
-   "partial": [],
-   "complete": true,
+   "partial": [
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "complete": false,
    "readme_langs": [
     "ko",
     "en",
@@ -33180,9 +33542,9 @@
     "vi"
    ],
    "count": 7,
-   "complete": true,
+   "complete": false,
    "pages_by_lang": {
-    "ko": 30,
+    "ko": 32,
     "en": 30,
     "zh": 30,
     "ja": 30,
@@ -33213,10 +33575,10 @@
    "explicit": true,
    "retrofit": 5,
    "px_fix": 0,
-   "pages_checked": 30
+   "pages_checked": 32
   },
   "has_pages": true,
-  "size_bytes": 14786472
+  "size_bytes": 15041434
  },
  {
   "repo": "graph_theory_lab",
@@ -33225,7 +33587,7 @@
   "repo_url": "https://github.com/adminmrobo/graph_theory_lab",
   "pages_url": "https://adminmrobo.github.io/graph_theory_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:31:49Z",
+  "pushed_at": "2027-01-01T05:04:52Z",
   "has_manifest": false,
   "covers": [
    {
@@ -33514,7 +33876,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 16151711
+  "size_bytes": 16156688
  },
  {
   "repo": "greek_letters_lab",
@@ -41964,7 +42326,7 @@
   "repo_url": "https://github.com/adminmrobo/lagrange_multiplier_lab",
   "pages_url": "https://adminmrobo.github.io/lagrange_multiplier_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:43:47Z",
+  "pushed_at": "2027-01-01T05:04:44Z",
   "has_manifest": false,
   "covers": [
    {
@@ -42140,7 +42502,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 6493001
+  "size_bytes": 6493122
  },
  {
   "repo": "lagrangian_hamiltonian_lab",
@@ -43831,7 +44193,7 @@
   "repo_url": "https://github.com/adminmrobo/llm_memory_trilogy",
   "pages_url": "https://adminmrobo.github.io/llm_memory_trilogy/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:08:39Z",
+  "pushed_at": "2027-01-01T04:19:44Z",
   "has_manifest": true,
   "covers": [
    {
@@ -43849,7 +44211,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/cover_ch1.webp",
@@ -43866,7 +44228,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/cover_ch2.webp",
@@ -43883,7 +44245,7 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    },
    {
     "path": "assets/img/cover_ch3.webp",
@@ -43900,12 +44262,12 @@
      "jupanbot"
     ],
     "robot": "jupanbot-v2",
-    "status": "pending"
+    "status": "ok"
    }
   ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
+  "thumb": "thumbs/repos/llm_memory_trilogy.jpg",
   "site_desc": "창에서 출발해 문맥 창, 요약, 바깥 서랍, 기억 토큰까지. 3부 18편의 연구실 해설 시리즈",
   "status": "ok",
   "checked_at": "2027-01-01",
@@ -44093,7 +44455,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 50611517
+  "size_bytes": 55855454
  },
  {
   "repo": "LLM_summary_note",
@@ -44917,7 +45279,7 @@
   "repo_url": "https://github.com/adminmrobo/loss_function_lab",
   "pages_url": "https://adminmrobo.github.io/loss_function_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:03:18Z",
+  "pushed_at": "2027-01-01T03:26:37Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -44963,7 +45325,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 24574
+  "size_bytes": 24884
  },
  {
   "repo": "machine_learning_class_lab",
@@ -45536,7 +45898,7 @@
   "repo_url": "https://github.com/adminmrobo/math_basic_for_ai_dictionary",
   "pages_url": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:04:57Z",
+  "pushed_at": "2027-01-01T05:39:30Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -45797,7 +46159,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 86638711
+  "size_bytes": 86669658
  },
  {
   "repo": "math_for_ai_lab",
@@ -52445,7 +52807,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_08_poll_reweighting_lab",
   "pages_url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T18:13:00Z",
+  "pushed_at": "2027-01-01T05:04:25Z",
   "has_manifest": false,
   "covers": [
    {
@@ -52699,7 +53061,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 49950943
+  "size_bytes": 49952245
  },
  {
   "repo": "my_article_09_color_vector_vs_text",
@@ -53522,7 +53884,7 @@
   "repo_url": "https://github.com/adminmrobo/neural_see_lab",
   "pages_url": "https://adminmrobo.github.io/neural_see_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:54:25Z",
+  "pushed_at": "2027-01-01T05:04:35Z",
   "has_manifest": true,
   "covers": [
    {
@@ -53739,7 +54101,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 4846604
+  "size_bytes": 4846655
  },
  {
   "repo": "neuralink_animal_brain_ai",
@@ -56417,7 +56779,7 @@
   "repo_url": "https://github.com/adminmrobo/open_character_image_qwen21_lora_swap_lab_02",
   "pages_url": "https://adminmrobo.github.io/open_character_image_qwen21_lora_swap_lab_02/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:29:32Z",
+  "pushed_at": "2027-01-01T01:24:57Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -56463,7 +56825,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 388782639
+  "size_bytes": 389627582
  },
  {
   "repo": "optimization_3d_map",
@@ -56862,7 +57224,7 @@
   "repo_url": "https://github.com/adminmrobo/optimization_test_lab",
   "pages_url": "https://adminmrobo.github.io/optimization_test_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:04:45Z",
+  "pushed_at": "2027-01-01T05:39:47Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -57027,7 +57389,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 4777172
+  "size_bytes": 4969686
  },
  {
   "repo": "Over_fitting_lab",
@@ -58573,7 +58935,7 @@
   "repo_url": "https://github.com/adminmrobo/python-accounting-analytics",
   "pages_url": "https://adminmrobo.github.io/python-accounting-analytics/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:57:11Z",
+  "pushed_at": "2027-01-01T05:04:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -58935,7 +59297,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 59446409
+  "size_bytes": 59451840
  },
  {
   "repo": "python_library_lab",
@@ -60527,7 +60889,7 @@
   "repo_url": "https://github.com/adminmrobo/Regression_ridge_lasso",
   "pages_url": "https://adminmrobo.github.io/Regression_ridge_lasso/",
   "default_branch": "main",
-  "pushed_at": "2026-12-10T17:34:41Z",
+  "pushed_at": "2027-01-01T05:04:49Z",
   "has_manifest": true,
   "covers": [
    {
@@ -60800,7 +61162,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 7285991
+  "size_bytes": 7289403
  },
  {
   "repo": "Reinforcement-Learning-lab_project_01",
@@ -61480,7 +61842,7 @@
   "repo_url": "https://github.com/adminmrobo/reinforcement_learning_incentive_lab",
   "pages_url": "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T18:50:41Z",
+  "pushed_at": "2027-01-01T05:20:29Z",
   "has_manifest": true,
   "covers": [
    {
@@ -61514,6 +61876,22 @@
      "jupanbot"
     ],
     "status": "active"
+   },
+   {
+    "path": "assets/img/cover_01b.webp",
+    "role": "cover",
+    "id": "cover_01b",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "doc",
+     "asst",
+     "fly",
+     "jupanbot"
+    ],
+    "status": "active"
    }
   ],
   "redraw_count": 0,
@@ -61525,19 +61903,25 @@
   "site_title": "인센티브 강화학습 연구실",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 1,
-   "pages_total": 2,
-   "pages_checked": 2,
+   "pages_with_kg": 2,
+   "pages_total": 3,
+   "pages_checked": 3,
    "kg_links": [
-    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01_delivery_robot.html#kg"
+    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01_delivery_robot.html#kg",
+    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01b_magok_station.html#kg"
    ],
    "export_links": [
-    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01_delivery_robot.html#export"
+    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01_delivery_robot.html#export",
+    "https://adminmrobo.github.io/reinforcement_learning_incentive_lab/01b_magok_station.html#export"
    ],
    "files": [
     {
      "path": "kg/01_delivery_robot/kg.json",
      "url": "https://github.com/adminmrobo/reinforcement_learning_incentive_lab/blob/main/kg/01_delivery_robot/kg.json"
+    },
+    {
+     "path": "kg/01b_magok_station/kg.json",
+     "url": "https://github.com/adminmrobo/reinforcement_learning_incentive_lab/blob/main/kg/01b_magok_station/kg.json"
     }
    ],
    "by_lang": {}
@@ -61548,7 +61932,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 2
+    "ko": 3
    },
    "partial": [],
    "complete": true,
@@ -61567,7 +61951,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 2
+    "ko": 3
    }
   },
   "skills": {
@@ -61578,24 +61962,24 @@
      "versions": [
       "1.6"
      ],
-     "pages": 2
+     "pages": 3
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 1
+     "pages": 2
     }
    ],
    "main": "ai-lab-explainer-plain 1.6",
    "estimate": "",
    "explicit": true,
-   "retrofit": 1,
+   "retrofit": 2,
    "px_fix": 0,
-   "pages_checked": 2
+   "pages_checked": 3
   },
   "has_pages": false,
-  "size_bytes": 1810451
+  "size_bytes": 7758459
  },
  {
   "repo": "riemann_frontiers_lab",
@@ -61923,7 +62307,7 @@
   "repo_url": "https://github.com/adminmrobo/rulebase_to_agent",
   "pages_url": "https://adminmrobo.github.io/rulebase_to_agent/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T19:08:31Z",
+  "pushed_at": "2027-01-01T04:19:37Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -62164,7 +62548,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 67747751
+  "size_bytes": 68714514
  },
  {
   "repo": "semi_supervised_fish_lab",
@@ -65240,7 +65624,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 25240627
+  "size_bytes": 25242335
  },
  {
   "repo": "structure_first_drawing_lab_01",
@@ -65249,7 +65633,7 @@
   "repo_url": "https://github.com/adminmrobo/structure_first_drawing_lab_01",
   "pages_url": "https://adminmrobo.github.io/structure_first_drawing_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-31T12:51:32Z",
+  "pushed_at": "2027-01-01T05:04:46Z",
   "has_manifest": true,
   "covers": [
    {
@@ -65825,7 +66209,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 25049010
+  "size_bytes": 25067907
  },
  {
   "repo": "structure_first_drawing_lab_02",
@@ -67914,7 +68298,7 @@
   "repo_url": "https://github.com/adminmrobo/Tokenization-BPE-tutorial",
   "pages_url": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:45:28Z",
+  "pushed_at": "2027-01-01T05:04:37Z",
   "has_manifest": false,
   "covers": [
    {
@@ -68063,7 +68447,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 3849371
+  "size_bytes": 3849737
  },
  {
   "repo": "topology_ai_lab",
@@ -70852,7 +71236,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 21355482
+  "size_bytes": 21357235
  },
  {
   "repo": "vector_db_lab",
@@ -71767,7 +72151,7 @@
   "repo_url": "https://github.com/adminmrobo/what_is_p_value_lab",
   "pages_url": "https://adminmrobo.github.io/what_is_p_value_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T11:06:30Z",
+  "pushed_at": "2027-01-01T05:04:30Z",
   "has_manifest": true,
   "covers": [
    {
@@ -71972,7 +72356,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 5740121
+  "size_bytes": 5742218
  },
  {
   "repo": "what_is_tensor",
@@ -71981,7 +72365,7 @@
   "repo_url": "https://github.com/adminmrobo/what_is_tensor",
   "pages_url": "https://adminmrobo.github.io/what_is_tensor/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T11:06:50Z",
+  "pushed_at": "2027-01-01T05:04:28Z",
   "has_manifest": false,
   "covers": [
    {
@@ -72213,7 +72597,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 32306134
+  "size_bytes": 32309016
  },
  {
   "repo": "who_am_i",

@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 75,
+"count": 76,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -574,6 +574,19 @@
 "ahns_rewards_lab/index.html",
 "AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html",
 "Fish_Market_Data_Machine_Learning/2_improve_performance.html"
+]
+},
+{
+"node": "lab:concept/weight-decay",
+"ko": "가중치 감쇠 λ",
+"topics": [
+"lab:topic/weight-decay"
+],
+"auto": true,
+"confidence": "mid",
+"pages": [
+"gradient_descent_zero_lab/dialogue.html",
+"gradient_descent_zero_lab/textbook.html"
 ]
 },
 {
