@@ -64,6 +64,16 @@ def apply(items):
             items[i].get("repo_url", "").rstrip("/") == b["repo_url"].rstrip("/") for b in built)]
         items[:] = [it for i, it in enumerate(items) if i not in set(pos)]
         items[at:at] = built + rest
+    # 페이지 카드(page_cards): 저장소 안 페이지 한 장을 독립 카드로 — 같은 소분류의 마지막 카드 뒤에 둔다
+    for c in cfg.get("page_cards", []):
+        items[:] = [it for it in items if it.get("site_url") != c["site_url"]]   # 다시 돌려도 한 장만
+        key = (c["cat"], c["mid"], c["sub"])
+        pos = [i for i, it in enumerate(items) if (it.get("cat"), it.get("mid"), it.get("sub")) == key]
+        card = {"title": c["title"], "summary": c["summary"], "cat": c["cat"], "mid": c["mid"], "sub": c["sub"], "kind": "repo",
+                "repo_url": c["repo_url"], "site_url": c["site_url"], "link": "", "langs": c.get("langs", []), "thumb": c.get("thumb", "")}
+        if c.get("labels"):
+            card["labels"] = list(c["labels"])
+        items.insert(pos[-1] + 1 if pos else len(items), card)
     return items
 
 

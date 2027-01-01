@@ -33,5 +33,32 @@
     ["리포트·뉴스 검증", ["리포트"]]
    ]
   }
+ ],
+ "_페이지카드": "page_cards = 한 저장소 안의 페이지 한 장을 독립 카드로 내는 목록. series와 달리 옛 항목을 바꾸지 않고, 같은 대·중·소분류의 마지막 카드 뒤에 더한다. repo_url은 …/tree/main/<파일>.html로 적어야 언어판 주소(<파일>.en.html 등)로 열린다. labels는 rack_migration.json rules의 라벨과 같은 규칙(첫째 = 표시 번호).",
+ "page_cards": [
+  {
+   "title": "구조 먼저 그리기 연구실 특별편 · 천의 기하학 — 평평한 천과 둥근 몸, 주름이 생기는 수학",
+   "summary": "팔뚝의 옷은 매끈한데 어깨에는 주름이 모이고 겨드랑이는 당겨지는 까닭을 곡률 하나로 풀어 봅니다. 시아·모아·하루의 옷 클로즈업 15장에 가이드 선을 켜고 끄며 주름이 시작되는 곳을 찾고, 같은 그림을 만드는 프롬프트까지 가져갑니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 F · 옷",
+   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab/tree/main/appendix_curvature_folds.html",
+   "site_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "thumb": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/assets/og/og_cloth.jpg",
+   "labels": [
+    "F-3",
+    "룰베이스 + 숫자",
+    "특별편"
+   ]
+  }
  ]
 }

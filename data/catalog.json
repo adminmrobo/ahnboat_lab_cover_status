@@ -2578,6 +2578,32 @@
    ]
   },
   {
+   "title": "구조 먼저 그리기 연구실 특별편 · 천의 기하학 — 평평한 천과 둥근 몸, 주름이 생기는 수학",
+   "summary": "팔뚝의 옷은 매끈한데 어깨에는 주름이 모이고 겨드랑이는 당겨지는 까닭을 곡률 하나로 풀어 봅니다. 시아·모아·하루의 옷 클로즈업 15장에 가이드 선을 켜고 끄며 주름이 시작되는 곳을 찾고, 같은 그림을 만드는 프롬프트까지 가져갑니다.",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 F · 옷",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab/tree/main/appendix_curvature_folds.html",
+   "site_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html",
+   "link": "",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "thumb": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/assets/og/og_cloth.jpg",
+   "labels": [
+    "F-3",
+    "룰베이스 + 숫자",
+    "특별편"
+   ]
+  },
+  {
    "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
    "summary": "이야기를 여덟 컷으로 나누고, 카메라와 컷 잇기, 인물의 자세를 정한 콘티를 바탕으로 그림 생성 AI에게 컷 그림을 만들게 하는 방법을 실험으로 익힙니다. 콘티·컷 실패 8종 진단과 빈 콘티 양식까지.",
    "cat": "AI 감각·생성",
