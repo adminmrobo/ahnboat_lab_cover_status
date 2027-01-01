@@ -1,8 +1,8 @@
 {
  "adminmrobo-lhopital_lab": {
   "src": "og:img/og/og_index.webp",
-  "pushed_at": "2026-12-25T09:45:50Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:57:12Z",
+  "made": "2027-01-01"
  },
  "adminmrobo-structure_first_drawing_lab": {
   "src": "manifest:assets/img/cover_index.webp",
@@ -11,7 +11,7 @@
  },
  "adminmrobo.github.io": {
   "src": null,
-  "pushed_at": "2026-12-31T01:00:05Z"
+  "pushed_at": "2026-12-31T16:25:42Z"
  },
  "agent_secret_leak_lab": {
   "src": null,
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2026-12-31T10:51:26Z"
+  "pushed_at": "2026-12-31T15:23:19Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2026-12-31T00:35:10Z",
+  "pushed_at": "2026-12-31T15:16:40Z",
   "made": "2027-01-01"
  },
  "ahnboat_server_room_guards": {
@@ -68,7 +68,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2026-12-30T22:57:20Z"
+  "pushed_at": "2026-12-31T22:52:09Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -260,8 +260,8 @@
  },
  "covariant_chase_lab": {
   "src": "manifest:assets/img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:12:56Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:51:54Z",
+  "made": "2027-01-01"
  },
  "creature_math_01_jellyfish": {
   "src": "name:img/cover_jellyfish.webp",
@@ -378,8 +378,8 @@
  },
  "deep_learning_class_lab": {
   "src": "name:assets/img/cover.webp",
-  "pushed_at": "2026-12-25T10:18:19Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T19:03:16Z",
+  "made": "2027-01-01"
  },
  "deep_learning_model_design_lab_01": {
   "src": "manifest:assets/img/covers/cover_00.webp",
@@ -532,8 +532,8 @@
  },
  "drug-crime-social-cost": {
   "src": "file:deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
-  "pushed_at": "2026-12-23T04:11:50Z",
-  "made": "2026-12-23"
+  "pushed_at": "2026-12-31T16:16:14Z",
+  "made": "2027-01-01"
  },
  "economics_lab": {
   "src": null,
@@ -632,7 +632,7 @@
  },
  "genai_book_01": {
   "src": "file:02_refs/gpt_jobs_all/refs/ch09_bopul_sheet.png",
-  "pushed_at": "2026-12-31T13:46:43Z",
+  "pushed_at": "2026-12-31T19:07:39Z",
   "made": "2027-01-01"
  },
  "genai_book_01_lab": {
@@ -651,8 +651,8 @@
  },
  "gradient_descent_zero_lab": {
   "src": "og:images/og.jpg",
-  "pushed_at": "2026-12-25T10:31:39Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:57:26Z",
+  "made": "2027-01-01"
  },
  "graph_theory_lab": {
   "src": "og:img/og/og_index.webp",
@@ -893,7 +893,7 @@
  },
  "llm_memory_trilogy": {
   "src": null,
-  "pushed_at": "2026-12-25T10:45:15Z"
+  "pushed_at": "2026-12-31T19:08:39Z"
  },
  "LLM_summary_note": {
   "src": "manifest:cover_one_day_nlp_pm.webp",
@@ -911,7 +911,7 @@
  },
  "loss_function_lab": {
   "src": null,
-  "pushed_at": "2026-12-28T17:41:19Z"
+  "pushed_at": "2026-12-31T19:03:18Z"
  },
  "machine_learning_class_lab": {
   "src": "file:image_jobs/harubot3_site.png",
@@ -933,8 +933,8 @@
  },
  "math_basic_for_ai_dictionary": {
   "src": "name:img/cover_ch01.webp",
-  "pushed_at": "2026-12-25T10:46:31Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T19:04:57Z",
+  "made": "2027-01-01"
  },
  "math_for_ai_lab": {
   "src": "manifest:assets/cover/cover_part1.webp",
@@ -1074,7 +1074,7 @@
  },
  "my_article_08_poll_reweighting_lab": {
   "src": "redraw:R099:images/cover_index.webp",
-  "pushed_at": "2026-12-31T04:31:56Z",
+  "pushed_at": "2026-12-31T18:13:00Z",
   "made": "2027-01-01"
  },
  "my_article_09_color_vector_vs_text": {
@@ -1165,18 +1165,18 @@
  },
  "open_character_image_qwen21_lora_swap_lab_02": {
   "src": "file:03_text_vs_picture/example_picture.jpg",
-  "pushed_at": "2026-12-31T04:56:56Z",
+  "pushed_at": "2026-12-31T19:29:32Z",
   "made": "2027-01-01"
  },
  "optimization_3d_map": {
   "src": "manifest:img/cover_index.webp",
-  "pushed_at": "2026-12-25T10:55:53Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:57:18Z",
+  "made": "2027-01-01"
  },
  "optimization_test_lab": {
   "src": "name:img/cover_01.webp",
-  "pushed_at": "2026-12-25T10:55:58Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T19:04:45Z",
+  "made": "2027-01-01"
  },
  "Over_fitting_lab": {
   "src": "name:assets/img/cover_index.png",
@@ -1238,6 +1238,11 @@
   "pushed_at": "2026-12-25T09:45:12Z",
   "made": "2026-12-25"
  },
+ "reinforcement_learning_incentive_lab": {
+  "src": "manifest:assets/img/cover_index.webp",
+  "pushed_at": "2026-12-31T18:50:41Z",
+  "made": "2027-01-01"
+ },
  "riemann_frontiers_lab": {
   "src": null,
   "pushed_at": "2026-12-25T10:58:29Z"
@@ -1249,8 +1254,8 @@
  },
  "rulebase_to_agent": {
   "src": "embedded:1-1_rulebase.en.html#hero",
-  "pushed_at": "2026-11-29T08:15:18Z",
-  "made": "2026-11-29"
+  "pushed_at": "2026-12-31T19:08:31Z",
+  "made": "2027-01-01"
  },
  "semi_supervised_fish_lab": {
   "src": null,
@@ -1291,8 +1296,8 @@
  },
  "stokes_theorem_lab": {
   "src": "name:img/cover_index.webp",
-  "pushed_at": "2026-12-25T11:03:34Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:57:24Z",
+  "made": "2027-01-01"
  },
  "structure_first_drawing_lab_01": {
   "src": "manifest:assets/img/cover_index.webp",
@@ -1371,8 +1376,8 @@
  },
  "vector_calculus_lab": {
   "src": "manifest:assets/og/index.jpg",
-  "pushed_at": "2026-12-25T11:05:38Z",
-  "made": "2026-12-25"
+  "pushed_at": "2026-12-31T18:57:28Z",
+  "made": "2027-01-01"
  },
  "vector_db_lab": {
   "src": "manifest:img/cover_00.webp",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 00:08 KST",
+ "updated": "2027-01-01 09:06 KST",
  "rule": {
   "ok": "가로 1200 px 이상",
   "warn": "가로 960~1199 px",
@@ -7,7 +7,7 @@
   "none": "대표 표지 없음"
  },
  "summary": {
-  "ok": 195,
+  "ok": 196,
   "none": 60,
   "warn": 24,
   "low": 14
@@ -18,7 +18,7 @@
    "path": "img/og/og_index.webp",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-25T09:45:50Z",
+   "pushed_at": "2026-12-31T18:57:12Z",
    "declared": 14,
    "declared_low": 0,
    "grade": "ok"
@@ -38,7 +38,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-31T01:00:05Z",
+   "pushed_at": "2026-12-31T16:25:42Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -118,7 +118,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-31T10:51:26Z",
+   "pushed_at": "2026-12-31T15:23:19Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -148,7 +148,7 @@
    "path": "assets/cover.png",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-31T00:35:10Z",
+   "pushed_at": "2026-12-31T15:16:40Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -168,7 +168,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-30T22:57:20Z",
+   "pushed_at": "2026-12-31T22:52:09Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -578,7 +578,7 @@
    "path": "assets/img/cover_01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T10:12:56Z",
+   "pushed_at": "2026-12-31T18:51:54Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "ok"
@@ -818,7 +818,7 @@
    "path": "assets/img/cover.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T10:18:19Z",
+   "pushed_at": "2026-12-31T19:03:16Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1128,7 +1128,7 @@
    "path": "deliverables/2026-11-30_ver101/그림1-1_연도별_마약류_사범_현황.png",
    "w": 2048,
    "h": 1144,
-   "pushed_at": "2026-12-23T04:11:50Z",
+   "pushed_at": "2026-12-31T16:16:14Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1338,7 +1338,7 @@
    "path": "02_refs/gpt_jobs_all/refs/ch09_bopul_sheet.png",
    "w": 1536,
    "h": 1024,
-   "pushed_at": "2026-12-31T13:46:43Z",
+   "pushed_at": "2026-12-31T19:07:39Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1378,7 +1378,7 @@
    "path": "images/og.jpg",
    "w": 1200,
    "h": 630,
-   "pushed_at": "2026-12-25T10:31:39Z",
+   "pushed_at": "2026-12-31T18:57:26Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -1878,7 +1878,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-25T10:45:15Z",
+   "pushed_at": "2026-12-31T19:08:39Z",
    "declared": 4,
    "declared_low": 0,
    "grade": "none"
@@ -1918,7 +1918,7 @@
    "path": null,
    "w": 0,
    "h": 0,
-   "pushed_at": "2026-12-28T17:41:19Z",
+   "pushed_at": "2026-12-31T19:03:18Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "none"
@@ -1968,7 +1968,7 @@
    "path": "img/cover_ch01.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T10:46:31Z",
+   "pushed_at": "2026-12-31T19:04:57Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2258,7 +2258,7 @@
    "path": "images/cover_index.webp",
    "w": 1600,
    "h": 686,
-   "pushed_at": "2026-12-31T04:31:56Z",
+   "pushed_at": "2026-12-31T18:13:00Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2448,7 +2448,7 @@
    "path": "03_text_vs_picture/example_picture.jpg",
    "w": 2100,
    "h": 526,
-   "pushed_at": "2026-12-31T04:56:56Z",
+   "pushed_at": "2026-12-31T19:29:32Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2458,7 +2458,7 @@
    "path": "img/cover_index.webp",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-12-25T10:55:53Z",
+   "pushed_at": "2026-12-31T18:57:18Z",
    "declared": 7,
    "declared_low": 0,
    "grade": "ok"
@@ -2468,7 +2468,7 @@
    "path": "img/cover_01.webp",
    "w": 1920,
    "h": 1080,
-   "pushed_at": "2026-12-25T10:55:58Z",
+   "pushed_at": "2026-12-31T19:04:45Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2593,6 +2593,16 @@
    "declared_low": 0,
    "grade": "ok"
   },
+  "reinforcement_learning_incentive_lab": {
+   "src": "manifest:assets/img/cover_index.webp",
+   "path": "assets/img/cover_index.webp",
+   "w": 1600,
+   "h": 900,
+   "pushed_at": "2026-12-31T18:50:41Z",
+   "declared": 2,
+   "declared_low": 0,
+   "grade": "ok"
+  },
   "riemann_frontiers_lab": {
    "src": null,
    "path": null,
@@ -2618,7 +2628,7 @@
    "path": "1-1_rulebase.en.html",
    "w": 1600,
    "h": 900,
-   "pushed_at": "2026-11-29T08:15:18Z",
+   "pushed_at": "2026-12-31T19:08:31Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2708,7 +2718,7 @@
    "path": "img/cover_index.webp",
    "w": 1536,
    "h": 864,
-   "pushed_at": "2026-12-25T11:03:34Z",
+   "pushed_at": "2026-12-31T18:57:24Z",
    "declared": 0,
    "declared_low": 0,
    "grade": "ok"
@@ -2878,7 +2888,7 @@
    "path": "assets/og/index.jpg",
    "w": 1200,
    "h": 673,
-   "pushed_at": "2026-12-25T11:05:38Z",
+   "pushed_at": "2026-12-31T18:57:28Z",
    "declared": 18,
    "declared_low": 0,
    "grade": "ok"
