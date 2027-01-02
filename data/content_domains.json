@@ -622,6 +622,11 @@
   "creature_math_09_octopus": [
    "math",
    "ai"
+  ],
+  "pixel_to_dlss_lab": [
+   "art",
+   "genai",
+   "data"
   ]
  },
  "redirect": {
