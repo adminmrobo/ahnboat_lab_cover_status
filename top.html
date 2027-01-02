@@ -207,6 +207,10 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
 .gd .nv button{font:inherit;font-size:.85rem;padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
 .gd .nv button.pr{background:#1f2224;color:#f2c744}
 .gd .nv button[disabled]{opacity:.35;cursor:default}
+/* 첫 장의 PC 권장 안내 — 좁은 화면에서는 더 진하게 */
+.gd .pc{display:flex;gap:9px;align-items:flex-start;margin:12px 0 0;padding:9px 12px;border:1.5px solid var(--rule);border-radius:12px;background:var(--paper);font-size:.86rem;line-height:1.55}
+.gd .pc[hidden]{display:none}
+@media (max-width:820px){.gd .pc{background:#fff6dc;border-color:var(--sun);font-weight:700}}
 .gd .st.wel{flex-direction:column}
 .gd .st.wel .ph{width:100%}
 .gd .st.wel .ph img.wimg{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#fff;border-radius:12px}
@@ -465,7 +469,7 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
   <button type="button" class="x" id="gdX" aria-label="닫기">×</button>
   <p class="hd" id="gdH">HOW TO USE · <span id="gdN"></span></p>
   <div class="gl" id="gdL" role="group" aria-label="Language"></div>
-  <div class="st"><div class="ph" id="gdP"></div><div><h2 id="gdT"></h2><p class="who" id="gdW"></p><p class="bd" id="gdB"></p></div></div>
+  <div class="st"><div class="ph" id="gdP"></div><div><h2 id="gdT"></h2><p class="who" id="gdW"></p><p class="bd" id="gdB"></p><p class="pc" id="gdPc" hidden><span aria-hidden="true">🖥️</span><span id="gdPcT"></span></p></div></div>
   <div class="ft"><label class="nt"><input type="checkbox" id="gdTd"> <span id="gdTdT"></span></label><div class="dots" id="gdD"></div><div class="nv"><button type="button" id="gdPrev"></button><button type="button" class="pr" id="gdNext"></button></div></div>
 </div></div>
 <script>
@@ -479,6 +483,16 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
     uz:['Assalomu alaykum! Xush kelibsiz 🙌','Bu — sunʼiy intellekt, maʼlumotlar va iqtisodni rasmlar va tajribalar orqali tushuntiradigan kichik laboratoriya. Bu yerda 200 dan ortiq tushuntirish, bilimlar xaritasi va laboratoriya asboblari bor. Endi uchalamiz sizga hammasini koʻrsatamiz!'],
     ru:['Здравствуйте! Добро пожаловать 🙌','Это маленькая лаборатория, где ИИ, данные и экономику объясняют через картинки и эксперименты. Здесь более 200 материалов, карта знаний и инструменты лаборатории. Сейчас мы втроём всё вам покажем!'],
     vi:['Xin chào! Rất vui được gặp bạn 🙌','Đây là một phòng lab nhỏ giải thích AI, dữ liệu và kinh tế bằng hình vẽ và thí nghiệm. Ở đây có hơn 200 bài giảng giải, bản đồ tri thức và hộp công cụ phòng lab. Bây giờ ba chúng mình sẽ dẫn bạn đi một vòng nhé!']
+  };
+  /* 첫 장 아래 안내: PC 화면 권장 */
+  var PC={
+    ko:'이 홈페이지는 PC 화면에 맞춰 만들었어요. 휴대폰으로도 볼 수 있지만, 콘텐츠를 편하게 읽으시려면 PC로 접속해 주세요.',
+    en:'This site is designed for PC screens. You can also view it on a phone, but for comfortable reading we recommend a PC.',
+    zh:'本网站按电脑屏幕设计。手机也能浏览，但想舒适地阅读内容，建议使用电脑访问。',
+    ja:'このサイトはPC画面に合わせて作っています。スマートフォンでも見られますが、快適に読むにはPCでのアクセスをおすすめします。',
+    uz:'Bu sayt kompyuter ekraniga moslab yaratilgan. Telefonda ham koʻrish mumkin, lekin qulay oʻqish uchun kompyuterdan kirishni tavsiya qilamiz.',
+    ru:'Сайт рассчитан на экран компьютера. С телефона он тоже открывается, но читать материалы удобнее с компьютера.',
+    vi:'Trang này được thiết kế cho màn hình máy tính. Bạn vẫn xem được trên điện thoại, nhưng để đọc thoải mái, hãy dùng máy tính.'
   };
   var S=[
     {p:['haru_E01','sia_E01','moa_E01'],w:'조수 하루 · 인턴 시아 · 인턴 모아',wel:true},
@@ -497,6 +511,7 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
       w.onerror=function(){w.remove();faces(ph,s);fit();};w.onload=fit;ph.appendChild(w);
       var g=G[L]||G.ko;$('gdT').textContent=g[0];$('gdW').textContent=T(s.w);$('gdB').textContent=g[1];}
     else{faces(ph,s);$('gdT').textContent=T(s.t);$('gdW').textContent=T(s.w);$('gdB').textContent=T(s.b);}
+    $('gdPc').hidden=!s.wel;$('gdPcT').textContent=PC[L]||PC.ko;
     var d=$('gdD');d.innerHTML='';S.forEach(function(_,j){var e=document.createElement('i');if(j===i)e.className='on';d.appendChild(e);});
     $('gdPrev').textContent=T('이전');$('gdPrev').disabled=i===0;$('gdNext').textContent=T(i===S.length-1?'시작하기':'다음');
     $('gdX').setAttribute('aria-label',T('닫기'));$('gdTdT').textContent=T('오늘 하루 더 보지 않기');
