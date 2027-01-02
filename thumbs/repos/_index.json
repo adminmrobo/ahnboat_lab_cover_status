@@ -11,7 +11,7 @@
  },
  "adminmrobo.github.io": {
   "src": null,
-  "pushed_at": "2027-01-01T18:35:53Z"
+  "pushed_at": "2027-01-02T01:35:02Z"
  },
  "agent_secret_leak_lab": {
   "src": null,
@@ -47,7 +47,7 @@
  },
  "ahnboat_lab_gallery": {
   "src": null,
-  "pushed_at": "2027-01-01T15:59:12Z"
+  "pushed_at": "2027-01-02T01:57:40Z"
  },
  "ahnboat_lab_langpack": {
   "src": null,
@@ -59,7 +59,7 @@
  },
  "ahnboat_ontology_feed": {
   "src": "name:assets/cover.png",
-  "pushed_at": "2027-01-01T15:53:20Z",
+  "pushed_at": "2027-01-02T00:32:02Z",
   "made": "2027-01-02"
  },
  "ahnboat_server_room_guards": {
@@ -68,7 +68,7 @@
  },
  "ahnboat_translations": {
   "src": null,
-  "pushed_at": "2027-01-01T22:53:16Z"
+  "pushed_at": "2027-01-02T02:15:31Z"
  },
  "ahns_rewards_lab": {
   "src": "name:assets/cover/cover_hub.webp",
@@ -111,7 +111,7 @@
  },
  "ai_game_lab": {
   "src": "name:blackjack/img/blackjack_cover.webp",
-  "pushed_at": "2027-01-01T19:24:12Z",
+  "pushed_at": "2027-01-02T00:28:33Z",
   "made": "2027-01-02"
  },
  "AI_image_classification": {
@@ -125,8 +125,8 @@
  },
  "ai_industry_lab": {
   "src": "name:assets/og.png",
-  "pushed_at": "2027-01-01T02:45:43Z",
-  "made": "2027-01-01"
+  "pushed_at": "2027-01-02T02:43:16Z",
+  "made": "2027-01-02"
  },
  "AI_Model_Review": {
   "src": "embedded:index.html#hero",
@@ -503,7 +503,7 @@
  },
  "drawing_lab_20": {
   "src": "name:assets/img/cover_01.webp",
-  "pushed_at": "2027-01-01T23:44:57Z",
+  "pushed_at": "2027-01-02T01:14:15Z",
   "made": "2027-01-02"
  },
  "drawing_lab_engine_part01": {
@@ -513,7 +513,7 @@
  },
  "drawing_lab_engine_part02": {
   "src": "name:og.png",
-  "pushed_at": "2027-01-01T23:45:12Z",
+  "pushed_at": "2027-01-02T01:16:09Z",
   "made": "2027-01-02"
  },
  "drawing_lab_fun": {
@@ -629,7 +629,7 @@
  },
  "g2b-bid-strategy": {
   "src": null,
-  "pushed_at": "2027-01-01T01:37:23Z"
+  "pushed_at": "2027-01-02T01:23:07Z"
  },
  "game_design_lab_01": {
   "src": "name:assets/cover/cover_ch01.webp",
@@ -864,7 +864,7 @@
  },
  "kmeans_clustering_lab": {
   "src": "manifest:_build/img/cover/cover_index.webp",
-  "pushed_at": "2027-01-01T19:35:38Z",
+  "pushed_at": "2027-01-02T01:30:43Z",
   "made": "2027-01-02"
  },
  "knn_svc_svm_lab": {
@@ -946,8 +946,8 @@
  },
  "machine_learning_class_lab": {
   "src": "file:image_jobs/harubot3_site.png",
-  "pushed_at": "2026-12-23T22:10:03Z",
-  "made": "2026-12-24"
+  "pushed_at": "2027-01-02T02:49:21Z",
+  "made": "2027-01-02"
  },
  "machine_learning_in_3d": {
   "src": null,
@@ -1276,7 +1276,7 @@
  },
  "reinforcement_learning_incentive_lab": {
   "src": "manifest:assets/img/cover_index.webp",
-  "pushed_at": "2027-01-01T22:58:46Z",
+  "pushed_at": "2027-01-02T00:44:02Z",
   "made": "2027-01-02"
  },
  "riemann_frontiers_lab": {

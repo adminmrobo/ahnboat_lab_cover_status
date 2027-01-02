@@ -2,6 +2,26 @@
  "updated": "2027-01-02",
  "todo": [
   {
+   "title": "구조 먼저 그리기 연구실 20 · 운동·스포츠 편",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_20/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_20",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "title": "반지도학습 물고기 연구실 · 라벨 4마리로 물고기 91마리 가르기",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/semi_supervised_fish_lab/",
+   "repo_url": "https://github.com/adminmrobo/semi_supervised_fish_lab",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
    "title": "주판봇의 확률 장부 — 처음 만나는 확률",
    "cat": "통계·데이터 기초",
    "date": "2027-01-02",
@@ -22,21 +42,21 @@
    ]
   },
   {
-   "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-30",
-   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
-   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text",
+   "title": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/machine_learning_class_lab/",
+   "repo_url": "https://github.com/adminmrobo/machine_learning_class_lab",
    "langs": [
     "ko"
    ]
   },
   {
-   "title": "하루봇 3 · 판단 편 — 15주 머신러닝 기본서",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-24",
-   "site_url": "https://adminmrobo.github.io/machine_learning_class_lab/",
-   "repo_url": "https://github.com/adminmrobo/machine_learning_class_lab",
+   "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
+   "cat": "경제·수학·최적화",
+   "date": "2026-12-30",
+   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text/",
+   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text",
    "langs": [
     "ko"
    ]
