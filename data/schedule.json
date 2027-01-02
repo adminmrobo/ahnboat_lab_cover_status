@@ -2,6 +2,26 @@
  "updated": "2027-01-02",
  "todo": [
   {
+   "title": "주판봇의 확률 장부 — 처음 만나는 확률",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/basic_statistics_lab/",
+   "repo_url": "https://github.com/adminmrobo/basic_statistics_lab",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "title": "카페 메뉴판으로 만드는 첫 온톨로지 · 자연어 분석과 LLM 연구실",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ontology_review/",
+   "repo_url": "https://github.com/adminmrobo/ontology_review",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
    "title": "색상 벡터와 텍스트의 비교 | Color Vectors vs. Text",
    "cat": "경제·수학·최적화",
    "date": "2026-12-30",
@@ -20,33 +40,64 @@
    "langs": [
     "ko"
    ]
-  },
-  {
-   "title": "주판봇의 확률 장부 — 처음 만나는 확률",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-23",
-   "site_url": "https://adminmrobo.github.io/basic_statistics_lab/",
-   "repo_url": "https://github.com/adminmrobo/basic_statistics_lab",
-   "langs": [
-    "ko"
-   ]
-  },
-  {
-   "title": "카페 메뉴판으로 만드는 첫 온톨로지 · 자연어 분석과 LLM 연구실",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-23",
-   "site_url": "https://adminmrobo.github.io/ontology_review/",
-   "repo_url": "https://github.com/adminmrobo/ontology_review",
-   "langs": [
-    "ko"
-   ]
   }
  ],
  "doing": [
   {
+   "title": "AI 글 읽기 어려움",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_text_read_ability/",
+   "repo_url": "https://github.com/adminmrobo/ai_text_read_ability",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "AI 렌더링 연구실 3부작",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_rendering/",
+   "repo_url": "https://github.com/adminmrobo/ai_rendering",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 82
+  },
+  {
+   "title": "AI 점수는 무엇을 잰 것일까",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/LLM_evaluation/",
+   "repo_url": "https://github.com/adminmrobo/LLM_evaluation",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
    "title": "AI 회계 컨설팅 연구실 · 파이썬과 회계데이터 분석",
    "cat": "인공지능 응용",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "site_url": "https://adminmrobo.github.io/python-accounting-analytics/",
    "repo_url": "https://github.com/adminmrobo/python-accounting-analytics",
    "langs": [
@@ -61,9 +112,162 @@
    "progress": 96
   },
   {
+   "title": "AI는 동작을 어떻게 알아보고 만들까?",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/motion_ai_series_01/",
+   "repo_url": "https://github.com/adminmrobo/motion_ai_series_01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "AI는 이미지를 어떻게 구분할까?",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/AI_image_classification/",
+   "repo_url": "https://github.com/adminmrobo/AI_image_classification",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "AI로 풀어보는 게임 시리즈 — 연구실 식구들과 게임으로 배우는 AI",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_game_lab/",
+   "repo_url": "https://github.com/adminmrobo/ai_game_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 92
+  },
+  {
+   "title": "AI를 활용한 시멘트 공정 최적화 · 강의 목차",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/AI_for_cement_produce/",
+   "repo_url": "https://github.com/adminmrobo/AI_for_cement_produce",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 86
+  },
+  {
+   "title": "Fish Market Data로 쉽게 따라하는 머신러닝",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/",
+   "repo_url": "https://github.com/adminmrobo/Fish_Market_Data_Machine_Learning",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 81
+  },
+  {
+   "title": "KISA 핀테크 API 3종",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 89
+  },
+  {
+   "title": "M-Robo 레거시 02 · KCA",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_02_kca",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 91
+  },
+  {
+   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 96
+  },
+  {
+   "title": "M-Robo 레거시 04 · 2017 창업선도대학",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
+   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_04_startup",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 91
+  },
+  {
    "title": "rule base에서 일하는 AI까지",
    "cat": "머신러닝",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "site_url": "https://adminmrobo.github.io/rulebase_to_agent/",
    "repo_url": "https://github.com/adminmrobo/rulebase_to_agent",
    "langs": [
@@ -76,6 +280,1016 @@
     "vi"
    ],
    "progress": 93
+  },
+  {
+   "title": "개미 수학 연구실 · creature_math_06_ant",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_06_ant/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "거리로 가르는 분류 대회 — LDA·KNN·SVM·SVC·커널 · 거리로 가르는 분류 대회",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/knn_svc_svm_lab/",
+   "repo_url": "https://github.com/adminmrobo/knn_svc_svm_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 95
+  },
+  {
+   "title": "경제학의 이해",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/basic_economic_lab/",
+   "repo_url": "https://github.com/adminmrobo/basic_economic_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "공기 흐름 연구실",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/air_flow_lab/",
+   "repo_url": "https://github.com/adminmrobo/air_flow_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 86
+  },
+  {
+   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_16/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 97
+  },
+  {
+   "title": "구조로 이해하는 이미지 생성",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 94
+  },
+  {
+   "title": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ml_project_lab/",
+   "repo_url": "https://github.com/adminmrobo/ml_project_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "노동경제학 연구실",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/labor_economics/",
+   "repo_url": "https://github.com/adminmrobo/labor_economics",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "데이터 사이언티스트를 위한 베이지안 통계학",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/",
+   "repo_url": "https://github.com/adminmrobo/bayesian-statistics-for-data-scientists",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
+   "repo_url": "https://github.com/adminmrobo/Data_visuialization_lecture_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 86
+  },
+  {
+   "title": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
+   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 91
+  },
+  {
+   "title": "딥러닝 A to Z · 초파리 특별편",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/",
+   "repo_url": "https://github.com/adminmrobo/AI_Model_Review_Fruit_fly_special",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 74
+  },
+  {
+   "title": "로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
+   "repo_url": "https://github.com/adminmrobo/adminmrobo-lhopital_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "릿지와 라쏘 · 농어 무게로 배우는 과적합 막기",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Regression_ridge_lasso/",
+   "repo_url": "https://github.com/adminmrobo/Regression_ridge_lasso",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "머신러닝 연구소 · 3D로 설명하는 머신러닝",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/machine_learning_in_3d/",
+   "repo_url": "https://github.com/adminmrobo/machine_learning_in_3d",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 83
+  },
+  {
+   "title": "모델 채용 위원회 1차 공채 · 머신러닝",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ML_model_hiring_committee/",
+   "repo_url": "https://github.com/adminmrobo/ML_model_hiring_committee",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 46
+  },
+  {
+   "title": "목차 · AI 범죄 연구실",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_crime_lab/",
+   "repo_url": "https://github.com/adminmrobo/ai_crime_lab",
+   "langs": [
+    "ko"
+   ],
+   "progress": 91
+  },
+  {
+   "title": "목차 · 인퍼런스 스터디 북",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "ru",
+    "uz",
+    "vi"
+   ],
+   "progress": 96
+  },
+  {
+   "title": "무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/functional_analysis_lab/",
+   "repo_url": "https://github.com/adminmrobo/functional_analysis_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "문어 수학 연구실 · creature_math_09_octopus",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "미디어 토큰 경제 연구실",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/my_article_07_media_blockchain/",
+   "repo_url": "https://github.com/adminmrobo/my_article_07_media_blockchain",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 95
+  },
+  {
+   "title": "미시경제학 연구실 — 미시경제학 연구실 블로그",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/micro_economics/",
+   "repo_url": "https://github.com/adminmrobo/micro_economics",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 93
+  },
+  {
+   "title": "바이러스 수학 연구실 · creature_math_04_virus",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_04_virus/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_04_virus",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "반딧불이 수학 연구실 · creature_math_05_firefly",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "뱀 수학 연구실 · creature_math_08_snake",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_08_snake/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/character_x_ai_classify/",
+   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 67
+  },
+  {
+   "title": "비용 이론 연구실",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/cost_theory_economic_view_lab/",
+   "repo_url": "https://github.com/adminmrobo/cost_theory_economic_view_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 97
+  },
+  {
+   "title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
+   "repo_url": "https://github.com/adminmrobo/industrial-accident-prediction",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/character_x_ai_generate/",
+   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 61
+  },
+  {
+   "title": "수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
+   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 96
+  },
+  {
+   "title": "스마트 제조 연구실 · 3D로 보는 15주",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/smart_product/",
+   "repo_url": "https://github.com/adminmrobo/smart_product",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 92
+  },
+  {
+   "title": "스마트 팩토리 World · 시멘트 제조업",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/smart_factory_world/",
+   "repo_url": "https://github.com/adminmrobo/smart_factory_world",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "스터디 보드 · Inference Korea",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/inference_korea_study_page/",
+   "repo_url": "https://github.com/adminmrobo/inference_korea_study_page",
+   "langs": [
+    "ko",
+    "en",
+    "zh"
+   ],
+   "progress": 85
+  },
+  {
+   "title": "슬라임 수학 연구실 · creature_math_02_slime",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_02_slime/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 85
+  },
+  {
+   "title": "신경망 구조 도감 · 초파리 로봇 대전",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/neural_network_atlas/",
+   "repo_url": "https://github.com/adminmrobo/neural_network_atlas",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "신경망 연구소 · 3D로 설명하는 AI",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_in_3d/",
+   "repo_url": "https://github.com/adminmrobo/ai_in_3d",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 81
+  },
+  {
+   "title": "신경망은 틀리면서 배운다",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/",
+   "repo_url": "https://github.com/adminmrobo/deep_learning_00_neural_net_learns",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 80
+  },
+  {
+   "title": "아메바 수학 연구실 · creature_math_03_amoeba",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_03_amoeba",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 85
+  },
+  {
+   "title": "알고리즘 패밀리 1부 · 가계도",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/",
+   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "알고리즘 패밀리 2부 · 조직원 명부",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/",
+   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_02",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "알고리즘 패밀리 3부 · 가문 회합",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/",
+   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_03",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "여론조사 보정 연구실",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
+   "repo_url": "https://github.com/adminmrobo/my_article_08_poll_reweighting_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 57
+  },
+  {
+   "title": "우연의 과학통계학",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/statistics_note/",
+   "repo_url": "https://github.com/adminmrobo/statistics_note",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 96
+  },
+  {
+   "title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 84
+  },
+  {
+   "title": "움직이는 공장 대시보드 — matplotlib 애니메이션 실습",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/moving_factory_dashboard/",
+   "repo_url": "https://github.com/adminmrobo/moving_factory_dashboard",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 77
+  },
+  {
+   "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/topology_ai_lab/",
+   "repo_url": "https://github.com/adminmrobo/topology_ai_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/discrete_topology_lab/",
+   "repo_url": "https://github.com/adminmrobo/discrete_topology_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 99
+  },
+  {
+   "title": "제1원리 사고로 문제 풀기 — 애니메이션 모음",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/first_principles_lab/",
+   "repo_url": "https://github.com/adminmrobo/first_principles_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 76
+  },
+  {
+   "title": "제로부터 시작하는 경사하강법",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
+   "repo_url": "https://github.com/adminmrobo/gradient_descent_zero_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 78
+  },
+  {
+   "title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ax_for_product_lab/",
+   "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "찌르레기 수학 연구실 · creature_math_07_starling",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_07_starling/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 90
+  },
+  {
+   "title": "초파리 연구실의 딥러닝 A to Z",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/AI_Model_Review/",
+   "repo_url": "https://github.com/adminmrobo/AI_Model_Review",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 80
+  },
+  {
+   "title": "초파리의 세 전선 — 리만 가설 연구실 해설 3부",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/riemann_frontiers_lab/",
+   "repo_url": "https://github.com/adminmrobo/riemann_frontiers_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/character_x_ai/",
+   "repo_url": "https://github.com/adminmrobo/character_x_ai",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 87
+  },
+  {
+   "title": "큐브 교실 — 루빅스 큐브로 배우는 군·탐색·AI · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_cube_lab/",
+   "repo_url": "https://github.com/adminmrobo/ai_cube_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/python_machine_learning_lab/",
+   "repo_url": "https://github.com/adminmrobo/python_machine_learning_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 93
+  },
+  {
+   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
+   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
+  },
+  {
+   "title": "해보며 배우는 파이썬",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/learn-python-by-doing_Korean/",
+   "repo_url": "https://github.com/adminmrobo/learn-python-by-doing_Korean",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 79
+  },
+  {
+   "title": "해파리 수학 연구실 · creature_math_01_jellyfish",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
+   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 86
+  },
+  {
+   "title": "확률해석 교실 — 불확실한 세상의 미적분 · 오리엔테이션",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Stochastic_labs/",
+   "repo_url": "https://github.com/adminmrobo/Stochastic_labs",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 98
   },
   {
    "title": "구조 먼저 그리기 연구실 01 · 옷장 편 — 같은 원리, 다른 옷",
@@ -265,23 +1479,6 @@
    "progress": 97
   },
   {
-   "title": "구조 먼저 그리기 연구실 16 · 실사에 가까운 애니 특강 — 셀 애니와 실사풍 애니는 빛·윤곽·질감이 어떻게 다른가",
-   "cat": "AI 감각·생성",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_16/",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_16",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 97
-  },
-  {
    "title": "구조 먼저 그리기 연구실 17 · 감정 지도 편 — 기본 표정 26과 감정 지도",
    "cat": "AI 감각·생성",
    "date": "2027-01-01",
@@ -350,74 +1547,6 @@
    "progress": 95
   },
   {
-   "title": "로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
-   "repo_url": "https://github.com/adminmrobo/adminmrobo-lhopital_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "릿지와 라쏘 · 농어 무게로 배우는 과적합 막기",
-   "cat": "머신러닝",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/Regression_ridge_lasso/",
-   "repo_url": "https://github.com/adminmrobo/Regression_ridge_lasso",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "제로부터 시작하는 경사하강법",
-   "cat": "머신러닝",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/gradient_descent_zero_lab/",
-   "repo_url": "https://github.com/adminmrobo/gradient_descent_zero_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 78
-  },
-  {
-   "title": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
-   "cat": "딥러닝·뇌과학",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
-   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
    "title": "구조 먼저 그리기 연구실 13 · 장면·풍부한 표정 편 — 장면 표정·풍부한 표정·표정 아이템",
    "cat": "AI 감각·생성",
    "date": "2026-12-31",
@@ -469,23 +1598,6 @@
    "progress": 98
   },
   {
-   "title": "여론조사 보정 연구실",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-31",
-   "site_url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/",
-   "repo_url": "https://github.com/adminmrobo/my_article_08_poll_reweighting_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 57
-  },
-  {
    "title": "구조 먼저 그리기 연구실 05 · 콘티 편 — 콘티 먼저, 컷은 그다음",
    "cat": "AI 감각·생성",
    "date": "2026-12-30",
@@ -503,23 +1615,6 @@
    "progress": 93
   },
   {
-   "title": "구조로 이해하는 이미지 생성",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-29",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_prompt_design_00",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 94
-  },
-  {
    "title": "초파리 연구실 GPT 이미지 갤러리",
    "cat": "AI 감각·생성",
    "date": "2026-12-29",
@@ -535,193 +1630,6 @@
     "vi"
    ],
    "progress": 50
-  },
-  {
-   "title": "우연의 과학통계학",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-26",
-   "site_url": "https://adminmrobo.github.io/statistics_note/",
-   "repo_url": "https://github.com/adminmrobo/statistics_note",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 96
-  },
-  {
-   "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-26",
-   "site_url": "https://adminmrobo.github.io/character_x_ai/",
-   "repo_url": "https://github.com/adminmrobo/character_x_ai",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "AI를 활용한 시멘트 공정 최적화 · 강의 목차",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/AI_for_cement_produce/",
-   "repo_url": "https://github.com/adminmrobo/AI_for_cement_produce",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 86
-  },
-  {
-   "title": "KISA 핀테크 API 3종",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/",
-   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_01_kisa",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 89
-  },
-  {
-   "title": "M-Robo 레거시 02 · KCA",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/",
-   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_02_kca",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 91
-  },
-  {
-   "title": "M-Robo 레거시 03 · 뉴스 빅데이터 스타트업 지원사업",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/",
-   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_03_bigkinds",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 96
-  },
-  {
-   "title": "M-Robo 레거시 04 · 2017 창업선도대학",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/mrobo_legacy_04_startup/",
-   "repo_url": "https://github.com/adminmrobo/mrobo_legacy_04_startup",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 91
-  },
-  {
-   "title": "개미 수학 연구실 · creature_math_06_ant",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_06_ant/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_06_ant",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "거리로 가르는 분류 대회 — LDA·KNN·SVM·SVC·커널 · 거리로 가르는 분류 대회",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/knn_svc_svm_lab/",
-   "repo_url": "https://github.com/adminmrobo/knn_svc_svm_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 95
-  },
-  {
-   "title": "경제학의 이해",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/basic_economic_lab/",
-   "repo_url": "https://github.com/adminmrobo/basic_economic_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "공기 흐름 연구실",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/air_flow_lab/",
-   "repo_url": "https://github.com/adminmrobo/air_flow_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 86
   },
   {
    "title": "구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기",
@@ -792,493 +1700,6 @@
    "progress": 50
   },
   {
-   "title": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ml_project_lab/",
-   "repo_url": "https://github.com/adminmrobo/ml_project_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "노동경제학 연구실",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/labor_economics/",
-   "repo_url": "https://github.com/adminmrobo/labor_economics",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "데이터 사이언티스트를 위한 베이지안 통계학",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/",
-   "repo_url": "https://github.com/adminmrobo/bayesian-statistics-for-data-scientists",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
-   "repo_url": "https://github.com/adminmrobo/Data_visuialization_lecture_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 86
-  },
-  {
-   "title": "두 번째 뇌의 지도를 뜯어보면 — Second Brain OS 소개 · 자연어 분석과 LLM 연구실",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
-   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 91
-  },
-  {
-   "title": "머신러닝 연구소 · 3D로 설명하는 머신러닝",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/machine_learning_in_3d/",
-   "repo_url": "https://github.com/adminmrobo/machine_learning_in_3d",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 83
-  },
-  {
-   "title": "목차 · AI 범죄 연구실",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ai_crime_lab/",
-   "repo_url": "https://github.com/adminmrobo/ai_crime_lab",
-   "langs": [
-    "ko"
-   ],
-   "progress": 91
-  },
-  {
-   "title": "목차 · 인퍼런스 스터디 북",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/inference_engineering_study/",
-   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "ru",
-    "uz",
-    "vi"
-   ],
-   "progress": 96
-  },
-  {
-   "title": "무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/functional_analysis_lab/",
-   "repo_url": "https://github.com/adminmrobo/functional_analysis_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "문어 수학 연구실 · creature_math_09_octopus",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_09_octopus/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_09_octopus",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "미시경제학 연구실 — 미시경제학 연구실 블로그",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/micro_economics/",
-   "repo_url": "https://github.com/adminmrobo/micro_economics",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 93
-  },
-  {
-   "title": "바이러스 수학 연구실 · creature_math_04_virus",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_04_virus/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_04_virus",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "반딧불이 수학 연구실 · creature_math_05_firefly",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_05_firefly/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_05_firefly",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "뱀 수학 연구실 · creature_math_08_snake",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_08_snake/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_08_snake",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/character_x_ai_classify/",
-   "repo_url": "https://github.com/adminmrobo/character_x_ai_classify",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 67
-  },
-  {
-   "title": "비용 이론 연구실",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/cost_theory_economic_view_lab/",
-   "repo_url": "https://github.com/adminmrobo/cost_theory_economic_view_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 97
-  },
-  {
-   "title": "산업재해 패널 데이터를 활용한 머신러닝 모델 (목차) — 재활 서비스 예측 연구실",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
-   "repo_url": "https://github.com/adminmrobo/industrial-accident-prediction",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/character_x_ai_generate/",
-   "repo_url": "https://github.com/adminmrobo/character_x_ai_generate",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 61
-  },
-  {
-   "title": "수상작 연구실 — 안상선·(주)M-Robo 수상 작품을 연구실 식구들과 다시 실험하다",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
-   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 96
-  },
-  {
-   "title": "스마트 제조 연구실 · 3D로 보는 15주",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/smart_product/",
-   "repo_url": "https://github.com/adminmrobo/smart_product",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 92
-  },
-  {
-   "title": "스마트 팩토리 World · 시멘트 제조업",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/smart_factory_world/",
-   "repo_url": "https://github.com/adminmrobo/smart_factory_world",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "슬라임 수학 연구실 · creature_math_02_slime",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_02_slime/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_02_slime",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 85
-  },
-  {
-   "title": "신경망 연구소 · 3D로 설명하는 AI",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ai_in_3d/",
-   "repo_url": "https://github.com/adminmrobo/ai_in_3d",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 81
-  },
-  {
-   "title": "신경망은 틀리면서 배운다",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/",
-   "repo_url": "https://github.com/adminmrobo/deep_learning_00_neural_net_learns",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 80
-  },
-  {
-   "title": "아메바 수학 연구실 · creature_math_03_amoeba",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_03_amoeba/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_03_amoeba",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 85
-  },
-  {
-   "title": "울산 AX 연구소 — 공통과정 · 경영지원 · 제조업",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
-   "repo_url": "https://github.com/adminmrobo/ax_for_ulsan_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 84
-  },
-  {
-   "title": "움직이는 공장 대시보드 — matplotlib 애니메이션 실습",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/moving_factory_dashboard/",
-   "repo_url": "https://github.com/adminmrobo/moving_factory_dashboard",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 77
-  },
-  {
-   "title": "위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/topology_ai_lab/",
-   "repo_url": "https://github.com/adminmrobo/topology_ai_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/discrete_topology_lab/",
-   "repo_url": "https://github.com/adminmrobo/discrete_topology_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 99
-  },
-  {
    "title": "자연어 분석 연구실",
    "cat": "LLM·추론 엔지니어링",
    "date": "2026-12-25",
@@ -1294,108 +1715,6 @@
     "vi"
    ],
    "progress": 99
-  },
-  {
-   "title": "제1원리 사고로 문제 풀기 — 애니메이션 모음",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/first_principles_lab/",
-   "repo_url": "https://github.com/adminmrobo/first_principles_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 76
-  },
-  {
-   "title": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ax_for_product_lab/",
-   "repo_url": "https://github.com/adminmrobo/ax_for_product_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "찌르레기 수학 연구실 · creature_math_07_starling",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_07_starling/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_07_starling",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "초파리의 세 전선 — 리만 가설 연구실 해설 3부",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/riemann_frontiers_lab/",
-   "repo_url": "https://github.com/adminmrobo/riemann_frontiers_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "큐브 교실 — 루빅스 큐브로 배우는 군·탐색·AI · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ai_cube_lab/",
-   "repo_url": "https://github.com/adminmrobo/ai_cube_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
-   "title": "파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/python_machine_learning_lab/",
-   "repo_url": "https://github.com/adminmrobo/python_machine_learning_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 93
   },
   {
    "title": "핀테크 데이터 연구실",
@@ -1500,57 +1819,6 @@
    "progress": 50
   },
   {
-   "title": "해보며 배우는 파이썬",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/learn-python-by-doing_Korean/",
-   "repo_url": "https://github.com/adminmrobo/learn-python-by-doing_Korean",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
-  },
-  {
-   "title": "해파리 수학 연구실 · creature_math_01_jellyfish",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/creature_math_01_jellyfish/",
-   "repo_url": "https://github.com/adminmrobo/creature_math_01_jellyfish",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 86
-  },
-  {
-   "title": "확률해석 교실 — 불확실한 세상의 미적분 · 오리엔테이션",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Stochastic_labs/",
-   "repo_url": "https://github.com/adminmrobo/Stochastic_labs",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 98
-  },
-  {
    "title": "회귀 예측·분석 대회 — 직선 하나에서 회귀의 가족까지 · 회귀 예측·분석 대회",
    "cat": "머신러닝",
    "date": "2026-12-25",
@@ -1583,257 +1851,6 @@
     "vi"
    ],
    "progress": 51
-  },
-  {
-   "title": "신경망 구조 도감 · 초파리 로봇 대전",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-04",
-   "site_url": "https://adminmrobo.github.io/neural_network_atlas/",
-   "repo_url": "https://github.com/adminmrobo/neural_network_atlas",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 90
-  },
-  {
-   "title": "AI는 동작을 어떻게 알아보고 만들까?",
-   "cat": "AI 감각·생성",
-   "date": "2026-11-30",
-   "site_url": "https://adminmrobo.github.io/motion_ai_series_01/",
-   "repo_url": "https://github.com/adminmrobo/motion_ai_series_01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
-  },
-  {
-   "title": "AI는 이미지를 어떻게 구분할까?",
-   "cat": "AI 감각·생성",
-   "date": "2026-11-30",
-   "site_url": "https://adminmrobo.github.io/AI_image_classification/",
-   "repo_url": "https://github.com/adminmrobo/AI_image_classification",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
-  },
-  {
-   "title": "딥러닝 A to Z · 초파리 특별편",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-11-30",
-   "site_url": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/",
-   "repo_url": "https://github.com/adminmrobo/AI_Model_Review_Fruit_fly_special",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 74
-  },
-  {
-   "title": "스터디 보드 · Inference Korea",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-11-30",
-   "site_url": "https://adminmrobo.github.io/inference_korea_study_page/",
-   "repo_url": "https://github.com/adminmrobo/inference_korea_study_page",
-   "langs": [
-    "ko",
-    "en",
-    "zh"
-   ],
-   "progress": 85
-  },
-  {
-   "title": "초파리 연구실의 딥러닝 A to Z",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-11-30",
-   "site_url": "https://adminmrobo.github.io/AI_Model_Review/",
-   "repo_url": "https://github.com/adminmrobo/AI_Model_Review",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 80
-  },
-  {
-   "title": "AI 글 읽기 어려움",
-   "cat": "AI 감각·생성",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ai_text_read_ability/",
-   "repo_url": "https://github.com/adminmrobo/ai_text_read_ability",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "AI 렌더링 연구실 3부작",
-   "cat": "AI 감각·생성",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ai_rendering/",
-   "repo_url": "https://github.com/adminmrobo/ai_rendering",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 82
-  },
-  {
-   "title": "AI 점수는 무엇을 잰 것일까",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/LLM_evaluation/",
-   "repo_url": "https://github.com/adminmrobo/LLM_evaluation",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 87
-  },
-  {
-   "title": "Fish Market Data로 쉽게 따라하는 머신러닝",
-   "cat": "머신러닝",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/",
-   "repo_url": "https://github.com/adminmrobo/Fish_Market_Data_Machine_Learning",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 81
-  },
-  {
-   "title": "모델 채용 위원회 1차 공채 · 머신러닝",
-   "cat": "머신러닝",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ML_model_hiring_committee/",
-   "repo_url": "https://github.com/adminmrobo/ML_model_hiring_committee",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 46
-  },
-  {
-   "title": "미디어 토큰 경제 연구실",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/my_article_07_media_blockchain/",
-   "repo_url": "https://github.com/adminmrobo/my_article_07_media_blockchain",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 95
-  },
-  {
-   "title": "알고리즘 패밀리 1부 · 가계도",
-   "cat": "머신러닝",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/",
-   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
-  },
-  {
-   "title": "알고리즘 패밀리 2부 · 조직원 명부",
-   "cat": "머신러닝",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_02/",
-   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_02",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
-  },
-  {
-   "title": "알고리즘 패밀리 3부 · 가문 회합",
-   "cat": "머신러닝",
-   "date": "2026-11-29",
-   "site_url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/",
-   "repo_url": "https://github.com/adminmrobo/ML_00_Algorithm-family-build_03",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 79
   },
   {
    "title": "조건부 노동수요와 생성형 AI",
@@ -1889,6 +1906,1402 @@
  ],
  "done": [
   {
+   "title": "2장 후반 발표 · 병목을 찾아라",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
+   "repo_url": "https://github.com/adminmrobo/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "title": "AI 에이전트 공식 속성 가이드 — 하루봇을 만들며 배우는 13장",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/agentic_ai_crash_guide/",
+   "repo_url": "https://github.com/adminmrobo/agentic_ai_crash_guide",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/defense_for_ai_lab/",
+   "repo_url": "https://github.com/adminmrobo/defense_for_ai_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "Fish Market 연구실 · 머신러닝 핵심 개념 2",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/",
+   "repo_url": "https://github.com/adminmrobo/fish_market_learning_epoch_etc",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "LLM 공식에서 GPT-6까지 · 응용편",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/llm_applied_lab/",
+   "repo_url": "https://github.com/adminmrobo/llm_applied_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "LLM의 마법 주문서 — Automate Anything",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Automate_prompt_lab/",
+   "repo_url": "https://github.com/adminmrobo/Automate_prompt_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/catch_phishing/",
+   "repo_url": "https://github.com/adminmrobo/catch_phishing",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "같은 ∇, 다른 현장",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/nabla_field_lab/",
+   "repo_url": "https://github.com/adminmrobo/nabla_field_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Over_fitting_lab/",
+   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/sphere_tag_lab/",
+   "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/curved_space_lab/",
+   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/graph_theory_lab/",
+   "repo_url": "https://github.com/adminmrobo/graph_theory_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/polygon_series_lab/",
+   "repo_url": "https://github.com/adminmrobo/polygon_series_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai_series_03/",
+   "repo_url": "https://github.com/adminmrobo/ai_series_03",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "기억 3부작 · LLM은 어디까지 기억할 수 있을까",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/llm_memory_trilogy/",
+   "repo_url": "https://github.com/adminmrobo/llm_memory_trilogy",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "나는 어디에 있는가? — 좌표계로 본 매핑",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/hello_space_lab/",
+   "repo_url": "https://github.com/adminmrobo/hello_space_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "뉴런 반응 연구실 · 신경망 칸은 어떻게 반응하고 배울까",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/neuron_reaction/",
+   "repo_url": "https://github.com/adminmrobo/neuron_reaction",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "뉴럴링크와 동물의 뇌",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/neuralink_animal_brain_ai/",
+   "repo_url": "https://github.com/adminmrobo/neuralink_animal_brain_ai",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "데이터베이스 설계 연구실 — 데이터베이스 설계 15회차 연구실 해설",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/data_base_design/",
+   "repo_url": "https://github.com/adminmrobo/data_base_design",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "돈의 경맥 · 목차",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/fof-money-meridian-/",
+   "repo_url": "https://github.com/adminmrobo/fof-money-meridian-",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "드로잉 연구실 · 소품 특집 — 작은 물건을 주인공으로",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_props/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_props",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "딥러닝 설계도면 연구실 01 — 하루·모아·시아가 직접 그린 딥러닝 설계도면 9장 + 감수",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/",
+   "repo_url": "https://github.com/adminmrobo/deep_learning_model_design_lab_01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "마이너스 칸이 있는 방 — 시아·모아의 민코프스키 시공간",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/minkowski_space_lab/",
+   "repo_url": "https://github.com/adminmrobo/minkowski_space_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "말을 숫자로 바꾸는 20가지 방법 — NLP 치트시트를 5층 지도로 다시 읽기",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/nlp20_five_floor_map/",
+   "repo_url": "https://github.com/adminmrobo/nlp20_five_floor_map",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "매출이 없어도 기업가치는 만들 수 있다",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/valuation_without_revenue/",
+   "repo_url": "https://github.com/adminmrobo/valuation_without_revenue",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "머신러닝 모델 도감 · 엣센스",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/machine_learning_model_atlas/",
+   "repo_url": "https://github.com/adminmrobo/machine_learning_model_atlas",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "모델 채용 위원회 2차 공채 · 딥러닝",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/DL_model_hiring_committee/",
+   "repo_url": "https://github.com/adminmrobo/DL_model_hiring_committee",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "모든 데이터는 숫자가 된다 — 시리즈 목차 · 연구실 해설",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/data_to_numbers_lab/",
+   "repo_url": "https://github.com/adminmrobo/data_to_numbers_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 | 목차",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/vector_db_lab/",
+   "repo_url": "https://github.com/adminmrobo/vector_db_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "벡터 분석 랩 — 네 개의 자로 읽는 화살표",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/vector_analysis_lab/",
+   "repo_url": "https://github.com/adminmrobo/vector_analysis_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/numpy_basic_lab/",
+   "repo_url": "https://github.com/adminmrobo/numpy_basic_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "보면서 배우는 pandas",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/learn-pandas-visually_korean/",
+   "repo_url": "https://github.com/adminmrobo/learn-pandas-visually_korean",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "블록체인 1장 · 장부의 진화",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch01/",
+   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "블록체인 2장 · 블록체인 기술",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch02/",
+   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch02",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "블록체인 3장 · 비트코인",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch03/",
+   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch03",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "비즈니스를 위한 데이터 과학 연구실",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/data_science_for_business/",
+   "repo_url": "https://github.com/adminmrobo/data_science_for_business",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "비지도학습 물고기 연구실 — 라벨링 없이 맞추는 AI (목차)",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/unsupervised_fish_lab/",
+   "repo_url": "https://github.com/adminmrobo/unsupervised_fish_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
+   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "생성형 AI 활용 전략 · 목차",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+   "repo_url": "https://github.com/adminmrobo/generative-ai-prompt-strategy",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/voice_x_ai/",
+   "repo_url": "https://github.com/adminmrobo/voice_x_ai",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "수리 도감 — 인공지능을 위한 수리적 기초 | 연구소 식구가 돌아가며 안내하는 열다섯 장",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
+   "repo_url": "https://github.com/adminmrobo/math_basic_for_ai_dictionary",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
+   "repo_url": "https://github.com/adminmrobo/Recursive-Self-Improvement",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "시각화 차트 도감 — 차트 32장이 답하는 질문",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/data_visualization_lab/",
+   "repo_url": "https://github.com/adminmrobo/data_visualization_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "시계열 3부작 · ARIMA와 LSTM",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/timeseries-trilogy/",
+   "repo_url": "https://github.com/adminmrobo/timeseries-trilogy",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "신경망은 고양이를 어떻게  볼까? — 쪽지시험 대비반 | 신경망이 보는 법",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/neural_see_lab/",
+   "repo_url": "https://github.com/adminmrobo/neural_see_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
+   "repo_url": "https://github.com/adminmrobo/neural_net_from_scratch_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "얼굴 알아맞히기 게임 · 20챕터로 배우는 CNN",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/cnn_face_game_lab/",
+   "repo_url": "https://github.com/adminmrobo/cnn_face_game_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "역전파 연구실 · 손잡이 33개를 한 번에 돌리는 법",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/backprop_lab/",
+   "repo_url": "https://github.com/adminmrobo/backprop_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/movie_x_ai/",
+   "repo_url": "https://github.com/adminmrobo/movie_x_ai",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "온톨로지를 VFX로 그리면 — 지식 그래프와 시각화 · 자연어 분석과 LLM 연구실",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ontology_kg_vfx/",
+   "repo_url": "https://github.com/adminmrobo/ontology_kg_vfx",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "왜 지금 온톨로지인가 · 연구실 리포트(동향)",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ontology_trend_report/",
+   "repo_url": "https://github.com/adminmrobo/ontology_trend_report",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "우리나라 주식시장의 변동성 분해 분석 (박사논문)",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
+   "repo_url": "https://github.com/adminmrobo/my_article_00_Korean_stockmarket_volatility_study",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/hilbert_space_lab/",
+   "repo_url": "https://github.com/adminmrobo/hilbert_space_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "인공지능을 위한 수학 기초",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/math_for_ai_lab/",
+   "repo_url": "https://github.com/adminmrobo/math_for_ai_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "인슈어테크 #1 · 분류 모델",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_01/",
+   "repo_url": "https://github.com/adminmrobo/insurtech__case_classification_model_01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "인슈어테크 #2 · 분류 모델 실전",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_02/",
+   "repo_url": "https://github.com/adminmrobo/insurtech__case_classification_model_02",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "인슈어테크 #3 · 회귀 모델",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/",
+   "repo_url": "https://github.com/adminmrobo/insurtech__case_regreesion_model_01",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "인슈어테크 #4 · 회귀 모델 실전",
+   "cat": "금융·핀테크·블록체인",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/",
+   "repo_url": "https://github.com/adminmrobo/insurtech__case_regreesion_model_02",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "일할 사람이 줄어든다",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
+   "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/lock_and_key_lab/",
+   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "자율주행차 배터리 AI 공장 — 공장 목록",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/",
+   "repo_url": "https://github.com/adminmrobo/how_to_make_ai_model_factory_version",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "잘 못들었습니다... 불완전한 텍스트 명령을 극복하는 로봇의 강화학습 및 베이지안 추론",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/",
+   "repo_url": "https://github.com/adminmrobo/Reinforcement-Learning-lab_project_01",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "title": "좌표로 본 라그랑주 승수 — 울타리 안의 최적점",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/lagrange_multiplier_lab/",
+   "repo_url": "https://github.com/adminmrobo/lagrange_multiplier_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/optimization_3d_map/",
+   "repo_url": "https://github.com/adminmrobo/optimization_3d_map",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "주판봇의 그리스 문자 특강 — α부터 ω까지 읽어 보기",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/greek_letters_lab/",
+   "repo_url": "https://github.com/adminmrobo/greek_letters_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/covariant_chase_lab/",
+   "repo_url": "https://github.com/adminmrobo/covariant_chase_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/kalman_mpc_lab/",
+   "repo_url": "https://github.com/adminmrobo/kalman_mpc_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "초보자도 쉽게 따라하는 DB 환경 설치",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/how_to_start_db/",
+   "repo_url": "https://github.com/adminmrobo/how_to_start_db",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/optimization_test_lab/",
+   "repo_url": "https://github.com/adminmrobo/optimization_test_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "카파시의 방법론 — 한국어 데이터로 검증하다",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/karpathy_method_korean/",
+   "repo_url": "https://github.com/adminmrobo/karpathy_method_korean",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
+   "cat": "인공지능 응용",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/technomagia_chronicles/",
+   "repo_url": "https://github.com/adminmrobo/technomagia_chronicles",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "텐서 연구실",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/what_is_tensor/",
+   "repo_url": "https://github.com/adminmrobo/what_is_tensor",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/patent_lab/",
+   "repo_url": "https://github.com/adminmrobo/patent_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
+   "cat": "공공·사회 프로젝트",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
+   "repo_url": "https://github.com/adminmrobo/heat_wave_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "플레이어의 다음 수 · 연구실",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/markov_player/",
+   "repo_url": "https://github.com/adminmrobo/markov_player",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루에 다 끝내는 자연어 분석 서머리 노트",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/LLM_summary_note/",
+   "repo_url": "https://github.com/adminmrobo/LLM_summary_note",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 : 뉴런의 드롭아웃",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
+   "repo_url": "https://github.com/adminmrobo/Dropout-neural-network-tutorial",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 : 얼려 두고 덧붙이는 LoRA",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/",
+   "repo_url": "https://github.com/adminmrobo/LoRA-fine-tuning-tutorial",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 : 필터를 미끄러뜨리는 망 (CNN)",
+   "cat": "딥러닝·뇌과학",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/CNN-neural-network-tutorial/",
+   "repo_url": "https://github.com/adminmrobo/CNN-neural-network-tutorial",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Distance-metrics-tutorial/",
+   "repo_url": "https://github.com/adminmrobo/Distance-metrics-tutorial",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
+   "repo_url": "https://github.com/adminmrobo/Tokenization-BPE-tutorial",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 EP.06 : 주판봇의 고전 머신러닝 — 나누고, 묶고, 줄이고, 재 보기",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/",
+   "repo_url": "https://github.com/adminmrobo/haru_3d_classic_learning_model_02_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 실험실 EP.10 : 정답 대신 꿀 한 방울 — 강화학습 다섯 장면",
+   "cat": "머신러닝",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
+   "repo_url": "https://github.com/adminmrobo/haru_3d_reinforcement_learning_01_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하루의 첫 브리핑 — 리만 가설",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/riemann_hypothesis_lab/",
+   "repo_url": "https://github.com/adminmrobo/riemann_hypothesis_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
+   "cat": "경제·수학·최적화",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
+   "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/python_library_lab/",
+   "repo_url": "https://github.com/adminmrobo/python_library_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "확률 vs 가능도(우도) — 초파리의 케이크 상자 | 고급통계 연구실",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/likelihood_vs_probability/",
+   "repo_url": "https://github.com/adminmrobo/likelihood_vs_probability",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "확률분포 딕셔너리와 분포표 연구실",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/probability_distribution_dictionary/",
+   "repo_url": "https://github.com/adminmrobo/probability_distribution_dictionary",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
    "title": "∇ 특별편 — 화살표 하나로 보는 미분·적분과 다섯 현장 · ∇ 특별편",
    "cat": "경제·수학·최적화",
    "date": "2027-01-01",
@@ -1921,283 +3334,11 @@
    ]
   },
   {
-   "title": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/graph_theory_lab/",
-   "repo_url": "https://github.com/adminmrobo/graph_theory_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "기억 3부작 · LLM은 어디까지 기억할 수 있을까",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/llm_memory_trilogy/",
-   "repo_url": "https://github.com/adminmrobo/llm_memory_trilogy",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "뉴럴링크와 동물의 뇌",
-   "cat": "딥러닝·뇌과학",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/neuralink_animal_brain_ai/",
-   "repo_url": "https://github.com/adminmrobo/neuralink_animal_brain_ai",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "돈의 경맥 · 목차",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/fof-money-meridian-/",
-   "repo_url": "https://github.com/adminmrobo/fof-money-meridian-",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "드로잉 연구실 · 소품 특집 — 작은 물건을 주인공으로",
-   "cat": "AI 감각·생성",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_props/",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_props",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "맞다는 건가, 틀리다는 건가? — 매번 헷갈리는 p-value, 한 번에 이해하기",
    "cat": "통계·데이터 기초",
    "date": "2027-01-01",
    "site_url": "https://adminmrobo.github.io/what_is_p_value_lab/",
    "repo_url": "https://github.com/adminmrobo/what_is_p_value_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "수리 도감 — 인공지능을 위한 수리적 기초 | 연구소 식구가 돌아가며 안내하는 열다섯 장",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
-   "repo_url": "https://github.com/adminmrobo/math_basic_for_ai_dictionary",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "시각화 차트 도감 — 차트 32장이 답하는 질문",
-   "cat": "통계·데이터 기초",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/data_visualization_lab/",
-   "repo_url": "https://github.com/adminmrobo/data_visualization_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "신경망은 고양이를 어떻게  볼까? — 쪽지시험 대비반 | 신경망이 보는 법",
-   "cat": "딥러닝·뇌과학",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/neural_see_lab/",
-   "repo_url": "https://github.com/adminmrobo/neural_see_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "좌표로 본 라그랑주 승수 — 울타리 안의 최적점",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/lagrange_multiplier_lab/",
-   "repo_url": "https://github.com/adminmrobo/lagrange_multiplier_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "좌표축 위의 그릇 · 3D 지도로 본 모델 최적화",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/optimization_3d_map/",
-   "repo_url": "https://github.com/adminmrobo/optimization_3d_map",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/covariant_chase_lab/",
-   "repo_url": "https://github.com/adminmrobo/covariant_chase_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/optimization_test_lab/",
-   "repo_url": "https://github.com/adminmrobo/optimization_test_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "텐서 연구실",
-   "cat": "딥러닝·뇌과학",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/what_is_tensor/",
-   "repo_url": "https://github.com/adminmrobo/what_is_tensor",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 : 뉴런의 드롭아웃",
-   "cat": "딥러닝·뇌과학",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
-   "repo_url": "https://github.com/adminmrobo/Dropout-neural-network-tutorial",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
-   "repo_url": "https://github.com/adminmrobo/Tokenization-BPE-tutorial",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 EP.10 : 정답 대신 꿀 한 방울 — 강화학습 다섯 장면",
-   "cat": "머신러닝",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
-   "repo_url": "https://github.com/adminmrobo/haru_3d_reinforcement_learning_01_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다",
-   "cat": "경제·수학·최적화",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/stokes_theorem_lab/",
-   "repo_url": "https://github.com/adminmrobo/stokes_theorem_lab",
    "langs": [
     "ko",
     "en",
@@ -2225,38 +3366,6 @@
    ]
   },
   {
-   "title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-31",
-   "site_url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
-   "repo_url": "https://github.com/adminmrobo/my_article_09_color_vector_vs_text_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-29",
-   "site_url": "https://adminmrobo.github.io/ai_series_03/",
-   "repo_url": "https://github.com/adminmrobo/ai_series_03",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
    "cat": "AI 감각·생성",
    "date": "2026-12-29",
@@ -2273,261 +3382,11 @@
    ]
   },
   {
-   "title": "스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-26",
-   "site_url": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
-   "repo_url": "https://github.com/adminmrobo/Recursive-Self-Improvement",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "2장 후반 발표 · 병목을 찾아라",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/",
-   "repo_url": "https://github.com/adminmrobo/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
-   "langs": [
-    "ko"
-   ]
-  },
-  {
    "title": "4만 3천 편 중 만점 3편 · 연구실 모의 심사회 (ICLR 2027)",
    "cat": "LLM·추론 엔지니어링",
    "date": "2026-12-25",
    "site_url": "https://adminmrobo.github.io/iclr2027_top3_lab_review/",
    "repo_url": "https://github.com/adminmrobo/iclr2027_top3_lab_review",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "AI 에이전트 공식 속성 가이드 — 하루봇을 만들며 배우는 13장",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/agentic_ai_crash_guide/",
-   "repo_url": "https://github.com/adminmrobo/agentic_ai_crash_guide",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "AI로 풀어보는 게임 시리즈 — 연구실 식구들과 게임으로 배우는 AI",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ai_game_lab/",
-   "repo_url": "https://github.com/adminmrobo/ai_game_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/defense_for_ai_lab/",
-   "repo_url": "https://github.com/adminmrobo/defense_for_ai_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "Fish Market 연구실 · 머신러닝 핵심 개념 2",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/",
-   "repo_url": "https://github.com/adminmrobo/fish_market_learning_epoch_etc",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "LLM 공식에서 GPT-6까지 · 응용편",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/llm_applied_lab/",
-   "repo_url": "https://github.com/adminmrobo/llm_applied_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "LLM의 마법 주문서 — Automate Anything",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Automate_prompt_lab/",
-   "repo_url": "https://github.com/adminmrobo/Automate_prompt_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "가짜 사이트를 잡아라 — 피싱 사이트 탐지 연구실",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/catch_phishing/",
-   "repo_url": "https://github.com/adminmrobo/catch_phishing",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "같은 ∇, 다른 현장",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/nabla_field_lab/",
-   "repo_url": "https://github.com/adminmrobo/nabla_field_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "과적합 연구실 — \"제 모델이 최적이에요!\"의 함정 · 과적합 연구실",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Over_fitting_lab/",
-   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/sphere_tag_lab/",
-   "repo_url": "https://github.com/adminmrobo/sphere_tag_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/polygon_series_lab/",
-   "repo_url": "https://github.com/adminmrobo/polygon_series_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "나는 어디에 있는가? — 좌표계로 본 매핑",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/hello_space_lab/",
-   "repo_url": "https://github.com/adminmrobo/hello_space_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "뉴런 반응 연구실 · 신경망 칸은 어떻게 반응하고 배울까",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/neuron_reaction/",
-   "repo_url": "https://github.com/adminmrobo/neuron_reaction",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "데이터베이스 설계 연구실 — 데이터베이스 설계 15회차 연구실 해설",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/data_base_design/",
-   "repo_url": "https://github.com/adminmrobo/data_base_design",
    "langs": [
     "ko",
     "en",
@@ -2555,363 +3414,11 @@
    ]
   },
   {
-   "title": "딥러닝 설계도면 연구실 01 — 하루·모아·시아가 직접 그린 딥러닝 설계도면 9장 + 감수",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/",
-   "repo_url": "https://github.com/adminmrobo/deep_learning_model_design_lab_01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "마이너스 칸이 있는 방 — 시아·모아의 민코프스키 시공간",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/minkowski_space_lab/",
-   "repo_url": "https://github.com/adminmrobo/minkowski_space_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "말을 숫자로 바꾸는 20가지 방법 — NLP 치트시트를 5층 지도로 다시 읽기",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/nlp20_five_floor_map/",
-   "repo_url": "https://github.com/adminmrobo/nlp20_five_floor_map",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "매출이 없어도 기업가치는 만들 수 있다",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/valuation_without_revenue/",
-   "repo_url": "https://github.com/adminmrobo/valuation_without_revenue",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "머신러닝 모델 도감 · 엣센스",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/machine_learning_model_atlas/",
-   "repo_url": "https://github.com/adminmrobo/machine_learning_model_atlas",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "모든 데이터는 숫자가 된다 — 시리즈 목차 · 연구실 해설",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/data_to_numbers_lab/",
-   "repo_url": "https://github.com/adminmrobo/data_to_numbers_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 | 목차",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/vector_db_lab/",
-   "repo_url": "https://github.com/adminmrobo/vector_db_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "벡터 분석 랩 — 네 개의 자로 읽는 화살표",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/vector_analysis_lab/",
-   "repo_url": "https://github.com/adminmrobo/vector_analysis_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "보건통계 연구실",
    "cat": "인공지능 응용",
    "date": "2026-12-25",
    "site_url": "https://adminmrobo.github.io/health_stats_lab/",
    "repo_url": "https://github.com/adminmrobo/health_stats_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/numpy_basic_lab/",
-   "repo_url": "https://github.com/adminmrobo/numpy_basic_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "보면서 배우는 pandas",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/learn-pandas-visually_korean/",
-   "repo_url": "https://github.com/adminmrobo/learn-pandas-visually_korean",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "블록체인 1장 · 장부의 진화",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch01/",
-   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "블록체인 2장 · 블록체인 기술",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch02/",
-   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch02",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "블록체인 3장 · 비트코인",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/blockchain_finance_ch03/",
-   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch03",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "비즈니스를 위한 데이터 과학 연구실",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/data_science_for_business/",
-   "repo_url": "https://github.com/adminmrobo/data_science_for_business",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "비지도학습 물고기 연구실 — 라벨링 없이 맞추는 AI (목차)",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/unsupervised_fish_lab/",
-   "repo_url": "https://github.com/adminmrobo/unsupervised_fish_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "생성형 AI 활용 전략 · 목차",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
-   "repo_url": "https://github.com/adminmrobo/generative-ai-prompt-strategy",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/voice_x_ai/",
-   "repo_url": "https://github.com/adminmrobo/voice_x_ai",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "시계열 3부작 · ARIMA와 LSTM",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/timeseries-trilogy/",
-   "repo_url": "https://github.com/adminmrobo/timeseries-trilogy",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
-   "repo_url": "https://github.com/adminmrobo/neural_net_from_scratch_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "얼굴 알아맞히기 게임 · 20챕터로 배우는 CNN",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/cnn_face_game_lab/",
-   "repo_url": "https://github.com/adminmrobo/cnn_face_game_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "역전파 연구실 · 손잡이 33개를 한 번에 돌리는 법",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/backprop_lab/",
-   "repo_url": "https://github.com/adminmrobo/backprop_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/movie_x_ai/",
-   "repo_url": "https://github.com/adminmrobo/movie_x_ai",
    "langs": [
     "ko",
     "en",
@@ -2939,192 +3446,6 @@
    ]
   },
   {
-   "title": "온톨로지를 VFX로 그리면 — 지식 그래프와 시각화 · 자연어 분석과 LLM 연구실",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ontology_kg_vfx/",
-   "repo_url": "https://github.com/adminmrobo/ontology_kg_vfx",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "왜 지금 온톨로지인가 · 연구실 리포트(동향)",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ontology_trend_report/",
-   "repo_url": "https://github.com/adminmrobo/ontology_trend_report",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "우리나라 주식시장의 변동성 분해 분석 (박사논문)",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
-   "repo_url": "https://github.com/adminmrobo/my_article_00_Korean_stockmarket_volatility_study",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/hilbert_space_lab/",
-   "repo_url": "https://github.com/adminmrobo/hilbert_space_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "인공지능을 위한 수학 기초",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/math_for_ai_lab/",
-   "repo_url": "https://github.com/adminmrobo/math_for_ai_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "인슈어테크 #1 · 분류 모델",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_01/",
-   "repo_url": "https://github.com/adminmrobo/insurtech__case_classification_model_01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "인슈어테크 #2 · 분류 모델 실전",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/insurtech__case_classification_model_02/",
-   "repo_url": "https://github.com/adminmrobo/insurtech__case_classification_model_02",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "인슈어테크 #3 · 회귀 모델",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/",
-   "repo_url": "https://github.com/adminmrobo/insurtech__case_regreesion_model_01",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "인슈어테크 #4 · 회귀 모델 실전",
-   "cat": "금융·핀테크·블록체인",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/",
-   "repo_url": "https://github.com/adminmrobo/insurtech__case_regreesion_model_02",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "일할 사람이 줄어든다",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/aging_ai_labor_research/",
-   "repo_url": "https://github.com/adminmrobo/aging_ai_labor_research",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "자율주행차 배터리 AI 공장 — 공장 목록",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/",
-   "repo_url": "https://github.com/adminmrobo/how_to_make_ai_model_factory_version",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "잘 못들었습니다... 불완전한 텍스트 명령을 극복하는 로봇의 강화학습 및 베이지안 추론",
-   "cat": "인공지능 응용",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/",
-   "repo_url": "https://github.com/adminmrobo/Reinforcement-Learning-lab_project_01",
-   "langs": [
-    "ko"
-   ]
-  },
-  {
    "title": "점추정과 신뢰구간",
    "cat": "통계·데이터 기초",
    "date": "2026-12-25",
@@ -3141,107 +3462,11 @@
    ]
   },
   {
-   "title": "주판봇의 그리스 문자 특강 — α부터 ω까지 읽어 보기",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/greek_letters_lab/",
-   "repo_url": "https://github.com/adminmrobo/greek_letters_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/kalman_mpc_lab/",
-   "repo_url": "https://github.com/adminmrobo/kalman_mpc_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "초보자도 쉽게 따라하는 DB 환경 설치",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/how_to_start_db/",
-   "repo_url": "https://github.com/adminmrobo/how_to_start_db",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "카파시의 방법론 — 한국어 데이터로 검증하다",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/karpathy_method_korean/",
-   "repo_url": "https://github.com/adminmrobo/karpathy_method_korean",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도",
    "cat": "경제·수학·최적화",
    "date": "2026-12-25",
    "site_url": "https://adminmrobo.github.io/pacing_problem_lab/",
    "repo_url": "https://github.com/adminmrobo/pacing_problem_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "폭염이 아니라 '폭염 피해'를 예보한다 — 태양 에너지 데이터로 만든 폭염 피해 예보 | 폭염 연구실",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/heat_wave_lab/",
-   "repo_url": "https://github.com/adminmrobo/heat_wave_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "플레이어의 다음 수 · 연구실",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/markov_player/",
-   "repo_url": "https://github.com/adminmrobo/markov_player",
    "langs": [
     "ko",
     "en",
@@ -3285,22 +3510,6 @@
    ]
   },
   {
-   "title": "하루에 다 끝내는 자연어 분석 서머리 노트",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/LLM_summary_note/",
-   "repo_url": "https://github.com/adminmrobo/LLM_summary_note",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "하루의 구글시트 연구실",
    "cat": "통계·데이터 기초",
    "date": "2026-12-25",
@@ -3317,203 +3526,11 @@
    ]
   },
   {
-   "title": "하루의 실험실 : 얼려 두고 덧붙이는 LoRA",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/",
-   "repo_url": "https://github.com/adminmrobo/LoRA-fine-tuning-tutorial",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 : 필터를 미끄러뜨리는 망 (CNN)",
-   "cat": "딥러닝·뇌과학",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/CNN-neural-network-tutorial/",
-   "repo_url": "https://github.com/adminmrobo/CNN-neural-network-tutorial",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 EP.04 1부 : 시아와 모아는 얼마나 멀까 — 공간 속 거리",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/Distance-metrics-tutorial/",
-   "repo_url": "https://github.com/adminmrobo/Distance-metrics-tutorial",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 실험실 EP.06 : 주판봇의 고전 머신러닝 — 나누고, 묶고, 줄이고, 재 보기",
-   "cat": "머신러닝",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/",
-   "repo_url": "https://github.com/adminmrobo/haru_3d_classic_learning_model_02_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 첫 브리핑 — 리만 가설",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/riemann_hypothesis_lab/",
-   "repo_url": "https://github.com/adminmrobo/riemann_hypothesis_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/python_library_lab/",
-   "repo_url": "https://github.com/adminmrobo/python_library_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "확률 vs 가능도(우도) — 초파리의 케이크 상자 | 고급통계 연구실",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/likelihood_vs_probability/",
-   "repo_url": "https://github.com/adminmrobo/likelihood_vs_probability",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "확률로 읽는 보안 사건 · 승인 기록 유출",
    "cat": "LLM·추론 엔지니어링",
    "date": "2026-12-25",
    "site_url": "https://adminmrobo.github.io/agent_secret_leak_lab/",
    "repo_url": "https://github.com/adminmrobo/agent_secret_leak_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "확률분포 딕셔너리와 분포표 연구실",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/probability_distribution_dictionary/",
-   "repo_url": "https://github.com/adminmrobo/probability_distribution_dictionary",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "자물쇠와 열쇠 연구실 — 문은 단단하다, 문 앞을 지켜라",
-   "cat": "인공지능 응용",
-   "date": "2026-12-11",
-   "site_url": "https://adminmrobo.github.io/lock_and_key_lab/",
-   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "테크노마기아 연대기 — 연구실 식구들의 이세계 인공지능 모험",
-   "cat": "인공지능 응용",
-   "date": "2026-12-11",
-   "site_url": "https://adminmrobo.github.io/technomagia_chronicles/",
-   "repo_url": "https://github.com/adminmrobo/technomagia_chronicles",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "특허 연구실 — 주판봇과 초파리의 특허 만담",
-   "cat": "공공·사회 프로젝트",
-   "date": "2026-12-06",
-   "site_url": "https://adminmrobo.github.io/patent_lab/",
-   "repo_url": "https://github.com/adminmrobo/patent_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "굽은 지구 구조 작전 — 무인도 세 곳의 조난 신호와 최단 거리",
-   "cat": "경제·수학·최적화",
-   "date": "2026-12-04",
-   "site_url": "https://adminmrobo.github.io/curved_space_lab/",
-   "repo_url": "https://github.com/adminmrobo/curved_space_lab",
    "langs": [
     "ko",
     "en",
@@ -3562,22 +3579,6 @@
    "date": "2026-12-04",
    "site_url": "https://adminmrobo.github.io/Anomaly_detection_tatics/",
    "repo_url": "https://github.com/adminmrobo/Anomaly_detection_tatics",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "모델 채용 위원회 2차 공채 · 딥러닝",
-   "cat": "머신러닝",
-   "date": "2026-11-27",
-   "site_url": "https://adminmrobo.github.io/DL_model_hiring_committee/",
-   "repo_url": "https://github.com/adminmrobo/DL_model_hiring_committee",
    "langs": [
     "ko",
     "en",
