@@ -45,10 +45,10 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
 .stats li{display:flex;align-items:baseline;gap:6px}
 .stats b{font-family:var(--mono);font-size:1.35rem;line-height:1}
 .stats span{font-size:.8rem;color:var(--muted)}
-/* 왼쪽 위 서울 시계(대한민국 표준시) + 음악 버튼 (data/music.json — 관리실 '음악' 탭) */
+/* 왼쪽 위 시계(고른 언어의 기준 도시, 초 단위) + 음악 버튼 (data/music.json — 관리실 '음악' 탭) */
 .clk{display:inline-flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:0;padding:6px 14px 5px;border:2px solid var(--line);border-radius:12px 12px 0 0;background:var(--ink);color:#fbfaf7;font-family:var(--mono);font-size:clamp(.74rem,1.1vw,.86rem);line-height:1.2;box-shadow:3px -3px 0 #e0a92e;white-space:nowrap}
 .clk .cz{font-size:.74em;font-weight:600;letter-spacing:.14em;color:#f2c744;opacity:.9}
-.clk time{font-weight:700;letter-spacing:.03em;color:#fbfaf7}
+.clk time{font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.03em;color:#fbfaf7}
 .clk .sz[hidden]{display:none}
 .clk .sz{font-size:.74em;color:#c9c6bd;border-left:1px solid #4a4f52;padding-left:8px;letter-spacing:.04em}
 /* 시계 옆 OST 플레이어 탭 — 같은 짙은 탭 모양. 설정은 data/music.json(관리실 '음악' 탭) */
@@ -163,16 +163,21 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
   .ost{padding:5px 8px 7px;gap:5px;font-size:.72rem;margin-right:14px}
   .ost .tt{width:8em}
 }
-/* 아주 좁은 화면: 서울 시각 보조 표시와 시간대 약어는 접어서 한 줄 유지 */
+/* 시계가 초까지 보이므로 폭이 줄면 차례로 접는다: 서울 보조 시각 → 날짜·시간대 약어 → (휴대폰) 도시 이름을 시각 위로 */
+@media (max-width:960px){.clk .sz{display:none!important}}
+@media (max-width:760px){.clk{flex:none}.clk #clkD,.clk #clkZ{display:none}}
+@media (max-width:600px){
+  .clk{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;line-height:1}
+  .clk .cz{letter-spacing:.08em}
+  .ost .tt,.ost .n{display:none}
+}
 @media (max-width:480px){
-  .clk .sz,.clk #clkZ{display:none!important}
   .ost .tt,.ost .n,.ost .k,.ost #oMute,.ost #oPrev,.ost #oNext{display:none!important}
   .ost{margin-right:10px;padding:5px 7px 7px}
   .brand{font-size:.84rem;letter-spacing:.02em}
   .tabs{margin-left:10px}
 }
 @media (max-width:420px){
-  .clk #clkC{display:none}
   .clk{font-size:.7rem}
   .crew{padding-top:66px}
   .idea{position:static;margin:12px 20px 0;max-width:none;justify-self:start}
@@ -221,7 +226,7 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
 <div class="wrap">
   <div class="tabs">
     <p class="brand">Reon Ahn's page</p>
-    <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span></div>
+    <div class="clk" id="clk" aria-live="off"><span class="cz" id="clkC">SEOUL</span><time id="clkT"><span id="clkD"></span><span id="clkH"></span></time><span class="cz" id="clkZ">KST</span><span class="sz" id="clkS" hidden></span></div>
     <div class="ost" id="ost" hidden role="group" aria-label="배경 음악"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="k">OST</span><button type="button" id="oPrev" aria-label="이전 곡"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 0h2v8H0zM6 0h2v8H6V7H5V6H4V5H3V3h1V2h1V1h1z"/></svg></button><button type="button" class="pl" id="oPlay" aria-label="음악 재생"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0h2v1h1v1h1v1h1v2H5v1H4v1H3v1H1z"/></svg></button><button type="button" id="oNext" aria-label="다음 곡"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M6 0h2v8H6zM0 0h2v1h1v1h1v1h1v2H4v1H3v1H2v1H0z"/></svg></button><span class="tt" id="oTt"><span></span></span><span class="n" id="oN"></span><button type="button" id="oMute" aria-label="소리 끄기"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM6 2h1v4H6z"/></svg></button><span class="bar" id="oBar" title="재생 위치"><i></i></span></div>
   </div>
   <section class="hero" aria-labelledby="ttl">
@@ -401,30 +406,39 @@ h1.logo .lab{font:700 clamp(.78rem,1.15vw,.95rem)/1 var(--mono);letter-spacing:.
   }
   /* 공지 제목 번역 — 통째로 사전에 있으면 그것, 자동 공지('업데이트 — 콘텐츠 제목')는 머리말과 콘텐츠 제목을 따로 번역해 잇는다 */
   function TN(t){var x=T(t);if(x!==t)return x;var m=/^(업데이트|새 콘텐츠 공개) — (.+)$/.exec(t);return m?T(m[1])+' — '+T(m[2]):t;}
-  /* 시계 — 고른 언어의 기준 시각 (한국어 서울 · 일본어 도쿄 · 중국어 베이징 · 우즈베크어 타슈켄트 · 러시아어 모스크바 · 베트남어 하노이).
-     영어는 쓰는 나라가 많아 방문자 기기의 시간대를 따른다. */
-  var TZ={ko:['Asia/Seoul','SEOUL','KST'],ja:['Asia/Tokyo','TOKYO','JST'],zh:['Asia/Shanghai','BEIJING','CST'],
+  /* 시계 — 고른 언어의 기준 시각을 초 단위로 (한국어 서울 · 영어 뉴욕 · 일본어 도쿄 · 중국어 베이징 · 우즈베크어 타슈켄트 · 러시아어 모스크바 · 베트남어 하노이).
+     시각은 방문자 기기 시계에서 계산한다(서버 통신 없음). 뉴욕은 서머타임에 따라 EST/EDT가 저절로 바뀐다.
+     가볍게: 표시 도구(Intl)는 언어를 바꿀 때만 새로 만들고, 타이머는 항상 하나, 탭이 가려지면 멈춘다. */
+  var TZ={ko:['Asia/Seoul','SEOUL','KST'],en:['America/New_York','NEW YORK',''],ja:['Asia/Tokyo','TOKYO','JST'],zh:['Asia/Shanghai','BEIJING','CST'],
     uz:['Asia/Tashkent','TASHKENT','UZT'],ru:['Europe/Moscow','MOSCOW','MSK'],vi:['Asia/Ho_Chi_Minh','HANOI','ICT']};
-  function zoneOf(L){if(TZ[L])return TZ[L];
-    var z='UTC';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';}catch(e){}
-    var city=(z.split('/').pop()||'UTC').replace(/_/g,' ').toUpperCase(),ab='';
-    try{ab=(new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'short'}).formatToParts(new Date()).filter(function(p){return p.type==='timeZoneName';})[0]||{}).value||'';}catch(e){}
-    if(z==='Asia/Seoul')ab='KST';
-    return [z,city,ab||'LOCAL'];}
-  function clock(){var t=document.getElementById('clkT');if(!t)return;var d=new Date(),L=(window.AhnI18n&&AhnI18n.lang)||'ko',Z=zoneOf(L);
-    document.getElementById('clkC').textContent=Z[1];document.getElementById('clkZ').textContent=Z[2];
-    try{var f=new Intl.DateTimeFormat(L==='ko'?'ko-KR':L,{timeZone:Z[0],month:'2-digit',day:'2-digit',weekday:'short'}).formatToParts(d),g={};f.forEach(function(p){g[p.type]=p.value;});
-      var hm=new Intl.DateTimeFormat('en-GB',{timeZone:Z[0],hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
-      var wd=g.weekday;if(L==='uz'){var n=new Intl.DateTimeFormat('en-US',{timeZone:Z[0],weekday:'short'}).format(d);wd={Mon:'Du',Tue:'Se',Wed:'Ch',Thu:'Pa',Fri:'Ju',Sat:'Sh',Sun:'Ya'}[n]||wd;}
-      t.textContent=g.month+'.'+g.day+' ('+wd+') '+hm;}
-    catch(e){var k=new Date(d.getTime()+9*3600e3);t.textContent=k.toISOString().slice(5,10).replace('-','.')+' '+k.toISOString().slice(11,16);
-      document.getElementById('clkC').textContent='SEOUL';document.getElementById('clkZ').textContent='KST';}
-    /* 외국어 화면에서는 서울 시각을 작게 함께 (방문자 시간대가 서울이면 생략) */
-    var S=document.getElementById('clkS');
-    if(Z[0]!=='Asia/Seoul'){try{S.textContent='SEOUL '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(d)+' KST';S.hidden=false;}catch(e){S.hidden=true;}}
-    else S.hidden=true;
-    t.dateTime=d.toISOString();}
-  clock();setTimeout(function(){clock();setInterval(clock,60000);},60000-Date.now()%60000+50);
+  var CK=null,ckT=0;
+  function put(id,x){var e=document.getElementById(id);if(e.textContent!==x)e.textContent=x;}
+  function part(f,d,k){return (f.formatToParts(d).filter(function(p){return p.type===k;})[0]||{}).value||'';}
+  function mkClock(L){var Z=TZ[L]||TZ.ko,z=Z[0],HM={timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false};
+    return {L:L,Z:Z,min:-1,
+      date:new Intl.DateTimeFormat(L==='ko'?'ko-KR':L,{timeZone:z,month:'2-digit',day:'2-digit',weekday:'short'}),
+      wdEn:L==='uz'?new Intl.DateTimeFormat('en-US',{timeZone:z,weekday:'short'}):null,
+      abbr:Z[2]?null:new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'short'}),
+      time:new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}),
+      seoul:z==='Asia/Seoul'?null:new Intl.DateTimeFormat('en-GB',HM)};}
+  function clock(){var t=document.getElementById('clkT');if(!t)return;var d=new Date(),L=AhnI18n.lang||'ko';
+    try{
+      if(!CK||CK.L!==L)CK=mkClock(L);
+      var m=Math.floor(d.getTime()/60000);
+      if(m!==CK.min){CK.min=m;   // 날짜·시간대 이름·서울 보조 시각은 1분에 한 번만
+        var g={};CK.date.formatToParts(d).forEach(function(p){g[p.type]=p.value;});
+        var wd=CK.wdEn?({Mon:'Du',Tue:'Se',Wed:'Ch',Thu:'Pa',Fri:'Ju',Sat:'Sh',Sun:'Ya'}[CK.wdEn.format(d)]||g.weekday):g.weekday;
+        put('clkD',g.month+'.'+g.day+' ('+wd+')\u00a0');
+        put('clkC',CK.Z[1]);put('clkZ',CK.Z[2]||part(CK.abbr,d,'timeZoneName'));
+        /* 외국어 화면에서는 서울 시각을 작게 함께 */
+        var S=document.getElementById('clkS');S.hidden=!CK.seoul;if(CK.seoul)put('clkS','SEOUL '+CK.seoul.format(d)+' KST');
+        t.dateTime=d.toISOString();}
+      var h=document.getElementById('clkH'),x=CK.time.format(d);
+      if(h.firstChild)h.firstChild.data=x;else h.textContent=x;}
+    catch(e){CK=null;var k=new Date(d.getTime()+9*3600e3).toISOString();put('clkD',k.slice(5,10).replace('-','.')+'\u00a0');put('clkH',k.slice(11,19));
+      put('clkC','SEOUL');put('clkZ','KST');document.getElementById('clkS').hidden=true;}}
+  function tick(){clearTimeout(ckT);if(document.hidden)return;clock();ckT=setTimeout(tick,1000-Date.now()%1000+5);}
+  document.addEventListener('visibilitychange',tick);tick();
   /* OST 플레이어 — 방문자가 ▶를 눌러야 재생(브라우저 자동 재생 제한). 곡이 끝나면 다음 곡. 소리 크기·끄기는 방문자 브라우저에 기억 */
   (function(){var $=function(i){return document.getElementById(i);},box=$('ost'),bP=$('oPlay'),bPrev=$('oPrev'),bNext=$('oNext'),bM=$('oMute'),tt=$('oTt'),nn=$('oN'),bar=$('oBar'),fill=bar.firstChild,M=null,au=null,i=0,order=[];
     var IC={play:'<path d="M1 0h2v1h1v1h1v1h1v2H5v1H4v1H3v1H1z"/>',pause:'<path d="M1 0h2v8H1zM5 0h2v8H5z"/>',vol:'<path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM6 2h1v4H6z"/>',mute:'<path d="M0 2h2v4H0zM2 2h1V1h1V0h1v8H4V7H3V6H2zM5 2h1v1h1V2h1v1H7v2h1v1H7V5H6v1H5V5h1V3H5z"/>'};
