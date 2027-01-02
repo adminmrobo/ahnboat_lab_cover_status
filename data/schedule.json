@@ -2,11 +2,11 @@
  "updated": "2027-01-02",
  "todo": [
   {
-   "title": "구조 먼저 그리기 연구실 20 · 운동·스포츠 편",
+   "title": "40KB의 마법 — 픽셀에서 DLSS까지",
    "cat": "AI 감각·생성",
    "date": "2027-01-02",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_20/",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_20",
+   "site_url": "https://adminmrobo.github.io/pixel_to_dlss_lab/",
+   "repo_url": "https://github.com/adminmrobo/pixel_to_dlss_lab",
    "langs": [
     "ko"
    ]
@@ -385,6 +385,40 @@
     "vi"
    ],
    "progress": 97
+  },
+  {
+   "title": "구조 먼저 그리기 연구실 20 · 운동·스포츠 편",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_20/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_20",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 96
+  },
+  {
+   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
+   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 83
   },
   {
    "title": "구조로 이해하는 이미지 생성",
@@ -1159,6 +1193,23 @@
    "progress": 90
   },
   {
+   "title": "초파리 연구실 GPT 이미지 갤러리",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
+   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 50
+  },
+  {
    "title": "초파리 연구실의 딥러닝 A to Z",
    "cat": "딥러닝·뇌과학",
    "date": "2027-01-02",
@@ -1516,23 +1567,6 @@
    "progress": 96
   },
   {
-   "title": "구조 먼저 보는 캐릭터 그리기 연구실 — 픽셀 캐릭터를 실사까지",
-   "cat": "AI 감각·생성",
-   "date": "2027-01-01",
-   "site_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
-   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 83
-  },
-  {
    "title": "그리기 연구실 01 · 기분 편 — 같은 얼굴, 다른 마음",
    "cat": "AI 감각·생성",
    "date": "2027-01-01",
@@ -1633,23 +1667,6 @@
     "vi"
    ],
    "progress": 93
-  },
-  {
-   "title": "초파리 연구실 GPT 이미지 갤러리",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-29",
-   "site_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
-   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 50
   },
   {
    "title": "구조 먼저 그리기 연구실 02 · 실천편 — 주름과 그림자를 직접 넣어 보기",

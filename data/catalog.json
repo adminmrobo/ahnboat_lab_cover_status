@@ -2047,6 +2047,21 @@
    "thumb": "thumbs/repos/voice_x_ai.jpg"
   },
   {
+   "title": "40KB의 마법 — 픽셀에서 DLSS까지",
+   "summary": "게임 하나가 40KB이던 시절부터 AI가 화면을 채우는 지금까지, 그림을 덜 그려 온 방법을 연구소 식구들과 실험합니다.",
+   "cat": "AI 감각·생성",
+   "mid": "만들어 내기",
+   "sub": "픽셀과 렌더링",
+   "kind": "repo",
+   "repo_url": "https://github.com/adminmrobo/pixel_to_dlss_lab",
+   "site_url": "https://adminmrobo.github.io/pixel_to_dlss_lab/",
+   "link": "",
+   "langs": [
+    "ko"
+   ],
+   "thumb": "thumbs/repos/pixel_to_dlss_lab.jpg"
+  },
+  {
    "title": "AI는 동작을 어떻게 알아보고 만들까?",
    "summary": "동작을 알아보는 AI와 동작을 만드는 AI의 원리",
    "cat": "AI 감각·생성",
@@ -2755,7 +2770,13 @@
    "site_url": "https://adminmrobo.github.io/drawing_lab_20/",
    "link": "",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
    "thumb": "thumbs/repos/drawing_lab_20.jpg",
    "labels": [
@@ -4388,7 +4409,7 @@
   },
   {
    "title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
-   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 274편을 분야별로 모은 목록.",
+   "summary": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 276편을 분야별로 모은 목록.",
    "cat": "경제·수학·최적화",
    "mid": "수학",
    "sub": "수학 기초",
@@ -6893,7 +6914,7 @@
     "ru",
     "vi"
    ],
-   "thumb": "thumbs/cats/C10-M2.webp"
+   "thumb": "thumbs/repos/fruitfly-lab-pose-female-member.jpg"
   },
   {
    "title": "Haru & Intern's TIMER",
@@ -7465,6 +7486,18 @@
     "화면 채우기"
    ],
    "image": "thumbs/cats/subs/generation--ai-rendering.webp"
+  },
+  {
+   "cat": "AI 감각·생성",
+   "mid": "만들어 내기",
+   "name": "픽셀과 렌더링",
+   "desc": "사진의 점을 세는 데서 시작해 40KB 게임, 3D 렌더링, DLSS까지 이어지는 초보자용 7부.",
+   "keywords": [
+    "픽셀아트",
+    "렌더링",
+    "DLSS"
+   ],
+   "image": "thumbs/repos/pixel_to_dlss_lab.jpg"
   },
   {
    "cat": "AI 감각·생성",

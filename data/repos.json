@@ -645,7 +645,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:11Z",
+  "pushed_at": "2027-01-02T04:19:50Z",
   "has_manifest": true,
   "covers": [
    {
@@ -1757,7 +1757,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 37728668
+  "size_bytes": 37808670
  },
  {
   "repo": "adminmrobo.github.io",
@@ -1766,13 +1766,13 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo.github.io",
   "pages_url": "https://adminmrobo.github.io/adminmrobo.github.io/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T01:35:02Z",
+  "pushed_at": "2027-01-02T06:57:08Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": null,
-  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 274편을 분야별로 모은 목록.",
+  "site_desc": "인공지능·머신러닝·통계·수학·경제를 쉬운 말로 풀어 주는 ahnboat lab 연구실 해설 276편을 분야별로 모은 목록.",
   "status": "unknown",
   "checked_at": "2027-01-02",
   "site_title": "ahnboat lab 연구실 해설 전체 목록 — AI·통계·수학·경제",
@@ -1824,7 +1824,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 12575070
+  "size_bytes": 12673650
  },
  {
   "repo": "agent_secret_leak_lab",
@@ -2563,7 +2563,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T13:44:48Z",
+  "pushed_at": "2027-01-02T05:44:52Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2674,7 +2674,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30213058
+  "size_bytes": 30217527
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2737,7 +2737,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_explainer",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_explainer/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T18:28:11Z",
+  "pushed_at": "2027-01-02T07:38:31Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2848,7 +2848,7 @@
    "pages_checked": 0
   },
   "has_pages": true,
-  "size_bytes": 39623091
+  "size_bytes": 39876062
  },
  {
   "repo": "ahnboat_lab_gallery",
@@ -2857,7 +2857,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T01:57:40Z",
+  "pushed_at": "2027-01-02T03:21:25Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2968,7 +2968,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13868124
+  "size_bytes": 13868226
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3087,7 +3087,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T00:32:02Z",
+  "pushed_at": "2027-01-02T03:16:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3245,7 +3245,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54709963
+  "size_bytes": 54880359
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3374,7 +3374,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T02:15:31Z",
+  "pushed_at": "2027-01-02T07:54:21Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3565,7 +3565,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 856992599
+  "size_bytes": 874610253
  },
  {
   "repo": "ahns_rewards_lab",
@@ -26630,7 +26630,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_20",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_20/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T01:14:15Z",
+  "pushed_at": "2027-01-02T04:19:48Z",
   "has_manifest": false,
   "covers": [
    {
@@ -26819,34 +26819,103 @@
     "https://adminmrobo.github.io/drawing_lab_20/index.html#export"
    ],
    "files": [],
-   "by_lang": {}
+   "by_lang": {
+    "en": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ja": {
+     "checked": 4,
+     "kg": 4
+    },
+    "ru": {
+     "checked": 4,
+     "kg": 4
+    },
+    "uz": {
+     "checked": 4,
+     "kg": 4
+    },
+    "vi": {
+     "checked": 4,
+     "kg": 4
+    },
+    "zh": {
+     "checked": 4,
+     "kg": 4
+    }
+   }
   },
   "i18n": {
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "pages": {
-    "ko": 16
+    "ko": 16,
+    "en": 16,
+    "zh": 16,
+    "ja": 16,
+    "uz": 16,
+    "ru": 16,
+    "vi": 16
    },
    "partial": [],
    "complete": true,
-   "readme_langs": [],
+   "readme_langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
    "links": {
-    "ko": "https://adminmrobo.github.io/drawing_lab_20/index.html"
+    "ko": "https://adminmrobo.github.io/drawing_lab_20/index.html",
+    "en": "https://adminmrobo.github.io/drawing_lab_20/index.en.html",
+    "zh": "https://adminmrobo.github.io/drawing_lab_20/index.zh.html",
+    "ja": "https://adminmrobo.github.io/drawing_lab_20/index.ja.html",
+    "uz": "https://adminmrobo.github.io/drawing_lab_20/index.uz.html",
+    "ru": "https://adminmrobo.github.io/drawing_lab_20/index.ru.html",
+    "vi": "https://adminmrobo.github.io/drawing_lab_20/index.vi.html"
    },
    "first_path": {
-    "ko": "index.html"
+    "ko": "index.html",
+    "en": "index.en.html",
+    "zh": "index.zh.html",
+    "ja": "index.ja.html",
+    "uz": "index.uz.html",
+    "ru": "index.ru.html",
+    "vi": "index.vi.html"
    }
   },
   "languages": {
    "codes": [
-    "ko"
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
    ],
-   "count": 1,
+   "count": 7,
    "complete": true,
    "pages_by_lang": {
-    "ko": 16
+    "ko": 16,
+    "en": 16,
+    "zh": 16,
+    "ja": 16,
+    "uz": 16,
+    "ru": 16,
+    "vi": 16
    }
   },
   "skills": {
@@ -26868,7 +26937,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 51367768
+  "size_bytes": 82366791
  },
  {
   "repo": "drawing_lab_engine_part01",
@@ -26877,7 +26946,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T22:42:00Z",
+  "pushed_at": "2027-01-02T07:44:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27026,7 +27095,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 32650961
+  "size_bytes": 36920141
  },
  {
   "repo": "drawing_lab_engine_part02",
@@ -27035,7 +27104,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part02/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T01:16:09Z",
+  "pushed_at": "2027-01-02T08:10:07Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27123,7 +27192,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 187896366
+  "size_bytes": 238713063
  },
  {
   "repo": "drawing_lab_fun",
@@ -31415,14 +31484,25 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T13:23:37Z",
+  "pushed_at": "2027-01-02T07:46:12Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "manga/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "manga/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
   "thumb": "thumbs/repos/fruitfly-lab-expressions-for-lacal-LLM.jpg",
-  "site_desc": null,
-  "status": "unknown",
+  "site_desc": "로컬 그림 AI에 참고로 줄 연구소 식구 그림을, 연구소 옷이 아닌 것만 모은 곳입니다.",
+  "status": "ok",
   "checked_at": "2027-01-02",
   "site_title": "초파리 연구실 · 연구소 식구 이미지 라이브러리 (로컬 LLM·영상용)",
   "ontology": {
@@ -31517,7 +31597,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 359707903
+  "size_bytes": 513158579
  },
  {
   "repo": "fruitfly-lab-gpt-image-gallery",
@@ -31526,7 +31606,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T22:51:34Z",
+  "pushed_at": "2027-01-02T07:45:47Z",
   "has_manifest": false,
   "covers": [
    {
@@ -31648,7 +31728,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 256525504
+  "size_bytes": 257210654
  },
  {
   "repo": "fruitfly-lab-pose-female-member",
@@ -31657,14 +31737,25 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-pose-female-member",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T22:36:40Z",
+  "pushed_at": "2027-01-02T07:10:11Z",
   "has_manifest": false,
-  "covers": [],
+  "covers": [
+   {
+    "path": "images/manga/cover.webp",
+    "role": "cover",
+    "estimated": true
+   },
+   {
+    "path": "images/manga/og.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
   "redraw_count": 0,
   "redraw_ids": [],
-  "thumb": null,
-  "site_desc": null,
-  "status": "unknown",
+  "thumb": "thumbs/repos/fruitfly-lab-pose-female-member.jpg",
+  "site_desc": "문장 고르기 → 카메라 정하기 → 컴퓨터가 그리기 → 관절 검사하기 → 책장에 모으기",
+  "status": "ok",
   "checked_at": "2027-01-02",
   "site_title": "초파리 연구실 · 포즈 프롬프트 라이브러리 (여성 식구)",
   "ontology": {
@@ -31768,7 +31859,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 20763412
+  "size_bytes": 22487510
  },
  {
   "repo": "fruitfly_special_04",
@@ -32571,7 +32662,7 @@
   "repo_url": "https://github.com/adminmrobo/game_design_lab_01",
   "pages_url": "https://adminmrobo.github.io/game_design_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T23:12:23Z",
+  "pushed_at": "2027-01-02T07:26:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -32924,8 +33015,8 @@
    "px_fix": 0,
    "pages_checked": 25
   },
-  "has_pages": false,
-  "size_bytes": 12984511
+  "has_pages": true,
+  "size_bytes": 13038633
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -33516,7 +33607,7 @@
   "repo_url": "https://github.com/adminmrobo/genai_book_01",
   "pages_url": "https://adminmrobo.github.io/genai_book_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T11:14:23Z",
+  "pushed_at": "2027-01-02T03:36:59Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -33562,7 +33653,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 350892126
+  "size_bytes": 350899833
  },
  {
   "repo": "genai_book_01_lab",
@@ -38666,7 +38757,7 @@
   "repo_url": "https://github.com/adminmrobo/inference_engineering_study",
   "pages_url": "https://adminmrobo.github.io/inference_engineering_study/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:35:10Z",
+  "pushed_at": "2027-01-02T07:38:05Z",
   "has_manifest": true,
   "covers": [
    {
@@ -39280,7 +39371,7 @@
    "pages_checked": 30
   },
   "has_pages": true,
-  "size_bytes": 163868217
+  "size_bytes": 164201252
  },
  {
   "repo": "inference_engineering_study_week_01_article_01",
@@ -46439,7 +46530,7 @@
   "repo_url": "https://github.com/adminmrobo/machine_learning_class_lab",
   "pages_url": "https://adminmrobo.github.io/machine_learning_class_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T02:49:21Z",
+  "pushed_at": "2027-01-02T03:45:11Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -46506,7 +46597,7 @@
    "pages_checked": 21
   },
   "has_pages": true,
-  "size_bytes": 11957651
+  "size_bytes": 11957817
  },
  {
   "repo": "machine_learning_in_3d",
@@ -57856,7 +57947,7 @@
   "repo_url": "https://github.com/adminmrobo/open_character_image_gpt_vs_qwen21_local_lab_01",
   "pages_url": "https://adminmrobo.github.io/open_character_image_gpt_vs_qwen21_local_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-29T10:14:33Z",
+  "pushed_at": "2027-01-02T07:45:49Z",
   "has_manifest": false,
   "covers": [
    {
@@ -57925,7 +58016,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 301634860
+  "size_bytes": 302165898
  },
  {
   "repo": "open_character_image_qwen21_lora_swap_lab_02",
@@ -59639,6 +59730,385 @@
   },
   "has_pages": true,
   "size_bytes": 29032880
+ },
+ {
+  "repo": "pixel_to_dlss_lab",
+  "series_ko": "40KB의 마법",
+  "title_ko": "40KB의 마법 — 픽셀에서 DLSS까지",
+  "repo_url": "https://github.com/adminmrobo/pixel_to_dlss_lab",
+  "pages_url": "https://adminmrobo.github.io/pixel_to_dlss_lab/",
+  "default_branch": "main",
+  "pushed_at": "2027-01-02T08:11:22Z",
+  "has_manifest": true,
+  "covers": [
+   {
+    "path": "assets/img/cover_index.webp",
+    "role": "cover",
+    "id": "cover",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "teacher",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_index.jpg",
+    "role": "og",
+    "id": "og",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "teacher",
+     "asst",
+     "fly",
+     "jupanbot",
+     "sia",
+     "moa",
+     "x1",
+     "x2",
+     "x3"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_01.webp",
+    "role": "cover",
+    "id": "cover_01",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_01.jpg",
+    "role": "og",
+    "id": "og_01",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "asst",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_02.webp",
+    "role": "cover",
+    "id": "cover_02",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "sia",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_02.jpg",
+    "role": "og",
+    "id": "og_02",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "sia",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_03.webp",
+    "role": "cover",
+    "id": "cover_03",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "moa",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_03.jpg",
+    "role": "og",
+    "id": "og_03",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "asst",
+     "moa",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_04.webp",
+    "role": "cover",
+    "id": "cover_04",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "teacher",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_04.jpg",
+    "role": "og",
+    "id": "og_04",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "asst",
+     "teacher",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_05.webp",
+    "role": "cover",
+    "id": "cover_05",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "sia",
+     "teacher",
+     "fly"
+    ],
+    "robot": "none",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_05.jpg",
+    "role": "og",
+    "id": "og_05",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "asst",
+     "sia",
+     "teacher",
+     "fly"
+    ],
+    "robot": "none",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_06.webp",
+    "role": "cover",
+    "id": "cover_06",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "moa",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_06.jpg",
+    "role": "og",
+    "id": "og_06",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "moa",
+     "teacher",
+     "fly",
+     "jupanbot"
+    ],
+    "robot": "jupanbot-v2",
+    "status": "ok"
+   },
+   {
+    "path": "assets/img/cover_07.webp",
+    "role": "cover",
+    "id": "cover_07",
+    "size": [
+     1600,
+     900
+    ],
+    "characters": [
+     "asst",
+     "sia",
+     "moa",
+     "teacher"
+    ],
+    "robot": "none",
+    "status": "ok"
+   },
+   {
+    "path": "assets/og/og_07.jpg",
+    "role": "og",
+    "id": "og_07",
+    "size": [
+     1200,
+     630
+    ],
+    "characters": [
+     "asst",
+     "sia",
+     "moa",
+     "teacher"
+    ],
+    "robot": "none",
+    "status": "ok"
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/pixel_to_dlss_lab.jpg",
+  "site_desc": "그림을 덜 그려 온 방법을 연구소 식구들과 실험하는 해설. 글 안상선.",
+  "status": "ok",
+  "checked_at": "2027-01-02",
+  "site_title": "40KB의 마법 — 픽셀에서 DLSS까지",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 7,
+   "pages_total": 8,
+   "pages_checked": 8,
+   "kg_links": [
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/01_photo_pixels.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/02_video_frames.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/03_forty_kb_game.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/04_image_wall.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/05_one_model.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/06_draw_less.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/01_photo_pixels.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/02_video_frames.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/03_forty_kb_game.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/04_image_wall.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/05_one_model.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/06_draw_less.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#export"
+   ],
+   "files": [],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 8
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/pixel_to_dlss_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 8
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.7",
+     "versions": [
+      "1.7"
+     ],
+     "pages": 8
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 7
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.7",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 7,
+   "px_fix": 0,
+   "pages_checked": 8
+  },
+  "has_pages": true,
+  "size_bytes": 9981926
  },
  {
   "repo": "polygon_series_lab",

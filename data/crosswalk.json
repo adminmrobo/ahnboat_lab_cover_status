@@ -1,6 +1,6 @@
 {
 "note": "뼈대 주제와 이름이 맞는 노드(자동 후보). 사람이 보고 맞는 것만 해설 페이지 kg-raw에 broader로 옮긴다(ai-lab-retrofit 15-2).",
-"count": 76,
+"count": 75,
 "items": [
 {
 "node": "crime:expected-utility-crime",
@@ -322,20 +322,6 @@
 "confidence": "low",
 "pages": [
 "industrial-accident-prediction/ch2_data.html"
-]
-},
-{
-"node": "lab:concept/perspective",
-"ko": "원근",
-"topics": [
-"lab:topic/perspective"
-],
-"auto": true,
-"confidence": "low",
-"pages": [
-"ai_rendering/2-1_why_photos_are_flat.html",
-"ontology_kg_vfx/index.html",
-"ontology_second_barin_os/post.html"
 ]
 },
 {
