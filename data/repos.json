@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/adminmrobo/adminmrobo-lhopital_lab",
   "pages_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:07Z",
+  "pushed_at": "2027-01-02T08:44:16Z",
   "has_manifest": true,
   "covers": [
    {
@@ -636,7 +636,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 20581801
+  "size_bytes": 20845741
  },
  {
   "repo": "adminmrobo-structure_first_drawing_lab",
@@ -2563,7 +2563,7 @@
   "repo_url": "https://github.com/adminmrobo/ahn_boat_reviewer_lab",
   "pages_url": "https://adminmrobo.github.io/ahn_boat_reviewer_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T05:44:52Z",
+  "pushed_at": "2027-01-02T09:54:32Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2674,7 +2674,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 30217527
+  "size_bytes": 30230361
  },
  {
   "repo": "ahnboat_lab_character_add_packs",
@@ -2737,7 +2737,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_explainer",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_explainer/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:38:31Z",
+  "pushed_at": "2027-01-02T08:50:44Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2848,7 +2848,7 @@
    "pages_checked": 0
   },
   "has_pages": true,
-  "size_bytes": 39876062
+  "size_bytes": 39881431
  },
  {
   "repo": "ahnboat_lab_gallery",
@@ -2857,7 +2857,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_lab_gallery",
   "pages_url": "https://adminmrobo.github.io/ahnboat_lab_gallery/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T03:21:25Z",
+  "pushed_at": "2027-01-02T08:43:09Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -2968,7 +2968,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 13868226
+  "size_bytes": 14375057
  },
  {
   "repo": "ahnboat_lab_langpack",
@@ -3087,7 +3087,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_ontology_feed",
   "pages_url": "https://adminmrobo.github.io/ahnboat_ontology_feed/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T03:16:35Z",
+  "pushed_at": "2027-01-02T08:36:49Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3245,7 +3245,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 54880359
+  "size_bytes": 54983130
  },
  {
   "repo": "ahnboat_server_room_guards",
@@ -3374,7 +3374,7 @@
   "repo_url": "https://github.com/adminmrobo/ahnboat_translations",
   "pages_url": "https://adminmrobo.github.io/ahnboat_translations/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:54:21Z",
+  "pushed_at": "2027-01-02T09:52:02Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -3565,7 +3565,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 874610253
+  "size_bytes": 874749172
  },
  {
   "repo": "ahns_rewards_lab",
@@ -3574,7 +3574,7 @@
   "repo_url": "https://github.com/adminmrobo/ahns_rewards_lab",
   "pages_url": "https://adminmrobo.github.io/ahns_rewards_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:20Z",
+  "pushed_at": "2027-01-02T08:44:19Z",
   "has_manifest": false,
   "covers": [
    {
@@ -3896,7 +3896,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 24465853
+  "size_bytes": 24591229
  },
  {
   "repo": "ai-nlp-data-analysis",
@@ -3905,7 +3905,7 @@
   "repo_url": "https://github.com/adminmrobo/ai-nlp-data-analysis",
   "pages_url": "https://adminmrobo.github.io/ai-nlp-data-analysis/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:49:42Z",
+  "pushed_at": "2027-01-02T08:44:33Z",
   "has_manifest": false,
   "covers": [
    {
@@ -4489,7 +4489,7 @@
    "pages_checked": 27
   },
   "has_pages": true,
-  "size_bytes": 152165414
+  "size_bytes": 152761126
  },
  {
   "repo": "ai-power-chain-simulator",
@@ -4565,7 +4565,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_crime_lab",
   "pages_url": "https://adminmrobo.github.io/ai_crime_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:22Z",
+  "pushed_at": "2027-01-02T08:44:36Z",
   "has_manifest": true,
   "covers": [
    {
@@ -5105,7 +5105,7 @@
    "pages_checked": 21
   },
   "has_pages": true,
-  "size_bytes": 15392100
+  "size_bytes": 15581600
  },
  {
   "repo": "ai_cube_lab",
@@ -5114,7 +5114,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_cube_lab",
   "pages_url": "https://adminmrobo.github.io/ai_cube_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:25Z",
+  "pushed_at": "2027-01-02T08:44:38Z",
   "has_manifest": true,
   "covers": [
    {
@@ -6050,7 +6050,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 21017591
+  "size_bytes": 21347516
  },
  {
   "repo": "AI_for_cement_produce",
@@ -6059,7 +6059,7 @@
   "repo_url": "https://github.com/adminmrobo/AI_for_cement_produce",
   "pages_url": "https://adminmrobo.github.io/AI_for_cement_produce/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T18:51:57Z",
+  "pushed_at": "2027-01-02T08:44:00Z",
   "has_manifest": true,
   "covers": [
    {
@@ -6290,7 +6290,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 26947659
+  "size_bytes": 27031376
  },
  {
   "repo": "ai_for_cement_produce_07",
@@ -7424,7 +7424,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_rendering",
   "pages_url": "https://adminmrobo.github.io/ai_rendering/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:33Z",
+  "pushed_at": "2027-01-02T08:44:44Z",
   "has_manifest": false,
   "covers": [
    {
@@ -7801,7 +7801,7 @@
    "pages_checked": 20
   },
   "has_pages": true,
-  "size_bytes": 163638770
+  "size_bytes": 163937586
  },
  {
   "repo": "ai_series_03",
@@ -8041,7 +8041,7 @@
   "repo_url": "https://github.com/adminmrobo/ai_text_read_ability",
   "pages_url": "https://adminmrobo.github.io/ai_text_read_ability/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:38Z",
+  "pushed_at": "2027-01-02T08:45:55Z",
   "has_manifest": false,
   "covers": [
    {
@@ -8221,7 +8221,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 7871907
+  "size_bytes": 7893251
  },
  {
   "repo": "air_flow_lab",
@@ -9979,7 +9979,7 @@
   "repo_url": "https://github.com/adminmrobo/basic_economic_lab",
   "pages_url": "https://adminmrobo.github.io/basic_economic_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:31:16Z",
+  "pushed_at": "2027-01-02T08:46:05Z",
   "has_manifest": false,
   "covers": [
    {
@@ -10402,7 +10402,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 104830985
+  "size_bytes": 105128841
  },
  {
   "repo": "basic_statistics_lab",
@@ -10771,7 +10771,7 @@
   "repo_url": "https://github.com/adminmrobo/bayesian-statistics-for-data-scientists",
   "pages_url": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:31:29Z",
+  "pushed_at": "2027-01-02T08:46:15Z",
   "has_manifest": false,
   "covers": [
    {
@@ -11211,7 +11211,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 93537745
+  "size_bytes": 93881425
  },
  {
   "repo": "blockchain_finance_ch01",
@@ -11220,7 +11220,7 @@
   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch01",
   "pages_url": "https://adminmrobo.github.io/blockchain_finance_ch01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:31:31Z",
+  "pushed_at": "2027-01-02T08:46:18Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -11385,7 +11385,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 8089684
+  "size_bytes": 8219470
  },
  {
   "repo": "blockchain_finance_ch02",
@@ -11394,7 +11394,7 @@
   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch02",
   "pages_url": "https://adminmrobo.github.io/blockchain_finance_ch02/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:31:34Z",
+  "pushed_at": "2027-01-02T08:46:20Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -11559,7 +11559,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 8454843
+  "size_bytes": 8584629
  },
  {
   "repo": "blockchain_finance_ch03",
@@ -11568,7 +11568,7 @@
   "repo_url": "https://github.com/adminmrobo/blockchain_finance_ch03",
   "pages_url": "https://adminmrobo.github.io/blockchain_finance_ch03/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:31:37Z",
+  "pushed_at": "2027-01-02T08:46:22Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -11733,7 +11733,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 8772481
+  "size_bytes": 8902267
  },
  {
   "repo": "cashflow-lab",
@@ -14248,7 +14248,7 @@
   "repo_url": "https://github.com/adminmrobo/cost_theory_economic_view_lab",
   "pages_url": "https://adminmrobo.github.io/cost_theory_economic_view_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:32:02Z",
+  "pushed_at": "2027-01-02T08:46:24Z",
   "has_manifest": false,
   "covers": [
    {
@@ -14463,7 +14463,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 47839284
+  "size_bytes": 48015244
  },
  {
   "repo": "covariant_chase_lab",
@@ -16950,7 +16950,7 @@
   "repo_url": "https://github.com/adminmrobo/data_base_design",
   "pages_url": "https://adminmrobo.github.io/data_base_design/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:32:45Z",
+  "pushed_at": "2027-01-02T08:46:30Z",
   "has_manifest": true,
   "covers": [
    {
@@ -17676,7 +17676,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 75734104
+  "size_bytes": 75990820
  },
  {
   "repo": "data_science_for_business",
@@ -17685,7 +17685,7 @@
   "repo_url": "https://github.com/adminmrobo/data_science_for_business",
   "pages_url": "https://adminmrobo.github.io/data_science_for_business/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:32:57Z",
+  "pushed_at": "2027-01-02T08:46:39Z",
   "has_manifest": true,
   "covers": [
    {
@@ -19116,7 +19116,7 @@
    "pages_checked": 16
   },
   "has_pages": true,
-  "size_bytes": 92895941
+  "size_bytes": 93152069
  },
  {
   "repo": "data_set_2024_fintech",
@@ -19180,7 +19180,7 @@
   "repo_url": "https://github.com/adminmrobo/data_to_numbers_lab",
   "pages_url": "https://adminmrobo.github.io/data_to_numbers_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:33:04Z",
+  "pushed_at": "2027-01-02T08:46:43Z",
   "has_manifest": true,
   "covers": [
    {
@@ -19896,7 +19896,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 35880752
+  "size_bytes": 35984532
  },
  {
   "repo": "data_visualization_lab",
@@ -21117,7 +21117,7 @@
   "repo_url": "https://github.com/adminmrobo/deep_learning_class_lab",
   "pages_url": "https://adminmrobo.github.io/deep_learning_class_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:33:19Z",
+  "pushed_at": "2027-01-02T08:46:51Z",
   "has_manifest": false,
   "covers": [
    {
@@ -21316,7 +21316,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 82950636
+  "size_bytes": 83267751
  },
  {
   "repo": "deep_learning_model_design_lab_01",
@@ -21325,7 +21325,7 @@
   "repo_url": "https://github.com/adminmrobo/deep_learning_model_design_lab_01",
   "pages_url": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:33:22Z",
+  "pushed_at": "2027-01-02T08:46:53Z",
   "has_manifest": true,
   "covers": [
    {
@@ -21864,7 +21864,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 11427578
+  "size_bytes": 11579178
  },
  {
   "repo": "defense_for_ai_lab",
@@ -26946,7 +26946,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part01",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:44:35Z",
+  "pushed_at": "2027-01-02T13:36:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27095,7 +27095,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 36920141
+  "size_bytes": 38023030
  },
  {
   "repo": "drawing_lab_engine_part02",
@@ -27104,7 +27104,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_engine_part02",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_engine_part02/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T08:10:07Z",
+  "pushed_at": "2027-01-02T13:37:06Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27192,7 +27192,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 238713063
+  "size_bytes": 360486752
  },
  {
   "repo": "drawing_lab_fun",
@@ -27511,7 +27511,7 @@
   "repo_url": "https://github.com/adminmrobo/drawing_lab_local_qwen21",
   "pages_url": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
   "default_branch": "main",
-  "pushed_at": "2026-12-28T22:36:33Z",
+  "pushed_at": "2027-01-02T13:36:04Z",
   "has_manifest": false,
   "covers": [
    {
@@ -27712,7 +27712,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 38270613
+  "size_bytes": 39916281
  },
  {
   "repo": "drawing_lab_prompt_design_00",
@@ -28674,7 +28674,7 @@
   "repo_url": "https://github.com/adminmrobo/euclidean_space_lab",
   "pages_url": "https://adminmrobo.github.io/euclidean_space_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-11-23T23:25:40Z",
+  "pushed_at": "2027-01-02T08:46:55Z",
   "has_manifest": true,
   "covers": [
    {
@@ -28862,7 +28862,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 3856870
+  "size_bytes": 3875820
  },
  {
   "repo": "fabric_ai_project",
@@ -28956,7 +28956,7 @@
   "repo_url": "https://github.com/adminmrobo/fintech_data_analysis",
   "pages_url": "https://adminmrobo.github.io/fintech_data_analysis/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:25:35Z",
+  "pushed_at": "2027-01-02T08:47:07Z",
   "has_manifest": true,
   "covers": [
    {
@@ -29942,7 +29942,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 387442581
+  "size_bytes": 387786471
  },
  {
   "repo": "first_principles_lab",
@@ -30280,7 +30280,7 @@
   "repo_url": "https://github.com/adminmrobo/fish_market_learning_epoch_etc",
   "pages_url": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:33:54Z",
+  "pushed_at": "2027-01-02T08:47:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -30579,7 +30579,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 40763336
+  "size_bytes": 40846640
  },
  {
   "repo": "fof-money-meridian-",
@@ -30588,7 +30588,7 @@
   "repo_url": "https://github.com/adminmrobo/fof-money-meridian-",
   "pages_url": "https://adminmrobo.github.io/fof-money-meridian-/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:33:57Z",
+  "pushed_at": "2027-01-02T08:47:13Z",
   "has_manifest": false,
   "covers": [
    {
@@ -30910,7 +30910,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 24151425
+  "size_bytes": 24195765
  },
  {
   "repo": "formula_discovery_lab",
@@ -31484,16 +31484,21 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:46:12Z",
+  "pushed_at": "2027-01-02T13:36:07Z",
   "has_manifest": false,
   "covers": [
    {
-    "path": "manga/cover.webp",
+    "path": "manga/cover_gpt.webp",
     "role": "cover",
     "estimated": true
    },
    {
     "path": "manga/og.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "manga/og_gpt.jpg",
     "role": "og",
     "estimated": true
    }
@@ -31597,7 +31602,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 513158579
+  "size_bytes": 514954761
  },
  {
   "repo": "fruitfly-lab-gpt-image-gallery",
@@ -31606,7 +31611,7 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:45:47Z",
+  "pushed_at": "2027-01-02T13:36:10Z",
   "has_manifest": false,
   "covers": [
    {
@@ -31728,7 +31733,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 257210654
+  "size_bytes": 257779084
  },
  {
   "repo": "fruitfly-lab-pose-female-member",
@@ -31737,16 +31742,21 @@
   "repo_url": "https://github.com/adminmrobo/fruitfly-lab-pose-female-member",
   "pages_url": "https://adminmrobo.github.io/fruitfly-lab-pose-female-member/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:10:11Z",
+  "pushed_at": "2027-01-02T13:36:13Z",
   "has_manifest": false,
   "covers": [
    {
-    "path": "images/manga/cover.webp",
+    "path": "images/manga/cover_gpt.webp",
     "role": "cover",
     "estimated": true
    },
    {
     "path": "images/manga/og.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "images/manga/og_gpt.jpg",
     "role": "og",
     "estimated": true
    }
@@ -31859,7 +31869,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 22487510
+  "size_bytes": 23014013
  },
  {
   "repo": "fruitfly_special_04",
@@ -32141,7 +32151,7 @@
   "repo_url": "https://github.com/adminmrobo/functional_analysis_lab",
   "pages_url": "https://adminmrobo.github.io/functional_analysis_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:14Z",
+  "pushed_at": "2027-01-02T08:47:15Z",
   "has_manifest": true,
   "covers": [
    {
@@ -32586,7 +32596,7 @@
    "pages_checked": 15
   },
   "has_pages": true,
-  "size_bytes": 11946192
+  "size_bytes": 12232127
  },
  {
   "repo": "g2b-bid-strategy",
@@ -33017,6 +33027,180 @@
   },
   "has_pages": true,
   "size_bytes": 13038633
+ },
+ {
+  "repo": "game_theory_rl_lab",
+  "series_ko": "전략 탱크 연구실 · 탱크 시합으로 푸는 게임이론과 강화학습",
+  "title_ko": "전략 탱크 연구실 · 탱크 시합으로 푸는 게임이론과 강화학습",
+  "repo_url": "https://github.com/adminmrobo/game_theory_rl_lab",
+  "pages_url": "https://adminmrobo.github.io/game_theory_rl_lab/",
+  "default_branch": "main",
+  "pushed_at": "2027-01-02T12:18:57Z",
+  "has_manifest": false,
+  "covers": [
+   {
+    "path": "assets/img/og_00.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_01.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_02.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_03.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_04.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_05.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_06.jpg",
+    "role": "og",
+    "estimated": true
+   },
+   {
+    "path": "assets/img/og_07.jpg",
+    "role": "og",
+    "estimated": true
+   }
+  ],
+  "redraw_count": 0,
+  "redraw_ids": [],
+  "thumb": "thumbs/repos/game_theory_rl_lab.jpg",
+  "site_desc": "내가 바뀌면 상대도 바뀌는 세상. 장난감 탱크의 시합으로 최적화, 게임이론, 강화학습을 함께 푸는 비전공자용 연구실 시리즈.",
+  "status": "ok",
+  "checked_at": "2027-01-02",
+  "site_title": "전략 탱크 연구실 · 탱크 시합으로 푸는 게임이론과 강화학습",
+  "ontology": {
+   "status": "partial",
+   "pages_with_kg": 8,
+   "pages_total": 9,
+   "pages_checked": 9,
+   "kg_links": [
+    "https://adminmrobo.github.io/game_theory_rl_lab/00_prologue.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/01_lone_learner.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/02_when_to_fire.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/03_last_shell.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/04_smoke_bluff.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/05_evolution_cup.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/06_alliance.html#kg",
+    "https://adminmrobo.github.io/game_theory_rl_lab/07_algorithm_battle.html#kg"
+   ],
+   "export_links": [
+    "https://adminmrobo.github.io/game_theory_rl_lab/00_prologue.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/01_lone_learner.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/02_when_to_fire.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/03_last_shell.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/04_smoke_bluff.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/05_evolution_cup.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/06_alliance.html#export",
+    "https://adminmrobo.github.io/game_theory_rl_lab/07_algorithm_battle.html#export"
+   ],
+   "files": [
+    {
+     "path": "kg/00_prologue/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/00_prologue/kg.json"
+    },
+    {
+     "path": "kg/01_lone_learner/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/01_lone_learner/kg.json"
+    },
+    {
+     "path": "kg/02_when_to_fire/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/02_when_to_fire/kg.json"
+    },
+    {
+     "path": "kg/03_last_shell/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/03_last_shell/kg.json"
+    },
+    {
+     "path": "kg/04_smoke_bluff/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/04_smoke_bluff/kg.json"
+    },
+    {
+     "path": "kg/05_evolution_cup/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/05_evolution_cup/kg.json"
+    },
+    {
+     "path": "kg/06_alliance/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/06_alliance/kg.json"
+    },
+    {
+     "path": "kg/07_algorithm_battle/kg.json",
+     "url": "https://github.com/adminmrobo/game_theory_rl_lab/blob/main/kg/07_algorithm_battle/kg.json"
+    }
+   ],
+   "by_lang": {}
+  },
+  "i18n": {
+   "langs": [
+    "ko"
+   ],
+   "count": 1,
+   "pages": {
+    "ko": 9
+   },
+   "partial": [],
+   "complete": true,
+   "readme_langs": [],
+   "links": {
+    "ko": "https://adminmrobo.github.io/game_theory_rl_lab/index.html"
+   },
+   "first_path": {
+    "ko": "index.html"
+   }
+  },
+  "languages": {
+   "codes": [
+    "ko"
+   ],
+   "count": 1,
+   "complete": true,
+   "pages_by_lang": {
+    "ko": 9
+   }
+  },
+  "skills": {
+   "items": [
+    {
+     "name": "ai-lab-explainer-plain",
+     "version": "1.7",
+     "versions": [
+      "1.7"
+     ],
+     "pages": 9
+    },
+    {
+     "name": "ai-lab-retrofit",
+     "version": "",
+     "versions": [],
+     "pages": 8
+    }
+   ],
+   "main": "ai-lab-explainer-plain 1.7",
+   "estimate": "",
+   "explicit": true,
+   "retrofit": 8,
+   "px_fix": 0,
+   "pages_checked": 9
+  },
+  "has_pages": true,
+  "size_bytes": 5644227
  },
  {
   "repo": "Gen_AI_Hannam_univ",
@@ -33607,7 +33791,7 @@
   "repo_url": "https://github.com/adminmrobo/genai_book_01",
   "pages_url": "https://adminmrobo.github.io/genai_book_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T03:36:59Z",
+  "pushed_at": "2027-01-02T12:01:23Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -33653,7 +33837,7 @@
    "pages_checked": 0
   },
   "has_pages": false,
-  "size_bytes": 350899833
+  "size_bytes": 360969752
  },
  {
   "repo": "genai_book_01_lab",
@@ -33717,7 +33901,7 @@
   "repo_url": "https://github.com/adminmrobo/generative-ai-prompt-strategy",
   "pages_url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:20Z",
+  "pushed_at": "2027-01-02T08:47:19Z",
   "has_manifest": false,
   "covers": [
    {
@@ -34137,7 +34321,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 202928325
+  "size_bytes": 203098875
  },
  {
   "repo": "google-sheets-lab",
@@ -34146,7 +34330,7 @@
   "repo_url": "https://github.com/adminmrobo/google-sheets-lab",
   "pages_url": "https://adminmrobo.github.io/google-sheets-lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T05:04:21Z",
+  "pushed_at": "2027-01-02T08:47:25Z",
   "has_manifest": false,
   "covers": [
    {
@@ -34387,7 +34571,7 @@
    "pages_checked": 12
   },
   "has_pages": true,
-  "size_bytes": 62187798
+  "size_bytes": 62419810
  },
  {
   "repo": "gradient_descent_zero_lab",
@@ -34587,7 +34771,7 @@
   "repo_url": "https://github.com/adminmrobo/graph_theory_lab",
   "pages_url": "https://adminmrobo.github.io/graph_theory_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:26Z",
+  "pushed_at": "2027-01-02T08:47:28Z",
   "has_manifest": false,
   "covers": [
    {
@@ -34876,7 +35060,7 @@
    "pages_checked": 13
   },
   "has_pages": true,
-  "size_bytes": 16137751
+  "size_bytes": 16335706
  },
  {
   "repo": "greek_letters_lab",
@@ -34885,7 +35069,7 @@
   "repo_url": "https://github.com/adminmrobo/greek_letters_lab",
   "pages_url": "https://adminmrobo.github.io/greek_letters_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:28Z",
+  "pushed_at": "2027-01-02T08:47:30Z",
   "has_manifest": false,
   "covers": [
    {
@@ -35102,7 +35286,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 11035226
+  "size_bytes": 11186826
  },
  {
   "repo": "green_route",
@@ -37005,7 +37189,7 @@
   "repo_url": "https://github.com/adminmrobo/hello_space_lab",
   "pages_url": "https://adminmrobo.github.io/hello_space_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:41Z",
+  "pushed_at": "2027-01-02T08:47:34Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -37212,7 +37396,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 29592679
+  "size_bytes": 29706379
  },
  {
   "repo": "hilbert_space_lab",
@@ -37395,7 +37579,7 @@
   "repo_url": "https://github.com/adminmrobo/how_to_make_ai_model_factory_version",
   "pages_url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:34:54Z",
+  "pushed_at": "2027-01-02T08:47:39Z",
   "has_manifest": true,
   "covers": [
    {
@@ -37698,7 +37882,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 47769042
+  "size_bytes": 47863827
  },
  {
   "repo": "how_to_start_db",
@@ -38175,7 +38359,7 @@
   "repo_url": "https://github.com/adminmrobo/industrial-accident-prediction",
   "pages_url": "https://adminmrobo.github.io/industrial-accident-prediction/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:35:02Z",
+  "pushed_at": "2027-01-02T08:47:43Z",
   "has_manifest": true,
   "covers": [
    {
@@ -38748,7 +38932,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 24791213
+  "size_bytes": 24921377
  },
  {
   "repo": "inference_engineering_study",
@@ -42774,7 +42958,7 @@
   "repo_url": "https://github.com/adminmrobo/knn_svc_svm_lab",
   "pages_url": "https://adminmrobo.github.io/knn_svc_svm_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:35:40Z",
+  "pushed_at": "2027-01-02T08:47:44Z",
   "has_manifest": false,
   "covers": [
    {
@@ -43044,7 +43228,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 8897347
+  "size_bytes": 8965180
  },
  {
   "repo": "kwangju_data_learn",
@@ -43107,7 +43291,7 @@
   "repo_url": "https://github.com/adminmrobo/labor_economics",
   "pages_url": "https://adminmrobo.github.io/labor_economics/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:35:51Z",
+  "pushed_at": "2027-01-02T08:47:54Z",
   "has_manifest": false,
   "covers": [
    {
@@ -43513,7 +43697,7 @@
    "pages_checked": 15
   },
   "has_pages": true,
-  "size_bytes": 91880910
+  "size_bytes": 92155854
  },
  {
   "repo": "lagrange_multiplier_lab",
@@ -43707,7 +43891,7 @@
   "repo_url": "https://github.com/adminmrobo/lagrangian_hamiltonian_lab",
   "pages_url": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T10:43:52Z",
+  "pushed_at": "2027-01-02T08:47:56Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -43854,7 +44038,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 6176583
+  "size_bytes": 6195533
  },
  {
   "repo": "learn-pandas-visually_korean",
@@ -45211,7 +45395,7 @@
   "repo_url": "https://github.com/adminmrobo/LLM_evaluation",
   "pages_url": "https://adminmrobo.github.io/LLM_evaluation/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:29:19Z",
+  "pushed_at": "2027-01-02T08:44:02Z",
   "has_manifest": false,
   "covers": [
    {
@@ -45380,7 +45564,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 6122432
+  "size_bytes": 6143776
  },
  {
   "repo": "llm_memory_trilogy",
@@ -45389,7 +45573,7 @@
   "repo_url": "https://github.com/adminmrobo/llm_memory_trilogy",
   "pages_url": "https://adminmrobo.github.io/llm_memory_trilogy/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:12Z",
+  "pushed_at": "2027-01-02T08:47:59Z",
   "has_manifest": true,
   "covers": [
    {
@@ -45651,7 +45835,7 @@
    "pages_checked": 19
   },
   "has_pages": true,
-  "size_bytes": 68502407
+  "size_bytes": 68567363
  },
  {
   "repo": "LLM_summary_note",
@@ -45983,7 +46167,7 @@
   "repo_url": "https://github.com/adminmrobo/lock_and_key_lab",
   "pages_url": "https://adminmrobo.github.io/lock_and_key_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:17Z",
+  "pushed_at": "2027-01-02T08:48:30Z",
   "has_manifest": false,
   "covers": [
    {
@@ -46319,7 +46503,7 @@
    "pages_checked": 26
   },
   "has_pages": true,
-  "size_bytes": 42740084
+  "size_bytes": 43043284
  },
  {
   "repo": "LoRA-fine-tuning-tutorial",
@@ -46530,7 +46714,7 @@
   "repo_url": "https://github.com/adminmrobo/machine_learning_class_lab",
   "pages_url": "https://adminmrobo.github.io/machine_learning_class_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T03:45:11Z",
+  "pushed_at": "2027-01-02T08:48:33Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -46597,7 +46781,7 @@
    "pages_checked": 21
   },
   "has_pages": true,
-  "size_bytes": 11957817
+  "size_bytes": 12009038
  },
  {
   "repo": "machine_learning_in_3d",
@@ -46902,7 +47086,7 @@
   "repo_url": "https://github.com/adminmrobo/markov_player",
   "pages_url": "https://adminmrobo.github.io/markov_player/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:23Z",
+  "pushed_at": "2027-01-02T08:48:35Z",
   "has_manifest": false,
   "covers": [
    {
@@ -47077,7 +47261,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 8994258
+  "size_bytes": 9015602
  },
  {
   "repo": "math_basic_for_ai_dictionary",
@@ -47086,7 +47270,7 @@
   "repo_url": "https://github.com/adminmrobo/math_basic_for_ai_dictionary",
   "pages_url": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:33Z",
+  "pushed_at": "2027-01-02T08:48:42Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -47347,7 +47531,7 @@
    "pages_checked": 17
   },
   "has_pages": true,
-  "size_bytes": 86560975
+  "size_bytes": 86845225
  },
  {
   "repo": "math_for_ai_lab",
@@ -48023,7 +48207,7 @@
   "repo_url": "https://github.com/adminmrobo/micro_economics",
   "pages_url": "https://adminmrobo.github.io/micro_economics/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:48Z",
+  "pushed_at": "2027-01-02T08:48:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -48669,7 +48853,7 @@
    "pages_checked": 40
   },
   "has_pages": true,
-  "size_bytes": 184291747
+  "size_bytes": 185276963
  },
  {
   "repo": "minkowski_space_lab",
@@ -48678,7 +48862,7 @@
   "repo_url": "https://github.com/adminmrobo/minkowski_space_lab",
   "pages_url": "https://adminmrobo.github.io/minkowski_space_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:36:52Z",
+  "pushed_at": "2027-01-02T08:49:01Z",
   "has_manifest": false,
   "covers": [
    {
@@ -48853,7 +49037,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 17000749
+  "size_bytes": 17019706
  },
  {
   "repo": "ML_00_Algorithm-family-build_00",
@@ -50882,7 +51066,7 @@
   "repo_url": "https://github.com/adminmrobo/motion_ai_series_lab",
   "pages_url": "https://adminmrobo.github.io/motion_ai_series_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:07Z",
+  "pushed_at": "2027-01-02T08:49:02Z",
   "has_manifest": false,
   "covers": [
    {
@@ -51092,7 +51276,7 @@
    "pages_checked": 11
   },
   "has_pages": true,
-  "size_bytes": 69724109
+  "size_bytes": 69732209
  },
  {
   "repo": "movie_x_ai",
@@ -51101,7 +51285,7 @@
   "repo_url": "https://github.com/adminmrobo/movie_x_ai",
   "pages_url": "https://adminmrobo.github.io/movie_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:09Z",
+  "pushed_at": "2027-01-02T08:49:04Z",
   "has_manifest": false,
   "covers": [
    {
@@ -51366,7 +51550,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 19364673
+  "size_bytes": 19535223
  },
  {
   "repo": "moving_factory_dashboard",
@@ -52584,7 +52768,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_00_Korean_stockmarket_volatility_study",
   "pages_url": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:25Z",
+  "pushed_at": "2027-01-02T08:49:12Z",
   "has_manifest": false,
   "covers": [
    {
@@ -52806,7 +52990,7 @@
    "pages_checked": 24
   },
   "has_pages": true,
-  "size_bytes": 69094975
+  "size_bytes": 69488275
  },
  {
   "repo": "my_article_01_bitcoin_price_analytics",
@@ -53803,7 +53987,7 @@
   "repo_url": "https://github.com/adminmrobo/my_article_07_media_blockchain",
   "pages_url": "https://adminmrobo.github.io/my_article_07_media_blockchain/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:29Z",
+  "pushed_at": "2027-01-02T08:49:16Z",
   "has_manifest": false,
   "covers": [
    {
@@ -53986,7 +54170,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 28039007
+  "size_bytes": 28122003
  },
  {
   "repo": "my_article_08_poll_reweighting_lab",
@@ -54795,7 +54979,7 @@
   "repo_url": "https://github.com/adminmrobo/neural_net_from_scratch_lab",
   "pages_url": "https://adminmrobo.github.io/neural_net_from_scratch_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:38Z",
+  "pushed_at": "2027-01-02T08:49:19Z",
   "has_manifest": true,
   "covers": [],
   "redraw_count": 0,
@@ -54947,7 +55131,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 8373391
+  "size_bytes": 8414931
  },
  {
   "repo": "neural_network_atlas",
@@ -54956,7 +55140,7 @@
   "repo_url": "https://github.com/adminmrobo/neural_network_atlas",
   "pages_url": "https://adminmrobo.github.io/neural_network_atlas/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:37:41Z",
+  "pushed_at": "2027-01-02T08:49:21Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -55121,7 +55305,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 10240981
+  "size_bytes": 10326357
  },
  {
   "repo": "neural_see_lab",
@@ -57587,7 +57771,7 @@
   "repo_url": "https://github.com/adminmrobo/ontology_second_barin_os",
   "pages_url": "https://adminmrobo.github.io/ontology_second_barin_os/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:38:01Z",
+  "pushed_at": "2027-01-02T08:49:23Z",
   "has_manifest": false,
   "covers": [
    {
@@ -57778,7 +57962,7 @@
    "pages_checked": 3
   },
   "has_pages": true,
-  "size_bytes": 11547033
+  "size_bytes": 11565983
  },
  {
   "repo": "ontology_trend_report",
@@ -57947,7 +58131,7 @@
   "repo_url": "https://github.com/adminmrobo/open_character_image_gpt_vs_qwen21_local_lab_01",
   "pages_url": "https://adminmrobo.github.io/open_character_image_gpt_vs_qwen21_local_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T07:45:49Z",
+  "pushed_at": "2027-01-02T13:36:15Z",
   "has_manifest": false,
   "covers": [
    {
@@ -58016,7 +58200,7 @@
    "pages_checked": 1
   },
   "has_pages": true,
-  "size_bytes": 302165898
+  "size_bytes": 302165848
  },
  {
   "repo": "open_character_image_qwen21_lora_swap_lab_02",
@@ -58080,7 +58264,7 @@
   "repo_url": "https://github.com/adminmrobo/optimization_3d_map",
   "pages_url": "https://adminmrobo.github.io/optimization_3d_map/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:38:09Z",
+  "pushed_at": "2027-01-02T08:49:26Z",
   "has_manifest": true,
   "covers": [
    {
@@ -58461,7 +58645,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 37302029
+  "size_bytes": 37396807
  },
  {
   "repo": "optimization_test_lab",
@@ -58644,7 +58828,7 @@
   "repo_url": "https://github.com/adminmrobo/Over_fitting_lab",
   "pages_url": "https://adminmrobo.github.io/Over_fitting_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:29:45Z",
+  "pushed_at": "2027-01-02T08:44:04Z",
   "has_manifest": false,
   "covers": [
    {
@@ -58899,7 +59083,7 @@
    "pages_checked": 5
   },
   "has_pages": true,
-  "size_bytes": 18948056
+  "size_bytes": 19015889
  },
  {
   "repo": "pacing_problem_lab",
@@ -59497,7 +59681,7 @@
   "repo_url": "https://github.com/adminmrobo/patent_lab",
   "pages_url": "https://adminmrobo.github.io/patent_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:38:17Z",
+  "pushed_at": "2027-01-02T08:49:30Z",
   "has_manifest": false,
   "covers": [
    {
@@ -59729,7 +59913,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 29032880
+  "size_bytes": 29141070
  },
  {
   "repo": "pixel_to_dlss_lab",
@@ -59738,7 +59922,7 @@
   "repo_url": "https://github.com/adminmrobo/pixel_to_dlss_lab",
   "pages_url": "https://adminmrobo.github.io/pixel_to_dlss_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-02T08:11:22Z",
+  "pushed_at": "2027-01-02T12:19:03Z",
   "has_manifest": true,
   "covers": [
    {
@@ -60031,9 +60215,9 @@
   "site_title": "40KB의 마법 — 픽셀에서 DLSS까지",
   "ontology": {
    "status": "partial",
-   "pages_with_kg": 7,
-   "pages_total": 8,
-   "pages_checked": 8,
+   "pages_with_kg": 9,
+   "pages_total": 10,
+   "pages_checked": 10,
    "kg_links": [
     "https://adminmrobo.github.io/pixel_to_dlss_lab/01_photo_pixels.html#kg",
     "https://adminmrobo.github.io/pixel_to_dlss_lab/02_video_frames.html#kg",
@@ -60041,7 +60225,9 @@
     "https://adminmrobo.github.io/pixel_to_dlss_lab/04_image_wall.html#kg",
     "https://adminmrobo.github.io/pixel_to_dlss_lab/05_one_model.html#kg",
     "https://adminmrobo.github.io/pixel_to_dlss_lab/06_draw_less.html#kg",
-    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#kg"
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07b_photo_to_pixel.html#kg",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/practice/index.html#kg"
    ],
    "export_links": [
     "https://adminmrobo.github.io/pixel_to_dlss_lab/01_photo_pixels.html#export",
@@ -60050,7 +60236,9 @@
     "https://adminmrobo.github.io/pixel_to_dlss_lab/04_image_wall.html#export",
     "https://adminmrobo.github.io/pixel_to_dlss_lab/05_one_model.html#export",
     "https://adminmrobo.github.io/pixel_to_dlss_lab/06_draw_less.html#export",
-    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#export"
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07_back_to_pixel.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/07b_photo_to_pixel.html#export",
+    "https://adminmrobo.github.io/pixel_to_dlss_lab/practice/index.html#export"
    ],
    "files": [],
    "by_lang": {}
@@ -60061,7 +60249,7 @@
    ],
    "count": 1,
    "pages": {
-    "ko": 8
+    "ko": 10
    },
    "partial": [],
    "complete": true,
@@ -60080,7 +60268,7 @@
    "count": 1,
    "complete": true,
    "pages_by_lang": {
-    "ko": 8
+    "ko": 10
    }
   },
   "skills": {
@@ -60091,24 +60279,24 @@
      "versions": [
       "1.7"
      ],
-     "pages": 8
+     "pages": 10
     },
     {
      "name": "ai-lab-retrofit",
      "version": "",
      "versions": [],
-     "pages": 7
+     "pages": 9
     }
    ],
    "main": "ai-lab-explainer-plain 1.7",
    "estimate": "",
    "explicit": true,
-   "retrofit": 7,
+   "retrofit": 9,
    "px_fix": 0,
-   "pages_checked": 8
+   "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 9981926
+  "size_bytes": 12531281
  },
  {
   "repo": "polygon_series_lab",
@@ -60560,7 +60748,7 @@
   "repo_url": "https://github.com/adminmrobo/python-accounting-analytics",
   "pages_url": "https://adminmrobo.github.io/python-accounting-analytics/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:38:29Z",
+  "pushed_at": "2027-01-02T08:53:57Z",
   "has_manifest": false,
   "covers": [
    {
@@ -60922,7 +61110,7 @@
    "pages_checked": 14
   },
   "has_pages": true,
-  "size_bytes": 59445559
+  "size_bytes": 59674679
  },
  {
   "repo": "python_library_lab",
@@ -62203,7 +62391,7 @@
   "repo_url": "https://github.com/adminmrobo/Regression_model_lab_01",
   "pages_url": "https://adminmrobo.github.io/Regression_model_lab_01/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T09:44:47Z",
+  "pushed_at": "2027-01-02T08:44:06Z",
   "has_manifest": false,
   "covers": [
    {
@@ -62505,7 +62693,7 @@
    "pages_checked": 8
   },
   "has_pages": true,
-  "size_bytes": 13305388
+  "size_bytes": 13418443
  },
  {
   "repo": "Regression_ridge_lasso",
@@ -62796,7 +62984,7 @@
   "repo_url": "https://github.com/adminmrobo/Reinforcement-Learning-lab_project_01",
   "pages_url": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:29:59Z",
+  "pushed_at": "2027-01-02T08:44:11Z",
   "has_manifest": true,
   "covers": [
    {
@@ -63458,7 +63646,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 39006356
+  "size_bytes": 39201602
  },
  {
   "repo": "reinforcement_learning_incentive_lab",
@@ -64673,7 +64861,7 @@
   "repo_url": "https://github.com/adminmrobo/smart_product",
   "pages_url": "https://adminmrobo.github.io/smart_product/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:39:14Z",
+  "pushed_at": "2027-01-02T08:49:40Z",
   "has_manifest": true,
   "covers": [
    {
@@ -65224,7 +65412,7 @@
    "pages_checked": 29
   },
   "has_pages": true,
-  "size_bytes": 24601019
+  "size_bytes": 24954109
  },
  {
   "repo": "sphere_tag_lab",
@@ -65609,7 +65797,7 @@
   "repo_url": "https://github.com/adminmrobo/statistics_note",
   "pages_url": "https://adminmrobo.github.io/statistics_note/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:39:25Z",
+  "pushed_at": "2027-01-02T08:49:49Z",
   "has_manifest": false,
   "covers": [
    {
@@ -66221,7 +66409,7 @@
    "pages_checked": 36
   },
   "has_pages": true,
-  "size_bytes": 208404815
+  "size_bytes": 208908005
  },
  {
   "repo": "statistics_note_ch04_02",
@@ -66284,7 +66472,7 @@
   "repo_url": "https://github.com/adminmrobo/statistics_note_ch04_Statistical-Estimation_01_a",
   "pages_url": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/",
   "default_branch": "main",
-  "pushed_at": "2026-12-25T11:03:18Z",
+  "pushed_at": "2027-01-02T08:49:52Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -66431,7 +66619,7 @@
    "pages_checked": 2
   },
   "has_pages": true,
-  "size_bytes": 8826745
+  "size_bytes": 8848040
  },
  {
   "repo": "Stochastic_labs",
@@ -66440,7 +66628,7 @@
   "repo_url": "https://github.com/adminmrobo/Stochastic_labs",
   "pages_url": "https://adminmrobo.github.io/Stochastic_labs/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:30:02Z",
+  "pushed_at": "2027-01-02T08:44:13Z",
   "has_manifest": true,
   "covers": [
    {
@@ -67263,7 +67451,7 @@
    "pages_checked": 15
   },
   "has_pages": true,
-  "size_bytes": 20421286
+  "size_bytes": 20707221
  },
  {
   "repo": "stokes_theorem_lab",
@@ -69515,7 +69703,7 @@
   "repo_url": "https://github.com/adminmrobo/timeseries-trilogy",
   "pages_url": "https://adminmrobo.github.io/timeseries-trilogy/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:39:53Z",
+  "pushed_at": "2027-01-02T08:49:54Z",
   "has_manifest": true,
   "covers": [
    {
@@ -70128,7 +70316,7 @@
    "pages_checked": 23
   },
   "has_pages": true,
-  "size_bytes": 88996569
+  "size_bytes": 89060601
  },
  {
   "repo": "Tokenization-BPE-tutorial",
@@ -70295,7 +70483,7 @@
   "repo_url": "https://github.com/adminmrobo/topology_ai_lab",
   "pages_url": "https://adminmrobo.github.io/topology_ai_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:39:57Z",
+  "pushed_at": "2027-01-02T08:49:57Z",
   "has_manifest": true,
   "covers": [
    {
@@ -71434,7 +71622,7 @@
    "pages_checked": 18
   },
   "has_pages": true,
-  "size_bytes": 22946368
+  "size_bytes": 23276293
  },
  {
   "repo": "unsupervised_fish_lab",
@@ -71443,7 +71631,7 @@
   "repo_url": "https://github.com/adminmrobo/unsupervised_fish_lab",
   "pages_url": "https://adminmrobo.github.io/unsupervised_fish_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:02Z",
+  "pushed_at": "2027-01-02T08:49:58Z",
   "has_manifest": true,
   "covers": [
    {
@@ -71935,7 +72123,7 @@
    "pages_checked": 6
   },
   "has_pages": true,
-  "size_bytes": 22433129
+  "size_bytes": 22454802
  },
  {
   "repo": "usa_stock_reporter_project_python_version",
@@ -71999,7 +72187,7 @@
   "repo_url": "https://github.com/adminmrobo/valuation_without_revenue",
   "pages_url": "https://adminmrobo.github.io/valuation_without_revenue/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:04Z",
+  "pushed_at": "2027-01-02T08:50:01Z",
   "has_manifest": false,
   "covers": [],
   "redraw_count": 0,
@@ -72164,7 +72352,7 @@
    "pages_checked": 4
   },
   "has_pages": true,
-  "size_bytes": 10100460
+  "size_bytes": 10143176
  },
  {
   "repo": "variational-ai",
@@ -72415,7 +72603,7 @@
   "repo_url": "https://github.com/adminmrobo/vector_analysis_lab",
   "pages_url": "https://adminmrobo.github.io/vector_analysis_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:07Z",
+  "pushed_at": "2027-01-02T08:50:03Z",
   "has_manifest": false,
   "covers": [
    {
@@ -72603,7 +72791,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 14447696
+  "size_bytes": 14466646
  },
  {
   "repo": "vector_calculus_lab",
@@ -72612,7 +72800,7 @@
   "repo_url": "https://github.com/adminmrobo/vector_calculus_lab",
   "pages_url": "https://adminmrobo.github.io/vector_calculus_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T08:02:01Z",
+  "pushed_at": "2027-01-02T08:50:07Z",
   "has_manifest": true,
   "covers": [
    {
@@ -73075,7 +73263,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 21360507
+  "size_bytes": 21521430
  },
  {
   "repo": "vector_db_lab",
@@ -73084,7 +73272,7 @@
   "repo_url": "https://github.com/adminmrobo/vector_db_lab",
   "pages_url": "https://adminmrobo.github.io/vector_db_lab/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:14Z",
+  "pushed_at": "2027-01-02T08:50:09Z",
   "has_manifest": true,
   "covers": [
    {
@@ -73757,7 +73945,7 @@
    "pages_checked": 9
   },
   "has_pages": true,
-  "size_bytes": 44047504
+  "size_bytes": 44069184
  },
  {
   "repo": "voice_x_ai",
@@ -73766,7 +73954,7 @@
   "repo_url": "https://github.com/adminmrobo/voice_x_ai",
   "pages_url": "https://adminmrobo.github.io/voice_x_ai/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:18Z",
+  "pushed_at": "2027-01-02T08:50:11Z",
   "has_manifest": false,
   "covers": [
    {
@@ -73981,7 +74169,7 @@
    "pages_checked": 10
   },
   "has_pages": true,
-  "size_bytes": 41104603
+  "size_bytes": 41123553
  },
  {
   "repo": "what_is_p_value_lab",
@@ -74204,7 +74392,7 @@
   "repo_url": "https://github.com/adminmrobo/what_is_tensor",
   "pages_url": "https://adminmrobo.github.io/what_is_tensor/",
   "default_branch": "main",
-  "pushed_at": "2027-01-01T19:40:22Z",
+  "pushed_at": "2027-01-02T08:50:14Z",
   "has_manifest": false,
   "covers": [
    {
@@ -74436,7 +74624,7 @@
    "pages_checked": 7
   },
   "has_pages": true,
-  "size_bytes": 32302735
+  "size_bytes": 32381216
  },
  {
   "repo": "who_am_i",

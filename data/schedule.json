@@ -1125,6 +1125,23 @@
    "progress": 99
   },
   {
+   "title": "자연어 분석 연구실",
+   "cat": "LLM·추론 엔지니어링",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/ai-nlp-data-analysis/",
+   "repo_url": "https://github.com/adminmrobo/ai-nlp-data-analysis",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ],
+   "progress": 99
+  },
+  {
    "title": "제1원리 사고로 문제 풀기 — 애니메이션 모음",
    "cat": "LLM·추론 엔지니어링",
    "date": "2027-01-02",
@@ -1737,23 +1754,6 @@
    "progress": 50
   },
   {
-   "title": "자연어 분석 연구실",
-   "cat": "LLM·추론 엔지니어링",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/ai-nlp-data-analysis/",
-   "repo_url": "https://github.com/adminmrobo/ai-nlp-data-analysis",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ],
-   "progress": 99
-  },
-  {
    "title": "핀테크 데이터 연구실",
    "cat": "금융·핀테크·블록체인",
    "date": "2026-12-25",
@@ -2182,6 +2182,22 @@
    "date": "2027-01-02",
    "site_url": "https://adminmrobo.github.io/hello_space_lab/",
    "repo_url": "https://github.com/adminmrobo/hello_space_lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
+   "title": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
+   "cat": "AI 감각·생성",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
+   "repo_url": "https://github.com/adminmrobo/drawing_lab_local_qwen21",
    "langs": [
     "ko",
     "en",
@@ -3147,6 +3163,22 @@
    ]
   },
   {
+   "title": "하루의 구글시트 연구실",
+   "cat": "통계·데이터 기초",
+   "date": "2027-01-02",
+   "site_url": "https://adminmrobo.github.io/google-sheets-lab/",
+   "repo_url": "https://github.com/adminmrobo/google-sheets-lab",
+   "langs": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "uz",
+    "ru",
+    "vi"
+   ]
+  },
+  {
    "title": "하루의 실험실 : 뉴런의 드롭아웃",
    "cat": "딥러닝·뇌과학",
    "date": "2027-01-02",
@@ -3403,22 +3435,6 @@
    ]
   },
   {
-   "title": "내 컴퓨터로 캐릭터 그리기 — 로컬 그림편 목차 — 드로잉 연구실 · 로컬 그림편",
-   "cat": "AI 감각·생성",
-   "date": "2026-12-29",
-   "site_url": "https://adminmrobo.github.io/drawing_lab_local_qwen21/",
-   "repo_url": "https://github.com/adminmrobo/drawing_lab_local_qwen21",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
    "title": "4만 3천 편 중 만점 3편 · 연구실 모의 심사회 (ICLR 2027)",
    "cat": "LLM·추론 엔지니어링",
    "date": "2026-12-25",
@@ -3536,22 +3552,6 @@
    "date": "2026-12-25",
    "site_url": "https://adminmrobo.github.io/one_day_machine_learning/",
    "repo_url": "https://github.com/adminmrobo/one_day_machine_learning",
-   "langs": [
-    "ko",
-    "en",
-    "zh",
-    "ja",
-    "uz",
-    "ru",
-    "vi"
-   ]
-  },
-  {
-   "title": "하루의 구글시트 연구실",
-   "cat": "통계·데이터 기초",
-   "date": "2026-12-25",
-   "site_url": "https://adminmrobo.github.io/google-sheets-lab/",
-   "repo_url": "https://github.com/adminmrobo/google-sheets-lab",
    "langs": [
     "ko",
     "en",
