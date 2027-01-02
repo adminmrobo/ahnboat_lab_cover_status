@@ -2,10 +2,14 @@
 
 ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전·오후 자동으로 다시 만들고, Actions에서 수동으로도 돌릴 수 있습니다.
 
-- 갱신: **2027-01-02 15:19 KST**
-- 홈페이지 글 32 · 페이지 4
-- GitHub 해설 콘텐츠 288 · 포트폴리오 40 · 일정 18
+- 갱신: **2027-01-02 22:37 KST**
+- 홈페이지 글 32 · 페이지 0 · 사이트맵 주소 73
+- GitHub 해설 콘텐츠 289 · 포트폴리오 40 · 일정 18
 - 기계용 원본: `data/site_contents.json`
+
+> ⚠ 이번에 읽지 못한 곳
+
+> - 워드프레스 REST API 읽기 실패: HTTP Error 429: Too Many Requests
 
 ## 1. 홈페이지 글 (ahnboat.xyz)
 
@@ -46,12 +50,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 
 ## 2. 홈페이지 페이지
 
-| 제목 | 주소 | 고친 날 |
-|---|---|---|
-| Article & Study | https://ahnboat.xyz/articlestudy/ | 2026-10-04 |
-| Global Business Story | https://ahnboat.xyz/global_business/ | 2026-10-04 |
-| Hello! Everyone! | https://ahnboat.xyz/my_profile/ | 2026-12-20 |
-| 곧 나옵니다.. 아마도요..! (Coming Soon-ish! 🐌) | https://ahnboat.xyz/pleae_wait/ | 2026-10-19 |
+(없음 또는 읽지 못함)
 
 ## 3. GitHub 해설 콘텐츠 (공개 카탈로그)
 
@@ -111,13 +110,14 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 하루의 실험실 EP.11 : 틀리면서 배우는 주판봇 — 퍼셉트론 · 비용 · 정규화 | 딥러닝 모델 / 좌표 공간(space) | https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/ | ko en zh ja uz ru vi |
 | 텐서 연구실 | 딥러닝 모델 / 텐서 연구실 | https://adminmrobo.github.io/what_is_tensor/ | ko en zh ja uz ru vi |
 
-### AI 감각·생성 (43)
+### AI 감각·생성 (44)
 
 | 제목 | 중분류 | 주소 | 언어 |
 |---|---|---|---|
 | AI 렌더링 연구실 3부작 | 만들어 내기 / AI 렌더링 | https://adminmrobo.github.io/ai_rendering/ | ko en zh ja uz ru vi |
 | 영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai) | 만들어 내기 / 영상 인식 및 생성 | https://adminmrobo.github.io/movie_x_ai/ | ko en zh ja uz ru vi |
 | 소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능 | 만들어 내기 / 음성 인식 및 생성 | https://adminmrobo.github.io/voice_x_ai/ | ko en zh ja uz ru vi |
+| 40KB의 마법 — 픽셀에서 DLSS까지 | 만들어 내기 / 픽셀과 렌더링 | https://adminmrobo.github.io/pixel_to_dlss_lab/ | ko |
 | AI는 동작을 어떻게 알아보고 만들까? | 보고 알아보기 / 모션 AI | https://adminmrobo.github.io/motion_ai_series_01/ | ko en zh ja uz ru vi |
 | 생성형 AI 시리즈 연구실 \| M-Robo | 보고 알아보기 / 모션 AI | https://adminmrobo.github.io/motion_ai_series_lab/ | ko en zh ja uz ru vi |
 | AI는 이미지를 어떻게 구분할까? | 보고 알아보기 / 이미지 인식 | https://adminmrobo.github.io/AI_image_classification/ | ko en zh ja uz ru vi |
@@ -147,7 +147,7 @@ ahnboat.xyz와 GitHub 해설 콘텐츠의 전체 목록입니다. 매일 오전�
 | 구조 먼저 그리기 연구실 15 · 카메라 앵글 편 — 정면·3/4·로우·하이·9가지 샷·시선과 빛·표정 세기·움직임·샷 시트 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_15/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 18 · 포즈·격투 편 — 콘트라포스토에서 필살기와 마법까지 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_18/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 19 · 격투·전투 편 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_19/ | ko en zh ja uz ru vi |
-| 구조 먼저 그리기 연구실 20 · 운동·스포츠 편 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_20/ | ko |
+| 구조 먼저 그리기 연구실 20 · 운동·스포츠 편 | 캐릭터 디자인 / 1관 G · 연출 | https://adminmrobo.github.io/drawing_lab_20/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지 | 캐릭터 디자인 / 1관 H · 디자인 | https://adminmrobo.github.io/drawing_lab_11/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 · 웃음 편 — 같은 구조, 웃기는 변형 | 캐릭터 디자인 / 1관 I · 변형·화풍 | https://adminmrobo.github.io/drawing_lab_fun/ | ko en zh ja uz ru vi |
 | 구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 — 같은 캐릭터, 다른 그림 | 캐릭터 디자인 / 1관 I · 변형·화풍 | https://adminmrobo.github.io/drawing_lab_fun_02/ | ko en zh ja uz ru vi |
