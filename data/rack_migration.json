@@ -543,6 +543,19 @@
    "open": true
   },
   {
+   "pattern": "^drawing_lab_20$",
+   "cat": "AI 감각·생성",
+   "mid": "캐릭터 디자인",
+   "sub": "1관 G · 연출",
+   "force": true,
+   "labels": [
+    "G-5",
+    "룰베이스"
+   ],
+   "order": 20,
+   "open": true
+  },
+  {
    "pattern": "^drawing_lab_11$",
    "cat": "AI 감각·생성",
    "mid": "캐릭터 디자인",
